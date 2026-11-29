@@ -1,0 +1,54 @@
+{
+  "category": "Tributos",
+  "management_areas": ["Tributos", "Finanças", "Fluxo de caixa", "Faturamento e recebíveis", "Obrigações acessórias"],
+  "audience_profiles": ["Profissional autônomo", "Consultório pequeno", "Clínica com equipe", "Clínica em expansão", "Clínica odontológica", "Clínica médica", "Consultório de psicologia", "Consultório de nutrição", "Clínica multiprofissional"],
+  "specialties": ["Todas as especialidades de saúde optantes pelo Simples Nacional"],
+  "regions": ["Brasil"],
+  "decision": "act_now",
+  "justification": "Fato: a Resolução CGSN nº 196, de 16/11/2026, divulgada pela Receita Federal em 24/11/2026, estabelece que, em regra, a receita passa a ser reconhecida no faturamento e que quem usou o regime de caixa em 2026 deve incluir na apuração de dezembro/2026 os valores ainda não recebidos até 31/12/2026, relativos a operações realizadas até essa data, sem nova tributação no recebimento posterior. As alterações de IBS/CBS produzem efeitos a partir de 01/01/2027. Interpretação: para clínicas do Simples que usaram o regime de caixa em 2026, há prazo concreto (fechamento de 2026 e apuração de dezembro) e risco concreto de pressão de caixa e de erro de dupla tributação ou omissão; por isso a decisão é agir agora. Para as demais clínicas do Simples, a decisão prática é preparar: revisar o fluxo de emissão de nota e de recebimento para 2027 e organizar o calendário até a Defis de 2026 (31/03/2027, a conferir no texto oficial). Não foi possível concluir se a carga tributária de serviços de saúde aumenta ou diminui, porque os efeitos por anexo não foram verificados.",
+  "actions": [
+    "Imediato: confirmar com o contador se a clínica é optante pelo Simples Nacional e se adotou o regime de caixa em 2026; se sim, tratar o tema como prioridade de fechamento de ano.",
+    "Imediato: pedir ao contador que confira o texto integral da Resolução CGSN nº 196/2026 no DOU, incluindo exceções à regra 'em regra' de reconhecimento no faturamento e o prazo exato da Defis.",
+    "7 dias: levantar a lista fechada de atendimentos/notas de operações realizadas até 31/12/2026 e ainda não recebidas, separada por fonte pagadora (convênios, parcelamentos de pacientes, cartões, particulares a prazo).",
+    "7 dias: estimar com o contador o imposto adicional da apuração de dezembro/2026 e reservar caixa antes do vencimento da guia. Fórmula: imposto adicional estimado = saldo de recebíveis de operações até 31/12/2026 × alíquota efetiva do Simples da clínica. Exemplo hipotético: R$ 100.000 em aberto × 10% = R$ 10.000 a provisionar (valores apenas ilustrativos).",
+    "7 dias: mapear contratos ou credenciamentos com órgãos públicos e combinar com o contador a identificação separada dessas receitas.",
+    "30 dias: marcar no controle financeiro as operações de 2026 já tributadas em dezembro para que o recebimento em 2027 não seja somado de novo à receita tributável; conferir na primeira apuração de 2027.",
+    "30 dias: revisar o processo de emissão de nota para 2027 (momento de faturar versus momento de cobrar) e projetar o fluxo de caixa de 2027 considerando imposto sobre o faturado, com atenção a glosas e atrasos de operadoras.",
+    "30 dias: fechar com o contador o calendário de dezembro/2026 a março/2027: apuração de dezembro, primeiras apurações de 2027 com as novas tabelas e entrega da Defis de 2026."
+  ],
+  "indicators": [
+    "Saldo de recebíveis em aberto em 31/12/2026 por fonte pagadora, conciliado com o contador.",
+    "Imposto estimado da apuração de dezembro/2026 provisionado antes do vencimento da guia (sim/não e valor).",
+    "Prazo médio em dias entre emissão da nota e recebimento, por fonte pagadora, acompanhado mês a mês em 2027.",
+    "Diferença mensal entre imposto calculado sobre o faturado e caixa efetivamente recebido em 2027.",
+    "Valor faturado e glosado ou não recebido por operadora em 2027.",
+    "Quantidade de recebimentos de 2027 referentes a operações de 2026 corretamente excluídos da receita tributável.",
+    "Entrega da Defis de 2026 dentro do prazo."
+  ],
+  "data_needed": [
+    "Texto integral da Resolução CGSN nº 196/2026 no DOU.",
+    "Confirmação de que a clínica é optante pelo Simples Nacional e do regime adotado em 2026 (caixa ou competência).",
+    "Relação de atendimentos/notas de operações até 31/12/2026 ainda não recebidas, por fonte pagadora.",
+    "Alíquota efetiva atual da clínica no Simples Nacional e anexo aplicável.",
+    "Efeito das novas tabelas sobre o anexo da clínica a partir de 2027.",
+    "Existência de exceções à regra de reconhecimento no faturamento e de mecanismo de ajuste para valores faturados e não recebidos (glosas).",
+    "Contratos ou credenciamentos com órgãos públicos e respectivas receitas.",
+    "Data de vencimento da guia da apuração de dezembro/2026 e prazo exato da Defis no texto oficial."
+  ],
+  "assumptions": [
+    "Os fatos vêm da notícia oficial da Receita Federal de 24/11/2026; o texto integral da resolução não foi consultado.",
+    "Parte relevante do público-alvo é optante pelo Simples Nacional; a proporção não foi verificada.",
+    "A pressão de caixa só se materializa para quem usou o regime de caixa em 2026 e tem saldo relevante de recebíveis em 31/12/2026.",
+    "A relação da Resolução nº 196 com as Resoluções CGSN nº 190/191 (fim do regime de caixa) é interpretação, não fato verificado.",
+    "Os valores do exemplo de cálculo são hipotéticos e não representam nenhuma clínica real."
+  ],
+  "uncertainty": "medium",
+  "scores": {
+    "management_impact": 4,
+    "urgency": 4,
+    "audience_relevance": 4,
+    "evidence_strength": 3,
+    "practical_utility": 4,
+    "strategic_novelty": 3
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "no_material_risk": false,
+  "risks": [
+    {
+      "risk": "Mais concorrência na captação de pacientes de obesidade e saúde metabólica, vinda de grandes grupos de diagnóstico com pacotes fechados.",
+      "supporting_fact": "Segundo o NeoFeed (23/11/2026, com base em informações da empresa), o Grupo Sabin lança o Sabin Clinic com pacotes de avaliação clínica, consultas, acompanhamento médico, exames e, se preciso, entrega das canetas na casa do paciente. A matéria cita que a Dasa entrou no mesmo segmento cerca de dois meses antes.",
+      "mechanism": "Interpretação: um pacote que reúne consulta, exames, acompanhamento e acesso ao medicamento em um só lugar, com a marca e a capilaridade de um grande grupo, pode atrair pacientes que hoje procuram consultórios independentes para esse tratamento. Também pode reduzir o retorno desses pacientes para acompanhamento.",
+      "conditions": "Vale onde o serviço estiver em operação (de início, só Brasília). Depende de o serviço de fato chegar às outras regiões, como a empresa diz que pretende fazer em 2027, e de o paciente aceitar o modelo digital e o preço do pacote. A matéria não traz dados de adesão.",
+      "exposed_profiles": [
+        "Consultórios de endocrinologia e clínica médica com foco em obesidade e emagrecimento no Distrito Federal",
+        "Nutricionistas e clínicas multiprofissionais de emagrecimento que dependem de pacientes em uso de canetas GLP-1",
+        "Os mesmos perfis nas regiões onde o Sabin atua, caso a expansão anunciada se confirme"
+      ],
+      "severity": "medium",
+      "mitigation": "Recomendação: mostrar o que a clínica oferece além da prescrição (consulta presencial, acompanhamento multiprofissional contínuo, manejo de efeitos adversos, manutenção depois do tratamento), acompanhar a chegada do serviço à sua região e rever como os retornos são organizados para manter o vínculo com o paciente."
+    },
+    {
+      "risk": "Pressão sobre preço e formato de cobrança, com o paciente comparando a consulta avulsa a um pacote mensal.",
+      "supporting_fact": "A matéria informa planos mensais de R$ 1,2 mil a R$ 2,7 mil, dependendo do caso, considerando um ciclo de três meses.",
+      "mechanism": "Hipótese: a faixa divulgada pode virar referência para o paciente. Ele passaria a esperar pacotes com preço fechado e a comparar valores sem saber o que cada um inclui. A matéria não diz se o valor do medicamento está ou não dentro do plano.",
+      "conditions": "Depende de a faixa de preço circular entre os pacientes e de o serviço chegar à região da clínica. Como não se sabe o que entra no valor, a comparação com o preço de clínicas independentes é incerta.",
+      "exposed_profiles": [
+        "Consultórios particulares de emagrecimento que cobram por consulta avulsa",
+        "Clínicas que já vendem programas de emagrecimento com preço fechado"
+      ],
+      "severity": "low",
+      "mitigation": "Recomendação: deixar claro o que o atendimento da clínica inclui e quanto custa, e avaliar se faz sentido oferecer programas com começo, meio e fim, sem copiar o modelo de venda de medicamento sem análise jurídica e ética própria."
+    },
+    {
+      "risk": "Risco regulatório e ético para clínicas que tentarem copiar o modelo de pacote que inclui prescrição, venda e entrega do medicamento.",
+      "supporting_fact": "A matéria descreve um modelo que inclui, quando necessário, a entrega das canetas emagrecedoras ao paciente dentro do pacote. O Sabin opera esse modelo com estrutura de grande grupo, com a Amparo Saúde (atenção primária do Sabin) e, segundo a matéria, a Rita Saúde.",
+      "mechanism": "Hipótese: uma clínica menor pode tentar reproduzir o formato juntando prescrição e fornecimento do medicamento. Isso pode expô-la a questionamentos de conselhos profissionais e de vigilância sanitária. A entrada não traz as normas aplicáveis nem diz como o Sabin estruturou a operação, então não dá para dizer se esse modelo é permitido para outros tipos de clínica.",
+      "conditions": "Só se aplica a clínicas que decidirem replicar a venda ou entrega de medicamento sem a estrutura e a análise jurídica correspondentes.",
+      "exposed_profiles": [
+        "Clínicas e consultórios médicos de pequeno e médio porte que pensem em vender canetas GLP-1 em pacote",
+        "Profissionais não médicos (por exemplo, nutricionistas) que pensem em entrar em pacotes que envolvem medicamento"
+      ],
+      "severity": "medium",
+      "mitigation": "Recomendação: antes de montar qualquer pacote que envolva fornecer medicamento, consultar a assessoria jurídica e as normas do conselho profissional e da vigilância sanitária aplicáveis, e não tomar a iniciativa de um grande grupo como prova de que o modelo é permitido."
+    }
+  ],
+  "cannot_conclude": [
+    "Todos os fatos vêm de uma única matéria secundária (NeoFeed), baseada em informações da empresa. Não foi encontrada fonte primária nem cobertura independente.",
+    "Não dá para dizer se o valor das canetas está incluído nos planos de R$ 1,2 mil a R$ 2,7 mil por mês, nem comparar esse preço com o de clínicas independentes.",
+    "Não dá para avaliar o ritmo nem o alcance real da expansão para além de Brasília. O cronograma de 2027 é uma intenção declarada pela empresa.",
+    "O investimento de cerca de R$ 5 milhões e a meta de R$ 100 milhões de receita em cinco anos são projeções da empresa. Não servem para medir o impacto sobre o mercado de clínicas.",
+    "Não dá para concluir qual é a base regulatória do modelo de prescrição com entrega do medicamento, nem se ele pode ser replicado por outros tipos de clínica.",
+    "A estimativa do Itaú BBA (R$ 27 bilhões em 2026) e o anúncio da Dasa não foram conferidos nas fontes originais.",
+    "A participação da Rita Saúde não tem trecho literal que a confirme."
+  ]
+}

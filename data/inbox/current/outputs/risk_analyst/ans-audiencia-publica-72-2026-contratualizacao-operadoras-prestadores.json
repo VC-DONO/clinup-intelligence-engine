@@ -1,0 +1,35 @@
+{
+  "no_material_risk": false,
+  "risks": [
+    {
+      "risk": "Perda da janela de participação na audiência pública e, com isso, da oportunidade de influenciar regras de contratualização com operadoras antes que sejam definidas.",
+      "supporting_fact": "Fato (parcialmente confirmado, fonte secundária que reproduz o DOU): a audiência ocorre em 7/12/2026, das 14h às 18h, pelo Microsoft Teams, e a participação exige inscrição eletrônica prévia até 17h de 6/12/2026.",
+      "mechanism": "Interpretação: com prazo curto entre a publicação (27/11/2026) e o encerramento das inscrições, prestadores que não acompanham atos da ANS podem não se inscrever; a discussão tende então a refletir mais as posições de operadoras e de entidades organizadas.",
+      "conditions": "Vale para clínicas e consultórios que atendem por convênio e que não estejam representados por entidade de classe ou associação que participe da audiência. Horário, data e prazo não foram confirmados no DOU original; a confirmação na página oficial da ANS é necessária.",
+      "exposed_profiles": [
+        "clínicas e consultórios credenciados a operadoras de planos de saúde",
+        "prestadores de pequeno porte sem representação institucional ativa junto à ANS"
+      ],
+      "severity": "low",
+      "mitigation": "Recomendação: confirmar data, horário e forma de inscrição na página de audiências públicas da ANS ou no DOU; avaliar inscrição direta ou acionar conselho, sindicato ou associação da especialidade para levar contribuições."
+    },
+    {
+      "risk": "Mudança futura nas regras de contratos com operadoras (cláusulas, obrigações ou condições do credenciamento) que exija revisão contratual e adaptação operacional das clínicas.",
+      "supporting_fact": "Fato: a Diretoria Colegiada da ANS aprovou, na 646ª Reunião Ordinária de 24/11/2026, a abertura de audiência pública sobre proposta de nova resolução normativa de contratualização entre operadoras e prestadores (Processo nº 33910.000171/2025-91).",
+      "mechanism": "Hipótese: se uma nova resolução normativa for aprovada, os contratos entre operadoras e prestadores podem precisar ser ajustados, o que pode gerar renegociação, custos administrativos ou alteração de condições comerciais. O sentido do efeito (favorável ou desfavorável ao prestador) não pode ser determinado, pois o conteúdo da minuta não foi acessado.",
+      "conditions": "Depende de a proposta avançar para norma aprovada e vigente, do conteúdo final do texto e de seu alcance. Hoje trata-se apenas de minuta em discussão, sem efeito obrigatório. Não se presume que o efeito seja igual para todas as especialidades e portes.",
+      "exposed_profiles": [
+        "clínicas e consultórios com parcela relevante da receita vinda de convênios",
+        "clínicas multiprofissionais com contratos com várias operadoras"
+      ],
+      "severity": "low",
+      "mitigation": "Recomendação: acompanhar a tramitação do processo na ANS, obter e ler a minuta quando disponível e mapear os contratos vigentes com operadoras para avaliar impactos assim que o texto for conhecido. Não alterar contratos ou práticas com base apenas na existência da audiência."
+    }
+  ],
+  "cannot_conclude": [
+    "Não foi possível concluir quais regras a minuta propõe (glosas, prazos de pagamento, reajuste de prestadores ou outros temas), pois seu conteúdo não foi acessado; a informação de que a revisão vedaria glosa de procedimentos autorizados não foi verificada.",
+    "Não foi possível concluir se a futura norma seria favorável ou desfavorável aos prestadores, nem sua gravidade econômica para clínicas.",
+    "Não foi possível confirmar no DOU original o número do aviso, a data, o horário e o prazo de inscrição; esses dados vêm de uma única fonte secundária.",
+    "Não há data prevista de aprovação ou de vigência de eventual nova resolução normativa na entrada."
+  ]
+}

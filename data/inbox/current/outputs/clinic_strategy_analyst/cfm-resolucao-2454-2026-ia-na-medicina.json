@@ -1,0 +1,70 @@
+{
+  "category": "Regulação",
+  "management_areas": [
+    "Conformidade regulatória e ética profissional",
+    "Prontuário e registro clínico",
+    "Tecnologia e contratos com fornecedores",
+    "Comunicação com o paciente",
+    "Treinamento da equipe médica"
+  ],
+  "audience_profiles": [
+    "Clínica médica",
+    "Profissional autônomo",
+    "Consultório pequeno",
+    "Clínica com equipe",
+    "Clínica multiprofissional",
+    "Rede/grupo"
+  ],
+  "specialties": [
+    "Medicina (todas as especialidades que usam IA como apoio à decisão)"
+  ],
+  "regions": [
+    "Brasil"
+  ],
+  "decision": "act_now",
+  "justification": "Fato: segundo o portal do CFM (fonte primária), a resolução está em vigor desde 26/08/2026, exige que o médico registre no prontuário o uso de sistemas de IA como apoio à decisão, classifica os sistemas em risco baixo, médio, alto ou inaceitável, determina informar o paciente quando a IA for apoio relevante e vale também para sistemas que já estavam em uso. Interpretação: não há prazo futuro a aguardar e nenhuma transição foi identificada nas fontes, então clínicas e consultórios médicos que já usam IA podem estar acumulando atendimentos sem o registro exigido desde a vigência. Por isso a decisão é agir agora, mas apenas para quem usa IA como apoio à decisão médica; quem não usa deve só confirmar isso no inventário. Ressalvas: o texto integral no DOU não foi aberto; escopo, critério de 'apoio relevante', responsável pela guarda documental, sanções e eventual prazo de adaptação não foram confirmados; a guarda de relatórios de auditoria, avaliação de impacto algorítmico e histórico de versões está só parcialmente confirmada, por artigo de executivo de fornecedor. A norma é do CFM e não se aplica diretamente a dentistas, psicólogos ou nutricionistas.",
+  "actions": [
+    "Imediato: levantar todas as ferramentas usadas por médicos da clínica que tenham funções de IA (prontuário eletrônico com recursos de IA, transcrição, apoio diagnóstico, aplicativos) e registrar se cada uma é usada como apoio à decisão clínica, incluindo as adotadas antes de 26/08/2026.",
+    "Imediato: obter e ler o texto integral da Resolução CFM nº 2.454/2026 no DOU ou no portal do CFM, ou pedir a análise a assessoria jurídica, para confirmar escopo, critério de 'apoio relevante', responsabilidades e prazos.",
+    "7 dias: definir campo ou modelo padrão no prontuário para registrar a ferramenta de IA usada como apoio à decisão e orientar a equipe médica a usá-lo a partir de já.",
+    "7 dias: preparar texto curto e acessível para informar o paciente sobre o uso de IA como apoio relevante, com registro de ciência ou recusa no prontuário, e definir como o atendimento segue sem a ferramenta em caso de recusa; validar o texto com assessoria jurídica.",
+    "7 dias: enviar a cada fornecedor pedido por escrito sobre como o produto se enquadra na classificação de risco da resolução e que documentação disponibiliza.",
+    "30 dias: designar um responsável pelo tema (por exemplo, o diretor técnico) e consolidar planilha-inventário com ferramenta, finalidade, fornecedor, versão, classificação preliminar de risco e data da última revisão.",
+    "30 dias: suspender ou substituir ferramenta que o fornecedor ou a análise jurídica enquadre como risco inaceitável e incluir cláusulas de suporte à conformidade em contratos novos ou em renovação.",
+    "30 dias: decidir, após confirmar no texto integral, se é necessário montar rotina de guarda de avaliações de risco, relatórios de auditoria e histórico de versões, evitando investir nisso antes da confirmação."
+  ],
+  "indicators": [
+    "Percentual de ferramentas com IA em uso que constam do inventário com classificação preliminar de risco.",
+    "Percentual de ferramentas de IA com resposta documentada do fornecedor sobre classificação de risco.",
+    "Percentual de atendimentos com uso de IA como apoio à decisão que têm registro no prontuário (fórmula: atendimentos com registro de IA / atendimentos em que a IA foi usada como apoio à decisão x 100).",
+    "Percentual de atendimentos com IA como apoio relevante com informação ao paciente e ciência ou recusa documentadas.",
+    "Percentual de médicos da equipe orientados sobre a nova rotina.",
+    "Data da última revisão do inventário de IA."
+  ],
+  "data_needed": [
+    "Texto integral da Resolução CFM nº 2.454/2026 publicado no DOU.",
+    "Definição normativa de 'apoio à decisão' e de 'apoio relevante'.",
+    "Critérios de enquadramento em cada nível de risco e quem é responsável pela classificação (médico, instituição ou fornecedor).",
+    "Confirmação, na fonte primária, da obrigação de guardar avaliações de risco e de impacto algorítmico, relatórios de auditoria e histórico de versões, e de quem a cumpre.",
+    "Existência ou não de prazo de adaptação para sistemas já em uso.",
+    "Sanções e forma de fiscalização previstas.",
+    "Lista das ferramentas com IA em uso na clínica e frequência de uso por médicos.",
+    "Documentação e classificação de risco fornecidas por cada fornecedor.",
+    "Se CFO, CFP, CFN ou outros conselhos têm regra equivalente, para clínicas multiprofissionais."
+  ],
+  "assumptions": [
+    "Hipótese: a clínica ou consultório tem médicos que usam ao menos uma ferramenta com IA como apoio à decisão clínica; se não usam, a ação se resume a confirmar isso no inventário.",
+    "Hipótese: o resumo do portal do CFM reflete fielmente o texto integral da resolução.",
+    "Hipótese: parte da documentação de risco depende do fornecedor, o que não foi confirmado nas fontes.",
+    "Hipótese: o custo de adaptação (modelo de registro, texto ao paciente, inventário) é principalmente de tempo interno e eventual assessoria jurídica; não há dados de valor. Fórmula ilustrativa: custo = horas internas x custo-hora da equipe + honorários de assessoria; exemplo explicitamente hipotético: 10 horas x R$ 100 + R$ 1.000 = R$ 2.000."
+  ],
+  "uncertainty": "medium",
+  "scores": {
+    "management_impact": 3,
+    "urgency": 4,
+    "audience_relevance": 3,
+    "evidence_strength": 4,
+    "practical_utility": 4,
+    "strategic_novelty": 2
+  }
+}

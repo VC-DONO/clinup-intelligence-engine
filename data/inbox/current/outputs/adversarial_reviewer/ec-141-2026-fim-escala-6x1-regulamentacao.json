@@ -1,0 +1,23 @@
+{
+  "decision": "correct",
+  "problems": [
+    "Os fatos do texto batem com as afirmações verificadas e com os trechos da fonte primária (MTE). Não há número, data ou norma sem lastro no dossiê.",
+    "A fonte é uma só: a notícia do próprio órgão emissor. O texto integral no DOU não foi aberto e não há confirmação independente (confirmacoes_independentes = 1). As ressalvas registram isso, mas a última frase de what_happened ('A portaria também prevê...') descreve o conteúdo da portaria como fato direto, sem repetir que a informação vem da notícia do MTE.",
+    "Em why_it_matters, a frase 'Profissionais que atuam sem empregados celetistas não são alcançados por esses pontos' aparece como fato. Ela é uma interpretação razoável, mas não consta da evidência.",
+    "A recomendação prática depende de as datas de exigibilidade serem mantidas. A existência e o alcance de uma liminar do STF nas ADIs 8.041 e 8.042 não foram verificados. Isso está só nas ressalvas, não no corpo de why_it_matters, embora possa mudar a urgência da ação.",
+    "O texto afirma que a portaria trata da escala 12x36, do revezamento dominical, do PGR e da insalubridade, mas o conteúdo dessas regras é desconhecido. Isso é relevante para clínicas que usam 12x36 na enfermagem ou têm atividade insalubre. A ressalva final cobre esse ponto, então não há falha material."
+  ],
+  "contrary_evidence": [],
+  "fragile_assumptions": [
+    "A notícia oficial do MTE reflete fielmente o texto publicado no DOU, que não foi conferido.",
+    "As datas de 16/12/2026 e 16/12/2027 não serão alteradas por decisão do STF (ADIs 8.041 e 8.042, não verificadas) nem por ato posterior. A página foi atualizada em 27/11/2026 sem que se identificasse o que mudou.",
+    "Não há regra setorial diferente para estabelecimentos de saúde. A ausência foi constatada só na notícia, não no texto integral.",
+    "O exemplo de salário-hora supõe que o salário mensal seja mantido, regra não confirmada pela entrada. Na estratégia, ele está marcado como hipotético."
+  ],
+  "required_corrections": [
+    "Em what_happened, reforçar a atribuição na última frase. Exemplo: 'Ainda segundo o MTE, a portaria também prevê...'.",
+    "Em why_it_matters, marcar como interpretação a frase sobre quem não é alcançado. Exemplo: 'Na nossa leitura, profissionais que atuam sem empregados celetistas não são alcançados por esses pontos.'",
+    "Em why_it_matters, acrescentar uma frase curta: antes de alterar contratos, a assessoria deve confirmar a situação das ADIs 8.041 e 8.042 no STF, cuja existência e alcance não foram verificados."
+  ],
+  "violated_rule": null
+}

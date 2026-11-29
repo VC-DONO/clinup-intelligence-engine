@@ -1,0 +1,19 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [
+    "Os detalhes 'incluir na apuração de dezembro/2026' e 'sem nova tributação no recebimento posterior' não aparecem literalmente nos trechos registrados: o trecho sobre valores não recebidos termina em 'relativos a operações realizadas até essa data,'. A URL e o início da frase estão registrados, mas a parte operacional da afirmação (alta materialidade) não está no trecho copiado.",
+    "A obrigação de 'identificar essas receitas separadamente' (ME/EPP com órgãos públicos) não aparece literalmente no trecho registrado, que termina em 'para órgãos públicos'.",
+    "Na ressalva 2, a data 'agosto de 2026' das Resoluções CGSN nº 190/191 não tem registro de evidência próprio; o único registro (Fenacon) tem data de 2026-10-06 e cita só a Resolução nº 190, como contexto. É texto de ressalva e não muda a decisão do leitor."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [
+    "A ressalva obrigatória sobre a live do novo PGDAS em 25/11/2026 (não verificada) não está na lista de ressalvas. É uma omissão menor, porque o texto final não menciona a live."
+  ],
+  "sensational_language": [],
+  "required_corrections": [
+    "Antes de publicar, completar nos registros de evidência os trechos literais que sustentam 'apuração de dezembro/2026', 'sem nova tributação no recebimento posterior' e 'identificar essas receitas separadamente'. Se não for possível, acrescentar ressalva igual à da Defis: consta na notícia, mas o trecho literal copiado termina antes.",
+    "Opcional: incluir a ressalva sobre a live do PGDAS de 25/11/2026 não verificada, ou confirmar que ela foi omitida de propósito porque o texto não trata do tema.",
+    "Opcional: retirar 'de agosto de 2026' da ressalva 2 ou apoiar essa data com um registro de evidência."
+  ],
+  "justification": "As datas e números do texto final batem com os registros da notícia oficial da Receita Federal: Resolução nº 196 de 16/11/2026, divulgada em 24/11/2026, transição de 2027 a 2033, efeitos de IBS/CBS a partir de 1º/01/2027, receita reconhecida em regra no faturamento e corte em 31/12/2026. O prazo de 31/03/2027 da Defis aparece com a ressalva correta (data a confirmar). Interpretação e recomendação estão separadas dos fatos: 'na nossa interpretação' e 'Recomendação:' estão explícitos. O texto também reconhece que não foi possível concluir o efeito sobre a carga de serviços de saúde. Os exemplos de convênios e parcelamentos aplicam a regra geral a clínicas e ficam cobertos pela ressalva de que a notícia não trata de saúde. Não há linguagem sensacionalista. As ressalvas obrigatórias materiais estão presentes; falta apenas a da live do PGDAS, que é irrelevante para o texto. O ponto de atenção é que os trechos registrados estão truncados e não contêm, literalmente, partes de duas afirmações materiais (apuração de dezembro/sem nova tributação; identificação separada). Elas foram atribuídas à URL correta e marcadas como verificadas, então trato isso como aviso, mas a correção deve ser feita antes da publicação."
+}

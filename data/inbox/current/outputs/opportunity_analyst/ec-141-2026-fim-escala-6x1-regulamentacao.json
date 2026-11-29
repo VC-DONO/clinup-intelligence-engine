@@ -1,0 +1,63 @@
+{
+  "no_material_opportunity": false,
+  "opportunities": [
+    {
+      "opportunity": "Usar a transição em duas etapas (42h em 16/12/2026 e 40h em 16/12/2027) para redesenhar agenda e escalas de recepção, enfermagem, auxiliares e higienização de uma vez, já pensando no limite de 40h. Isso evita refazer a escala em 2027. Interpretação: é uma oportunidade de organização e de previsibilidade de custo, não de ganho financeiro direto.",
+      "evidence": "Fato verificado (notícia oficial do MTE de 23/11/2026): a partir de 16/12/2026 a jornada normal fica limitada a 8 horas diárias e 42 horas semanais, com dois dias de repouso semanal; em 16/12/2027 o limite cai para 40 horas semanais.",
+      "beneficiaries": [
+        "Clínicas e consultórios com funcionários CLT",
+        "Clínicas multiprofissionais que funcionam em horário estendido ou aos sábados"
+      ],
+      "capture_conditions": "Só existe para quem tem empregados CLT em jornada acima de 40h semanais. Depende de mapear a demanda real por horário antes de redesenhar as escalas. O benefício é potencial: a nova escala pode exigir contratação ou horas extras, e o resultado varia de clínica para clínica.",
+      "first_step": "Levantar, por função, a jornada contratual e a escala atuais, e simular duas escalas (42h e 40h) que cubram o horário de atendimento da clínica, com apoio do contador ou do departamento pessoal.",
+      "metric": "Horas de cobertura de atendimento por semana antes e depois da mudança; custo mensal de folha e de horas extras projetado para 2026 e para 2027.",
+      "horizon": "Curto prazo (até 16/12/2026) para a etapa de 42h; até 16/12/2027 para a etapa de 40h."
+    },
+    {
+      "opportunity": "Calcular a folha com antecedência usando os divisores oficiais do salário-hora, para orçar e precificar com dados reais em vez de estimativas. Interpretação: prever o efeito no custo por hora ajuda a revisar preços de procedimentos e convênios e a evitar erros de cálculo trabalhista.",
+      "evidence": "Fato verificado: os divisores do salário-hora são 220 (44h), 210 (42h) e 200 (40h); para horistas, os repousos podem ser incorporados ao salário-hora com acréscimo de 16,667%.",
+      "beneficiaries": [
+        "Gestores financeiros de clínicas",
+        "Clínicas com horistas ou com pagamento por hora",
+        "Contadores e prestadores de serviço de departamento pessoal que atendem clínicas"
+      ],
+      "capture_conditions": "Exige folha de pagamento organizada por função e por tipo de contrato (mensalista ou horista). Os números concretos da clínica não podem ser conferidos aqui. A aplicação ao caso concreto deve ser confirmada no texto integral da Portaria nº 2.041 publicado no DOU, que não foi aberto na verificação.",
+      "first_step": "Pedir ao contador ou ao departamento pessoal a simulação do salário-hora e do custo de horas extras de cada função com os divisores 210 e 200, separando mensalistas e horistas.",
+      "metric": "Variação percentual do custo por hora trabalhada por função; diferença entre a folha simulada e a realizada no primeiro mês de vigência.",
+      "horizon": "Imediato, antes da folha de dezembro de 2026."
+    },
+    {
+      "opportunity": "Fechar o banco de horas e revisar cláusulas coletivas antes da data em que as obrigações passam a valer, para reduzir o passivo trabalhista e começar 2027 sem pendências. Interpretação: a regra cria um ponto de corte claro, o que facilita colocar a gestão de jornada em ordem.",
+      "evidence": "Fato verificado: cláusulas coletivas incompatíveis deixam de produzir efeitos quando as obrigações se tornarem exigíveis; o saldo do banco de horas acumulado até 15/12/2026 será compensado ou pago.",
+      "beneficiaries": [
+        "Clínicas que usam banco de horas",
+        "Clínicas abrangidas por convenção ou acordo coletivo"
+      ],
+      "capture_conditions": "Só se aplica a quem tem banco de horas ou instrumento coletivo com cláusulas de jornada. Como compensar ou pagar o saldo e quais cláusulas são incompatíveis deve ser confirmado no texto integral da portaria e com assessoria jurídica ou sindical. A redução de passivo é potencial, não garantida.",
+      "first_step": "Extrair o saldo de banco de horas de cada empregado e listar as cláusulas de jornada da convenção ou do acordo coletivo vigente, para análise jurídica.",
+      "metric": "Saldo total de banco de horas (em horas e em reais) zerado ou com plano de quitação até 15/12/2026; número de cláusulas coletivas revisadas.",
+      "horizon": "Curto prazo, até 15/12/2026."
+    },
+    {
+      "opportunity": "Aproveitar a revisão obrigatória do PGR (NR-01) e a organização da escala mensal de revezamento aos domingos para formalizar a gestão de jornada e de riscos da equipe. Isso inclui atividades insalubres, comuns em ambientes de saúde. Interpretação: documentação atualizada reduz a exposição a autuações e deixa a clínica mais preparada para fiscalização.",
+      "evidence": "Fato verificado: a portaria trata da escala 12x36, do revezamento para trabalho aos domingos (escala de revezamento organizada mensalmente), da revisão do PGR (NR-01) e da prorrogação de jornada em atividades insalubres (art. 64 da Portaria MTP nº 671/2021).",
+      "beneficiaries": [
+        "Clínicas com plantões, escala 12x36 ou atendimento aos domingos",
+        "Clínicas com atividades insalubres (por exemplo, esterilização e laboratório)",
+        "Profissionais de segurança e saúde do trabalho que atendem clínicas"
+      ],
+      "capture_conditions": "Depende de a clínica ter equipe em 12x36, trabalho aos domingos ou atividade insalubre. A verificação não encontrou regra específica para estabelecimentos de saúde, e o detalhe das exigências sobre PGR e insalubridade não foi conferido no texto integral. O benefício é de conformidade e não pode ser medido em receita.",
+      "first_step": "Identificar quais funções estão em 12x36, trabalham aos domingos ou exercem atividade insalubre, e pedir ao responsável pelo PGR uma revisão alinhada à Portaria nº 2.041.",
+      "metric": "PGR revisado e datado após 23/11/2026; escala mensal de revezamento aos domingos publicada; número de funções insalubres com autorização de prorrogação de jornada regularizada.",
+      "horizon": "Curto a médio prazo, de dezembro de 2026 ao primeiro trimestre de 2027."
+    }
+  ],
+  "cannot_conclude": [
+    "Não é possível concluir o impacto financeiro líquido para clínicas, porque a entrada não traz dados de custo, quadro de pessoal ou margem do setor.",
+    "Não é possível afirmar que existam regras específicas para estabelecimentos de saúde: a página verificada não traz nenhuma, e o texto integral da Portaria nº 2.041 no DOU não foi aberto.",
+    "Não é possível avaliar o efeito da liminar do STF nas ADIs 8.041 e 8.042 nem da notícia do MTE de 24/11/2026, porque esses atos não foram verificados; eles podem alterar prazos ou exigibilidade.",
+    "Não é possível concluir se haverá ganho de retenção, atração de profissionais ou produtividade com a escala 5x2. Isso é hipótese, sem evidência na entrada.",
+    "A atualização da página em 27/11/2026 não foi explicada; não há indício de fato novo material, mas o conteúdo pode ter mudado.",
+    "Há apenas uma confirmação, vinda do próprio órgão emissor, e nenhuma fonte independente citando a portaria."
+  ]
+}

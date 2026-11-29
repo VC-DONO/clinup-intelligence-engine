@@ -1,0 +1,71 @@
+{
+  "category": "Competitivo",
+  "management_areas": [
+    "Posicionamento e concorrência",
+    "Precificação e modelo de cobrança",
+    "Desenho de linha de cuidado em saúde metabólica",
+    "Retenção e vínculo com o paciente",
+    "Conformidade ética e sanitária"
+  ],
+  "audience_profiles": [
+    "Clínica médica",
+    "Clínica multiprofissional",
+    "Consultório de nutrição",
+    "Consultório pequeno",
+    "Clínica com equipe"
+  ],
+  "specialties": [
+    "Endocrinologia",
+    "Clínica médica",
+    "Nutrição",
+    "Psicologia (comportamento alimentar)"
+  ],
+  "regions": [
+    "Distrito Federal",
+    "Brasil (regiões onde o Grupo Sabin atua, caso a expansão anunciada para 2027 se confirme)"
+  ],
+  "decision": "evaluate_opportunity",
+  "justification": "Fato: segundo uma única matéria do NeoFeed (2026-11-23), baseada em informações da empresa e sem fonte primária localizada, o Grupo Sabin lança o Sabin Clinic, unidade digital de saúde metabólica com pacotes de avaliação, consultas, acompanhamento, exames e, se necessário, entrega de canetas GLP-1, com planos mensais de R$ 1,2 mil a R$ 2,7 mil (ciclo de três meses). Começa em Brasília e a expansão para outras regiões em 2027 é intenção declarada. Interpretação: não há prazo, obrigação ou risco imediato que justifique agir já; o impacto concorrente direto, por ora, se limita ao DF. Há, porém, uma oportunidade concreta e de baixo custo: usar a faixa de preço e a composição de pacote divulgadas como referência para revisar o próprio programa de acompanhamento em obesidade e reforçar o diferencial de cuidado presencial e multiprofissional. Para clínicas fora do DF, a decisão prática é preparar a oferta e monitorar a chegada do serviço. Recomendação: não copiar o modelo de venda e entrega de medicamento sem análise jurídica, ética e sanitária própria.",
+  "actions": [
+    "Imediato: registrar o lançamento como sinal competitivo e verificar se há unidade do Grupo Sabin na cidade da clínica; clínicas do DF devem tratar o tema como prioridade de avaliação.",
+    "Imediato: orientar a equipe de recepção a perguntar e registrar a origem dos pacientes novos em tratamento de obesidade, para detectar migração ou comparação com pacotes.",
+    "7 dias: levantar o custo real de um ciclo de três meses de acompanhamento na clínica (consultas, retornos, exames solicitados, horas de equipe), separando serviço clínico de qualquer custo de medicamento.",
+    "7 dias: calcular a margem do ciclo com a fórmula Margem do ciclo = Preço do ciclo − (nº de consultas × custo por consulta + custo de exames + horas de equipe × custo-hora). Exemplo explicitamente hipotético: preço de R$ 3.000, 4 consultas a R$ 250, exames de R$ 400 e 3 horas de equipe a R$ 150 resultam em margem de R$ 1.150 por ciclo; substituir pelos números reais da clínica.",
+    "30 dias: documentar o fluxo atual de cuidado do paciente em tratamento de obesidade (nutrição, saúde mental, atividade física, manejo de efeitos adversos, plano pós-tratamento) como protocolo interno antes de qualquer comunicação externa.",
+    "30 dias: avaliar se faz sentido oferecer um programa com começo, meio e fim e preço transparente; se o programa envolver fornecimento de medicamento, consultar antes a assessoria jurídica e as normas do conselho profissional e da vigilância sanitária aplicáveis.",
+    "Contínuo: acompanhar comunicados oficiais do Grupo Sabin sobre as próximas praças em 2027 e registrar a data de chegada à região quando houver confirmação."
+  ],
+  "indicators": [
+    "Custo por paciente por ciclo de três meses versus preço praticado",
+    "Taxa de adesão ao ciclo completo (pacientes que concluem os três meses)",
+    "Taxa de retenção de pacientes de saúde metabólica em 6 meses",
+    "Número de novos pacientes em programas de saúde metabólica por mês",
+    "Origem declarada do paciente e menções a pacotes concorrentes no primeiro contato",
+    "Data de confirmação oficial da chegada do serviço à região da clínica"
+  ],
+  "data_needed": [
+    "Fonte primária do Grupo Sabin (comunicado oficial ou página do Sabin Clinic) confirmando o lançamento, os preços e o escopo",
+    "Se o valor das canetas GLP-1 está incluído nos planos de R$ 1,2 mil a R$ 2,7 mil por mês",
+    "Quais regiões e em que ordem receberão o serviço em 2027",
+    "Base regulatória e ética do modelo de prescrição com venda e entrega de medicamento em pacote e se é replicável por outros tipos de clínica",
+    "Custos internos da clínica por ciclo de acompanhamento e volume atual de pacientes em tratamento de obesidade",
+    "Dados de adesão de pacientes a modelos digitais de saúde metabólica (não presentes na entrada)",
+    "Confirmação nas fontes originais da estimativa do Itaú BBA e do anúncio da Dasa"
+  ],
+  "assumptions": [
+    "Os fatos do lançamento descritos pelo NeoFeed estão corretos, embora baseados em informações da empresa e sem fonte primária localizada.",
+    "Hipótese: a faixa de preço divulgada pode virar referência de comparação para pacientes, mesmo sem clareza sobre o que inclui.",
+    "Hipótese: parte dos pacientes valoriza vínculo com profissional e atendimento presencial; não há dado na entrada que comprove isso.",
+    "A expansão para outras regiões em 2027 é intenção declarada da empresa e pode mudar.",
+    "Investimento de cerca de R$ 5 milhões e meta de R$ 100 milhões de receita em cinco anos são projeções da empresa e não foram usados para medir impacto sobre clínicas."
+  ],
+  "uncertainty": "high",
+  "scores": {
+    "management_impact": 3,
+    "urgency": 2,
+    "audience_relevance": 3,
+    "evidence_strength": 2,
+    "practical_utility": 3,
+    "strategic_novelty": 3
+  }
+}

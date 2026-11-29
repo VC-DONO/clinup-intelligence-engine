@@ -1,0 +1,14 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [
+    "O summary menciona 'a redução de 60% para saúde' sem o qualificador de que ela vale apenas para os serviços listados na legislação; a ressalva consta em caveats e em why_it_matters, mas não acompanha a frase de resumo."
+  ],
+  "sensational_language": [],
+  "required_corrections": [
+    "Opcional: no summary, acrescentar que a redução de 60% vale para os serviços de saúde listados na legislação (ex.: 'redução de 60% para serviços de saúde listados na legislação').",
+    "Opcional: em what_happened, a atribuição 'segundo Serpro e InvestNews' cobre o prazo de cancelamento; a menção à janela de opção de setembro de 2026 vem do trecho da Secom. Ajustar a atribuição para não sugerir que Serpro e InvestNews sustentam a frase inteira."
+  ],
+  "justification": "Todas as afirmações factuais do texto final conferem com os trechos dos registros de evidência: CBS com alíquota reduzida em 0,1 ponto percentual no início de 2027, extinção de PIS e Cofins, transição de ICMS e ISS entre 2029 e 2032, redução de 60% em educação e saúde, NFS-e via plataforma nacional, apuração pré-preenchida mensal pela Receita Federal e pelo CGIBS, janela de opção de setembro de 2026 e cancelamento entre 3 de novembro e 20 de dezembro de 2026 (Serpro e InvestNews). A data de publicação (novembro de 2026) é coerente com 2026-11-26. O texto evitou corretamente afirmações que constavam em afirmacoes_verificadas mas não têm trecho literal nas evidências (alíquota do IBS de 0,1 ponto percentual, extinção de ICMS/ISS em 2033, ausência de migração obrigatória do Simples) e registrou isso em caveats. As cinco ressalvas obrigatórias estão presentes, inclusive a de que a redução de 0,1 p.p. não significa CBS de 0,1% e a divergência entre 1,1 milhão (Secom) e 586.675 (InvestNews). Interpretação e recomendação estão rotuladas e não há linguagem sensacionalista. Restam apenas problemas menores: o summary omite o qualificador da redução de 60% e a atribuição de fontes no trecho sobre o Simples mistura Secom com Serpro/InvestNews; nenhum deles muda a decisão do leitor."
+}

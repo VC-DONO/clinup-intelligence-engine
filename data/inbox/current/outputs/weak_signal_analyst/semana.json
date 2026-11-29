@@ -1,0 +1,38 @@
+{
+  "material_signal_found": true,
+  "hypotheses": [
+    {
+      "hypothesis": "Hipótese (não tendência comprovada): a virada de 2026 para 2027 concentra, para clínicas e consultórios, mudanças de rotina administrativa vindas de frentes independentes — tributária (início da CBS e extinção de PIS/Cofins em 2027; adaptação do Simples Nacional à CBS e ao IBS, com efeitos a partir de 1º/01/2027 e reconhecimento da receita no faturamento) e trabalhista (portaria da escala 5x2 publicada em 23/11/2026, com banco de horas acumulado até 15/12/2026 a ser compensado ou pago e escala mensal de revezamento para serviços com trabalho aos domingos). Fato: os três atos foram divulgados na mesma semana e têm marcos entre dezembro/2026 e janeiro/2027. Interpretação: a sobreposição de prazos pode aumentar a carga de adequação contábil, fiscal e de gestão de pessoal das clínicas nesse período. Não se afirma causalidade entre os atos nem impacto financeiro, que não foi medido nas fontes.",
+      "component_event_ids": [
+        "reforma-tributaria-cbs-ibs-regras-2027",
+        "cgsn-resolucao-196-2026-simples-nacional-ibs-cbs",
+        "ec-141-2026-fim-escala-6x1-regulamentacao"
+      ],
+      "contrary_evidence": [
+        "Os dois eventos tributários derivam do mesmo processo (Reforma Tributária) e de um calendário previamente definido; não são acontecimentos novos e independentes entre si, apenas o evento trabalhista é de outra frente.",
+        "O guia da Secom indica redução de 60% na tributação para despesas de saúde, emissão de NFS-e pela plataforma nacional e apuração pré-preenchida mensal, o que pode reduzir, e não aumentar, o esforço operacional.",
+        "A redução do limite semanal para 40 horas está prevista apenas para 16/12/2027, não para a virada 2026/2027.",
+        "Nenhuma das fontes traz dados sobre custo, dificuldade ou adesão das clínicas às novas regras.",
+        "A coincidência de datas de divulgação na mesma semana não demonstra relação entre os atos."
+      ],
+      "alternative_explanations": [
+        "Concentração de publicações no fim do ano é comum por causa de prazos legais que vencem em 1º de janeiro, sem indicar mudança estrutural específica para o setor de saúde.",
+        "Os efeitos práticos podem ser absorvidos pela contabilidade terceirizada e pelos sistemas oficiais pré-preenchidos, tornando a carga percebida pelas clínicas baixa.",
+        "O impacto trabalhista depende do perfil de cada clínica (número de funcionários, uso de banco de horas, funcionamento aos domingos) e pode ser irrelevante para consultórios pequenos."
+      ],
+      "confidence": "low",
+      "indicators_to_monitor": [
+        "Publicação de novas normas ou orientações da Receita Federal, do CGIBS ou do CGSN com prazos para dezembro/2026 e janeiro/2027.",
+        "Confirmação, no texto oficial, do prazo da Defis referente a 2026 e de regras específicas para prestadores de serviços de saúde.",
+        "Detalhamento oficial da portaria da escala 5x2, incluindo a situação a que se aplica o acréscimo de 16,667% sobre o salário-hora.",
+        "Manifestações de conselhos profissionais, entidades de clínicas ou de contabilidade sobre dificuldades de adequação na virada do ano.",
+        "Eventual adiamento, prorrogação ou alteração dos marcos de 2027 por novo ato normativo."
+      ],
+      "invalidating_conditions": [
+        "Adiamento ou revogação dos marcos tributários de 1º/01/2027 ou das regras da portaria da escala 5x2.",
+        "Evidência de que a apuração pré-preenchida e a NFS-e nacional eliminam a necessidade de adaptação relevante para prestadores de saúde.",
+        "Ausência, nas próximas semanas, de novos atos ou manifestações setoriais que indiquem esforço de adequação concentrado no período."
+      ]
+    }
+  ]
+}

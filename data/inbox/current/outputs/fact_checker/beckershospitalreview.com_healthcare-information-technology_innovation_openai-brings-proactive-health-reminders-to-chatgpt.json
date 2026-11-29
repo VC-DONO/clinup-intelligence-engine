@@ -1,0 +1,110 @@
+{
+  "status": "rejected_irrelevant",
+  "published_at_confirmed": "2026-11-23",
+  "date_basis": "A página da Becker's Hospital Review exibe a data de segunda-feira, 23/11/2026, assinada por Naomi Diaz, e os metadados da página trazem 2026-11-23. A matéria está dentro da janela. O anúncio da OpenAI que ela relata foi feito em 19/11/2026, segundo o próprio texto, ou seja, antes da janela. Não localizei o comunicado primário da OpenAI de 19/11. A página oficial 'health-in-chatgpt' que abri é de 23/07/2026 e não traz os recursos novos.",
+  "updated_at_claimed": null,
+  "substantive_update": null,
+  "event_title": "OpenAI amplia o ChatGPT Health para Android, desktop e agentes 'dots', com lembretes proativos de cuidados preventivos (EUA)",
+  "canonical_event_key": "openai-chatgpt-health-expansao-android-desktop-dots-lembretes-proativos-2026-11",
+  "official_document_id": null,
+  "regulatory_stage": null,
+  "is_regulatory": false,
+  "central_claims": [
+    {
+      "text": "A OpenAI anunciou em 19/11/2026 que o recurso Health do ChatGPT passa a funcionar no Android, no desktop e em outras experiências do ChatGPT, incluindo os agentes pessoais 'dots'.",
+      "materiality": "high",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://www.beckershospitalreview.com/healthcare-information-technology/innovation/openai-brings-proactive-health-reminders-to-chatgpt/"
+      ]
+    },
+    {
+      "text": "Os agentes podem enviar lembretes de cuidados preventivos com base em prontuários conectados, e o ChatGPT passa a aceitar o Android Health Connect.",
+      "materiality": "medium",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://www.beckershospitalreview.com/healthcare-information-technology/innovation/openai-brings-proactive-health-reminders-to-chatgpt/"
+      ]
+    },
+    {
+      "text": "O ChatGPT Health está disponível a usuários elegíveis dos EUA nos planos Free, Go, Plus e Pro, e os dots apenas no Pro.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.beckershospitalreview.com/healthcare-information-technology/innovation/openai-brings-proactive-health-reminders-to-chatgpt/",
+        "https://openai.com/index/health-in-chatgpt/"
+      ]
+    },
+    {
+      "text": "A OpenAI afirma que o recurso não se destina a diagnóstico nem a tratamento.",
+      "materiality": "low",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.beckershospitalreview.com/healthcare-information-technology/innovation/openai-brings-proactive-health-reminders-to-chatgpt/"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/innovation/openai-brings-proactive-health-reminders-to-chatgpt/",
+      "source_name": "Becker's Hospital Review",
+      "source_type": "secondary",
+      "published_at": "2026-11-23",
+      "excerpt": "its Health feature is expanding to Android, desktop and other ChatGPT experiences, including dots, its personal AI agents.",
+      "locator": "início da matéria",
+      "supports_or_contradicts": "supports",
+      "independence_group": "beckers"
+    },
+    {
+      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/innovation/openai-brings-proactive-health-reminders-to-chatgpt/",
+      "source_name": "Becker's Hospital Review",
+      "source_type": "secondary",
+      "published_at": "2026-11-23",
+      "excerpt": "The agents can also provide reminders about preventive care options based on connected medical records.",
+      "locator": "trecho sobre cuidados preventivos",
+      "supports_or_contradicts": "supports",
+      "independence_group": "beckers"
+    },
+    {
+      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/innovation/openai-brings-proactive-health-reminders-to-chatgpt/",
+      "source_name": "Becker's Hospital Review",
+      "source_type": "secondary",
+      "published_at": "2026-11-23",
+      "excerpt": "ChatGPT Health is available to eligible Free, Go, Plus and Pro users in the U.S.",
+      "locator": "trecho sobre disponibilidade",
+      "supports_or_contradicts": "supports",
+      "independence_group": "beckers"
+    },
+    {
+      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/innovation/openai-brings-proactive-health-reminders-to-chatgpt/",
+      "source_name": "Becker's Hospital Review",
+      "source_type": "secondary",
+      "published_at": "2026-11-23",
+      "excerpt": "is not intended for diagnosis or treatment.",
+      "locator": "parágrafo final",
+      "supports_or_contradicts": "supports",
+      "independence_group": "beckers"
+    },
+    {
+      "url": "https://openai.com/index/health-in-chatgpt/",
+      "source_name": "OpenAI",
+      "source_type": "primary",
+      "published_at": "2026-07-23",
+      "excerpt": "We're beginning to roll out Health to logged-in ChatGPT users 18 and older in the U.S.",
+      "locator": "anúncio de julho de 2026",
+      "supports_or_contradicts": "context",
+      "independence_group": "openai"
+    }
+  ],
+  "unresolved_conflicts": [],
+  "limitations": [
+    "Não localizei o comunicado primário da OpenAI de 19/11/2026. A página oficial que abri é a de julho de 2026 e não menciona Android, dots nem os lembretes proativos.",
+    "A conferência por curl foi bloqueada pelo proxy (HTTP 403 para beckershospitalreview.com). Os trechos vieram da leitura da página pelo WebFetch, que se recusou a reproduzir o texto completo palavra por palavra, então não pude confirmá-los literalmente por grep.",
+    "A Ubergizmo (17/11/2026) confirma de forma independente o plano de levar o ChatGPT Health ao macOS, ao Android e aos dots, mas não obtive um trecho literal dela e não trata dos lembretes proativos. Por isso ficou fora da lista de evidências.",
+    "A matéria da Forbes citada pelo pesquisador não foi aberta."
+  ],
+  "relevant_to_audience": false,
+  "relevance_note": "É um recurso de consumo de uma grande empresa de tecnologia, disponível só nos EUA e sem prazo anunciado para o Brasil. Não cria custo, receita, obrigação, prazo ou risco operacional direto para clínicas e consultórios brasileiros, nem mexe em softwares que elas usam. No máximo é um sinal de tendência de que o paciente vai chegar com dados e lembretes gerados por IA, o que é interpretação e não um mecanismo concreto.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "A matéria da Becker's existe, é de 23/11/2026 (dentro da janela) e relata o anúncio da OpenAI de 19/11 sobre a expansão do ChatGPT Health para Android, desktop e dots, com lembretes preventivos e suporte ao Health Connect, só para usuários dos EUA. A disponibilidade nos EUA bate com a página oficial de julho. Não achei o comunicado primário de novembro, então os recursos novos estão sustentados por uma única fonte secundária, com confirmação independente parcial da Ubergizmo. Mesmo que tudo seja verdadeiro, é um lançamento de consumo restrito aos EUA, sem mecanismo direto para gestores de clínicas no Brasil. Por isso o veredito é rejected_irrelevant."
+}

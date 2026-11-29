@@ -1,0 +1,48 @@
+{
+  "no_material_opportunity": false,
+  "opportunities": [
+    {
+      "opportunity": "Possível redução da carga tributária sobre serviços de saúde no novo sistema (CBS/IBS), já que a legislação prevê redução de 60% na tributação para saúde. Interpretação: clínicas cujos serviços estejam entre os listados na legislação podem ter tributação de CBS/IBS menor que a alíquota cheia. Não é resultado garantido: o ganho líquido depende do enquadramento da atividade e de como a nova tributação se compara à atual (PIS/Cofins, ISS) de cada clínica.",
+      "evidence": "Secom (fonte primária, 2026-11-26): 'Nas áreas de educação e saúde, as despesas contam com redução de 60% na tributação.' Limitação registrada no dossiê: a matéria não detalha quais atividades de clínicas se enquadram na redução.",
+      "beneficiaries": [
+        "Clínicas e consultórios fora do Simples Nacional (ou que optaram pelo modelo híbrido) cujos serviços estejam listados na legislação da redução de 60%",
+        "Clínicas multiprofissionais que precisam revisar o enquadramento de cada linha de serviço"
+      ],
+      "capture_conditions": "A atividade da clínica precisa constar entre os serviços de saúde listados na legislação; o cadastro de serviços e a emissão de NFS-e precisam refletir corretamente esse enquadramento. Hipótese: serviços não listados (por exemplo, procedimentos fora do rol de saúde) podem não ter a redução. Para optantes do Simples Nacional sem migração, o efeito direto pode ser diferente e não foi verificado.",
+      "first_step": "Levantar com o contador a lista de serviços prestados pela clínica e conferir, na legislação da reforma (não apenas no guia da Secom), quais se enquadram na redução de 60%, simulando a carga de 2027 em comparação com a atual.",
+      "metric": "Percentual do faturamento enquadrado na redução de 60% e diferença estimada entre a carga tributária simulada sob CBS/IBS e a carga atual.",
+      "horizon": "Planejamento até dezembro de 2026; efeito a partir de 2027-01-01 (CBS/IBS) e mais relevante na transição de ICMS/ISS entre 2029 e 2032, com extinção em 2033."
+    },
+    {
+      "opportunity": "Janela para rever a decisão sobre o Simples Nacional híbrido antes que ela se consolide: quem optou pelo modelo híbrido em setembro de 2026 ainda pode desistir até 20 de dezembro de 2026. Interpretação: é a oportunidade de confirmar, com números, se a escolha feita é a mais adequada para a clínica, evitando permanecer em um regime inadequado por falta de revisão.",
+      "evidence": "Secom (2026-11-26): o Simples Nacional permanece sem migração obrigatória e o modelo híbrido foi escolhido na janela de setembro de 2026. Serpro (2026-09-29): 'A escolha feita em 2026 também poderá ser cancelada entre 3 de novembro e 20 de dezembro deste ano.' InvestNews (2026-09-29) confirma o mesmo prazo. O número de adesões tem conflito entre fontes (1,1 milhão na Secom; 586.675 na InvestNews em contagem anterior ao fim da janela), mas isso não altera o prazo.",
+      "beneficiaries": [
+        "Clínicas e consultórios optantes do Simples Nacional que aderiram ao modelo híbrido em setembro de 2026",
+        "Clínicas do Simples Nacional que não aderiram e querem confirmar que a permanência no modelo atual é adequada"
+      ],
+      "capture_conditions": "Só se aplica a optantes do Simples Nacional; a desistência precisa ser feita dentro do prazo (até 2026-12-20). A vantagem de um ou outro modelo depende do perfil da clínica (por exemplo, perfil dos clientes e estrutura de custos), o que não está detalhado na entrada e deve ser avaliado caso a caso.",
+      "first_step": "Agendar com o contador, ainda em dezembro, uma revisão da opção feita (híbrido ou não), com simulação para 2027, e decidir formalmente antes de 20/12/2026.",
+      "metric": "Decisão documentada antes de 2026-12-20 e diferença estimada de carga tributária anual entre os dois modelos para a clínica.",
+      "horizon": "Curtíssimo prazo: até 2026-12-20."
+    },
+    {
+      "opportunity": "Potencial simplificação de rotinas fiscais: prestadores de serviço passam a documentar operações pela NFS-e na plataforma nacional, e Receita Federal e CGIBS disponibilizam mensalmente a apuração pré-preenchida (assistida) de CBS/IBS. Hipótese: isso pode reduzir retrabalho e erros de apuração, desde que a emissão de notas esteja correta. Não é ganho garantido: o benefício depende da qualidade dos dados emitidos e da adaptação dos sistemas da clínica.",
+      "evidence": "Secom (2026-11-26): 'Bastará emitir a Nota Fiscal eletrônica (NFS-e) via plataforma nacional.' e 'ferramenta em que a Receita Federal e o Comitê Gestor do IBS (CGIBS) disponibilizam mensalmente a apuração pré-preenchida'.",
+      "beneficiaries": [
+        "Clínicas e consultórios prestadores de serviço que emitem NFS-e",
+        "Gestores administrativos e financeiros de clínicas que hoje gastam tempo com apuração de tributos"
+      ],
+      "capture_conditions": "O sistema de gestão/faturamento da clínica precisa estar apto a emitir NFS-e no padrão da plataforma nacional, com cadastro correto dos serviços; alguém (equipe ou contador) precisa conferir mensalmente a apuração pré-preenchida antes de confirmá-la.",
+      "first_step": "Perguntar ao fornecedor do sistema de gestão e ao contador se a emissão de NFS-e da clínica já está adaptada à plataforma nacional para 2027 e como será a conferência da apuração assistida.",
+      "metric": "Percentual de NFS-e emitidas sem rejeição ou correção e horas mensais gastas com apuração de tributos antes e depois de 2027.",
+      "horizon": "Preparação até dezembro de 2026; uso a partir de 2027."
+    }
+  ],
+  "cannot_conclude": [
+    "Não é possível concluir se a carga tributária total de cada clínica vai cair ou subir: a entrada não traz as alíquotas de referência de CBS/IBS nem o detalhamento de quais serviços de clínicas têm a redução de 60%.",
+    "A extinção de PIS e Cofins em 2027 e o início da CBS não permitem, com os dados disponíveis, concluir ganho ou perda líquida para clínicas do lucro presumido ou real.",
+    "Não foi possível conferir o número da lei complementar nem o status da versão 2.0 dos regulamentos de IBS/CBS; o guia da Secom é material explicativo, não ato normativo.",
+    "Não é possível afirmar qual modelo (Simples tradicional ou híbrido) é mais vantajoso para clínicas em geral; depende do perfil de cada uma.",
+    "O total de adesões ao Simples híbrido tem conflito entre fontes (1,1 milhão na Secom; 586.675 na InvestNews, contagem anterior ao fim da janela) e não foi confirmado de forma independente."
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "status": "rejected_irrelevant",
+  "published_at_confirmed": "2026-11-27T08:07:04+00:00",
+  "date_basis": "Metadado de publicação da própria página da Medicina S/A (2026-11-27T08:07:04+00:00), sem data de atualização. A data de lançamento do documentário do Coren-SP não é informada na matéria. Os dados estatísticos citados são anteriores à janela: o levantamento de 72,6% (4.402 profissionais) foi divulgado em agosto de 2026, conforme matéria do Cofen de 18/08/2026, e a pesquisa de 80% (7.745 profissionais) é de 2025.",
+  "updated_at_claimed": null,
+  "substantive_update": null,
+  "event_title": "Coren-SP divulga documentário sobre violência contra profissionais de enfermagem, com dados de pesquisas já publicadas",
+  "canonical_event_key": "coren-sp-documentario-violencia-enfermagem-2026",
+  "official_document_id": null,
+  "regulatory_stage": null,
+  "is_regulatory": false,
+  "central_claims": [
+    {
+      "text": "Levantamento do Coren-SP de julho de 2026 com 4.402 profissionais de enfermagem mostrou que 72,6% relataram algum tipo de violência nos 12 meses anteriores.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://medicinasa.com.br/documentario-coren-violencia/",
+        "https://cofen.gov.br/?p=195104"
+      ]
+    },
+    {
+      "text": "Pesquisa do Coren-SP de 2025 com 7.745 profissionais apontou que 80% haviam sofrido algum tipo de agressão no ambiente de trabalho nos três anos anteriores.",
+      "materiality": "low",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://medicinasa.com.br/documentario-coren-violencia/"
+      ]
+    },
+    {
+      "text": "O Coren-SP lançou o documentário \"Agir também é cuidar: Coren-SP no enfrentamento à violência contra a enfermagem\", disponível gratuitamente no YouTube do Conselho.",
+      "materiality": "low",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://medicinasa.com.br/documentario-coren-violencia/"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://medicinasa.com.br/documentario-coren-violencia/",
+      "source_name": "Medicina S/A",
+      "source_type": "secondary",
+      "published_at": "2026-11-27T08:07:04+00:00",
+      "excerpt": "mostrou que 72,6% relataram ter sofrido algum tipo de violência",
+      "locator": "corpo da matéria, parágrafo sobre o levantamento de julho de 2026",
+      "supports_or_contradicts": "supports",
+      "independence_group": "medicinasa"
+    },
+    {
+      "url": "https://medicinasa.com.br/documentario-coren-violencia/",
+      "source_name": "Medicina S/A",
+      "source_type": "secondary",
+      "published_at": "2026-11-27T08:07:04+00:00",
+      "excerpt": "Em 2025, uma pesquisa do Coren-SP com 7.745 profissionais apontou que 80% haviam sofrido algum tipo de agressão",
+      "locator": "corpo da matéria, parágrafo sobre a pesquisa de 2025",
+      "supports_or_contradicts": "supports",
+      "independence_group": "medicinasa"
+    },
+    {
+      "url": "https://medicinasa.com.br/documentario-coren-violencia/",
+      "source_name": "Medicina S/A",
+      "source_type": "secondary",
+      "published_at": "2026-11-27T08:07:04+00:00",
+      "excerpt": "está disponível gratuitamente no canal oficial do Conselho no YouTube.",
+      "locator": "corpo da matéria, trecho sobre o documentário",
+      "supports_or_contradicts": "supports",
+      "independence_group": "medicinasa"
+    },
+    {
+      "url": "https://cofen.gov.br/?p=195104",
+      "source_name": "Cofen (Conselho Federal de Enfermagem)",
+      "source_type": "primary",
+      "published_at": "2026-08-18",
+      "excerpt": "72,6% dos 4.402 profissionais ouvidos relataram algum tipo de violência nos 12 meses anteriores",
+      "locator": "matéria \"'Não é normal': Enfermeiras relatam efeitos da violência no trabalho\"",
+      "supports_or_contradicts": "supports",
+      "independence_group": "sistema-cofen-coren"
+    },
+    {
+      "url": "https://cofen.gov.br/?p=195104",
+      "source_name": "Cofen (Conselho Federal de Enfermagem)",
+      "source_type": "primary",
+      "published_at": "2026-08-18",
+      "excerpt": "A violência verbal foi a mais frequente (89,2%), seguida pela psicológica (73,8%) e chegando à violência física (19,2%).",
+      "locator": "matéria \"'Não é normal': Enfermeiras relatam efeitos da violência no trabalho\"",
+      "supports_or_contradicts": "context",
+      "independence_group": "sistema-cofen-coren"
+    }
+  ],
+  "unresolved_conflicts": [],
+  "limitations": [
+    "Não foi possível abrir o site do Coren-SP nem o relatório original das pesquisas; a confirmação dos 72,6% vem do Cofen, que integra o mesmo sistema de conselhos (não é fonte independente do Coren-SP).",
+    "A pesquisa de 2025 (7.745 profissionais, 80%) não foi confirmada em fonte primária aberta nesta verificação.",
+    "A data de lançamento do documentário não aparece na matéria e não foi confirmada.",
+    "Band e Gazeta SP, que tratam do tema, não puderam ser abertas (erro do site)."
+  ],
+  "relevant_to_audience": false,
+  "relevance_note": "Os dados são reais, mas já tinham sido divulgados (agosto de 2026 e 2025). O fato novo da semana é só um documentário institucional. A matéria não traz obrigação, prazo, norma nem dado específico de clínicas ou consultórios, e os casos citados são de hospitais e UPAs. Não há mecanismo direto para gestores de clínicas.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "Abri a matéria da Medicina S/A (publicada em 27/11/2026, dentro da janela) e confirmei os números citados. O dado central (72,6% de 4.402 profissionais) é confirmado pelo Cofen em matéria de 18/08/2026, anterior à janela. A pesquisa de 2025 e o documentário aparecem só na matéria. A notícia é verdadeira, mas reaproveita estatística antiga e o único fato novo é um documentário do conselho, sem efeito concreto sobre custo, obrigação ou operação de clínicas. Por isso foi rejeitada por irrelevância."
+}

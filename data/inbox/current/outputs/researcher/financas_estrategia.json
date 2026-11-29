@@ -1,0 +1,55 @@
+{
+  "candidates": [
+    {
+      "title": "Comitê Gestor do Simples Nacional publica novas regras para o Simples Nacional e para a transição da Reforma Tributária",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria",
+      "publisher": "Receita Federal",
+      "publisher_type": "official",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-24T08:36:00-03:00",
+      "updated_at_claimed": "2026-11-24T08:40:00-03:00",
+      "summary": "Fato: a Receita Federal divulgou a Resolução CGSN nº 196, de 16/11/2026, que atualiza o Simples Nacional para a entrada da CBS e do IBS. Pontos: tabelas do Simples passam a incorporar a transição IBS/CBS entre 2027 e 2033 (muda a composição das alíquotas e a partilha, mas o recolhimento segue pelo DAS); receita passa, em regra, a ser reconhecida no faturamento (emissão do documento fiscal); quem usa regime de caixa em 2026 deve incluir na apuração de dezembro/2026 os valores de operações realizadas até 31/12/2026 e ainda não recebidos, sem nova tributação no recebimento posterior; receitas de vendas/serviços a órgãos públicos devem ser identificadas à parte; Defis 2026 até 31/03/2027; efeitos a partir de 01/01/2027. A mesma página da Receita lista, em 25/11/2026, uma live sobre o novo PGDAS no contexto da reforma. A notícia não trata de serviços de saúde especificamente; detalhes estão no texto integral da resolução no DOU.",
+      "topic_categories": ["reforma_tributaria", "simples_nacional", "tributos", "fluxo_de_caixa"],
+      "relevance_rationale": "Grande parte das clínicas e consultórios é optante do Simples. O fim do regime de caixa na virada de 2026 para 2027 antecipa a tributação de recebíveis em aberto (parcelamentos de pacientes, repasses de convênios a receber) para a apuração de dezembro/2026, com impacto direto no caixa de janeiro; também muda o momento de reconhecimento da receita e exige ajuste de sistema e contabilidade.",
+      "republication_of_url": null
+    },
+    {
+      "title": "Reforma Tributária: entenda as regras que passam a valer a partir de 2027",
+      "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3",
+      "publisher": "Secretaria de Comunicação Social da Presidência (Secom)",
+      "publisher_type": "official",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-26T17:05:00-03:00",
+      "updated_at_claimed": null,
+      "summary": "Fato: guia oficial das regras que entram em vigor em 01/01/2027. Segundo o texto: CBS e IBS passam a valer com alíquotas de teste (0,1 ponto percentual cada, com a CBS reduzida nesse montante), PIS e Cofins são extintos; ICMS e ISS em transição de 2029 a 2032, extintos em 2033; saúde e educação têm redução de 60% na tributação; serviços passam a ser documentados por NFS-e na plataforma nacional; Receita e CGIBS disponibilizarão apuração assistida mensal de CBS/IBS, com ajustes até o fim do mês seguinte. Sobre o Simples Nacional, não há migração obrigatória; a opção pelo Simples Híbrido (CBS e IBS apurados fora do DAS) teve 1,1 milhão de adesões na janela de setembro/2026, com possibilidade de desistência até 20 de dezembro. O texto não menciona a publicação da versão 2.0 dos regulamentos de IBS/CBS (aprovada pelo Comitê Gestor em 10/11/2026 e ainda pendente de publicação em 24/11/2026, segundo fontes setoriais).",
+      "topic_categories": ["reforma_tributaria", "simples_nacional", "documentos_fiscais", "tributos"],
+      "relevance_rationale": "Clínicas que aderiram ao Simples Híbrido têm até 20/12 para desistir, decisão que afeta preço, crédito de IBS/CBS para clientes PJ (ex.: medicina ocupacional, convênios corporativos) e custo de conformidade. A confirmação da redução de 60% para saúde, da NFS-e nacional e da apuração assistida orienta a revisão de precificação e de sistemas antes de janeiro.",
+      "republication_of_url": null
+    },
+    {
+      "title": "ANS marca audiência pública para 7 de dezembro sobre contratos entre operadoras e prestadores de saúde",
+      "url": "https://atlaspublico.com.br/noticias/ans-marca-audiencia-publica-para-7-de-dezembro-sobre-105639",
+      "publisher": "Atlas Público",
+      "publisher_type": "other",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-27T06:49:00-03:00",
+      "updated_at_claimed": null,
+      "summary": "Fato: a ANS publicou no DOU de 27/11/2026 (seção 3) o Aviso de Audiência Pública nº 72, assinado em 25/11, sobre proposta de nova resolução normativa de contratualização entre operadoras de planos de saúde e prestadores. A abertura foi aprovada na 646ª Reunião Ordinária da Diretoria Colegiada, em 24/11/2026 (item extrapauta da DIDES, processo 33910.000171/2025-91, conforme pauta oficial em gov.br/ans). A audiência ocorre em 7/12/2026, das 14h às 18h, por Microsoft Teams, com inscrição eletrônica até 17h de 6/12; as manifestações são consultivas. Na mesma reunião, a pauta previa ainda a apreciação de RN sobre transferência de carteira entre operadoras (relatório da Consulta Pública nº 165) e incorporação de tecnologia ao Rol. A notícia lida não detalha o conteúdo da minuta (glosas, prazos de pagamento, reajuste de prestadores); há registro anterior, não verificado nesta rodada, de que a revisão da norma propõe vedar glosa de procedimentos previamente autorizados.",
+      "topic_categories": ["planos_de_saude", "glosas", "contratualizacao", "regulacao_ans"],
+      "relevance_rationale": "A norma de contratualização define cláusulas obrigatórias entre operadoras e clínicas credenciadas (reajuste, prazos de faturamento e pagamento, glosas). É a oportunidade de clínicas e entidades de classe se manifestarem antes da redação final; o resultado mexe diretamente na receita de convênios e na inadimplência por glosa.",
+      "republication_of_url": "https://www.in.gov.br/web/dou/-/dou-pdf/2026-11-27/do3/01077"
+    }
+  ],
+  "coverage_gaps": [
+    "Publicação oficial da versão 2.0 dos regulamentos de IBS/CBS: não foi encontrada confirmação de publicação dentro da janela.",
+    "IPCA-15 de novembro/2026 (IBGE): páginas do IBGE não puderam ser abertas; variação de saúde e cuidados pessoais, planos e medicamentos não verificada.",
+    "Juros e crédito: a última decisão do Copom (Selic mantida em 13,75%) foi em 04/11/2026, fora da janela; não foram verificadas novidades de crédito para clínicas na janela.",
+    "Dados econômico-financeiros da saúde suplementar do 3º trimestre de 2026 (ANS) e números de beneficiários de outubro: não encontrados na janela.",
+    "Comportamento de consumo de saúde privada (Pix parcelado, ticket médio): estudo encontrado sem data verificável, não incluído.",
+    "Inflação de insumos médicos e odontológicos, custos de pessoal e precificação: sem itens recentes verificados.",
+    "Fontes internacionais (EUA, UE, Reino Unido, América Latina) não cobertas nesta rodada."
+  ]
+}

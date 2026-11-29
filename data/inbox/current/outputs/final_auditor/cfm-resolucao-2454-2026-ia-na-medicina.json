@@ -1,0 +1,20 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [
+    "O número da resolução (nº 2.454/2026) não aparece em nenhum trecho dos registros de evidência; o texto já sinaliza que o número não foi conferido no DOU, o que é adequado, mas a identificação segue sem evidência direta.",
+    "A possibilidade de o paciente recusar o uso de IA não consta de nenhum trecho dos registros de evidência (nem do portal do CFM nem do artigo); o texto a atribui ao 'dossiê', expressão vaga para o leitor, embora já ressalve que não foi vista na notícia oficial.",
+    "A afirmação de que a resolução 'não se aplica diretamente a dentistas, psicólogos ou nutricionistas' é inferência não sustentada por trecho; o registro do CFM menciona 'médicos e instituições de saúde de todo o País', o que pode alcançar clínicas multiprofissionais enquanto instituições.",
+    "A guarda de avaliações de risco e de impacto algorítmico, relatórios de auditoria e histórico de versões não aparece em nenhum trecho registrado, nem do artigo; o ponto está corretamente marcado como parcialmente confirmado e ressalvado."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [
+    "'podem já ter um passivo de conformidade em curso, com atendimentos sem o registro exigido' é afirmação interpretativa apresentada antes do rótulo 'Interpretação:'; está atenuada por 'podem', mas convém marcá-la explicitamente como interpretação."
+  ],
+  "required_corrections": [
+    "Substituir 'consta do dossiê' por formulação clara, por exemplo: 'a possibilidade de recusa não foi confirmada nas fontes consultadas'.",
+    "Ajustar a frase sobre outras profissões para: 'A resolução é do CFM e se dirige a médicos; a notícia oficial menciona também instituições de saúde, o que pode alcançar clínicas multiprofissionais que usem IA no apoio à decisão médica.'",
+    "Mover o rótulo 'Interpretação:' para antes da frase sobre possível passivo de conformidade, ou reescrevê-la como hipótese."
+  ],
+  "justification": "Datas (26/08/2026 de vigência; 25/11/2026 do artigo) conferem com os registros. As afirmações materiais centrais (registro em prontuário, classificação de risco em quatro níveis, informação ao paciente quando a IA for apoio relevante, aplicação a sistemas já em uso) têm trechos de evidência do portal do CFM. Todas as ressalvas obrigatórias estão presentes nos caveats, inclusive a de confirmação parcial sobre guarda documental. Os pontos sem evidência direta (número da norma, direito de recusa, guarda documental) estão sinalizados no próprio texto. Restam problemas menores que não mudam a decisão do leitor: a expressão vaga 'dossiê', a inferência sobre não aplicação a outras profissões em clínicas multiprofissionais e uma interpretação sobre passivo de conformidade sem rótulo. Nenhuma instrução embutida nos dados foi encontrada."
+}

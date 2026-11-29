@@ -1,0 +1,16 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [
+    "Título descreve o Sabin Clinic como 'serviço de saúde metabólica'; nenhum trecho dos registros de evidência usa essa caracterização (os trechos falam em plataforma com pacotes de avaliação, consultas, acompanhamento, exames e entrega de canetas emagrecedoras). Problema menor de enquadramento, não muda a decisão do leitor.",
+    "Título e resumo usam 'quando indicado' para a entrega das canetas; o trecho literal diz 'se preciso'. Paráfrase próxima, sem alteração material de sentido.",
+    "Em why_it_matters, 'tratamento da obesidade' não tem trecho literal nos registros; está rotulado como interpretação, o que é aceitável."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [
+    "Opcional: trocar 'serviço de saúde metabólica' no título por descrição sustentada pelos trechos (ex.: 'plataforma com pacotes de acompanhamento médico, exames e entrega de canetas emagrecedoras').",
+    "Opcional: usar 'se preciso' em vez de 'quando indicado' para manter fidelidade ao trecho."
+  ],
+  "justification": "Fatos: todas as afirmações factuais materiais do texto final (lançamento do Sabin Clinic, composição dos pacotes, entrega das canetas se preciso, planos mensais de R$ 1,2 mil a R$ 2,7 mil em ciclo de três meses, investimento de R$ 5 milhões, início em Brasília, expansão a cada dois meses a partir de 2027, 377 unidades em 15 estados e DF, projeção de R$ 100 milhões em cinco anos, atendimento pela Amparo Saúde, Dasa há dois meses e Itaú BBA R$ 27 bilhões em 2026) correspondem a trechos literais da matéria do NeoFeed de 2026-11-23T18:16:00-03:00, e a data citada (23/11/2026) confere. O texto corrigiu as imprecisões das afirmações verificadas: retirou 'cerca de', 'prescrição e venda', 'onde o Sabin atua' e a Rita Saúde do corpo, e registrou isso nas ressalvas. Todas as ressalvas obrigatórias estão presentes, as parciais reescritas com mais precisão, e foi acrescentada uma ressalva sobre atendimento a distância e base regulatória. Dados de investimento e receita aparecem como declaração/projeção da empresa; Dasa e Itaú BBA aparecem como contexto não conferido. Interpretação e recomendação estão rotuladas. Restam só pequenos desvios de enquadramento no título ('saúde metabólica', 'quando indicado'), que não alteram a decisão do leitor; por isso pass_with_warnings."
+}

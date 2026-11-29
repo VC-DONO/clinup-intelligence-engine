@@ -1,0 +1,133 @@
+{
+  "status": "partially_verified",
+  "published_at_confirmed": "2026-11-26",
+  "date_basis": "A própria página do artigo exibe 'Publicado em 26 de novembro de 2026'; dentro da janela (22/11 a 29/11/2026). Não há data de atualização exibida.",
+  "updated_at_claimed": null,
+  "substantive_update": null,
+  "event_title": "Redução da jornada para 42 horas semanais (EC 141/2026, Decreto nº 13.173/2026) e impactos na escala 12x36 de serviços de saúde",
+  "canonical_event_key": "ec-141-2026-decreto-13173-reducao-jornada",
+  "official_document_id": "Emenda Constitucional nº 141/2026; Decreto nº 13.173, de 19 de novembro de 2026; Portaria MTE nº 2.041 (não localizada em fonte oficial)",
+  "regulatory_stage": "EC e decreto publicados; etapa de 42 horas semanais em vigor a partir de 16/12/2026. PL nº 5.830/2026 apenas apresentado (em tramitação, não é obrigação vigente).",
+  "is_regulatory": true,
+  "central_claims": [
+    {
+      "text": "A etapa de 42 horas semanais da EC nº 141/2026 começa em 16 de dezembro de 2026, regulamentada pelo Decreto nº 13.173/2026.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://vernalhapereira.com.br/jornada-de-42-horas-exige-revisao-da-escala-12x36-nos-hospitais/",
+        "https://agenciagov.ebc.com.br/noticias/202611/estamos-humanizanso-o-mundo-do-trabalho-diz-lula-ao-regulamentar-o-fim-da-escala-6x1"
+      ]
+    },
+    {
+      "text": "A escala 12x36 continua permitida, mas a média de horas apurada no mês deve respeitar o novo limite semanal.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://vernalhapereira.com.br/jornada-de-42-horas-exige-revisao-da-escala-12x36-nos-hospitais/",
+        "https://agenciagov.ebc.com.br/noticias/202611/estamos-humanizanso-o-mundo-do-trabalho-diz-lula-ao-regulamentar-o-fim-da-escala-6x1"
+      ]
+    },
+    {
+      "text": "A Portaria MTE nº 2.041 detalha a 12x36 (aferição no mês-calendário, banco de horas até 15/12 pelo instrumento original, repouso em dobro, inclusão no PGR em atividades insalubres).",
+      "materiality": "medium",
+      "status": "unsupported",
+      "evidence_urls": [
+        "https://vernalhapereira.com.br/jornada-de-42-horas-exige-revisao-da-escala-12x36-nos-hospitais/"
+      ]
+    },
+    {
+      "text": "A 12x36 por acordo individual escrito (art. 59-A da CLT) segue possível.",
+      "materiality": "medium",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://vernalhapereira.com.br/jornada-de-42-horas-exige-revisao-da-escala-12x36-nos-hospitais/",
+        "https://www.pontotel.com.br/escala-12x36-fim-da-escala-6x1/"
+      ]
+    },
+    {
+      "text": "O PL nº 5.830/2026, do deputado Pedro Westphalen, propõe regime especial de jornada para serviços de saúde e está em tramitação.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://vernalhapereira.com.br/jornada-de-42-horas-exige-revisao-da-escala-12x36-nos-hospitais/",
+        "https://www.congressoemfoco.com.br/noticia/131561/deputado-propoe-regras-para-reducao-da-jornada-em-hospitais-e-upas"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://vernalhapereira.com.br/jornada-de-42-horas-exige-revisao-da-escala-12x36-nos-hospitais/",
+      "source_name": "Vernalha Pereira Advogados",
+      "source_type": "secondary",
+      "published_at": "2026-11-26",
+      "excerpt": "A etapa de 42 horas semanais da Emenda Constitucional nº 141/2026 começa em 16 de dezembro",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "vernalha-pereira"
+    },
+    {
+      "url": "https://vernalhapereira.com.br/jornada-de-42-horas-exige-revisao-da-escala-12x36-nos-hospitais/",
+      "source_name": "Vernalha Pereira Advogados",
+      "source_type": "secondary",
+      "published_at": "2026-11-26",
+      "excerpt": "Pelo art. 3º da Portaria MTE nº 2.041, o limite médio é aferido no mês-calendário, inclusive nas escalas especiais.",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "vernalha-pereira"
+    },
+    {
+      "url": "https://agenciagov.ebc.com.br/noticias/202611/estamos-humanizanso-o-mundo-do-trabalho-diz-lula-ao-regulamentar-o-fim-da-escala-6x1",
+      "source_name": "Agência Gov (EBC)",
+      "source_type": "primary",
+      "published_at": "2026-11-19T13:39:54-03:00",
+      "excerpt": "A partir de 16 de dezembro de 2026, a jornada máxima será de 42 horas semanais.",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "governo-federal"
+    },
+    {
+      "url": "https://agenciagov.ebc.com.br/noticias/202611/estamos-humanizanso-o-mundo-do-trabalho-diz-lula-ao-regulamentar-o-fim-da-escala-6x1",
+      "source_name": "Agência Gov (EBC)",
+      "source_type": "primary",
+      "published_at": "2026-11-19T13:39:54-03:00",
+      "excerpt": "A escala 12x36 continua permitida, com a exigência de que a média mensal de horas observe os novos limites.",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "governo-federal"
+    },
+    {
+      "url": "https://www.pontotel.com.br/escala-12x36-fim-da-escala-6x1/",
+      "source_name": "Pontotel (blog)",
+      "source_type": "secondary",
+      "published_at": "2026-10-19",
+      "excerpt": "O art. 59-A da CLT ainda prevê a 12×36 por acordo individual escrito.",
+      "locator": null,
+      "supports_or_contradicts": "context",
+      "independence_group": "pontotel"
+    },
+    {
+      "url": "https://www.congressoemfoco.com.br/noticia/131561/deputado-propoe-regras-para-reducao-da-jornada-em-hospitais-e-upas",
+      "source_name": "Congresso em Foco",
+      "source_type": "secondary",
+      "published_at": "2026-11-15T17:00:00-03:00",
+      "excerpt": "apresentou o projeto de lei 5.830/2026",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "congresso-em-foco"
+    }
+  ],
+  "unresolved_conflicts": [
+    "A nota oficial da Agência Gov (19/11) não menciona a Portaria MTE nº 2.041 e diz que o MTE ainda editaria normas complementares; não foi possível confirmar número, data e conteúdo da portaria citada pelo escritório."
+  ],
+  "limitations": [
+    "Texto integral do Decreto nº 13.173/2026 e da Portaria MTE nº 2.041 não foi aberto em fonte oficial (Planalto/DOU); os artigos citados (art. 3º, art. 5º § 6º, art. 14) dependem só do artigo do escritório.",
+    "Afirmações sobre banco de horas até 15/12, pagamento em dobro do repouso e inclusão no PGR não foram confirmadas de forma independente.",
+    "A etapa de tramitação atual do PL nº 5.830/2026 não foi verificada no site da Câmara; consta apenas sua apresentação.",
+    "Recomendações (mapear escalas, divisores 210 e 200, controle de plantões extras) são interpretação do escritório, não fato."
+  ],
+  "relevant_to_audience": true,
+  "relevance_note": "Clínicas, hospitais e serviços com plantões em 12x36 sob CLT precisam ajustar escalas, acordos e custos de horas extras até 16/12/2026; impacto direto em custo de pessoal e risco trabalhista.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "Artigo de escritório de advocacia publicado em 26/11/2026 (data na página). O fato central (EC 141/2026 e Decreto nº 13.173/2026, 42 horas a partir de 16/12/2026, 12x36 mantida com média mensal dentro do limite) foi confirmado pela Agência Gov. O PL nº 5.830/2026 foi confirmado pelo Congresso em Foco como apresentado. A Portaria MTE nº 2.041 e os detalhes por artigo não foram localizados em fonte oficial ou independente, por isso o status é parcialmente verificado."
+}

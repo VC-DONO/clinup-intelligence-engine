@@ -1,0 +1,35 @@
+{
+  "no_material_opportunity": false,
+  "opportunities": [
+    {
+      "opportunity": "Usar a janela até dezembro/2026 para organizar o controle de faturamento e de recebíveis (convênios, parcelamentos, cartões) e planejar o caixa da transição. A oportunidade é operacional, não um ganho tributário: a clínica do Simples que usou o regime de caixa em 2026 terá de incluir na apuração de dezembro/2026 os valores ainda não recebidos de atendimentos feitos até 31/12/2026. Conhecer esse valor com antecedência permite provisionar o imposto e evitar surpresa de caixa. Isso é interpretação dos fatos, não resultado garantido.",
+      "evidence": "Fato (notícia oficial da Receita Federal, 24/11/2026): empresas que usaram o regime de caixa em 2026 devem incluir na apuração de dezembro/2026 os valores não recebidos até 31/12/2026, relativos a operações realizadas até essa data, sem nova tributação no recebimento posterior. Em regra, a receita passa a ser reconhecida no faturamento. Os efeitos de IBS/CBS começam em 01/01/2027.",
+      "beneficiaries": [
+        "Clínicas e consultórios optantes do Simples Nacional que usaram o regime de caixa em 2026",
+        "Clínicas com volume relevante de recebíveis de convênios ou parcelamentos de pacientes"
+      ],
+      "capture_conditions": "Só vale para quem é optante do Simples e usou o regime de caixa em 2026. Depende de a clínica ter um registro confiável de atendimentos faturados e não recebidos, e de o contador confirmar a regra no texto integral da Resolução CGSN nº 196, que não foi verificado diretamente.",
+      "first_step": "Pedir ao contador, ainda em dezembro/2026, um levantamento dos valores faturados e não recebidos até 31/12/2026 e uma estimativa do imposto que entra na apuração de dezembro.",
+      "metric": "Valor de recebíveis em aberto em 31/12/2026 conciliado com o contador, e imposto estimado provisionado antes do vencimento da guia de dezembro/2026.",
+      "horizon": "Curto prazo: até a apuração de dezembro/2026 (o vencimento exato da guia não foi verificado)."
+    },
+    {
+      "opportunity": "Revisar com antecedência o processo de emissão de nota e de faturamento, já que a receita passa a ser reconhecida, em regra, no faturamento a partir de 2027. Alinhar desde já o momento de emitir a nota ao momento de cobrar o paciente ou o convênio pode reduzir o descasamento entre o imposto devido e o dinheiro recebido. É uma hipótese de ganho de gestão, não um benefício previsto na norma.",
+      "evidence": "Fato: a Resolução CGSN nº 196/2026 estabelece que, em regra, a receita será reconhecida no momento do faturamento da operação, com efeitos de IBS/CBS a partir de 01/01/2027 e transição gradual entre 2027 e 2033 (notícia oficial da Receita Federal).",
+      "beneficiaries": [
+        "Clínicas e consultórios optantes do Simples Nacional",
+        "Clínicas com prazo longo entre o atendimento e o recebimento (convênios, glosas, parcelamentos)"
+      ],
+      "capture_conditions": "Depende do perfil de recebimento da clínica e de regras contratuais com convênios, que a norma não trata. O efeito sobre alíquotas por anexo para serviços de saúde não foi verificado, então não é possível estimar o impacto financeiro.",
+      "first_step": "Mapear o prazo médio entre atendimento, emissão de nota e recebimento por fonte pagadora (particular, convênio, parcelado) e levar o mapa ao contador antes de janeiro/2027.",
+      "metric": "Prazo médio (em dias) entre emissão da nota e recebimento, por fonte pagadora, acompanhado mês a mês em 2027.",
+      "horizon": "Curto a médio prazo: preparação até 01/01/2027 e acompanhamento ao longo de 2027."
+    }
+  ],
+  "cannot_conclude": [
+    "Não foi possível concluir se há mudança de alíquota ou de carga tributária para serviços de saúde nos anexos do Simples, porque o texto integral da Resolução CGSN nº 196 não foi aberto e a notícia não trata do setor.",
+    "Não foi possível concluir se a separação de receitas com órgãos públicos traz alguma vantagem para clínicas que atendem o poder público; a fonte só informa a obrigação de identificar essas receitas separadamente.",
+    "O prazo de entrega da Defis (31/03/2027) é obrigação, não oportunidade, e o trecho literal copiado não chega a mostrar a data.",
+    "Não há confirmação independente específica da Resolução nº 196; a relação com as Resoluções CGSN nº 190/191 é interpretação."
+  ]
+}

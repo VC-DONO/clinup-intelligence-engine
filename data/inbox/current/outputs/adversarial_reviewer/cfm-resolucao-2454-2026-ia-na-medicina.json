@@ -1,0 +1,29 @@
+{
+  "decision": "correct",
+  "problems": [
+    "Direito de recusa sem trecho de apoio: o texto diz que o paciente 'pode recusar seu uso' e o claim_sources atribui isso à notícia do CFM, mas o trecho do CFM no dossiê fala só da informação ao paciente 'quando a IA for utilizada como apoio relevante'. Nenhum trecho das evidências menciona recusa, embora a afirmação conste como 'supported'. A expressão 'segundo as fontes' é vaga e o vínculo com a URL do CFM não pode ser conferido.",
+    "Número da norma sem trecho de apoio: 'Resolução CFM nº 2.454/2026' aparece atribuído ao portal do CFM ('Segundo o portal do Conselho Federal de Medicina, está em vigor ... a Resolução CFM nº 2.454/2026'), mas nenhum trecho do dossiê traz o número. O artigo não cita o número (limitação 3), e o texto integral no DOU não foi aberto.",
+    "Tensão temporal: o dossiê classifica o evento como 'new_publication', mas a própria limitação diz 'Não é fato novo: a norma está em vigor desde 26/08/2026; o artigo é explicativo'. O fato normativo tem cerca de três meses; o único item novo é um artigo explicativo de fornecedor. Isso enfraquece a novidade, e a urgência 4 deve ser justificada pelo possível passivo acumulado desde a vigência, não pela publicação recente.",
+    "Conflito de interesse aparece só nas ressalvas: o corpo de what_happened apresenta o artigo do Saúde Digital News como fonte da obrigação de guarda documental sem dizer que é opinião de executivo de fornecedor (Access), com divergência de autoria entre byline e metadados.",
+    "Ressalvas redundantes: as ressalvas 2 e 5 repetem o mesmo ponto (guarda de relatórios de auditoria, avaliação de impacto algorítmico e histórico de versões só parcialmente confirmada).",
+    "Confirmação independente fraca: das 2 confirmações, uma é artigo secundário de fornecedor que, pelo dossiê, não cita o número da resolução; na prática a base factual é uma única fonte primária (notícia do portal do CFM, não o texto normativo)."
+  ],
+  "contrary_evidence": [
+    "Limitação do próprio dossiê: 'Não é fato novo: a norma está em vigor desde 26/08/2026; o artigo é explicativo', o que contradiz categoria_temporal 'new_publication'.",
+    "Nenhum trecho das evidências sustenta literalmente o direito de recusa do paciente nem o número 2.454/2026."
+  ],
+  "fragile_assumptions": [
+    "Que o resumo do portal do CFM reflete fielmente o texto integral da resolução (não aberto no DOU).",
+    "Que não há período de transição: a ausência de menção nas fontes consultadas não prova que ele não exista.",
+    "Que parte da classificação de risco e da documentação cabe ao fornecedor: isso não foi confirmado nas fontes.",
+    "Que o critério de 'apoio relevante' é claro o bastante para padronizar o termo de informação ao paciente."
+  ],
+  "required_corrections": [
+    "Em what_happened, tirar o direito de recusa da atribuição ao CFM ou qualificá-lo como 'segundo o dossiê, não visto nos trechos consultados da notícia oficial'; no claim_sources, não vincular a recusa à URL do CFM sem trecho que a sustente.",
+    "Qualificar o número da norma: escrever, por exemplo, 'resolução do CFM (identificada como nº 2.454/2026; número não conferido no texto do DOU)', ou atribuí-lo só depois de confirmar na fonte primária.",
+    "Em what_happened, dizer junto da menção ao artigo do Saúde Digital News que se trata de artigo de opinião de executivo de fornecedor de tecnologia.",
+    "Juntar as ressalvas 2 e 5, que são duplicadas, em uma só.",
+    "Deixar explícito no texto que a novidade é apenas a retomada do tema por um artigo explicativo e que a norma vigora desde 26/08/2026; tratar a urgência como passivo de conformidade já em curso, não como fato novo."
+  ],
+  "violated_rule": null
+}

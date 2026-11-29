@@ -1,0 +1,28 @@
+{
+  "decision": "correct",
+  "problems": [
+    "Os trechos da pauta oficial anexados ao dossiê não contêm o número do processo (33910.000171/2025-91), a expressão completa 'operadoras e prestadores' nem a data de 24/11/2026; a data parece vir do nome do arquivo (Pauta_Dicol_646ANS24.11.2026.pdf) e a evidência tem data null. A afirmação está marcada como 'supported', mas o vínculo trecho-afirmação é mais fraco do que o texto sugere.",
+    "O número da reunião ('646ª') diverge do cabeçalho da pauta ('64ª'); o texto afirma '646ª' sem ressalva no corpo, só nas caveats.",
+    "Número do aviso (nº 72), data e horário da sessão, plataforma e prazo de inscrição dependem de uma única fonte secundária (Atlas Público), sem acesso ao DOU nem à página da ANS; o texto já sinaliza isso em what_happened, mas o resumo diz 'sessão informada para 7/12/2026 por fonte secundária' sem mencionar que o prazo de inscrição (6/12, 17h) tem a mesma fragilidade.",
+    "As caveats incluem detalhes internos de coleta irrelevantes para o leitor (bloqueio de curl pelo proxy, uso de WebFetch, robots.txt inacessível, falha ao carregar página do Futuro da Saúde) e itens duplicados (três linhas 'Parcialmente confirmado' repetem o que já está dito na primeira caveat).",
+    "A caveat sobre a minuta menciona 'a informação anterior de que a revisão propõe vedar glosa de procedimentos autorizados' — repete ao leitor uma alegação não verificada; mesmo negada como não confirmada, pode ser lida como indício do conteúdo da minuta."
+  ],
+  "contrary_evidence": [
+    "Nenhuma evidência no dossiê contradiz o fato central (aprovação da abertura da audiência pública pela Diretoria Colegiada da ANS).",
+    "A divergência '64ª' versus '646ª' no cabeçalho da pauta oficial é a única inconsistência documental registrada."
+  ],
+  "fragile_assumptions": [
+    "Que a Atlas Público reproduz fielmente o DOU quanto a número do aviso, data, horário e prazo de inscrição.",
+    "Que a reunião ocorreu em 24/11/2026, inferido do nome do arquivo da pauta, não de trecho citado.",
+    "Que a divergência '64ª'/'646ª' é mero erro tipográfico.",
+    "Que a via de entidade de classe tem mais alcance para pequenos prestadores (corretamente rotulada como hipótese na estratégia)."
+  ],
+  "required_corrections": [
+    "Remover das caveats os detalhes de ferramenta/coleta (curl, proxy, WebFetch, robots.txt, falha de carregamento de página) e substituir por uma frase única: 'O ato original no DOU e a página de audiências públicas da ANS não foram consultados; número do aviso, data, horário e prazo de inscrição vêm apenas de fonte secundária.'",
+    "Eliminar as três caveats 'Parcialmente confirmado: ...', que duplicam a primeira.",
+    "Retirar da caveat sobre a minuta a menção à suposta vedação de glosa de procedimentos autorizados; manter apenas 'o conteúdo da minuta não foi acessado'.",
+    "No summary, deixar explícito que também o prazo de inscrição (até 17h de 6/12/2026) é informado por fonte secundária e precisa ser confirmado na ANS ou no DOU.",
+    "Em what_happened, qualificar o número da reunião (ex.: 'na reunião ordinária da Diretoria Colegiada de 24/11/2026, identificada na pauta como 646ª') ou mover a ressalva '64ª'/'646ª' para junto da afirmação."
+  ],
+  "violated_rule": null
+}

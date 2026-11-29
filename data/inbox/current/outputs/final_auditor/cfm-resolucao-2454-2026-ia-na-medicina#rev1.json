@@ -1,0 +1,14 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [
+    "Em why_it_matters e nas ressalvas: 'dentistas, psicólogos e nutricionistas seguem seus próprios conselhos' / 'não se aplica diretamente a dentistas, psicólogos, nutricionistas'. Nenhum registro de evidência trata do alcance da norma fora da medicina. É uma inferência razoável a partir do fato de a norma ser do CFM, mas aparece como afirmação e não como interpretação."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [
+    "Em what_happened, trocar 'passaram a observar' por 'devem observar' (ou 'deverão observar'). O trecho do CFM descreve uma obrigação e não diz que ela já é cumprida.",
+    "Opcional: apresentar a menção a dentistas, psicólogos e nutricionistas como interpretação (por exemplo, 'Interpretação: por ser norma do CFM, ...'). As fontes não tratam desse ponto."
+  ],
+  "justification": "Comparei o texto com os registros de evidência. As afirmações materiais têm trecho correspondente na notícia oficial do CFM: vigência a partir de 26 de agosto, registro no prontuário, classificação de risco em baixo, médio, alto ou inaceitável, informação clara e acessível ao paciente quando a IA for apoio relevante e aplicação a sistemas já em uso. A data bate com o registro do CFM (2026-08-26) e não há números divergentes. O texto age corretamente em dois pontos: não afirma o direito de recusa do paciente, que aparece como 'supported' nas afirmações verificadas mas não consta de nenhum trecho de evidência, e não apresenta como confirmada a guarda de avaliações, relatórios de auditoria e histórico de versões. Os dois pontos ficam registrados como não confirmados. As cinco ressalvas obrigatórias estão reproduzidas integralmente. A interpretação e a recomendação aparecem rotuladas e o tom é sóbrio. Os problemas são menores e não mudam a decisão do leitor: o verbo 'passaram a observar' é um pouco mais forte que 'deverão observar', e a frase sobre outros conselhos profissionais não tem evidência, embora a ressalva a mitigue."
+}

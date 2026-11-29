@@ -1,0 +1,28 @@
+{
+  "decision": "correct",
+  "problems": [
+    "A manchete diz 'com canetas emagrecedoras no pacote', o que sugere que o medicamento está incluído no preço. Os trechos do dossiê dizem apenas que haverá, 'se preciso, a entrega das canetas na casa do paciente', e o próprio texto admite que a matéria não diz se o valor das canetas está nos planos de R$ 1,2 mil a R$ 2,7 mil. A manchete contradiz essa ressalva.",
+    "O trecho 'por ora apenas no Distrito Federal' (why_it_matters) é uma inferência. O serviço é descrito como unidade digital, e a matéria diz que 'começará em Brasília', mas não informa se pacientes de fora do DF podem ser atendidos a distância. Por isso não dá para afirmar que o impacto concorrente se limita ao DF.",
+    "'Acesso ao medicamento' (why_it_matters) vai além da evidência literal, que fala só em entrega 'se preciso'. Prescrição e venda aparecem na afirmação resumida do dossiê, mas não em trecho literal.",
+    "As ressalvas 'Parcialmente confirmado' repetem as afirmações do dossiê com termos que os trechos não sustentam ('prescrição, venda', 'cerca de R$ 5 milhões', 'onde o Sabin atua'). Isso pode levar o leitor a tomar esses detalhes como fato.",
+    "A Rita Saúde entra em claim_sources com a URL do NeoFeed, mas sem trecho literal. A ressalva existe, mas a fonte da afirmação continua frágil.",
+    "A única fonte é uma matéria baseada em informações da própria empresa, o que cria conflito de interesse na origem dos números de preço e de expansão. O texto sinaliza isso corretamente com 'segundo o NeoFeed' e 'baseada em informações da empresa'."
+  ],
+  "contrary_evidence": [
+    "Trecho do NeoFeed: 'e, se preciso, a entrega das canetas na casa do paciente'. Indica entrega condicional, não inclusão garantida do medicamento no pacote.",
+    "Trecho do NeoFeed: 'os planos mensais irão variar de R$ 1,2 mil a R$ 2,7 mil, dependendo de cada caso'. Não especifica se o medicamento está incluído."
+  ],
+  "fragile_assumptions": [
+    "Que o impacto concorrente, por ora, se restringe ao DF, embora o serviço seja digital.",
+    "Que a faixa de preço divulgada vai virar referência para o paciente, sem saber o que ela inclui (hipótese, sem dado na entrada).",
+    "Que os fatos da matéria estão corretos, sem fonte primária nem confirmação independente (uma única matéria baseada na empresa).",
+    "Que a expansão a cada dois meses em 2027 vai acontecer, quando é só uma intenção declarada."
+  ],
+  "required_corrections": [
+    "Trocar a manchete por algo como: 'Grupo Sabin lança Sabin Clinic, serviço de saúde metabólica com entrega de canetas emagrecedoras quando indicado, segundo o NeoFeed', sem afirmar que o medicamento está incluído no pacote ou no preço.",
+    "Em why_it_matters, trocar 'por ora apenas no Distrito Federal' por 'com início em Brasília; a matéria não informa se pacientes de outras regiões podem ser atendidos a distância'.",
+    "Em why_it_matters, trocar 'acesso ao medicamento' por 'entrega do medicamento, quando indicada'.",
+    "Nas ressalvas 'Parcialmente confirmado', deixar explícito que prescrição e venda, o 'cerca de' do investimento e a expansão 'onde o Sabin atua' não têm trecho literal na matéria, ou reescrever essas ressalvas usando só a formulação dos trechos."
+  ],
+  "violated_rule": null
+}

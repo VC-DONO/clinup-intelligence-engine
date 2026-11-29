@@ -1,0 +1,26 @@
+{
+  "decision": "correct",
+  "problems": [
+    "O prazo da Defis (31/03/2027) aparece em what_happened e em claim_sources como fato afirmado, mas o próprio dossiê registra que o trecho literal copiado da fonte termina antes da data; a ressalva existe só em caveats, enquanto o corpo do texto afirma o prazo sem qualificação.",
+    "O título ('muda o reconhecimento da receita') e o resumo atribuem a mudança para reconhecimento no faturamento à Resolução nº 196. O dossiê indica que as Resoluções CGSN nº 190/191, de agosto de 2026, já previam o fim do regime de caixa a partir de 2027; a relação entre as normas é interpretação não verificada, e o leitor pode entender que a mudança é nova em 24/11/2026.",
+    "why_it_matters afirma que os valores a receber 'entram de uma vez na apuração de dezembro, o que antecipa o desembolso do imposto' sem ressalvar que o efeito só existe para quem optou pelo regime de caixa em 2026 e tem saldo relevante de recebíveis; a condição está no começo da frase, mas o efeito de caixa é dado como certo, sem estimativa nem dado de vencimento da guia.",
+    "O caveat sobre a live do novo PGDAS em 25/11/2026 se refere a algo que não aparece no texto proposto; é ruído para o leitor."
+  ],
+  "contrary_evidence": [
+    "Limitação do dossiê: as matérias de CRCSP, APET e Fenacon (evidência Fenacon de 2026-10-06) tratam da Resolução CGSN nº 190 como a norma que prevê a mudança do regime de caixa, o que enfraquece a apresentação da Res. 196 como origem da mudança no reconhecimento da receita.",
+    "Limitação do dossiê: o trecho literal sobre a Defis ('A Declaração de Informações Socioeconômicas e Fiscais (Defis) referente ao ano-calendário de 2026') não contém a data de 31/03/2027."
+  ],
+  "fragile_assumptions": [
+    "Que o texto integral da Resolução nº 196 no DOU confirma sem exceções o que diz a notícia da Receita Federal; o texto oficial não foi aberto e há só uma fonte (confirmacoes_independentes = 1).",
+    "Que o imposto adicional de dezembro/2026 possa ser estimado como saldo de recebíveis × alíquota efetiva atual: a inclusão dos valores na apuração de dezembro pode alterar a receita bruta acumulada usada no cálculo da alíquota efetiva de meses seguintes ou o enquadramento em faixas/limites; isso não foi verificado e a fórmula deveria ser apresentada como aproximação a validar com o contador.",
+    "Que parte relevante do público-alvo usou o regime de caixa em 2026; a proporção não foi verificada, o que pesa sobre a decisão act_now generalizada na categoria.",
+    "Que, a partir de 2027, haverá descasamento relevante entre imposto sobre o faturado e caixa por glosas; é hipótese corretamente rotulada, mas depende de não haver mecanismo de ajuste, o que não foi verificado."
+  ],
+  "required_corrections": [
+    "Em what_happened e no claim_source correspondente, qualificar o prazo da Defis: 'a Defis do ano-calendário de 2026 deve ser entregue até 31/03/2027, segundo o resumo da notícia da Receita Federal (data a confirmar no texto oficial)'.",
+    "No título e no resumo, evitar atribuir à Res. 196 a criação da mudança no reconhecimento da receita; por exemplo, no título trocar 'e muda o reconhecimento da receita' por 'e detalha a transição para o reconhecimento da receita no faturamento', e acrescentar em what_happened ou caveats que a relação com as Resoluções CGSN nº 190/191 é interpretação.",
+    "Na ação de estimativa de imposto e onde houver fórmula, indicar que o cálculo é aproximação e que o contador deve verificar eventual efeito da inclusão dos recebíveis na alíquota efetiva e nos limites do Simples.",
+    "Remover o caveat sobre a live do novo PGDAS, que não se relaciona a nenhuma afirmação do texto, ou mantê-lo apenas no dossiê interno."
+  ],
+  "violated_rule": null
+}

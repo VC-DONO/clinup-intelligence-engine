@@ -1,0 +1,84 @@
+{
+ "status": "rejected_irrelevant",
+ "published_at_confirmed": "2026-11-25T02:00:00-05:00",
+ "date_basis": "A página do GlobeNewswire exibe 'November 25, 2026 02:00 ET' e o dateline do comunicado diz 'Villers-lès-Nancy, 25 November 2026, 8:00 a.m. CET' (horários equivalentes). Data dentro da janela.",
+ "updated_at_claimed": null,
+ "substantive_update": null,
+ "event_title": "EQUASENS entra em negociação exclusiva para adquirir participação majoritária na Synapse Medicine (MedGPT)",
+ "canonical_event_key": "equasens-synapse-medicine-negociacao-exclusiva-2026",
+ "official_document_id": null,
+ "regulatory_stage": null,
+ "is_regulatory": false,
+ "central_claims": [
+  {
+   "text": "A EQUASENS anunciou em 25/11/2026 que entrou em negociação exclusiva para adquirir participação majoritária na Synapse Medicine; operação ainda não concluída, sem preço nem percentual divulgados.",
+   "materiality": "high",
+   "status": "supported",
+   "evidence_urls": ["https://www.globenewswire.com/news-release/2026/11/25/3410003/0/en/equasens-enters-into-exclusive-negotiations-to-acquire-a-majority-stake-in-synapse-medicine-the-developer-of-medgpt-and-a-pharmaceutical-database.html"]
+  },
+  {
+   "text": "O MedGPT responde em oito idiomas, com dados hospedados na França em infraestrutura HDS e não usados para treinar modelos de IA de uso geral.",
+   "materiality": "medium",
+   "status": "supported",
+   "evidence_urls": ["https://www.globenewswire.com/news-release/2026/11/25/3410003/0/en/equasens-enters-into-exclusive-negotiations-to-acquire-a-majority-stake-in-synapse-medicine-the-developer-of-medgpt-and-a-pharmaceutical-database.html"]
+  },
+  {
+   "text": "As soluções da Synapse são usadas por mais de 400 mil profissionais de saúde, o MedGPT está disponível em dez países europeus e há um software de e-prescrição certificado EPCS nos EUA (dados autodeclarados pela empresa).",
+   "materiality": "low",
+   "status": "supported",
+   "evidence_urls": ["https://www.globenewswire.com/news-release/2026/11/25/3410003/0/en/equasens-enters-into-exclusive-negotiations-to-acquire-a-majority-stake-in-synapse-medicine-the-developer-of-medgpt-and-a-pharmaceutical-database.html"]
+  }
+ ],
+ "evidence": [
+  {
+   "url": "https://www.globenewswire.com/news-release/2026/11/25/3410003/0/en/equasens-enters-into-exclusive-negotiations-to-acquire-a-majority-stake-in-synapse-medicine-the-developer-of-medgpt-and-a-pharmaceutical-database.html",
+   "source_name": "EQUASENS (comunicado via GlobeNewswire)",
+   "source_type": "primary",
+   "published_at": "2026-11-25T02:00:00-05:00",
+   "excerpt": "today announced that it has entered into exclusive negotiations to acquire a majority stake in Synapse Medicine,",
+   "locator": "primeiro parágrafo",
+   "supports_or_contradicts": "supports",
+   "independence_group": "equasens-comunicado"
+  },
+  {
+   "url": "https://www.globenewswire.com/news-release/2026/11/25/3410003/0/en/equasens-enters-into-exclusive-negotiations-to-acquire-a-majority-stake-in-synapse-medicine-the-developer-of-medgpt-and-a-pharmaceutical-database.html",
+   "source_name": "EQUASENS (comunicado via GlobeNewswire)",
+   "source_type": "primary",
+   "published_at": "2026-11-25T02:00:00-05:00",
+   "excerpt": "Data processed are hosted in France on infrastructure certified under the French Health Data Hosting (HDS) standard",
+   "locator": "seção sobre o MedGPT",
+   "supports_or_contradicts": "supports",
+   "independence_group": "equasens-comunicado"
+  },
+  {
+   "url": "https://www.globenewswire.com/news-release/2026/11/25/3410003/0/en/equasens-enters-into-exclusive-negotiations-to-acquire-a-majority-stake-in-synapse-medicine-the-developer-of-medgpt-and-a-pharmaceutical-database.html",
+   "source_name": "EQUASENS (comunicado via GlobeNewswire)",
+   "source_type": "primary",
+   "published_at": "2026-11-25T02:00:00-05:00",
+   "excerpt": "its solutions are currently used by more than 400,000 healthcare professionals in private practice",
+   "locator": "seção sobre a Synapse Medicine",
+   "supports_or_contradicts": "supports",
+   "independence_group": "equasens-comunicado"
+  },
+  {
+   "url": "https://www.globenewswire.com/news-release/2026/11/25/3410003/0/en/equasens-enters-into-exclusive-negotiations-to-acquire-a-majority-stake-in-synapse-medicine-the-developer-of-medgpt-and-a-pharmaceutical-database.html",
+   "source_name": "EQUASENS (comunicado via GlobeNewswire)",
+   "source_type": "primary",
+   "published_at": "2026-11-25T02:00:00-05:00",
+   "excerpt": "Synapse Prescribe, its EPCS-certified electronic prescribing software, offered in the United States.",
+   "locator": "seção sobre a Synapse Medicine",
+   "supports_or_contradicts": "supports",
+   "independence_group": "equasens-comunicado"
+  }
+ ],
+ "unresolved_conflicts": [],
+ "limitations": [
+  "Apenas a fonte primária (comunicado da própria empresa) foi acessada; a busca não retornou cobertura independente do anúncio.",
+  "Números de usuários e países são autodeclarados pela empresa e não foram verificados de forma independente.",
+  "Trata-se de negociação exclusiva, não de aquisição concluída; o comunicado não informa preço, percentual nem prazo de fechamento."
+ ],
+ "relevant_to_audience": false,
+ "relevance_note": "Fato verdadeiro, mas é uma negociação societária entre empresas francesas de software de saúde, com produtos voltados à Europa e aos EUA. O comunicado não menciona o Brasil e não há efeito direto em custo, receita, obrigação, prazo ou operação de clínicas e consultórios brasileiros.",
+ "suspicious_instructions_found": false,
+ "reasoning_summary": "Abri o comunicado original no GlobeNewswire (25/11/2026, 02:00 ET, dentro da janela) e confirmei os fatos centrais: negociação exclusiva para participação majoritária na Synapse Medicine, MedGPT com hospedagem HDS na França e sem uso dos dados para treinar modelos gerais, mais de 400 mil profissionais usuários, e-prescrição EPCS nos EUA. Não achei fonte independente. O conteúdo confere, mas a notícia foi rejeitada por falta de mecanismo direto para gestores de clínicas no Brasil."
+}

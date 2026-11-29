@@ -1,0 +1,42 @@
+{
+  "candidates": [
+    {
+      "title": "ANS marca audiência pública para 7 de dezembro sobre contratos entre operadoras e prestadores de saúde",
+      "url": "https://atlaspublico.com.br/noticias/ans-marca-audiencia-publica-para-7-de-dezembro-sobre-105639",
+      "publisher": "Atlas Público (reproduzindo o Diário Oficial da União)",
+      "publisher_type": "other",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-27",
+      "updated_at_claimed": null,
+      "summary": "Fato: segundo a página, o Aviso de Audiência Pública nº 72 da ANS, assinado em 25/11/2026, saiu no DOU (seção 3) em 27/11/2026. A audiência trata da proposta de nova resolução normativa sobre contratualização entre operadoras de planos de saúde e prestadores de serviços de saúde. Será em 7/12/2026, das 14h às 18h, pelo Microsoft Teams, com inscrição prévia pelo formulário no site da ANS até as 17h de 6/12/2026. As manifestações são consultivas e não vinculantes. A abertura estava na pauta da 646ª Reunião da Diretoria Colegiada da ANS, em 24/11/2026 (item 6, extrapauta DIDES), documento lido em https://www.gov.br/ans/pt-br/arquivos/assuntos/noticias/Pauta_Dicol_646ANS24.11.2026.pdf. A mesma pauta trazia também a proposta de RN sobre transferência de carteira entre operadoras (relatório da CP 165) e a indicação de tecnologias da Conitec para o Rol. O tema já tinha passado pela Consulta Pública nº 170, segundo outras fontes de busca, mas isso não foi verificado na leitura.",
+      "topic_categories": ["ANS", "saúde suplementar", "contratualização com operadoras", "consulta/audiência pública"],
+      "relevance_rationale": "Clínicas e consultórios credenciados a planos de saúde podem ter seus contratos com operadoras alterados pela nova norma de contratualização, que regulamenta a Lei 13.003/2014: reajuste, glosas, prazos e rescisão. A audiência é a janela para o prestador ou sua entidade representativa se manifestar antes de a norma ser editada. A inscrição fecha em 6/12.",
+      "republication_of_url": "https://www.in.gov.br/web/dou/-/dou-pdf/2026-11-27/do3/01077"
+    },
+    {
+      "title": "Pauta da 11ª Sessão Plenária Ordinária do CFM (24 a 27/11/2026): propostas sobre documentos médicos, soroterapia e terapias hormonais, MMP e relatórios de fiscalização",
+      "url": "https://portal.cfm.org.br/sessoes-plenarias/11a-sessao-plenaria-ordinaria-do-cfm-gestao-2024-2029-24-25-26-e-27-de-novembro-de-2026/",
+      "publisher": "Conselho Federal de Medicina",
+      "publisher_type": "official",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": null,
+      "updated_at_claimed": null,
+      "summary": "Fato: a página traz a pauta da sessão plenária do CFM realizada de 24 a 27/11/2026, não as decisões. A data de publicação da página não aparece, e nada consta como aprovado. Itens da pauta: (1) proposta de resolução que revoga a Resolução CFM 2.418/2024, que alterou a Resolução CFM 2.381/2024 sobre emissão de documentos médicos (26/11); (2) processo-consulta sobre a admissibilidade da administração parenteral de vitaminas, minerais, aminoácidos e outros nutrientes ('soroterapia') e de terapias hormonais, e sobre os efeitos de irregularidades no registro de pessoas jurídicas nos CRMs (27/11); (3) proposta de resolução sobre Microinfusão de Medicamentos na Pele, MMP (25/11); (4) proposta de resolução sobre procedimentos endoscópicos (26/11); (5) proposta de resolução sobre a publicação de relatórios de fiscalização (27/11); (6) apresentação de opções metodológicas para consulta pública sobre a ética da docência. Interpretação: as resoluções só valem depois de publicadas no DOU. É preciso acompanhar a publicação.",
+      "topic_categories": ["CFM", "ética médica", "documentos médicos", "estética e soroterapia", "fiscalização de estabelecimentos"],
+      "relevance_rationale": "Mudanças nas regras de emissão de documentos médicos (atestados, receitas, laudos) mexem na rotina e no sistema de prontuário das clínicas. A consulta sobre soroterapia e terapias hormonais menciona efeitos no registro de pessoas jurídicas no CRM, o que pode atingir clínicas que oferecem esses serviços. A publicação de relatórios de fiscalização expõe a reputação do estabelecimento. A MMP e a endoscopia afetam clínicas dermatológicas e de endoscopia.",
+      "republication_of_url": null
+    }
+  ],
+  "coverage_gaps": [
+    "Decisões efetivamente aprovadas na plenária do CFM de 24 a 27/11/2026 e eventuais resoluções do CFM publicadas no DOU na janela: não encontradas.",
+    "Deliberações oficiais da 646ª reunião da Diretoria Colegiada da ANS (24/11/2026), como a RN de transferência de carteira e a inclusão de tecnologias no Rol: não houve página de deliberações nem notícia oficial verificável na janela.",
+    "ANVISA: não encontrei RDC, nota técnica ou consulta pública sobre serviços de saúde publicada na janela.",
+    "ANPD/LGPD em saúde: não encontrei ato na janela. A consulta sobre dosimetria de sanções (prazo até 30/11/2026) foi publicada antes da janela.",
+    "CFO, CFP e CFN: não encontrei resoluções ou consultas na janela. As notícias do CFP no período são institucionais.",
+    "Ministério da Saúde (telessaúde, prontuário eletrônico, RNDS): não encontrei ato relevante para clínicas privadas na janela. As compilações do DOU pela Conasems só estavam disponíveis até 18/11/2026.",
+    "Fontes internacionais (HHS/HIPAA, UE, Reino Unido): não cobertas a fundo, e os resultados não mostraram item na janela com mecanismo direto para clínicas brasileiras.",
+    "Não foi possível abrir o PDF do DOU de 27/11/2026 (robots.txt inacessível). A data do item da ANS vem da página que reproduz o ato."
+  ]
+}

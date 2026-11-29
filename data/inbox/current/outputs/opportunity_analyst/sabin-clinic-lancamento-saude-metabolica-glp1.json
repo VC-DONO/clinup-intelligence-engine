@@ -1,0 +1,51 @@
+{
+  "no_material_opportunity": false,
+  "opportunities": [
+    {
+      "opportunity": "Usar a faixa de preço divulgada como referência (benchmark) para estruturar ou revisar um programa próprio de acompanhamento em saúde metabólica/obesidade em formato de pacote (avaliação, consultas, exames e acompanhamento por ciclo). Interpretação: a matéria oferece um ponto de comparação público de preço e de composição de pacote, algo raramente disponível para clínicas independentes.",
+      "evidence": "Fato (fonte única, NeoFeed, 2026-11-23, com base em informações da empresa): planos mensais de R$ 1,2 mil a R$ 2,7 mil, 'dependendo de cada caso e considerando um ciclo de três meses'; pacotes com 'avaliação clínica, consultas, acompanhamento médico e exames'. Status: parcialmente confirmado, sem fonte primária.",
+      "beneficiaries": [
+        "Endocrinologistas e clínicos com atendimento em obesidade e saúde metabólica",
+        "Clínicas multiprofissionais (médico, nutricionista, psicólogo, educador físico)",
+        "Nutricionistas que atuam em acompanhamento de perda de peso"
+      ],
+      "capture_conditions": "Só há benefício se a clínica conhecer seus próprios custos por paciente e tiver demanda local para o serviço. A comparação é limitada: não se sabe o que exatamente cada faixa inclui (por exemplo, se o valor do medicamento está embutido), nem se os preços serão mantidos. Qualquer pacote precisa observar as normas éticas dos conselhos profissionais e as regras sanitárias aplicáveis à prescrição e à publicidade; a matéria não traz informação sobre esse enquadramento.",
+      "first_step": "Levantar o custo real de um ciclo de três meses de acompanhamento na própria clínica (consultas, retornos, exames solicitados, horas de equipe) e compará-lo com a faixa divulgada, separando o que é serviço clínico do que seria custo de medicamento.",
+      "metric": "Custo por paciente por ciclo de três meses versus preço praticado; taxa de adesão ao ciclo completo (pacientes que concluem os três meses).",
+      "horizon": "Curto prazo (próximos 1 a 3 meses), como exercício interno de precificação."
+    },
+    {
+      "opportunity": "Reforçar o posicionamento do acompanhamento presencial, contínuo e multiprofissional como diferencial frente a ofertas digitais em escala. Hipótese: a entrada de grandes grupos de diagnóstico no segmento tende a ampliar a atenção do público ao tratamento da obesidade, e parte dos pacientes pode preferir vínculo com um profissional e atendimento presencial.",
+      "evidence": "Fato: a matéria descreve o Sabin Clinic como unidade digital, com entrega das canetas na casa do paciente e atendimento por profissionais da Amparo Saúde (e, segundo a matéria, da Rita Saúde). Contexto citado pela matéria, não conferido na origem: a Dasa anunciou entrada no mesmo segmento cerca de dois meses antes. A preferência dos pacientes por atendimento presencial é hipótese, sem dado na entrada.",
+      "beneficiaries": [
+        "Clínicas e consultórios independentes com equipe multiprofissional",
+        "Psicólogos e nutricionistas que atuam em comportamento alimentar",
+        "Profissionais com base de pacientes já fidelizada"
+      ],
+      "capture_conditions": "Depende de a clínica conseguir comunicar, de forma ética e sem promessa de resultado, o que oferece além da prescrição (acompanhamento, manejo de efeitos, plano para depois do tratamento). Não há na entrada evidência de que pacientes estejam migrando para ou de ofertas digitais; o efeito sobre a demanda local é desconhecido.",
+      "first_step": "Mapear, entre os pacientes atuais em tratamento de obesidade, quais etapas do cuidado já são feitas pela equipe (nutrição, saúde mental, atividade física, retornos) e documentar esse fluxo como protocolo interno antes de qualquer comunicação externa.",
+      "metric": "Número de novos pacientes em programas de saúde metabólica por mês; taxa de retenção em 6 meses; origem declarada do paciente.",
+      "horizon": "Médio prazo (3 a 12 meses)."
+    },
+    {
+      "opportunity": "Janela de preparação para clínicas fora de Brasília antes da expansão anunciada. Interpretação: como o serviço começa em Brasília e só deve chegar gradualmente a outras regiões em 2027, clínicas dessas regiões têm tempo para organizar sua oferta antes de uma eventual concorrência direta.",
+      "evidence": "Fato (fonte única, parcialmente confirmado): 'O projeto começará em Brasília e se expandirá para outras regiões'; 'Já em 2027, o plano é começar a estender gradativamente essa alternativa, a cada dois meses, a outras regiões'; o Sabin tem 377 unidades em 15 estados e no Distrito Federal. Trata-se de plano declarado pela empresa, não de cronograma confirmado.",
+      "beneficiaries": [
+        "Clínicas e consultórios em estados onde o Sabin atua, fora do Distrito Federal",
+        "Gestores de clínicas que planejam lançar ou ampliar serviços de saúde metabólica"
+      ],
+      "capture_conditions": "Vale apenas se o plano de expansão se confirmar e se a clínica estiver em uma das regiões atendidas pelo grupo; a matéria não diz quais regiões virão primeiro. O cronograma é uma intenção da empresa e pode mudar.",
+      "first_step": "Verificar se há unidade do Sabin na cidade da clínica e acompanhar comunicados oficiais do grupo sobre as próximas praças, registrando a data de chegada quando houver confirmação.",
+      "metric": "Data de confirmação oficial da chegada do serviço à região; evolução do volume de pacientes do programa próprio antes e depois dessa data.",
+      "horizon": "Até 2027, conforme o cronograma declarado pela empresa."
+    }
+  ],
+  "cannot_conclude": [
+    "Não é possível concluir se as faixas de R$ 1,2 mil a R$ 2,7 mil incluem o custo do medicamento, o que limita a comparação de preços.",
+    "Não é possível concluir o tamanho do mercado: a estimativa de R$ 27 bilhões em 2026 é atribuída ao Itaú BBA pela matéria e não foi conferida na fonte original.",
+    "Não é possível concluir se haverá oportunidade de parceria ou encaminhamento entre clínicas independentes e o Sabin Clinic; a entrada não traz informação sobre isso.",
+    "Não é possível concluir o efeito sobre a demanda de clínicas independentes (aumento por maior atenção ao tema ou perda para ofertas digitais); não há dados na entrada.",
+    "Não é possível concluir sobre o enquadramento regulatório e ético do modelo (prescrição, venda e entrega de medicamentos em pacote); a entrada não traz informação de norma ou órgão regulador.",
+    "Os valores de investimento (cerca de R$ 5 milhões) e a meta de receita (R$ 100 milhões em cinco anos) são declarações da empresa, não dados auditados, e todos os fatos dependem de uma única matéria sem fonte primária."
+  ]
+}

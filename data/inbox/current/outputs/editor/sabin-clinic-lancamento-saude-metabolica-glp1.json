@@ -1,0 +1,44 @@
+{
+  "headline": "Grupo Sabin lança Sabin Clinic, serviço de saúde metabólica com canetas emagrecedoras no pacote, segundo o NeoFeed",
+  "what_happened": "Segundo matéria do NeoFeed de 23/11/2026, baseada em informações da empresa, o Grupo Sabin está lançando o Sabin Clinic, com pacotes de avaliação clínica, consultas, acompanhamento médico e exames e, se preciso, entrega das canetas emagrecedoras na casa do paciente. Os planos mensais devem variar de R$ 1,2 mil a R$ 2,7 mil, dependendo do caso e considerando um ciclo de três meses. O serviço começa em Brasília, e o plano declarado é estendê-lo gradativamente, a cada dois meses a partir de 2027, a outras regiões; o Sabin tem hoje 377 unidades em 15 estados e no Distrito Federal. O atendimento será feito por profissionais da Amparo Saúde, clínica de atenção primária do Sabin, e a matéria também menciona a Rita Saúde.",
+  "why_it_matters": "Interpretação: um pacote que reúne consulta, exames, acompanhamento e acesso ao medicamento, com a marca de um grande grupo, pode concorrer com consultórios e clínicas independentes que atendem obesidade, por ora apenas no Distrito Federal. A faixa de preço divulgada pode virar referência para o paciente, embora a matéria não diga se o valor das canetas está incluído. Recomendação: revisar o custo do próprio ciclo de acompanhamento, deixar claro o que o atendimento inclui além da prescrição e acompanhar a chegada do serviço à região. Clínicas que pensem em reproduzir a venda ou entrega de medicamento em pacote devem antes consultar assessoria jurídica e as normas do conselho profissional e da vigilância sanitária, sem tomar a iniciativa de um grande grupo como prova de que o modelo é permitido.",
+  "summary": "Segundo o NeoFeed, o Grupo Sabin lança em Brasília o Sabin Clinic, com pacotes de saúde metabólica de R$ 1,2 mil a R$ 2,7 mil por mês que podem incluir a entrega de canetas emagrecedoras, e pretende levá-lo a outras regiões a partir de 2027.",
+  "caveats": [
+    "Não foi encontrada fonte primária (comunicado do Grupo Sabin ou página do Sabin Clinic) nem cobertura independente em duas buscas; todos os fatos dependem de uma única matéria do NeoFeed, baseada em informações da empresa.",
+    "Valores de investimento e meta de receita são declarações/projeções da empresa, não dados auditados.",
+    "A participação da Rita Saúde na equipe aparece na matéria, mas não foi obtido trecho literal específico.",
+    "A estimativa do Itaú BBA e o anúncio da Dasa não foram conferidos nas fontes originais.",
+    "Parcialmente confirmado: O Grupo Sabin está lançando o Sabin Clinic, plataforma com pacotes de avaliação clínica, consultas, acompanhamento médico, exames e, se necessário, prescrição, venda e entrega de canetas emagrecedoras.",
+    "Parcialmente confirmado: Os planos mensais variam de R$ 1,2 mil a R$ 2,7 mil, considerando um ciclo de três meses.",
+    "Parcialmente confirmado: O projeto exigiu investimento de cerca de R$ 5 milhões, começa em Brasília e deve se expandir a cada dois meses em 2027 para outras regiões onde o Sabin atua (377 unidades em 15 estados e DF).",
+    "Não é possível concluir se o valor das canetas está incluído nos planos de R$ 1,2 mil a R$ 2,7 mil por mês, o que limita a comparação com preços de clínicas independentes.",
+    "A expansão para outras regiões em 2027 é intenção declarada pela empresa; a matéria não diz quais regiões virão primeiro.",
+    "Não é possível concluir qual é a base regulatória do modelo de prescrição com entrega do medicamento, nem se ele pode ser replicado por outros tipos de clínica."
+  ],
+  "claim_sources": [
+    {
+      "claim": "O Grupo Sabin está lançando o Sabin Clinic.",
+      "url": "https://neofeed.com.br/negocios/sabin-entra-na-disputa-das-canetas-emagrecedoras-com-nova-unidade"
+    },
+    {
+      "claim": "A plataforma oferecerá pacotes com avaliação clínica, consultas, acompanhamento médico e exames e, se preciso, entrega das canetas na casa do paciente.",
+      "url": "https://neofeed.com.br/negocios/sabin-entra-na-disputa-das-canetas-emagrecedoras-com-nova-unidade"
+    },
+    {
+      "claim": "Os planos mensais devem variar de R$ 1,2 mil a R$ 2,7 mil, dependendo do caso e considerando um ciclo de três meses.",
+      "url": "https://neofeed.com.br/negocios/sabin-entra-na-disputa-das-canetas-emagrecedoras-com-nova-unidade"
+    },
+    {
+      "claim": "O serviço começa em Brasília e o plano é estendê-lo gradativamente, a cada dois meses a partir de 2027, a outras regiões.",
+      "url": "https://neofeed.com.br/negocios/sabin-entra-na-disputa-das-canetas-emagrecedoras-com-nova-unidade"
+    },
+    {
+      "claim": "O Sabin tem hoje 377 unidades em 15 estados e no Distrito Federal.",
+      "url": "https://neofeed.com.br/negocios/sabin-entra-na-disputa-das-canetas-emagrecedoras-com-nova-unidade"
+    },
+    {
+      "claim": "O atendimento será feito por profissionais da Amparo Saúde, clínica de atenção primária do Sabin, e a matéria também menciona a Rita Saúde.",
+      "url": "https://neofeed.com.br/negocios/sabin-entra-na-disputa-das-canetas-emagrecedoras-com-nova-unidade"
+    }
+  ]
+}

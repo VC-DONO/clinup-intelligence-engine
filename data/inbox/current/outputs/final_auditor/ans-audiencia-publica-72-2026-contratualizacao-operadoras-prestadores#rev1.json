@@ -1,0 +1,19 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [
+    "why_it_matters: 'a participação é consultiva e a decisão final cabe à agência' e a possibilidade de participar 'por meio de conselho, sindicato ou associação da especialidade' não constam dos trechos de evidência; são interpretação geral sobre o rito de audiência pública, não fato verificado do Aviso nº 72.",
+    "O complemento 'operadoras e prestadores' não aparece literalmente no trecho registrado da pauta (que termina em 'contratualização entre'); a leitura é plausível e coerente com o tema, mas não está no trecho literal.",
+    "Headline: 'ANS discute em audiência pública' apresenta a audiência como fato sem atribuição; a realização da audiência vem apenas da Atlas Público (fonte secundária), embora a mesma headline atribua a data à fonte secundária."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [
+    "Não há menção de que o download direto via curl foi bloqueado pelo proxy e os trechos foram obtidos via WebFetch (detalhe de processo, sem efeito sobre a decisão do leitor).",
+    "A ressalva sobre a glosa não informa que a página do Futuro da Saúde falhou ao carregar (detalhe de origem; a ressalva material, de que a informação não foi verificada, está presente)."
+  ],
+  "sensational_language": [],
+  "required_corrections": [
+    "Opcional: na headline, atribuir também a realização da audiência à fonte secundária ou usar formulação neutra (ex.: 'ANS colhe subsídios sobre proposta de nova norma de contratualização; audiência informada por fonte secundária para 7/12/2026').",
+    "Opcional: em why_it_matters, marcar explicitamente como interpretação geral (não extraída do aviso) o caráter consultivo da audiência e a participação por entidades representativas."
+  ],
+  "justification": "Todas as afirmações factuais materiais do texto final conferem com os registros de evidência: 646ª Reunião Ordinária e item para colher subsídios sobre proposta de nova resolução normativa de contratualização (pauta oficial da ANS); publicação em 27/11/2026 do Aviso de Audiência Pública nº 72, realização em 7/12/2026 das 14h às 18h pelo Microsoft Teams e inscrição eletrônica prévia até 17h de 6/12/2026 (Atlas Público), sempre atribuídos à fonte secundária. Não há data ou número divergente. As afirmações sem trecho literal (data da reunião, aprovação formal e número do processo) foram corretamente retiradas do texto e explicadas em ressalva. As ressalvas obrigatórias materiais estão presentes: DOU não acessado, páginas da ANS e da Atlas não acessadas, ausência de fonte independente, minuta não acessada e glosa não verificada, status parcialmente confirmado, divergência de numeração no cabeçalho da pauta e caráter de proposta não vigente. Omissões restantes são detalhes de processo. Os pontos sem evidência são interpretações gerais de baixo impacto e a headline pouco atribuída não muda a decisão do leitor, que é orientado a confirmar na ANS ou no DOU. Não há linguagem sensacionalista."
+}

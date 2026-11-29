@@ -1,0 +1,96 @@
+{
+  "no_material_risk": false,
+  "risks": [
+    {
+      "risk": "Prazo curto de adequação e risco de passivo trabalhista em dezembro de 2026",
+      "supporting_fact": "Fato: a Portaria nº 2.041 foi publicada em 23/11/2026 (edição especial do DOU) e as obrigações de 8 horas diárias, 42 horas semanais e dois dias de repouso semanal são exigíveis a partir de 16/12/2026.",
+      "mechanism": "Interpretação: entre a publicação e a exigibilidade há pouco mais de três semanas. Clínicas que mantiverem jornadas de 44 horas ou escalas com um único repouso semanal após 16/12/2026 podem acumular horas extras devidas e ficar expostas a autuação e a reclamações trabalhistas.",
+      "conditions": "Clínica com empregados celetistas cuja jornada contratual hoje supera 42 horas semanais ou que trabalham em escala 6x1, sem revisão de escalas e contratos até 16/12/2026.",
+      "exposed_profiles": [
+        "Clínicas e consultórios com recepcionistas, secretárias, auxiliares e técnicos contratados pela CLT em jornada de 44 horas",
+        "Clínicas que funcionam aos sábados com equipe em escala 6x1"
+      ],
+      "severity": "high",
+      "mitigation": "Recomendação: levantar até o início de dezembro todos os contratos e escalas de empregados celetistas, redesenhar escalas para 42 horas e dois repousos semanais e validar com contador ou advogado trabalhista. Profissionais autônomos ou sócios sem empregados celetistas não são alcançados por este ponto."
+    },
+    {
+      "risk": "Aumento de custo de pessoal para manter o mesmo horário de atendimento",
+      "supporting_fact": "Fato: o limite semanal passa a 42 horas em 16/12/2026 e a 40 horas em 16/12/2027; os divisores do salário-hora passam de 220 (44h) para 210 (42h) e 200 (40h).",
+      "mechanism": "Interpretação: com menos horas por empregado, a clínica que mantém a mesma grade de atendimento precisa cobrir as horas restantes com horas extras, novas contratações ou reorganização de turnos. Hipótese: se o salário mensal for mantido, o divisor menor eleva o valor do salário-hora, o que encarece também o cálculo de horas extras. A entrada não informa regra sobre manutenção ou redução salarial.",
+      "conditions": "Clínica com horário de funcionamento amplo (por exemplo, abertura em seis dias ou em turnos longos) coberto por poucos empregados celetistas; efeito tende a ser maior na segunda etapa (40h, a partir de 16/12/2027).",
+      "exposed_profiles": [
+        "Clínicas multiprofissionais com recepção e apoio cobrindo horário estendido",
+        "Consultórios pequenos com uma ou duas secretárias celetistas e agenda em seis dias",
+        "Clínicas odontológicas com auxiliares de saúde bucal celetistas"
+      ],
+      "severity": "medium",
+      "mitigation": "Recomendação: simular o custo das duas etapas (42h e 40h) com o contador, comparando horas extras, nova contratação e ajuste da grade de atendimento; revisar precificação e agenda antes de 2027."
+    },
+    {
+      "risk": "Desembolso de caixa com saldo de banco de horas",
+      "supporting_fact": "Fato: o saldo do banco de horas acumulado até 15/12/2026 será compensado ou pago.",
+      "mechanism": "Interpretação: clínicas com saldo positivo relevante de banco de horas podem precisar conceder folgas em período curto, reduzindo a disponibilidade da equipe, ou pagar o saldo, gerando saída de caixa não planejada no fim do ano. A entrada não detalha prazo nem forma de compensação ou pagamento.",
+      "conditions": "Existência de banco de horas com saldo credor dos empregados acumulado até 15/12/2026.",
+      "exposed_profiles": [
+        "Clínicas que usam banco de horas para cobrir picos de agenda ou plantões"
+      ],
+      "severity": "medium",
+      "mitigation": "Recomendação: apurar agora o saldo individual do banco de horas, provisionar o valor e planejar a compensação com a assessoria trabalhista, conferindo o texto integral da portaria quanto a prazos."
+    },
+    {
+      "risk": "Perda de efeito de cláusulas de acordos e convenções coletivas",
+      "supporting_fact": "Fato: cláusulas coletivas incompatíveis deixam de produzir efeitos quando as obrigações se tornarem exigíveis.",
+      "mechanism": "Interpretação: escalas, jornadas ou regimes de compensação que hoje se apoiam em convenção ou acordo coletivo podem perder base jurídica em 16/12/2026, se incompatíveis com as novas regras, deixando a clínica com práticas sem respaldo.",
+      "conditions": "Clínica que adota jornada, escala ou compensação definida em norma coletiva incompatível com o limite de 42 horas e os dois repousos semanais.",
+      "exposed_profiles": [
+        "Clínicas e hospitais-dia sujeitos a convenção coletiva do setor de saúde com regras próprias de jornada",
+        "Clínicas com acordo coletivo de compensação de jornada"
+      ],
+      "severity": "medium",
+      "mitigation": "Recomendação: revisar com o sindicato patronal ou advogado as cláusulas de jornada da norma coletiva aplicável e identificar quais deixam de valer."
+    },
+    {
+      "risk": "Necessidade de reorganizar escalas de domingo e 12x36 e revisar o PGR",
+      "supporting_fact": "Fato: a portaria trata da escala 12x36, da organização mensal de escala de revezamento nos serviços que exigem trabalho aos domingos e da revisão do PGR (NR-01).",
+      "mechanism": "Interpretação: serviços que funcionam aos domingos ou em plantão 12x36 passam a ter obrigação documental e organizacional adicional (escala mensal de revezamento, revisão do PGR), com risco de não conformidade em fiscalização. O conteúdo exato das regras sobre 12x36 e PGR não foi verificado.",
+      "conditions": "Estabelecimento que opera aos domingos, adota 12x36 ou mantém PGR que não reflete as novas jornadas.",
+      "exposed_profiles": [
+        "Clínicas com plantão de fim de semana ou atendimento de urgência",
+        "Serviços de imagem, laboratórios e clínicas de internação de curta permanência com escala 12x36"
+      ],
+      "severity": "medium",
+      "mitigation": "Recomendação: consultar o texto integral da portaria no DOU sobre 12x36 e revezamento dominical, montar a escala mensal e solicitar ao responsável por SST a revisão do PGR."
+    },
+    {
+      "risk": "Custo adicional para empregados horistas",
+      "supporting_fact": "Fato: horistas podem ter os repousos incorporados ao salário-hora com acréscimo de 16,667%.",
+      "mechanism": "Interpretação: se a clínica optar pela incorporação dos repousos ao salário-hora, o valor pago por hora a horistas aumenta 16,667%, elevando o custo por hora trabalhada. A entrada não esclarece se a incorporação é opcional ou se há alternativa de remuneração separada dos repousos.",
+      "conditions": "Clínica com empregados celetistas remunerados por hora.",
+      "exposed_profiles": [
+        "Clínicas que contratam técnicos ou auxiliares horistas para turnos parciais"
+      ],
+      "severity": "low",
+      "mitigation": "Recomendação: identificar os horistas, calcular o efeito do acréscimo e confirmar com o contador a forma de remuneração dos repousos prevista no texto integral."
+    },
+    {
+      "risk": "Insegurança jurídica e base de verificação limitada",
+      "supporting_fact": "Fato: a verificação se baseia apenas na notícia oficial do MTE, sem leitura do texto integral no DOU e sem confirmação independente; os atos relacionados citados (notícia do MTE de 24/11/2026 e liminar do STF nas ADIs 8.041 e 8.042) não foram verificados.",
+      "mechanism": "Hipótese: se houver decisão judicial ou ato posterior que altere ou suspenda parte das regras, adequações feitas apenas com base nesta notícia podem precisar ser refeitas, gerando retrabalho e custo. Não foi possível concluir se a liminar mencionada existe ou qual o seu alcance.",
+      "conditions": "Clínica que implementa mudanças sem acompanhar o texto integral e eventuais decisões judiciais até 16/12/2026.",
+      "exposed_profiles": [
+        "Todas as clínicas e consultórios com empregados celetistas"
+      ],
+      "severity": "low",
+      "mitigation": "Recomendação: tomar decisões com base no texto publicado no DOU e acompanhar com a assessoria jurídica a situação das ADIs antes de alterar contratos de forma definitiva."
+    }
+  ],
+  "cannot_conclude": [
+    "Não foi possível concluir se há regra específica para estabelecimentos de saúde; a fonte não traz tratamento setorial.",
+    "Não foi possível concluir o conteúdo exato das regras sobre escala 12x36, revezamento dominical e revisão do PGR, pois o texto integral da portaria não foi aberto.",
+    "Não foi possível concluir o que muda na prorrogação de jornada em atividades insalubres (art. 64 da Portaria MTP nº 671/2021), relevante para radiologia, laboratório e outras áreas com insalubridade.",
+    "Não foi possível concluir se a redução de jornada vem acompanhada de regra sobre manutenção do salário mensal.",
+    "Não foi possível concluir se existe e qual o alcance da liminar do STF nas ADIs 8.041 e 8.042 citada pelo pesquisador.",
+    "Não foi possível identificar o que mudou na atualização da página do MTE em 27/11/2026.",
+    "Os riscos não se aplicam da mesma forma a profissionais que atuam sozinhos, sem empregados celetistas, ou que trabalham apenas com prestadores PJ; o impacto depende do porte e do modelo de contratação."
+  ]
+}

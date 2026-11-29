@@ -1,0 +1,52 @@
+{
+  "category": "Tributos",
+  "management_areas": ["Tributos", "Finanças", "Operações", "Tecnologia e sistemas de gestão", "Precificação"],
+  "audience_profiles": ["Profissional autônomo", "Consultório pequeno", "Clínica com equipe", "Clínica em expansão", "Rede/grupo", "Clínica multiprofissional", "Clínica médica", "Clínica odontológica", "Consultório de psicologia", "Consultório de nutrição"],
+  "specialties": ["Todas as especialidades de saúde"],
+  "regions": ["Brasil"],
+  "decision": "act_now",
+  "justification": "Fato: há dois prazos concretos e próximos. (1) Quem optou pelo modelo híbrido do Simples Nacional na janela de setembro de 2026 pode desistir até 20/12/2026 (Secom; Serpro e InvestNews indicam a janela de 3/11 a 20/12/2026). (2) A partir de 1º/01/2027 a CBS passa a ser cobrada com alíquota reduzida em 0,1 ponto percentual e o IBS com 0,1 ponto percentual, PIS e Cofins são extintos e os prestadores de serviço passam a documentar operações pela NFS-e na plataforma nacional, com apuração pré-preenchida mensal de CBS/IBS. Interpretação: clínicas do Simples que aderiram ao híbrido precisam revisar a escolha antes de 20/12, e todas as clínicas que emitem nota de serviço precisam confirmar a adaptação de sistema e o enquadramento dos serviços antes de janeiro. A redução de 60% para saúde vale para os serviços listados na legislação, e a fonte (guia explicativo da Secom, não ato normativo) não detalha quais atividades de clínicas se enquadram; por isso o enquadramento deve ser conferido na legislação com o contador. Não é possível concluir, com os dados disponíveis, se a carga de cada clínica vai subir ou cair. A CBS não passa a ser de 0,1%: a redução de 0,1 ponto percentual incide sobre a alíquota da CBS.",
+  "actions": [
+    "Imediato (esta semana): confirmar com o contador se a clínica é optante do Simples Nacional e se fez a opção pelo modelo híbrido em setembro de 2026.",
+    "Imediato: se optou pelo híbrido, agendar revisão com o contador e decidir formalmente, com simulação para 2027, se mantém ou desiste da opção antes de 20/12/2026; registrar a decisão por escrito.",
+    "Imediato: perguntar ao fornecedor do sistema de gestão/faturamento se a emissão de NFS-e já está adaptada à plataforma nacional para janeiro de 2027 e qual o cronograma de testes.",
+    "Em 7 dias: mapear todas as fontes de receita da clínica (consultas, procedimentos, procedimentos estéticos, venda de produtos, locação de salas, outros) e entregar a lista ao contador para conferência contra a lista de serviços da legislação que têm redução de 60%.",
+    "Em 7 dias: pedir ao contador uma simulação comparando a carga atual (PIS/Cofins, ISS ou Simples) com a carga estimada sob CBS/IBS em 2027, usando a fórmula: carga estimada = soma, por linha de serviço, de (receita da linha × alíquota efetiva aplicável à linha, considerando ou não a redução de 60%). Exemplo explicitamente hipotético: se 80% da receita estiver enquadrada na redução e 20% não, cada parcela recebe a alíquota correspondente; os percentuais e alíquotas reais devem vir do contador.",
+    "Até 31/12/2026: revisar o cadastro de serviços no sistema para que a classificação usada na NFS-e reflita o enquadramento confirmado pelo contador.",
+    "Até 31/12/2026: não alterar preços nem orçamento de 2027 com base em resumos simplificados das alíquotas; esperar a simulação validada pelo contador.",
+    "Em 30 dias (janeiro de 2027): instituir rotina mensal de conferência da apuração pré-preenchida de CBS/IBS contra as notas emitidas antes de confirmá-la, com responsável definido (equipe ou contador).",
+    "Em 30 dias: incluir no planejamento de médio prazo a transição de ICMS/ISS entre 2029 e 2032, com extinção em 2033, e acompanhar a regulamentação."
+  ],
+  "indicators": [
+    "Decisão sobre o modelo híbrido do Simples documentada antes de 2026-12-20 (sim/não).",
+    "Percentual do faturamento enquadrado na redução de 60%, conforme conferência do contador na legislação.",
+    "Diferença estimada entre a carga tributária simulada sob CBS/IBS para 2027 e a carga atual.",
+    "Percentual de NFS-e emitidas pela plataforma nacional sem rejeição ou correção a partir de janeiro de 2027.",
+    "Número de divergências encontradas na conferência mensal da apuração pré-preenchida.",
+    "Horas mensais gastas com apuração de tributos antes e depois de 2027."
+  ],
+  "data_needed": [
+    "Regime tributário atual da clínica (Simples Nacional, lucro presumido ou lucro real) e se houve opção pelo modelo híbrido em setembro de 2026.",
+    "Faturamento por linha de serviço e por tipo de cliente (pessoa física, empresas, operadoras).",
+    "Lista de serviços com redução de 60% prevista na legislação da reforma (lei complementar e regulamentos), não apenas no guia da Secom.",
+    "Alíquotas de referência de CBS e IBS aplicáveis e alíquotas efetivas atuais de PIS/Cofins, ISS ou Simples da clínica.",
+    "Status de adaptação do sistema de gestão/faturamento à NFS-e nacional.",
+    "Identificação da lei complementar aplicável e do status da versão 2.0 dos regulamentos de IBS/CBS, que não foram conferidos na fonte primária."
+  ],
+  "assumptions": [
+    "Hipótese: a clínica presta serviços e emite NFS-e, ficando sujeita às novas regras de documentação pela plataforma nacional.",
+    "Hipótese: parte relevante das clínicas de saúde terá serviços enquadrados na redução de 60%, mas o enquadramento de cada atividade depende da lista legal e não foi verificado.",
+    "Hipótese: serviços como procedimentos estéticos, venda de produtos ou locação de salas podem não estar cobertos pela redução; precisa de confirmação na legislação.",
+    "Hipótese: a apuração pré-preenchida reflete as notas emitidas, de modo que erros de cadastro ou classificação tendem a se propagar para a apuração.",
+    "Premissa: o prazo de desistência do modelo híbrido até 20/12/2026 é o informado pela Secom, Serpro e InvestNews; o número de adesões (1,1 milhão na Secom contra 586.675 em contagem anterior da InvestNews) tem conflito, mas isso não altera o prazo."
+  ],
+  "uncertainty": "medium",
+  "scores": {
+    "management_impact": 4,
+    "urgency": 4,
+    "audience_relevance": 5,
+    "evidence_strength": 4,
+    "practical_utility": 4,
+    "strategic_novelty": 2
+  }
+}

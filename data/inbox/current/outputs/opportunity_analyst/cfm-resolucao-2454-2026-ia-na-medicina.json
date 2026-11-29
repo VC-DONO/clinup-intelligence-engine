@@ -1,0 +1,38 @@
+{
+  "no_material_opportunity": false,
+  "opportunities": [
+    {
+      "opportunity": "Usar a norma como critério objetivo para escolher, renegociar ou descartar fornecedores de IA (prontuário eletrônico, transcrição, apoio diagnóstico). Interpretação: como a regra também vale para sistemas já em uso, a clínica tem motivo legítimo para exigir do fornecedor documentação que ajude no enquadramento de risco e no registro em prontuário, o que pode reduzir a dependência de ferramentas opacas.",
+      "evidence": "Fato (portal do CFM, fonte primária, 26/08/2026): os sistemas são classificados em risco baixo, médio, alto ou inaceitável, e as disposições também se aplicam aos sistemas de IA que já estiverem em desenvolvimento ou em uso. A exigência de guarda de relatórios de auditoria, avaliação de impacto algorítmico e histórico de versões aparece só no artigo secundário (parcialmente confirmada).",
+      "beneficiaries": ["clínicas e consultórios médicos que já usam ou pretendem contratar ferramentas de IA", "gestores responsáveis por contratos de tecnologia"],
+      "capture_conditions": "Depende de a clínica levantar quais ferramentas com IA usa hoje e de os fornecedores fornecerem informações suficientes. O benefício na negociação é hipótese, não resultado garantido. Os detalhes da documentação exigida devem ser conferidos no texto integral da resolução, que não foi aberto.",
+      "first_step": "Listar todas as ferramentas em uso que tenham funções de IA e pedir por escrito a cada fornecedor como o produto se enquadra na classificação de risco da resolução e que documentação ele disponibiliza.",
+      "metric": "Percentual das ferramentas de IA em uso com resposta documentada do fornecedor sobre classificação de risco.",
+      "horizon": "curto prazo (próximas semanas), já que a norma está em vigor desde 26/08/2026"
+    },
+    {
+      "opportunity": "Padronizar o registro de uso de IA no prontuário e a informação ao paciente, transformando uma obrigação em prática de transparência. Hipótese: um fluxo claro de comunicação e um modelo de registro podem reforçar a confiança do paciente e reduzir a improvisação entre os profissionais da clínica.",
+      "evidence": "Fato (portal do CFM, fonte primária): o médico deve registrar no prontuário o uso de sistemas de IA como apoio à decisão, e o paciente deve ser informado, de forma clara e acessível, quando a IA for apoio relevante. A afirmação verificada também indica que o paciente pode recusar o uso.",
+      "beneficiaries": ["médicos", "clínicas médicas e multiprofissionais com médicos no corpo clínico", "pacientes"],
+      "capture_conditions": "Só há benefício se a clínica de fato usar IA como apoio à decisão clínica. O ganho de confiança não foi medido e não deve ser apresentado como certo. O que conta como \"apoio relevante\" precisa ser verificado no texto integral da norma. Para outras profissões (dentistas, psicólogos, nutricionistas), a resolução do CFM não se aplica diretamente; os dados não mostram norma equivalente nos respectivos conselhos.",
+      "first_step": "Criar um campo ou modelo padrão no prontuário para registrar a ferramenta de IA usada e um texto curto e acessível para informar o paciente, incluindo a opção de recusa, e validar ambos com assessoria jurídica.",
+      "metric": "Percentual de atendimentos com uso de IA que têm o registro em prontuário e a informação ao paciente documentados.",
+      "horizon": "curto prazo (1 a 3 meses)"
+    },
+    {
+      "opportunity": "Organizar uma governança interna mínima de IA (inventário, responsável, classificação preliminar de risco), o que pode facilitar o atendimento a eventuais solicitações de conselhos de medicina e dar base para adotar novas ferramentas com mais segurança.",
+      "evidence": "Fato (portal do CFM, segundo as limitações do dossiê): a notícia oficial confirma a avaliação preliminar de risco e a governança interna. A guarda de relatórios e a disponibilização aos conselhos estão sustentadas apenas pelo artigo secundário, escrito por um executivo de fornecedor.",
+      "beneficiaries": ["clínicas e instituições de saúde com corpo clínico médico", "diretores técnicos e gestores"],
+      "capture_conditions": "O tamanho do esforço e o benefício dependem do volume e do risco das ferramentas usadas; para consultórios pequenos com uso mínimo de IA, a oportunidade pode ser pequena. O escopo exato das obrigações de guarda documental não pôde ser confirmado na fonte primária.",
+      "first_step": "Designar um responsável pelo tema e montar uma planilha-inventário com ferramenta, finalidade, fornecedor, versão e classificação preliminar de risco.",
+      "metric": "Inventário concluído e revisado, com responsável designado e data da última revisão.",
+      "horizon": "curto a médio prazo (até 6 meses)"
+    }
+  ],
+  "cannot_conclude": [
+    "Não foi possível confirmar na fonte primária a obrigação de guardar avaliações de impacto algorítmico, relatórios de auditoria e histórico de versões; o texto integral da Resolução CFM nº 2.454/2026 não foi aberto.",
+    "Não há dados para estimar ganhos financeiros, de captação de pacientes ou de redução de risco com a adequação à norma.",
+    "Não foi possível concluir se conselhos de outras profissões (CFO, CFP, CFN) têm ou terão regras equivalentes.",
+    "Os critérios exatos para enquadrar cada sistema em cada nível de risco e para definir o que é \"apoio relevante\" não constam da entrada."
+  ]
+}

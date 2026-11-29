@@ -1,0 +1,21 @@
+{
+  "decision": "keep",
+  "problems": [
+    "Menor: a afirmação 'O Simples Nacional permanece sem migração obrigatória' está marcada como supported no dossiê, mas nenhum trecho de evidência transcrito cobre essa parte; o trecho da Secom citado trata só das 1,1 milhão de adesões. Não é erro material, pois a URL primária é a mesma, mas o trecho de apoio não foi registrado.",
+    "Menor: o trecho primário sobre saúde diz que 'as despesas contam com redução de 60% na tributação'; o texto resume como 'saúde e educação contam com redução de 60%'. O resumo é fiel ao guia, e a ressalva de que a redução vale só para os serviços listados na legislação já está presente.",
+    "Menor (estratégia, não texto): a ação 'Em 30 dias (janeiro de 2027)' é inconsistente com a data de referência, já que 30 dias a partir do fim de novembro caem no fim de dezembro de 2026. Não afeta o texto publicado.",
+    "Não foram encontradas instruções embutidas nos dados de entrada."
+  ],
+  "contrary_evidence": [
+    "Única divergência no dossiê: 1,1 milhão de adesões ao Simples híbrido (Secom) contra 586.675 (InvestNews, 29/09/2026, antes do fim da janela). O texto não usa o número como base da recomendação e registra o conflito nas ressalvas.",
+    "Nenhuma evidência no dossiê contradiz o prazo de desistência até 20/12/2026: Secom, Serpro e InvestNews são convergentes."
+  ],
+  "fragile_assumptions": [
+    "A vigência das regras de 2027 se apoia em um guia explicativo da Secom (fonte governamental com interesse em comunicar a reforma de forma positiva), sem conferência da lei complementar na fonte primária; o texto declara essa limitação.",
+    "Pressupõe-se que a NFS-e pela plataforma nacional e a apuração pré-preenchida se aplicam a todas as clínicas prestadoras de serviço; o trecho 'Bastará emitir a NFS-e via plataforma nacional' pode se referir a um grupo específico de contribuintes no contexto do guia, o que não foi verificado. A recomendação de checar o sistema com o fornecedor continua prudente de qualquer forma.",
+    "A relevância da redução de 60% para clínicas do Simples Nacional que não aderiram ao modelo híbrido não está estabelecida no dossiê; o texto não afirma que se aplica, mas o leitor pode inferir isso.",
+    "A recomendação de revisar a opção pelo híbrido presume que a clínica sabe se fez a opção; o texto trata isso corretamente como algo a confirmar com o contador."
+  ],
+  "required_corrections": [],
+  "violated_rule": null
+}

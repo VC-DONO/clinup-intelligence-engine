@@ -1,0 +1,14 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [
+    "Em why_it_matters, 'Clínicas que funcionam aos domingos precisam se preparar para organizar uma escala mensal de revezamento' aplica a clínicas uma regra que o trecho registra de forma genérica ('nos serviços que exigem trabalho aos domingos'), sem marcar como interpretação. A ressalva obrigatória diz que a página não traz regra específica para estabelecimentos de saúde, e nenhum trecho registra a partir de quando essa obrigação vale.",
+    "A expressão 'regras complementares para a aplicação da escala 5x2' (what_happened) e a menção à 'escala 5x2' no headline e no summary vêm do título/URL da notícia oficial, não de um trecho literal registrado. A fonte é a mesma e é coerente, então o problema é menor."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [
+    "Marcar como interpretação, ou reformular, a frase sobre clínicas que funcionam aos domingos. Exemplo: 'A notícia prevê escala mensal de revezamento nos serviços que exigem trabalho aos domingos; clínicas que abrem aos domingos devem confirmar com o texto integral se e quando a regra se aplica (interpretação)'."
+  ],
+  "justification": "Comparei o texto final com os cinco registros de evidência (notícia oficial do MTE, 2026-11-23T17:30:00-03:00). As citações literais de what_happened e de claim_sources batem com os trechos: publicação em 23/11/2026 (segunda-feira, conferido) em edição especial do DOU, limite de 40 horas em 16/12/2027, banco de horas acumulado até 15/12/2026 compensado ou pago, revezamento mensal aos domingos e acréscimo de 16,667%. Não há números ou datas divergentes. O texto retirou corretamente os pontos sem trecho literal (número da portaria no corpo do texto, decreto, EC, limite de 42h e 8h diárias, divisores, cláusulas coletivas, 12x36, PGR, insalubres) e explica isso em uma ressalva. As cinco ressalvas obrigatórias aparecem na íntegra. As interpretações e a recomendação estão separadas e marcadas, e o tom é sóbrio. Os dois problemas encontrados são menores e não mudam a decisão do leitor: uma inferência sobre domingos aplicada a clínicas sem a marca de interpretação, e a referência a '5x2' tirada do título/URL da mesma fonte oficial. Nenhuma instrução embutida foi encontrada nos dados."
+}

@@ -1,0 +1,37 @@
+{
+ "status": "verified",
+ "published_at_confirmed": null,
+ "date_basis": "A página do CFM não exibe data de publicação nem de atualização; o título indica 'Pauta atualizada' da sessão realizada em 24, 25, 26 e 27 de novembro de 2026 (dentro da janela). Sem data verificável da página, published_at_confirmed fica null.",
+ "updated_at_claimed": null,
+ "substantive_update": null,
+ "event_title": "CFM pauta, na 11ª Sessão Plenária Ordinária (24 a 27/11/2026), propostas de resolução sobre documentos médicos, MMP, endoscopia, relatórios de fiscalização e consulta sobre soroterapia e terapias hormonais",
+ "canonical_event_key": "cfm-11a-sessao-plenaria-2026-11-pauta",
+ "official_document_id": null,
+ "regulatory_stage": "pauta de deliberação (propostas de resolução e processo-consulta em discussão; nenhuma aprovação ou publicação no DOU confirmada)",
+ "is_regulatory": true,
+ "central_claims": [
+  {"text": "A página é a pauta atualizada da 11ª Sessão Plenária Ordinária do CFM, de 24 a 27 de novembro de 2026, e não registra decisões.", "materiality": "medium", "status": "supported", "evidence_urls": ["https://portal.cfm.org.br/sessoes-plenarias/11a-sessao-plenaria-ordinaria-do-cfm-gestao-2024-2029-24-25-26-e-27-de-novembro-de-2026/"]},
+  {"text": "A pauta inclui proposta de resolução que revoga a Resolução CFM nº 2.418/2024, que alterou a Resolução CFM nº 2.381/2024 sobre emissão de documentos médicos.", "materiality": "high", "status": "supported", "evidence_urls": ["https://portal.cfm.org.br/sessoes-plenarias/11a-sessao-plenaria-ordinaria-do-cfm-gestao-2024-2029-24-25-26-e-27-de-novembro-de-2026/"]},
+  {"text": "A pauta inclui processo-consulta sobre hipóteses de admissibilidade da administração parenteral de vitaminas, minerais, aminoácidos e outros nutrientes (soroterapia) e de terapias hormonais, e efeitos sobre o registro de pessoas jurídicas nos CRMs.", "materiality": "high", "status": "supported", "evidence_urls": ["https://portal.cfm.org.br/sessoes-plenarias/11a-sessao-plenaria-ordinaria-do-cfm-gestao-2024-2029-24-25-26-e-27-de-novembro-de-2026/"]},
+  {"text": "A pauta inclui propostas de resolução sobre Microinfusão de Medicamentos na Pele (MMP), procedimentos endoscópicos e publicação dos relatórios de fiscalização.", "materiality": "medium", "status": "supported", "evidence_urls": ["https://portal.cfm.org.br/sessoes-plenarias/11a-sessao-plenaria-ordinaria-do-cfm-gestao-2024-2029-24-25-26-e-27-de-novembro-de-2026/"]},
+  {"text": "A pauta inclui apresentação de opções metodológicas para consulta pública sobre a regulamentação ética da docência.", "materiality": "low", "status": "supported", "evidence_urls": ["https://portal.cfm.org.br/sessoes-plenarias/11a-sessao-plenaria-ordinaria-do-cfm-gestao-2024-2029-24-25-26-e-27-de-novembro-de-2026/"]}
+ ],
+ "evidence": [
+  {"url": "https://portal.cfm.org.br/sessoes-plenarias/11a-sessao-plenaria-ordinaria-do-cfm-gestao-2024-2029-24-25-26-e-27-de-novembro-de-2026/", "source_name": "Conselho Federal de Medicina", "source_type": "primary", "published_at": null, "excerpt": "Proposta de Resolução – Revoga a Resolução CFM nº 2.418/2024, que altera a Resolução CFM n°2.381/2024,", "locator": "Pauta, 26/11, manhã", "supports_or_contradicts": "supports", "independence_group": "cfm"},
+  {"url": "https://portal.cfm.org.br/sessoes-plenarias/11a-sessao-plenaria-ordinaria-do-cfm-gestao-2024-2029-24-25-26-e-27-de-novembro-de-2026/", "source_name": "Conselho Federal de Medicina", "source_type": "primary", "published_at": null, "excerpt": "Processo-Consulta – Hipóteses de admissibilidade da administração parenteral de vitaminas, minerais, aminoácidos", "locator": "Pauta, 27/11, tarde", "supports_or_contradicts": "supports", "independence_group": "cfm"},
+  {"url": "https://portal.cfm.org.br/sessoes-plenarias/11a-sessao-plenaria-ordinaria-do-cfm-gestao-2024-2029-24-25-26-e-27-de-novembro-de-2026/", "source_name": "Conselho Federal de Medicina", "source_type": "primary", "published_at": null, "excerpt": "Proposta de Resolução – Microinfusão de Medicamentos na Pele (MMP) – (Dra. Yáscara Pinto).", "locator": "Pauta, 25/11, manhã", "supports_or_contradicts": "supports", "independence_group": "cfm"},
+  {"url": "https://portal.cfm.org.br/sessoes-plenarias/11a-sessao-plenaria-ordinaria-do-cfm-gestao-2024-2029-24-25-26-e-27-de-novembro-de-2026/", "source_name": "Conselho Federal de Medicina", "source_type": "primary", "published_at": null, "excerpt": "Proposta de Resolução – Procedimentos endoscópicos (Dr. Carlos Sparta).", "locator": "Pauta, 26/11, manhã", "supports_or_contradicts": "supports", "independence_group": "cfm"},
+  {"url": "https://portal.cfm.org.br/sessoes-plenarias/11a-sessao-plenaria-ordinaria-do-cfm-gestao-2024-2029-24-25-26-e-27-de-novembro-de-2026/", "source_name": "Conselho Federal de Medicina", "source_type": "primary", "published_at": null, "excerpt": "Proposta de Resolução – Resolução que normatiza a publicação dos relatórios de fiscalização.", "locator": "Pauta, 27/11, tarde", "supports_or_contradicts": "supports", "independence_group": "cfm"},
+  {"url": "https://portal.cfm.org.br/sessoes-plenarias/11a-sessao-plenaria-ordinaria-do-cfm-gestao-2024-2029-24-25-26-e-27-de-novembro-de-2026/", "source_name": "Conselho Federal de Medicina", "source_type": "primary", "published_at": null, "excerpt": "Apresentação das opções metodológicas para a realização da consulta pública que trata da regulamentação ética da docência", "locator": "Pauta, 24/11, manhã", "supports_or_contradicts": "supports", "independence_group": "cfm"}
+ ],
+ "unresolved_conflicts": [],
+ "limitations": [
+  "A página não mostra data de publicação; a data só é inferível pelo período da sessão, o que não confirma data de publicação.",
+  "Não há fonte independente: trata-se apenas da pauta oficial do CFM. Resultado das deliberações não foi verificado.",
+  "Itens de pauta não são normas: nada consta como aprovado nem publicado no DOU."
+ ],
+ "relevant_to_audience": true,
+ "relevance_note": "Clínicas e consultórios médicos são afetados diretamente se aprovadas: regras de emissão de documentos médicos (atestados, receitas), admissibilidade da soroterapia e terapias hormonais (serviço oferecido por clínicas, com reflexo no registro de PJ no CRM), MMP e publicação de relatórios de fiscalização. Por ora é sinal de acompanhamento, não obrigação.",
+ "suspicious_instructions_found": false,
+ "reasoning_summary": "Fato: a página oficial do CFM foi acessada e lista os itens de pauta indicados pelo pesquisador para a sessão de 24 a 27/11/2026. Também constam outros itens (Parecer CFM 04/2020 sobre cloroquina, Regimento Interno do CRM-PR, casos UNIRG). Interpretação: são propostas em deliberação. Só passam a valer após aprovação e publicação no DOU. A data de publicação da página não é verificável."
+}

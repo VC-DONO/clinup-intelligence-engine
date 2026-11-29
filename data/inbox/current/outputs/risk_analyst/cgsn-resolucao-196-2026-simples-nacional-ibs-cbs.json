@@ -1,0 +1,71 @@
+{
+  "no_material_risk": false,
+  "risks": [
+    {
+      "risk": "Pressão de caixa na apuração de dezembro/2026 para clínicas que usaram o regime de caixa em 2026, por terem de tributar valores já faturados e ainda não recebidos.",
+      "supporting_fact": "Empresas que usaram o regime de caixa em 2026 devem incluir na apuração de dezembro/2026 os valores ainda não recebidos até 31/12/2026, relativos a operações realizadas até essa data, sem nova tributação no recebimento posterior.",
+      "mechanism": "Fato: os recebíveis em aberto em 31/12/2026 entram de uma vez na base de dezembro/2026. Interpretação: o imposto correspondente é pago antes de o dinheiro entrar; não há tributação adicional, mas há antecipação do desembolso. Quanto maior o saldo a receber no fim do ano, maior o valor a pagar sem caixa correspondente.",
+      "conditions": "Clínica optante pelo Simples Nacional que adotou o regime de caixa em 2026 e que tenha saldo relevante de serviços prestados e não recebidos em 31/12/2026 (por exemplo, recebíveis de convênios, parcelamentos a pacientes ou pagamentos a prazo).",
+      "exposed_profiles": [
+        "Clínicas e consultórios no Simples Nacional que optaram pelo regime de caixa em 2026",
+        "Clínicas com grande parcela de receita a receber de operadoras de planos de saúde ou de parcelamentos",
+        "Clínicas com caixa curto no início do ano"
+      ],
+      "severity": "medium",
+      "mitigation": "Recomendação: levantar com o contador, ainda em dezembro/2026, o saldo de recebíveis por operações realizadas até 31/12/2026, estimar o imposto adicional da apuração de dezembro e reservar caixa. Manter controle das notas incluídas para evitar que sejam tributadas novamente quando recebidas em 2027."
+    },
+    {
+      "risk": "Risco de erro operacional de dupla tributação ou omissão na passagem do regime de caixa para o reconhecimento no faturamento.",
+      "supporting_fact": "Em regra, a receita passa a ser reconhecida no momento do faturamento da operação; os valores não recebidos até 31/12/2026 entram na apuração de dezembro/2026, sem nova tributação no recebimento posterior.",
+      "mechanism": "Hipótese: se os controles internos ou o sistema de faturamento não separarem os recebimentos de 2027 referentes a operações de 2026 (já tributadas em dezembro) das receitas novas, o mesmo valor pode ser oferecido à tributação duas vezes; no sentido oposto, recebíveis podem deixar de ser incluídos em dezembro/2026, gerando diferença a regularizar.",
+      "conditions": "Clínica que usou o regime de caixa em 2026 e não mantém conciliação por nota/operação entre faturamento e recebimento.",
+      "exposed_profiles": [
+        "Consultórios e clínicas pequenas com controle financeiro manual",
+        "Clínicas com volume alto de atendimentos faturados a convênios"
+      ],
+      "severity": "medium",
+      "mitigation": "Recomendação: fazer, com o contador, uma lista fechada das operações de 2026 em aberto incluídas na apuração de dezembro e marcá-las no controle financeiro para que o recebimento em 2027 não seja somado à receita tributável."
+    },
+    {
+      "risk": "A partir de 2027, tributação antes do recebimento passa a ser a regra, o que pode afetar o caixa de clínicas com prazos longos de recebimento ou valores faturados que não são integralmente pagos.",
+      "supporting_fact": "Em regra, a receita passa a ser reconhecida no momento do faturamento da operação, e as alterações relacionadas ao IBS e à CBS produzem efeitos a partir de 1º de janeiro de 2027.",
+      "mechanism": "Interpretação: com o reconhecimento no faturamento, o imposto do mês é calculado sobre o que foi faturado, mesmo que o pagamento ocorra meses depois. Hipótese: em clínicas que faturam a operadoras de planos de saúde, valores faturados e depois glosados ou recebidos com atraso podem gerar descompasso entre imposto pago e caixa recebido. Não foi verificado se há mecanismo de ajuste para valores faturados e não recebidos.",
+      "conditions": "Clínica no Simples Nacional com prazo médio de recebimento longo, receita concentrada em convênios, glosas frequentes ou vendas parceladas. O texto informa 'em regra', o que sugere possíveis exceções não verificadas.",
+      "exposed_profiles": [
+        "Clínicas e consultórios credenciados a operadoras de planos de saúde",
+        "Clínicas que parcelam tratamentos (por exemplo, odontologia e procedimentos estéticos)"
+      ],
+      "severity": "medium",
+      "mitigation": "Recomendação: revisar o fluxo de caixa projetado para 2027 considerando o imposto sobre o faturado; avaliar com o contador o momento de emissão das notas e se existem exceções à regra geral aplicáveis à clínica."
+    },
+    {
+      "risk": "Erro de apuração por não segregar receitas de serviços prestados a órgãos públicos.",
+      "supporting_fact": "ME e EPP que vendem ou prestam serviços a órgãos públicos devem identificar essas receitas separadamente.",
+      "mechanism": "Fato: a identificação separada passa a ser exigida. Hipótese: clínicas com contratos ou credenciamentos com entes públicos que não segreguem essas receitas na apuração podem gerar declaração incorreta e necessidade de retificação. As consequências específicas da não segregação não foram verificadas.",
+      "conditions": "ME ou EPP de saúde no Simples Nacional que presta serviços a órgãos públicos (por exemplo, contratos com prefeituras ou outros entes públicos).",
+      "exposed_profiles": [
+        "Clínicas e consultórios com contratos ou credenciamentos junto a órgãos públicos"
+      ],
+      "severity": "low",
+      "mitigation": "Recomendação: mapear contratos com órgãos públicos e combinar com o contador a classificação separada dessas receitas desde a primeira apuração afetada."
+    },
+    {
+      "risk": "Sobrecarga operacional e risco de atraso nas obrigações acessórias do período de transição.",
+      "supporting_fact": "A Defis referente ao ano-calendário de 2026 deve ser entregue até 31/03/2027; a resolução atualiza as tabelas do Simples Nacional para a entrada gradual da CBS e do IBS (transição entre 2027 e 2033).",
+      "mechanism": "Interpretação: o primeiro trimestre de 2027 concentra a mudança no reconhecimento da receita, a adaptação às novas tabelas e a entrega da Defis de 2026, o que aumenta a carga sobre a clínica e o contador e a chance de erro ou atraso.",
+      "conditions": "Clínica optante pelo Simples Nacional, especialmente sem rotina contábil organizada ou com troca de sistema/contador no período.",
+      "exposed_profiles": [
+        "Todas as clínicas e consultórios optantes pelo Simples Nacional, com maior exposição para os de gestão administrativa enxuta"
+      ],
+      "severity": "low",
+      "mitigation": "Recomendação: agendar com o contador o calendário de dezembro/2026 a março/2027 (apuração de dezembro, primeiras apurações de 2027 e Defis) e conferir a data da Defis no texto oficial."
+    }
+  ],
+  "cannot_conclude": [
+    "Não foi possível concluir se a carga tributária das clínicas no Simples Nacional aumenta ou diminui: os efeitos das novas tabelas sobre as alíquotas por anexo e sobre serviços de saúde não foram verificados.",
+    "Não foi possível verificar se há exceções à regra de reconhecimento da receita no faturamento ('em regra') nem se existe ajuste para valores faturados e não recebidos, como glosas de operadoras.",
+    "Não foi possível verificar as consequências da falta de segregação das receitas com órgãos públicos nem quais entes ou contratos estão abrangidos.",
+    "O texto integral da Resolução CGSN nº 196 no DOU não foi consultado; os fatos vêm apenas da notícia oficial da Receita Federal, e o trecho literal sobre o prazo da Defis termina antes da data.",
+    "A relação da Resolução nº 196 com as Resoluções CGSN nº 190/191 (fim do regime de caixa) é interpretação, não fato verificado."
+  ]
+}

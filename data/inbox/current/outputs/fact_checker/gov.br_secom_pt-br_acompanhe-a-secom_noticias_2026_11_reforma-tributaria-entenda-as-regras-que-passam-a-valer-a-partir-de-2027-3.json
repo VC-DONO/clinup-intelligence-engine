@@ -1,0 +1,169 @@
+{
+  "status": "verified",
+  "published_at_confirmed": "2026-11-26T17:05:00-03:00",
+  "date_basis": "A própria página da Secom exibe 'Publicado em 26/11/2026 17h05', sem data de atualização. A data está dentro da janela (22/11 a 29/11/2026).",
+  "updated_at_claimed": null,
+  "substantive_update": null,
+  "event_title": "Secom publica guia das regras da Reforma Tributária (CBS/IBS) que passam a valer em 2027",
+  "canonical_event_key": "reforma-tributaria-cbs-ibs-regras-2027",
+  "official_document_id": null,
+  "regulatory_stage": "em vigor (legislação aprovada; regras com vigência a partir de 1º/01/2027). A matéria é um guia explicativo do governo, não um ato normativo.",
+  "is_regulatory": true,
+  "central_claims": [
+    {
+      "text": "A partir do início de 2027, a CBS passa a ser cobrada com alíquota reduzida em 0,1 ponto percentual e o IBS com alíquota de 0,1 ponto percentual.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": ["https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3"]
+    },
+    {
+      "text": "PIS e Cofins são extintos em 2027.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": ["https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3"]
+    },
+    {
+      "text": "ICMS e ISS passam por transição gradual entre 2029 e 2032, com extinção definitiva em 2033.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": ["https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3"]
+    },
+    {
+      "text": "Saúde e educação têm redução de 60% na tributação.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": ["https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3"]
+    },
+    {
+      "text": "Prestadores de serviço passam a documentar operações pela NFS-e na plataforma nacional; Receita Federal e CGIBS disponibilizam mensalmente apuração pré-preenchida (assistida) de CBS/IBS.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": ["https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3"]
+    },
+    {
+      "text": "O Simples Nacional permanece sem migração obrigatória; o modelo híbrido foi escolhido por 1,1 milhão de contribuintes na janela de setembro de 2026, com prazo de desistência até 20 de dezembro.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3",
+        "https://www.serpro.gov.br/menu/noticias/noticias-2026/opcao-simples-hibrido",
+        "https://investnews.com.br/negocios/simples-regime-hibrido-prazo/"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3",
+      "source_name": "Secom - Presidência da República",
+      "source_type": "primary",
+      "published_at": "2026-11-26T17:05:00-03:00",
+      "excerpt": "No início de 2027, a cobrança da CBS começa com alíquota reduzida em 0,1 ponto percentual",
+      "locator": "CBS e IBS em 2027",
+      "supports_or_contradicts": "supports",
+      "independence_group": "secom"
+    },
+    {
+      "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3",
+      "source_name": "Secom - Presidência da República",
+      "source_type": "primary",
+      "published_at": "2026-11-26T17:05:00-03:00",
+      "excerpt": "Nesse momento, ocorre a extinção de dois tributos federais: o PIS e a Cofins.",
+      "locator": "Extinção de PIS/Cofins",
+      "supports_or_contradicts": "supports",
+      "independence_group": "secom"
+    },
+    {
+      "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3",
+      "source_name": "Secom - Presidência da República",
+      "source_type": "primary",
+      "published_at": "2026-11-26T17:05:00-03:00",
+      "excerpt": "Os tributos estaduais e municipais atuais, ICMS e ISS, passam por processo de transição gradual entre os anos de 2029 e 2032",
+      "locator": "Transição ICMS/ISS",
+      "supports_or_contradicts": "supports",
+      "independence_group": "secom"
+    },
+    {
+      "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3",
+      "source_name": "Secom - Presidência da República",
+      "source_type": "primary",
+      "published_at": "2026-11-26T17:05:00-03:00",
+      "excerpt": "Nas áreas de educação e saúde, as despesas contam com redução de 60% na tributação.",
+      "locator": "Regimes diferenciados",
+      "supports_or_contradicts": "supports",
+      "independence_group": "secom"
+    },
+    {
+      "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3",
+      "source_name": "Secom - Presidência da República",
+      "source_type": "primary",
+      "published_at": "2026-11-26T17:05:00-03:00",
+      "excerpt": "Bastará emitir a Nota Fiscal eletrônica (NFS-e) via plataforma nacional.",
+      "locator": "Prestadores de serviço",
+      "supports_or_contradicts": "supports",
+      "independence_group": "secom"
+    },
+    {
+      "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3",
+      "source_name": "Secom - Presidência da República",
+      "source_type": "primary",
+      "published_at": "2026-11-26T17:05:00-03:00",
+      "excerpt": "ferramenta em que a Receita Federal e o Comitê Gestor do IBS (CGIBS) disponibilizam mensalmente a apuração pré-preenchida",
+      "locator": "Apuração assistida",
+      "supports_or_contradicts": "supports",
+      "independence_group": "secom"
+    },
+    {
+      "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3",
+      "source_name": "Secom - Presidência da República",
+      "source_type": "primary",
+      "published_at": "2026-11-26T17:05:00-03:00",
+      "excerpt": "escolhido por 1,1 milhão de contribuintes na janela de opção de setembro de 2026",
+      "locator": "Simples Nacional / Simples Híbrido",
+      "supports_or_contradicts": "supports",
+      "independence_group": "secom"
+    },
+    {
+      "url": "https://www.serpro.gov.br/menu/noticias/noticias-2026/opcao-simples-hibrido",
+      "source_name": "Serpro",
+      "source_type": "secondary",
+      "published_at": "2026-09-29",
+      "excerpt": "A escolha feita em 2026 também poderá ser cancelada entre 3 de novembro e 20 de dezembro deste ano.",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "serpro"
+    },
+    {
+      "url": "https://investnews.com.br/negocios/simples-regime-hibrido-prazo/",
+      "source_name": "InvestNews",
+      "source_type": "secondary",
+      "published_at": "2026-09-29T19:03:00-03:00",
+      "excerpt": "Você, empreendedor, poderá cancelar a migração entre os dias 3 de novembro e 20 de dezembro de 2026.",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "investnews"
+    },
+    {
+      "url": "https://investnews.com.br/negocios/simples-regime-hibrido-prazo/",
+      "source_name": "InvestNews",
+      "source_type": "secondary",
+      "published_at": "2026-09-29T19:03:00-03:00",
+      "excerpt": "Mais precisamente, 586.675 pequenos negócios decidiram passar para o regime híbrido.",
+      "locator": null,
+      "supports_or_contradicts": "context",
+      "independence_group": "investnews"
+    }
+  ],
+  "unresolved_conflicts": [
+    "O número de 1,1 milhão de adesões ao Simples Híbrido aparece só na Secom; a InvestNews (29/09/2026, antes do fim da janela de setembro) cita 586.675. A diferença provavelmente reflete contagem parcial versus final, mas não foi confirmada em fonte independente com o total final."
+  ],
+  "limitations": [
+    "O resumo do pesquisador fala em 'alíquotas de teste de 0,1 ponto percentual cada'; a página diz que a CBS começa 'com alíquota reduzida em 0,1 ponto percentual' e o IBS com 0,1 ponto percentual. A redução se aplica sobre a alíquota da CBS, não significa que a CBS seja de 0,1%. Não use a formulação do pesquisador.",
+    "A matéria é um guia explicativo e não cita o número da lei complementar; official_document_id ficou null porque o ato não foi conferido na fonte primária nesta verificação.",
+    "Não foi verificado o status da versão 2.0 dos regulamentos de IBS/CBS citada pelo pesquisador; a página da Secom não trata disso.",
+    "A regra da redução de 60% para saúde vale para os serviços listados na legislação; a matéria não detalha quais atividades de clínicas se enquadram."
+  ],
+  "relevant_to_audience": true,
+  "relevance_note": "Mecanismo direto para clínicas e consultórios: mudança de tributos sobre serviços de saúde a partir de 01/01/2027 (fim de PIS/Cofins, início de CBS/IBS, redução de 60% para saúde), obrigação de emitir NFS-e nacional, apuração assistida e prazo até 20/12/2026 para desistir do Simples Híbrido.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "Abri a página oficial da Secom, publicada em 26/11/2026 às 17h05, dentro da janela. Os fatos centrais estão no texto: CBS reduzida em 0,1 p.p. e IBS de 0,1 p.p. em 2027, fim de PIS/Cofins, transição de ICMS/ISS de 2029 a 2032 com extinção em 2033, redução de 60% para saúde, NFS-e nacional, apuração assistida pela Receita e pelo CGIBS, Simples sem migração obrigatória e 1,1 milhão de opções pelo híbrido. Serpro e InvestNews confirmam de forma independente o prazo de desistência até 20 de dezembro. O total de 1,1 milhão só aparece na Secom."
+}

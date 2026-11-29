@@ -1,0 +1,33 @@
+{
+  "headline": "ANS discute em audiência pública proposta de nova norma de contratualização entre operadoras e prestadores; data informada por fonte secundária é 7/12/2026",
+  "what_happened": "A pauta da 646ª Reunião Ordinária da Diretoria Colegiada da ANS inclui item para colher subsídios relacionados à proposta de nova resolução normativa sobre a contratualização entre operadoras e prestadores. Segundo a Atlas Público, que reproduz o DOU, a ANS publicou em 27/11/2026 o Aviso de Audiência Pública nº 72. Ainda segundo essa fonte secundária, a audiência será realizada em 7/12/2026, das 14h às 18h, pela plataforma Microsoft Teams, e a participação depende de inscrição prévia, que pode ser feita por meio eletrônico até as 17h de 6/12/2026. Trata-se de proposta em discussão, não de norma aprovada ou vigente.",
+  "why_it_matters": "Para clínicas e consultórios que atendem por convênio, a fase de proposta é o momento em que prestadores podem apresentar sua perspectiva à ANS, diretamente ou por meio de conselho, sindicato ou associação da especialidade; o efeito das contribuições não é garantido, pois a participação é consultiva e a decisão final cabe à agência. O conteúdo da minuta não foi acessado, por isso não é possível dizer quais temas ela trata nem se uma futura norma seria favorável ou desfavorável aos prestadores. A recomendação é confirmar data, horário e forma de inscrição na página de audiências públicas da ANS ou no DOU, organizar internamente as dificuldades atuais nos contratos com operadoras e não alterar contratos ou práticas com base apenas na existência da audiência.",
+  "summary": "A ANS colhe subsídios sobre proposta de nova norma de contratualização entre operadoras e prestadores; a data da audiência (7/12/2026, 14h às 18h) e o prazo de inscrição (até 17h de 6/12/2026) vêm de fonte secundária e precisam ser confirmados na ANS ou no DOU.",
+  "caveats": [
+    "O ato original no DOU não pôde ser aberto; número do aviso, data, horário e prazo de inscrição vêm apenas da Atlas Público, que reproduz o DOU (parcialmente confirmados).",
+    "A página de audiências públicas da ANS e a página de atos da Atlas Público não foram acessadas.",
+    "Não há fonte jornalística independente confirmando a audiência; a pauta da ANS confirma apenas o item sobre a proposta.",
+    "Não foi possível acessar o conteúdo da minuta (glosas, prazos de pagamento, reajuste de prestadores); a informação de que a revisão proposta vedaria glosa de procedimentos autorizados não foi verificada.",
+    "A data da reunião da Diretoria Colegiada (24/11/2026), a aprovação formal da abertura da audiência e o número do processo constam da verificação do dossiê, mas não de trecho literal registrado nas evidências; por isso não são afirmados no texto.",
+    "O cabeçalho das páginas da pauta oficial traz numeração da reunião divergente do título (646ª); tratado como erro tipográfico da pauta, sem efeito sobre o fato central.",
+    "Trata-se de minuta em discussão: não é norma aprovada nem vigente, e as manifestações na audiência são consultivas."
+  ],
+  "claim_sources": [
+    {
+      "claim": "A pauta da 646ª Reunião Ordinária da Diretoria Colegiada da ANS inclui item para colher subsídios relacionados à proposta de nova resolução normativa sobre a contratualização entre operadoras e prestadores.",
+      "url": "https://www.gov.br/ans/pt-br/arquivos/assuntos/noticias/Pauta_Dicol_646ANS24.11.2026.pdf"
+    },
+    {
+      "claim": "Segundo a Atlas Público, a ANS publicou em 27/11/2026 o Aviso de Audiência Pública nº 72.",
+      "url": "https://atlaspublico.com.br/noticias/ans-marca-audiencia-publica-para-7-de-dezembro-sobre-105639"
+    },
+    {
+      "claim": "Segundo a Atlas Público, a audiência será realizada em 7/12/2026, das 14h às 18h, pela plataforma Microsoft Teams.",
+      "url": "https://atlaspublico.com.br/noticias/ans-marca-audiencia-publica-para-7-de-dezembro-sobre-105639"
+    },
+    {
+      "claim": "Segundo a Atlas Público, a participação depende de inscrição prévia, por meio eletrônico, até as 17h de 6/12/2026.",
+      "url": "https://atlaspublico.com.br/noticias/ans-marca-audiencia-publica-para-7-de-dezembro-sobre-105639"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "candidates": [
+    {
+      "title": "O dilema da Unimed: R$ 15 milhões aos hackers ou o risco de processos de pacientes",
+      "url": "https://blogdodina.com/unimed-natal-hackers-resgate-15-milhoes/",
+      "publisher": "Blog do Dina",
+      "publisher_type": "news_outlet",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-24",
+      "updated_at_claimed": "2026-11-25",
+      "summary": "Fato (segundo o texto): o ataque aos sistemas da Unimed Natal começou na madrugada de 11/11/2026; o hospital teria operado quase dois dias sem sistemas e, uma semana depois, o aplicativo dos cooperados seguia fora do ar (citando BNews RN). O promotor Sérgio Luiz de Sena (Defesa do Consumidor, MPRN) instaurou de ofício inquérito civil por portaria assinada em 21/11 e publicada no diário oficial em 24/11. A Unimed Natal chama o caso de 'incidente cibernético', diz manter o atendimento com procedimentos alternativos e não informou se dados de beneficiários foram acessados. Alegação não confirmada: fontes ouvidas pelo blog dizem que os criminosos pedem R$ 15 milhões para devolver dados; a cooperativa não confirmou publicamente. O texto lembra os deveres da LGPD (art. 42, reparação; art. 48, comunicação à ANPD e aos titulares), mas não diz se a ANPD foi notificada. O incidente foi divulgado originalmente em 12/11 (Saiba Mais), fora da janela; o fato novo na janela é o inquérito do MPRN e o pedido de resgate relatado.",
+      "topic_categories": ["cibersegurança", "incidente de segurança", "LGPD", "operadoras de saúde"],
+      "relevance_rationale": "Clínicas e consultórios credenciados à Unimed Natal podem ter autorizações, agendamentos e faturamento afetados pela indisponibilidade dos sistemas. O caso também mostra o roteiro que qualquer clínica enfrenta após um ransomware: atendimento em contingência, investigação do Ministério Público, possíveis ações de pacientes e o dever de comunicar a ANPD. Isso serve de argumento para rever o backup, o plano de resposta a incidentes e os contratos com fornecedores de software.",
+      "republication_of_url": null
+    },
+    {
+      "title": "Uso de inteligência artificial na decisão médica passa a constar do prontuário",
+      "url": "https://saudedigitalnews.com.br/25/11/2026/uso-de-inteligencia-artificial-na-decisao-medica-passa-a-constar-do-prontuario/",
+      "publisher": "Saúde Digital News",
+      "publisher_type": "trade_press",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-25T14:20:33+00:00",
+      "updated_at_claimed": null,
+      "summary": "Artigo de opinião de Romel Tolentino, vice-presidente comercial da Access para a América Latina (fornecedor), sobre como aplicar a regra do CFM para uso de IA na medicina, que segundo o texto vigora desde 26 de agosto. O artigo não informa o número da resolução nem traz link para a fonte primária (provavelmente a Resolução CFM 2.454/2026, de 11/02/2026, mas isso não é confirmado pelo texto). Pontos descritos: o médico deve registrar no prontuário o uso de IA como apoio à decisão clínica; a regra também vale para sistemas já em uso; há classificação de risco (baixo, médio, alto, inaceitável) com monitoramento e auditoria proporcionais; avaliações de risco e de impacto algorítmico, relatórios de auditoria e histórico de versões devem ser guardados e ficar disponíveis a conselhos e órgãos de controle; o paciente deve ser informado quando a IA for apoio relevante e pode recusar. Não é norma nova: é um texto explicativo sobre regra já vigente.",
+      "topic_categories": ["regulação de IA", "CFM", "prontuário", "governança de IA"],
+      "relevance_rationale": "Clínicas que usam transcrição, resumo ou apoio à decisão por IA precisam fazer um inventário das ferramentas, registrar o uso no prontuário, informar o paciente e manter documentação de risco e de fornecedor. O artigo traduz essas exigências em tarefas operacionais. A interpretação vem de um fornecedor e deve ser conferida no texto da resolução.",
+      "republication_of_url": null
+    },
+    {
+      "title": "OpenAI brings proactive health reminders to ChatGPT",
+      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/innovation/openai-brings-proactive-health-reminders-to-chatgpt/",
+      "publisher": "Becker's Hospital Review",
+      "publisher_type": "trade_press",
+      "language": "en",
+      "region": "United States",
+      "published_at_claimed": "2026-11-23",
+      "updated_at_claimed": null,
+      "summary": "A OpenAI amplia o ChatGPT Health para Android, desktop e outras experiências do ChatGPT, incluindo os agentes pessoais 'dots'. Os recursos incluem lembretes proativos de cuidados preventivos com base em prontuários conectados, suporte ao Android Health Connect e avisos quando novos registros médicos sincronizam ou as tendências de saúde mudam. O anúncio da OpenAI é de 19/11/2026, segundo o texto, ou seja, anterior à janela. A liberação é gradual. O ChatGPT Health está disponível a usuários elegíveis dos EUA nos planos Free, Go, Plus e Pro, e os dots só no Pro. A OpenAI diz que o recurso apoia o cuidado médico e não se destina a diagnóstico nem tratamento. A Forbes cobriu o mesmo tema em 25/11/2026 (https://www.forbes.com/sites/saibala/2026/11/25/chatgpt-will-now-provide-users-with-proactive-health-reminders/). O texto não trata de privacidade nem de disponibilidade no Brasil.",
+      "topic_categories": ["IA para pacientes", "assistentes de IA", "big techs"],
+      "relevance_rationale": "Hipótese: assistentes de IA de consumo que leem prontuários e mandam lembretes preventivos tendem a mudar a forma como o paciente chega à consulta e a demanda por exames preventivos. Hoje o recurso vale só nos EUA, então o efeito direto nas clínicas brasileiras é indireto e futuro. Fica como sinal de tendência para acompanhar, não como algo para agir agora.",
+      "republication_of_url": null
+    }
+  ],
+  "coverage_gaps": [
+    "Nenhuma publicação nova da ANPD ou do CFM sobre IA ou saúde datada da janela foi encontrada nas buscas.",
+    "Softwares de gestão de clínicas (Doctoralia, iClinic, Feegow etc.): nenhum lançamento ou comunicado datado da janela foi encontrado.",
+    "Telessaúde e regulamentação de telemedicina: nada novo confirmado na janela. A matéria sobre o pronto-atendimento por telemedicina do Sírio-Libanês não tinha data verificável e não foi incluída.",
+    "Fontes sugeridas STAT News, Fierce Healthcare, Futuro da Saúde e Saúde Business não foram varridas sistematicamente. A página de IA da Healthcare IT News só tinha itens até 20/11.",
+    "Marco legal da IA (PL 2338/2023): a fonte mais recente lida é de 03/11, sem fato novo confirmado na janela.",
+    "Regulação de IA em saúde na UE, no Reino Unido e na América Latina não foi coberta.",
+    "Incidentes de segurança em clínicas fora do Brasil não foram avaliados por baixa relevância direta.",
+    "Itens lidos e descartados por estarem fora da janela ou sem fato novo: roadmap de IA clínica do CMS/HHS (meados de novembro), rascunho do PATIENT AI Act no Senado dos EUA (29/10), matéria do Correio Braziliense sobre resgate de hospital (09/11) e acordo do Ministério da Saúde com a ImpulsoGov (24/11, fora do foco de clínicas privadas)."
+  ]
+}

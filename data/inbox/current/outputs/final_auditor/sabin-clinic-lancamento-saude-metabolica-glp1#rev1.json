@@ -1,0 +1,15 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [
+    "Manchete: a expressão 'serviço de saúde metabólica' não aparece em nenhum trecho dos registros de evidência; os trechos falam em plataforma com pacotes de avaliação clínica, consultas, acompanhamento médico, exames e entrega de canetas emagrecedoras. É uma caracterização editorial plausível, mas sem trecho literal.",
+    "Afirmações de ausência ('sem dizer se o valor do medicamento está incluído'; 'a matéria não informa se pacientes de outras regiões podem ser atendidos a distância') não podem ser conferidas pelos trechos disponíveis, que são excertos e não o texto integral da matéria. Estão formuladas como limitação da fonte, o que reduz o risco."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [
+    "Opcional: trocar 'serviço de saúde metabólica' na manchete por termo apoiado nos trechos (por exemplo, 'plataforma de acompanhamento para uso de canetas emagrecedoras') ou registrar que a caracterização é editorial.",
+    "Opcional: nas afirmações de ausência, deixar claro que se referem ao que foi lido da matéria (por exemplo, 'nos trechos obtidos, a matéria não informa...')."
+  ],
+  "justification": "Todos os números e datas do texto final batem com os trechos do NeoFeed (2026-11-23T18:16:00-03:00): planos mensais de R$ 1,2 mil a R$ 2,7 mil considerando ciclo de três meses, investimento de R$ 5 milhões, início em Brasília, expansão gradual a cada dois meses a partir de 2027, 377 unidades em 15 estados e no DF, projeção de receita de R$ 100 milhões em cinco anos, atendimento pela Amparo Saúde, Dasa há dois meses e estimativa do Itaú BBA de R$ 27 bilhões em 2026. O texto corrige excessos das afirmações verificadas: não afirma prescrição nem venda das canetas, não usa 'cerca de' no investimento, não afirma expansão para regiões 'onde o Sabin atua' e omite a Rita Saúde, que não tem trecho literal. Todas as ressalvas obrigatórias estão presentes em substância (fonte única baseada em informações da empresa, projeções não auditadas, Rita Saúde, Dasa e Itaú BBA não conferidos, confirmações parciais), e o texto separa fato, interpretação e recomendação. Investimento e receita são atribuídos à empresa. Não há linguagem sensacionalista. Os problemas restantes são menores (caracterização 'saúde metabólica' sem trecho literal e afirmações de ausência não verificáveis pelos excertos) e não mudam a decisão do leitor."
+}

@@ -1,0 +1,45 @@
+{
+  "headline": "Simples Nacional: Resolução CGSN nº 196/2026 adapta regras à CBS e ao IBS a partir de 2027 e muda o reconhecimento da receita",
+  "what_happened": "O Comitê Gestor do Simples Nacional (CGSN) publicou a Resolução CGSN nº 196, de 16 de novembro de 2026, que atualiza as tabelas do Simples Nacional para contemplar a entrada gradual da CBS e do IBS, prevista para ocorrer entre 2027 e 2033, segundo notícia da Receita Federal de 24/11/2026. Em regra, a receita passa a ser reconhecida no momento do faturamento da operação, e as empresas que usaram o regime de caixa em 2026 devem incluir na apuração de dezembro/2026 os valores ainda não recebidos até 31/12/2026, relativos a operações realizadas até essa data, sem nova tributação no recebimento posterior. Microempresas e empresas de pequeno porte que vendem ou prestam serviços a órgãos públicos devem identificar essas receitas separadamente, e a Defis do ano-calendário de 2026 deve ser entregue até 31/03/2027. As alterações relacionadas ao IBS e à CBS produzem efeitos a partir de 1º de janeiro de 2027.",
+  "why_it_matters": "Interpretação: para clínicas e consultórios do Simples que usaram o regime de caixa em 2026, os valores a receber em 31/12/2026 (por exemplo, de convênios ou parcelamentos de pacientes) entram de uma vez na apuração de dezembro, o que antecipa o desembolso do imposto, embora não haja nova tributação quando o dinheiro entrar. Hipótese: sem controle por nota entre faturamento e recebimento, há risco de esses valores serem tributados duas vezes em 2027 ou de ficarem de fora em dezembro, e, a partir de 2027, o imposto calculado sobre o faturado pode descasar do caixa em clínicas com glosas ou recebimento demorado. Recomendação: confirmar com o contador o regime adotado em 2026, levantar ainda em dezembro os recebíveis de operações até 31/12/2026, provisionar o imposto estimado, marcar essas notas para não somá-las de novo em 2027 e organizar o calendário até a Defis. Não foi possível concluir se a carga tributária de serviços de saúde aumenta ou diminui, porque os efeitos das novas tabelas por anexo não foram verificados.",
+  "summary": "A Resolução CGSN nº 196/2026 prepara o Simples Nacional para a CBS e o IBS a partir de 2027 e determina que, em regra, a receita seja reconhecida no faturamento, o que exige atenção ao fechamento de 2026 das clínicas que usaram o regime de caixa.",
+  "caveats": [
+    "O texto integral da Resolução CGSN nº 196 no DOU (in.gov.br) não pôde ser aberto pelo robô (robots.txt inacessível); os fatos foram confirmados apenas na notícia oficial da Receita Federal, que exerce a Secretaria-Executiva do CGSN.",
+    "Não foi encontrada, nas buscas feitas, fonte independente que trate especificamente da Resolução nº 196; as matérias encontradas (CRCSP, APET, Fenacon) tratam das Resoluções CGSN nº 190/191 de agosto de 2026, que já previam o fim do regime de caixa a partir de 2027. A Res. 196 parece complementar essa medida, mas isso é interpretação.",
+    "O prazo de 31/03/2027 da Defis consta no resumo da página, mas o trecho literal copiado termina antes da data.",
+    "A notícia não trata especificamente de serviços de saúde; efeitos sobre alíquotas por anexo não foram verificados.",
+    "A menção do pesquisador a uma live sobre o novo PGDAS em 25/11/2026 não foi verificada.",
+    "Não foi verificado se há exceções à regra de reconhecimento da receita no faturamento ('em regra') nem se existe ajuste para valores faturados e não recebidos, como glosas de operadoras.",
+    "As consequências da falta de segregação das receitas com órgãos públicos não foram verificadas."
+  ],
+  "claim_sources": [
+    {
+      "claim": "O CGSN publicou a Resolução CGSN nº 196, de 16 de novembro de 2026, divulgada pela Receita Federal em 24/11/2026.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria"
+    },
+    {
+      "claim": "A resolução atualiza as tabelas do Simples Nacional para contemplar a entrada gradual da CBS e do IBS, entre 2027 e 2033.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria"
+    },
+    {
+      "claim": "Em regra, a receita passa a ser reconhecida no momento do faturamento da operação.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria"
+    },
+    {
+      "claim": "Empresas que usaram o regime de caixa em 2026 devem incluir na apuração de dezembro/2026 os valores não recebidos até 31/12/2026, relativos a operações realizadas até essa data, sem nova tributação no recebimento posterior.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria"
+    },
+    {
+      "claim": "ME e EPP que vendem ou prestam serviços a órgãos públicos devem identificar essas receitas separadamente.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria"
+    },
+    {
+      "claim": "A Defis referente ao ano-calendário de 2026 deve ser entregue até 31/03/2027.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria"
+    },
+    {
+      "claim": "As alterações relacionadas ao IBS e à CBS produzem efeitos a partir de 1º de janeiro de 2027.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria"
+    }
+  ]
+}

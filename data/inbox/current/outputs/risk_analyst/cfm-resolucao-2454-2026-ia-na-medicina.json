@@ -1,0 +1,59 @@
+{
+  "no_material_risk": false,
+  "risks": [
+    {
+      "risk": "Não conformidade com a exigência de registro no prontuário do uso de IA como apoio à decisão clínica.",
+      "supporting_fact": "Fato (portal do CFM, fonte primária): o médico deve registrar no prontuário do paciente o uso de sistemas de IA como apoio à decisão médica; a norma está em vigor desde 26/08/2026.",
+      "mechanism": "Interpretação: se a clínica usa ferramentas com IA (por exemplo, apoio diagnóstico ou recursos embutidos no sistema de prontuário) sem rotina de registro, os atendimentos realizados desde a vigência ficam sem a anotação exigida, o que pode ser questionado em fiscalização ou processo ético-profissional no conselho.",
+      "conditions": "Só se aplica se houver uso de sistemas de IA como apoio à decisão médica por médicos; depende de a clínica não ter adaptado fluxo e prontuário. A abrangência exata do que conta como 'apoio à decisão' não foi verificada no texto integral.",
+      "exposed_profiles": [
+        "Médicos em consultório próprio que usam ferramentas com IA",
+        "Clínicas médicas e multiprofissionais com médicos que usam IA no atendimento"
+      ],
+      "severity": "medium",
+      "mitigation": "Recomendação: mapear as ferramentas com IA em uso, definir campo ou modelo de registro no prontuário e orientar a equipe médica; consultar o texto integral da resolução ou assessoria jurídica para delimitar o escopo."
+    },
+    {
+      "risk": "Sistemas de IA já em uso antes da vigência ficam sujeitos à norma sem período de transição identificado nas fontes.",
+      "supporting_fact": "Fato (portal do CFM): as disposições também se aplicam aos modelos, sistemas e aplicações de IA que já estiverem em desenvolvimento ou em uso.",
+      "mechanism": "Interpretação: clínicas que adotaram IA antes de 26/08/2026 podem presumir que não precisam se adequar e acumular passivo de conformidade (registro, informação ao paciente, classificação de risco) desde a vigência.",
+      "conditions": "Depende de a clínica já usar IA como apoio à decisão médica antes da vigência e não ter revisado esse uso. Não foi verificado se o texto integral prevê prazo de adaptação.",
+      "exposed_profiles": [
+        "Clínicas médicas que já utilizavam sistemas ou aplicativos com IA",
+        "Instituições de saúde com médicos e fornecedores de software com IA integrada"
+      ],
+      "severity": "medium",
+      "mitigation": "Recomendação: revisar o inventário de ferramentas usadas antes da vigência e aplicar a elas as mesmas rotinas exigidas para sistemas novos."
+    },
+    {
+      "risk": "Falha no dever de informar o paciente e de respeitar a recusa ao uso de IA.",
+      "supporting_fact": "Fato (portal do CFM): o paciente deverá ser informado, de forma clara e acessível, quando a IA for utilizada como apoio relevante; segundo a afirmação verificada, ele pode recusar seu uso.",
+      "mechanism": "Interpretação: sem processo de comunicação e de registro da recusa, a clínica pode ser questionada pelo paciente ou pelo conselho e enfrentar desgaste de confiança; a recusa também exige fluxo alternativo de atendimento sem a ferramenta.",
+      "conditions": "Aplica-se quando a IA for 'apoio relevante' em atendimento médico; o critério de relevância não foi detalhado nas fontes verificadas.",
+      "exposed_profiles": [
+        "Médicos e clínicas médicas que usam IA no atendimento ao paciente"
+      ],
+      "severity": "medium",
+      "mitigation": "Recomendação: preparar texto padrão de informação ao paciente, registrar ciência ou recusa no prontuário e garantir alternativa de atendimento sem IA."
+    },
+    {
+      "risk": "Exigências de governança e classificação de risco podem gerar custo e esforço administrativo, sobretudo para estruturas pequenas.",
+      "supporting_fact": "Fato (portal do CFM): os sistemas são classificados em risco baixo, médio, alto ou inaceitável; segundo as limitações do dossiê, a notícia do CFM menciona avaliação preliminar de risco e governança interna. A guarda de avaliações de impacto algorítmico, relatórios de auditoria e histórico de versões é apenas parcialmente confirmada (sustentada só pelo artigo de fornecedor).",
+      "mechanism": "Hipótese: consultórios e clínicas pequenas dependem de informações do fornecedor para classificar o risco e documentar a governança; se o fornecedor não fornecer documentação, a clínica pode ter dificuldade de comprovar conformidade ou precisar trocar de ferramenta. Uso de sistema enquadrado como risco inaceitável seria, em tese, vedado.",
+      "conditions": "Depende de quem é responsável pela classificação e pela guarda documental (médico, instituição ou fornecedor), o que não foi verificado no texto integral; e de a clínica usar sistemas de risco médio ou alto.",
+      "exposed_profiles": [
+        "Consultórios médicos de pequeno porte",
+        "Clínicas médicas que usam IA de terceiros sem contrato que preveja documentação"
+      ],
+      "severity": "low",
+      "mitigation": "Recomendação: solicitar aos fornecedores a classificação de risco e a documentação disponível, incluir cláusulas de suporte à conformidade em contratos e aguardar confirmação, pelo texto integral, das obrigações de guarda documental antes de investir em processos."
+    }
+  ],
+  "cannot_conclude": [
+    "Não foi possível verificar o texto integral da Resolução CFM nº 2.454/2026 no DOU; escopo, definições e eventuais prazos de adaptação não foram confirmados.",
+    "Não foi possível concluir se a guarda de avaliações de impacto algorítmico, relatórios de auditoria e histórico de versões é obrigação do médico, da instituição ou do fornecedor; o ponto é apenas parcialmente confirmado e sustentado por artigo de opinião de executivo de fornecedor.",
+    "Não há nas fontes informação sobre sanções específicas ou forma de fiscalização.",
+    "A resolução é do CFM e alcança médicos; não foi possível concluir efeitos sobre dentistas, psicólogos, nutricionistas ou outros profissionais, que têm conselhos próprios.",
+    "Não foi possível concluir o critério de 'apoio relevante' que aciona o dever de informar o paciente."
+  ]
+}

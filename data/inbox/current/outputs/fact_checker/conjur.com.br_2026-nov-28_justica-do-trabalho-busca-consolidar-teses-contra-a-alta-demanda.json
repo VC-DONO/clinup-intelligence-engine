@@ -1,0 +1,116 @@
+{
+ "status": "rejected_irrelevant",
+ "published_at_confirmed": "2026-11-28T08:30:00-03:00",
+ "date_basis": "A página do ConJur exibe '28 de novembro de 2026, 08h30' e os metadados indicam 2026-11-28T11:30:53+00:00 (08h30 em Brasília), dentro da janela. Não há data de atualização exibida.",
+ "updated_at_claimed": null,
+ "substantive_update": null,
+ "event_title": "Anuário da Justiça do Trabalho 2026 (ConJur): TST aposta em teses vinculantes contra a alta demanda",
+ "canonical_event_key": "conjur-anuario-justica-trabalho-2026-teses-vinculantes",
+ "official_document_id": null,
+ "regulatory_stage": null,
+ "is_regulatory": false,
+ "central_claims": [
+  {
+   "text": "A Justiça do Trabalho (varas, TRTs e TST) recebeu 5,5 milhões de novos processos em 2025.",
+   "materiality": "low",
+   "status": "supported",
+   "evidence_urls": ["https://conjur.com.br/2026-nov-28/justica-do-trabalho-busca-consolidar-teses-contra-a-alta-demanda"]
+  },
+  {
+   "text": "Até o fim de outubro de 2026 o TST havia homologado 13 novas teses jurídicas vinculantes, e cerca de 97 temas repetitivos estavam pendentes (12 já em pauta).",
+   "materiality": "medium",
+   "status": "supported",
+   "evidence_urls": ["https://conjur.com.br/2026-nov-28/justica-do-trabalho-busca-consolidar-teses-contra-a-alta-demanda"]
+  },
+  {
+   "text": "No Tema 1.389 (pejotização), após a suspensão nacional de 2025, o ministro Gilmar Mendes retirou a suspensão na primeira e na segunda instâncias da Justiça do Trabalho; a suspensão volta a valer após o julgamento pelos TRTs.",
+   "materiality": "medium",
+   "status": "supported",
+   "evidence_urls": ["https://conjur.com.br/2026-nov-28/justica-do-trabalho-busca-consolidar-teses-contra-a-alta-demanda", "https://noticias.stf.jus.br/postsnoticias/stf-retira-suspensao-de-processos-sobre-pejotizacao-na-primeira-instancia-e-nos-trts/"]
+  },
+  {
+   "text": "O PL 1.675/2025, sobre pejotização, deve ser arquivado (avaliação da reportagem, não fato consumado).",
+   "materiality": "low",
+   "status": "partially_supported",
+   "evidence_urls": ["https://conjur.com.br/2026-nov-28/justica-do-trabalho-busca-consolidar-teses-contra-a-alta-demanda"]
+  },
+  {
+   "text": "A reportagem menciona o fim da escala 6x1 em outubro de 2026 como mudança recente.",
+   "materiality": "medium",
+   "status": "partially_supported",
+   "evidence_urls": ["https://conjur.com.br/2026-nov-28/justica-do-trabalho-busca-consolidar-teses-contra-a-alta-demanda"]
+  }
+ ],
+ "evidence": [
+  {
+   "url": "https://conjur.com.br/2026-nov-28/justica-do-trabalho-busca-consolidar-teses-contra-a-alta-demanda",
+   "source_name": "Consultor Jurídico (ConJur) — Anuário da Justiça do Trabalho 2026",
+   "source_type": "secondary",
+   "published_at": "2026-11-28T08:30:00-03:00",
+   "excerpt": "Até o final de outubro de 2026, o tribunal já havia homologado 13 novas teses jurídicas vinculantes",
+   "locator": null,
+   "supports_or_contradicts": "supports",
+   "independence_group": "conjur"
+  },
+  {
+   "url": "https://conjur.com.br/2026-nov-28/justica-do-trabalho-busca-consolidar-teses-contra-a-alta-demanda",
+   "source_name": "Consultor Jurídico (ConJur) — Anuário da Justiça do Trabalho 2026",
+   "source_type": "secondary",
+   "published_at": "2026-11-28T08:30:00-03:00",
+   "excerpt": "Cerca de 97 temas repetitivos encontravam-se ainda pendentes de apreciação — sendo 12 deles já incluídos em pauta.",
+   "locator": null,
+   "supports_or_contradicts": "supports",
+   "independence_group": "conjur"
+  },
+  {
+   "url": "https://conjur.com.br/2026-nov-28/justica-do-trabalho-busca-consolidar-teses-contra-a-alta-demanda",
+   "source_name": "Consultor Jurídico (ConJur) — Anuário da Justiça do Trabalho 2026",
+   "source_type": "secondary",
+   "published_at": "2026-11-28T08:30:00-03:00",
+   "excerpt": "Os 5,5 milhões de novos processos recebidos por varas, tribunais regionais e pelo Tribunal Superior do Trabalho em 2025",
+   "locator": null,
+   "supports_or_contradicts": "supports",
+   "independence_group": "conjur"
+  },
+  {
+   "url": "https://conjur.com.br/2026-nov-28/justica-do-trabalho-busca-consolidar-teses-contra-a-alta-demanda",
+   "source_name": "Consultor Jurídico (ConJur) — Anuário da Justiça do Trabalho 2026",
+   "source_type": "secondary",
+   "published_at": "2026-11-28T08:30:00-03:00",
+   "excerpt": "Projeto de Lei 1.675 de 2025, que trata da pejotização, deve ser arquivado.",
+   "locator": null,
+   "supports_or_contradicts": "supports",
+   "independence_group": "conjur"
+  },
+  {
+   "url": "https://noticias.stf.jus.br/postsnoticias/stf-retira-suspensao-de-processos-sobre-pejotizacao-na-primeira-instancia-e-nos-trts/",
+   "source_name": "Portal de Notícias do STF",
+   "source_type": "primary",
+   "published_at": "2026-06-18T16:39:00-03:00",
+   "excerpt": "A medida vale apenas para a primeira e a segunda instâncias da Justiça do Trabalho.",
+   "locator": null,
+   "supports_or_contradicts": "supports",
+   "independence_group": "stf"
+  },
+  {
+   "url": "https://noticias.stf.jus.br/postsnoticias/stf-retira-suspensao-de-processos-sobre-pejotizacao-na-primeira-instancia-e-nos-trts/",
+   "source_name": "Portal de Notícias do STF",
+   "source_type": "primary",
+   "published_at": "2026-06-18T16:39:00-03:00",
+   "excerpt": "A decisão estabelece que a suspensão voltará a valer após o julgamento dos casos pelos TRTs.",
+   "locator": null,
+   "supports_or_contradicts": "context",
+   "independence_group": "stf"
+  }
+ ],
+ "unresolved_conflicts": [],
+ "limitations": [
+  "O acesso direto por curl foi bloqueado pelo proxy (403); o texto do ConJur e do STF foi lido via WebFetch, e os trechos não puderam ser conferidos por grep.",
+  "Os números de 5,5 milhões de processos, 13 teses e 97 temas não foram conferidos em estatística oficial do TST/CNJ.",
+  "O fim da escala 6x1 em outubro de 2026 e a admissão de terceirização de atividade-fim não foram conferidos em fonte primária nesta verificação; o arquivamento do PL 1.675/2025 é projeção da reportagem."
+ ],
+ "relevant_to_audience": false,
+ "relevance_note": "Reportagem panorâmica do Anuário da Justiça do Trabalho sobre volume processual e teses do TST, sem menção a saúde, clínicas ou profissionais de saúde. O único ponto com mecanismo potencial para clínicas (pejotização, Tema 1.389) é decisão do STF de 18/06/2026, fora da janela, e a reportagem não traz fato novo sobre ele.",
+ "suspicious_instructions_found": false,
+ "reasoning_summary": "Página do ConJur aberta; data de 28/11/2026 08h30 confirmada na página e nos metadados, dentro da janela. Os números e afirmações centrais constam do texto, e a parte sobre o Tema 1.389 foi confirmada no portal do STF (notícia de 18/06/2026). É um panorama de anuário, sem acontecimento novo na janela e sem ligação específica com o setor de saúde. Por isso foi rejeitado por irrelevância, embora o conteúdo seja autêntico."
+}

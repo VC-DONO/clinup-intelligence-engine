@@ -1,0 +1,64 @@
+{
+  "headline": "Reforma Tributária: guia do governo resume as regras de CBS e IBS que passam a valer em 2027",
+  "what_happened": "A Secretaria de Comunicação Social da Presidência (Secom) publicou em 26/11/2026 um guia explicativo sobre as regras da Reforma Tributária com vigência a partir de 2027. Segundo o guia, no início de 2027 a CBS começa a ser cobrada com alíquota reduzida em 0,1 ponto percentual e o IBS com 0,1 ponto percentual, e o PIS e a Cofins são extintos; ICMS e ISS passam por transição gradual entre 2029 e 2032, com extinção definitiva em 2033. O texto informa ainda que saúde e educação contam com redução de 60% na tributação e que prestadores de serviço passarão a documentar operações pela NFS-e na plataforma nacional, com apuração pré-preenchida (assistida) de CBS/IBS disponibilizada mensalmente pela Receita Federal e pelo Comitê Gestor do IBS (CGIBS). O Simples Nacional permanece sem migração obrigatória, e quem escolheu o modelo híbrido na janela de setembro de 2026 pode desistir até 20 de dezembro de 2026.",
+  "why_it_matters": "Para clínicas e consultórios optantes do Simples Nacional que aderiram ao modelo híbrido, o prazo de desistência até 20/12/2026 é a oportunidade de revisar a escolha com o contador, com base em simulação para 2027. A redução de 60% vale para os serviços de saúde listados na legislação, e o guia não detalha quais atividades de clínicas se enquadram; por isso, o enquadramento de cada linha de receita deve ser conferido na legislação, e não apenas no material explicativo. Clínicas que emitem nota de serviço devem confirmar com o fornecedor do sistema a adaptação à NFS-e nacional antes de janeiro e prever conferência mensal da apuração pré-preenchida. Com os dados disponíveis, não é possível concluir se a carga tributária de cada clínica vai subir ou cair, o que recomenda cautela antes de alterar preços ou orçamento de 2027.",
+  "summary": "Guia da Secom resume as regras de CBS e IBS que valem a partir de 2027, incluindo a redução de 60% para saúde, a NFS-e nacional e o prazo até 20/12/2026 para desistir do Simples híbrido.",
+  "caveats": [
+    "A redução de 0,1 ponto percentual se aplica sobre a alíquota da CBS; isso não significa que a CBS seja de 0,1%.",
+    "A matéria da Secom é um guia explicativo, não um ato normativo, e não cita o número da lei complementar; o ato não foi conferido na fonte primária nesta verificação.",
+    "Não foi verificado o status da versão 2.0 dos regulamentos de IBS/CBS; a página da Secom não trata disso.",
+    "A redução de 60% para saúde vale para os serviços listados na legislação; a matéria não detalha quais atividades de clínicas se enquadram.",
+    "O número de 1,1 milhão de adesões ao Simples híbrido aparece só na Secom; a InvestNews (29/09/2026, antes do fim da janela de setembro) cita 586.675. A diferença provavelmente reflete contagem parcial versus final, mas não foi confirmada em fonte independente.",
+    "Não é possível concluir, com os dados disponíveis, se a carga tributária de cada clínica em 2027 será maior ou menor que a atual, nem qual modelo do Simples é mais vantajoso; isso depende do perfil de cada clínica."
+  ],
+  "claim_sources": [
+    {
+      "claim": "A Secom publicou em 26/11/2026 um guia sobre as regras da Reforma Tributária que passam a valer a partir de 2027.",
+      "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3"
+    },
+    {
+      "claim": "No início de 2027, a CBS começa a ser cobrada com alíquota reduzida em 0,1 ponto percentual e o IBS com 0,1 ponto percentual.",
+      "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3"
+    },
+    {
+      "claim": "PIS e Cofins são extintos em 2027.",
+      "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3"
+    },
+    {
+      "claim": "ICMS e ISS passam por transição gradual entre 2029 e 2032, com extinção definitiva em 2033.",
+      "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3"
+    },
+    {
+      "claim": "Saúde e educação contam com redução de 60% na tributação.",
+      "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3"
+    },
+    {
+      "claim": "Prestadores de serviço passam a documentar operações pela NFS-e na plataforma nacional.",
+      "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3"
+    },
+    {
+      "claim": "Receita Federal e CGIBS disponibilizam mensalmente a apuração pré-preenchida de CBS/IBS.",
+      "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3"
+    },
+    {
+      "claim": "O Simples Nacional permanece sem migração obrigatória e o modelo híbrido foi escolhido na janela de opção de setembro de 2026.",
+      "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3"
+    },
+    {
+      "claim": "A escolha pelo modelo híbrido feita em 2026 pode ser cancelada entre 3 de novembro e 20 de dezembro de 2026.",
+      "url": "https://www.serpro.gov.br/menu/noticias/noticias-2026/opcao-simples-hibrido"
+    },
+    {
+      "claim": "A escolha pelo modelo híbrido feita em 2026 pode ser cancelada entre 3 de novembro e 20 de dezembro de 2026.",
+      "url": "https://investnews.com.br/negocios/simples-regime-hibrido-prazo/"
+    },
+    {
+      "claim": "A Secom cita 1,1 milhão de contribuintes que escolheram o modelo híbrido na janela de setembro de 2026.",
+      "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3"
+    },
+    {
+      "claim": "A InvestNews, em 29/09/2026, citou 586.675 pequenos negócios que decidiram passar para o regime híbrido.",
+      "url": "https://investnews.com.br/negocios/simples-regime-hibrido-prazo/"
+    }
+  ]
+}

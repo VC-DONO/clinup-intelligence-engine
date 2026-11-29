@@ -1,0 +1,133 @@
+{
+  "status": "partially_verified",
+  "published_at_confirmed": "2026-11-24",
+  "date_basis": "A página do Blog do Dina exibe publicação em 24/11/2026 às 12:05 e atualização em 25/11/2026 às 10:01. O metadado article:published_time traz 2026-11-24T12:05:00+00:00, mas o fuso +00:00 parece ser configuração do WordPress e não bate necessariamente com a hora local exibida; por isso registro só o dia. A data está dentro da janela.",
+  "updated_at_claimed": "2026-11-25",
+  "substantive_update": null,
+  "event_title": "Ataque cibernético à Unimed Natal: relato de pedido de resgate de R$ 15 milhões e inquérito civil do MPRN",
+  "canonical_event_key": "unimed-natal-ataque-cibernetico-2026-11",
+  "official_document_id": null,
+  "regulatory_stage": null,
+  "is_regulatory": false,
+  "central_claims": [
+    {
+      "text": "Os criminosos que atacaram os sistemas da Unimed Natal pediriam R$ 15 milhões para devolver os dados roubados. A informação vem de fontes não identificadas do blog, e a cooperativa não a confirmou publicamente.",
+      "materiality": "high",
+      "status": "unsupported",
+      "evidence_urls": [
+        "https://blogdodina.com/unimed-natal-hackers-resgate-15-milhoes/"
+      ]
+    },
+    {
+      "text": "O incidente cibernético da Unimed Natal começou em 11/11/2026, e a cooperativa diz que mantém o atendimento assistencial e hospitalar com procedimentos alternativos.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://blogdodina.com/unimed-natal-hackers-resgate-15-milhoes/",
+        "https://agorarn.com.br/saude/unimed-natal-incidente-cibernetico/",
+        "https://www.bnewsrn.com.br/noticias/geral/unimed-natal-mantem-atendimentos-apos-ataque-cibernetico-e-inicia-recuperacao-de-sistemas.html"
+      ]
+    },
+    {
+      "text": "Uma semana depois do ataque, um aplicativo da Unimed Natal seguia indisponível.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.bnewsrn.com.br/noticias/geral/unimed-natal-mantem-atendimentos-apos-ataque-cibernetico-e-inicia-recuperacao-de-sistemas.html"
+      ]
+    },
+    {
+      "text": "O promotor Sérgio Luiz de Sena (Defesa do Consumidor de Natal, MPRN) instaurou de ofício um inquérito civil sobre o caso, com portaria publicada no Diário Oficial do MPRN de 24/11/2026.",
+      "materiality": "high",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://blogdodina.com/unimed-natal-hackers-resgate-15-milhoes/"
+      ]
+    },
+    {
+      "text": "A Unimed Natal não informou se houve acesso a dados dos beneficiários.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://blogdodina.com/unimed-natal-hackers-resgate-15-milhoes/"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://blogdodina.com/unimed-natal-hackers-resgate-15-milhoes/",
+      "source_name": "Blog do Dina",
+      "source_type": "secondary",
+      "published_at": "2026-11-24",
+      "excerpt": "cobraram R$ 15 milhões para devolver os dados roubados da cooperativa",
+      "locator": "início da matéria",
+      "supports_or_contradicts": "supports",
+      "independence_group": "blogdodina"
+    },
+    {
+      "url": "https://blogdodina.com/unimed-natal-hackers-resgate-15-milhoes/",
+      "source_name": "Blog do Dina",
+      "source_type": "secondary",
+      "published_at": "2026-11-24",
+      "excerpt": "O ataque começou na madrugada de quarta-feira (11), há quase duas semanas.",
+      "locator": "corpo da matéria",
+      "supports_or_contradicts": "supports",
+      "independence_group": "blogdodina"
+    },
+    {
+      "url": "https://blogdodina.com/unimed-natal-hackers-resgate-15-milhoes/",
+      "source_name": "Blog do Dina",
+      "source_type": "secondary",
+      "published_at": "2026-11-24",
+      "excerpt": "O promotor Sérgio Luiz de Sena, da Defesa do Consumidor de Natal, abriu por conta própria um inquérito civil",
+      "locator": "corpo da matéria, trecho sobre o MPRN",
+      "supports_or_contradicts": "supports",
+      "independence_group": "blogdodina"
+    },
+    {
+      "url": "https://blogdodina.com/unimed-natal-hackers-resgate-15-milhoes/",
+      "source_name": "Blog do Dina",
+      "source_type": "secondary",
+      "published_at": "2026-11-24",
+      "excerpt": "A nota não informou se houve acesso aos dados dos beneficiários.",
+      "locator": "corpo da matéria, trecho sobre a nota da Unimed",
+      "supports_or_contradicts": "supports",
+      "independence_group": "blogdodina"
+    },
+    {
+      "url": "https://agorarn.com.br/saude/unimed-natal-incidente-cibernetico/",
+      "source_name": "Agora RN",
+      "source_type": "secondary",
+      "published_at": "2026-11-13T18:58:00-03:00",
+      "excerpt": "os serviços assistenciais e hospitalares continuam funcionando, com procedimentos alternativos em situações pontuais.",
+      "locator": "corpo da matéria",
+      "supports_or_contradicts": "supports",
+      "independence_group": "agorarn"
+    },
+    {
+      "url": "https://www.bnewsrn.com.br/noticias/geral/unimed-natal-mantem-atendimentos-apos-ataque-cibernetico-e-inicia-recuperacao-de-sistemas.html",
+      "source_name": "BNews RN",
+      "source_type": "secondary",
+      "published_at": "2026-11-19T11:13:00-03:00",
+      "excerpt": "O aplicativo destinado aos beneficiários, no entanto, permanece temporariamente indisponível.",
+      "locator": "corpo da matéria",
+      "supports_or_contradicts": "supports",
+      "independence_group": "bnewsrn"
+    }
+  ],
+  "unresolved_conflicts": [
+    "Segundo o resumo do pesquisador, o aplicativo fora do ar seria o dos cooperados. A BNews RN fala no aplicativo destinado aos beneficiários.",
+    "A Agora RN tem data de publicação de 13/11/2026 às 18:58, mas o texto se refere à nota divulgada na quinta-feira 12. Isso não afeta o fato central."
+  ],
+  "limitations": [
+    "Não consegui confirmar na fonte primária a portaria do inquérito civil do MPRN. O link do blog aponta para a página 88 do Diário Oficial do MPRN nº 113, de 24/11/2026, mas o texto extraído do PDF parou na página 60, e no trecho lido não aparece menção à Unimed.",
+    "O pedido de resgate de R$ 15 milhões tem como única base fontes anônimas do Blog do Dina. Não encontrei confirmação independente nem da Unimed Natal.",
+    "Não encontrei comunicado oficial da Unimed Natal no site dela. As declarações foram verificadas só pelas matérias da Agora RN e da BNews RN.",
+    "Não verifiquei se a ANPD foi notificada.",
+    "O acesso por curl ao blog foi bloqueado pelo proxy. Os trechos foram obtidos pelo WebFetch."
+  ],
+  "relevant_to_audience": true,
+  "relevance_note": "A Unimed Natal é uma cooperativa médica e operadora de saúde. O ataque afeta diretamente médicos cooperados, clínicas credenciadas e pacientes da região: sistemas fora do ar, autorizações e faturamento prejudicados, aplicativo indisponível e possível exposição de dados sensíveis. O caso também é um exemplo concreto, ocorrido no próprio setor de saúde, de risco cibernético e de responsabilidade prevista na LGPD, útil para os gestores. A relevância é maior para o RN.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "Abri a matéria do Blog do Dina (publicada em 24/11/2026 e atualizada em 25/11/2026, dentro da janela) e duas fontes independentes, Agora RN e BNews RN. As duas confirmam o incidente cibernético identificado em 11/11, a continuidade do atendimento com procedimentos alternativos e o aplicativo ainda indisponível em 19/11. O pedido de resgate de R$ 15 milhões tem como base apenas fontes anônimas do blog e não foi confirmado. Também não consegui confirmar o inquérito civil do MPRN no Diário Oficial, porque o texto do PDF foi truncado antes da página citada. O incidente em si é anterior à janela (divulgado em 12-13/11). Os fatos novos dentro da janela, o inquérito e o resgate relatado, continuam sem confirmação primária. Por isso o status é partially_verified."
+}

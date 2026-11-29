@@ -1,0 +1,36 @@
+{
+  "headline": "Governo publica portaria sobre a escala 5x2; redução para 40 horas semanais está prevista para 16/12/2027",
+  "what_happened": "Segundo notícia oficial do Ministério do Trabalho e Emprego (MTE) de 23/11/2026, uma portaria com regras complementares para a aplicação da escala 5x2 foi \"publicada nesta segunda-feira (23) em edição especial do Diário Oficial da União (DOU)\". A notícia informa que, \"em 16 de dezembro de 2027, o limite semanal será reduzido para 40 horas\". Também registra que \"o saldo do banco de horas acumulado até 15 de dezembro de 2026 será compensado ou pago\" e que, \"nos serviços que exigem trabalho aos domingos, deverá ser organizada mensalmente uma escala de revezamento\". A notícia menciona ainda um acréscimo \"de 16,667% sobre o salário-hora normal\"; a situação a que esse acréscimo se aplica não está confirmada nos trechos registrados.",
+  "why_it_matters": "Para clínicas e consultórios com empregados celetistas, o corte do banco de horas em 15/12/2026 é uma data próxima e pode exigir folgas ou pagamento do saldo no fim do ano (interpretação). Clínicas que funcionam aos domingos precisam se preparar para organizar uma escala mensal de revezamento. A redução do limite semanal para 40 horas em 16/12/2027 tende a afetar escalas e custo de pessoal de quem mantém horário de atendimento amplo (interpretação). Recomendação: levantar contratos, escalas e saldos de banco de horas agora e pedir ao contador ou advogado trabalhista a leitura do texto integral publicado no DOU antes de alterar contratos de forma definitiva, pois outros pontos da regra, como o limite e as datas da etapa intermediária, não estão confirmados nos trechos registrados.",
+  "summary": "Notícia oficial do MTE informa a publicação, em 23/11/2026, de portaria sobre a escala 5x2, com redução do limite semanal para 40 horas em 16/12/2027 e compensação ou pagamento do banco de horas acumulado até 15/12/2026.",
+  "caveats": [
+    "O texto integral da Portaria nº 2.041 no DOU não foi aberto; a verificação se baseia na notícia oficial do próprio órgão emissor (MTE).",
+    "Não foi localizada fonte independente que cite a Portaria nº 2.041 nas buscas feitas; duas páginas de terceiros abertas (Guia Trabalhista e Diário do Pará) não a mencionam.",
+    "A página foi atualizada em 27/11/2026 12h01; não foi possível identificar o que mudou, e não há indício de fato novo material.",
+    "Não foram verificados os atos relacionados citados pelo pesquisador (notícia do MTE de 24/11/2026, liminar do STF nas ADIs 8.041 e 8.042).",
+    "A página não traz regra específica para estabelecimentos de saúde; 'saúde' aparece apenas como 'segurança e saúde no trabalho'.",
+    "Não há trecho literal registrado que sustente: o número da portaria (2.041), o Decreto nº 13.173/2026 e a EC nº 141/2026, o limite de 8 horas diárias e 42 horas semanais com dois repousos a partir de 16/12/2026, os divisores do salário-hora (220/210/200), a aplicação do acréscimo de 16,667% aos horistas, a regra sobre cláusulas coletivas e as menções a 12x36, PGR (NR-01) e atividades insalubres. Esses pontos foram retirados do texto ou tratados como não confirmados."
+  ],
+  "claim_sources": [
+    {
+      "claim": "A portaria foi publicada na segunda-feira, 23/11/2026, em edição especial do Diário Oficial da União, segundo notícia oficial do MTE.",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2"
+    },
+    {
+      "claim": "Em 16 de dezembro de 2027, o limite semanal será reduzido para 40 horas.",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2"
+    },
+    {
+      "claim": "O saldo do banco de horas acumulado até 15 de dezembro de 2026 será compensado ou pago.",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2"
+    },
+    {
+      "claim": "Nos serviços que exigem trabalho aos domingos, deverá ser organizada mensalmente uma escala de revezamento.",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2"
+    },
+    {
+      "claim": "A notícia menciona acréscimo de 16,667% sobre o salário-hora normal.",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2"
+    }
+  ]
+}

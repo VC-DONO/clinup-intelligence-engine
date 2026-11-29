@@ -1,0 +1,70 @@
+{
+  "category": "Regulação",
+  "management_areas": [
+    "Pessoas e departamento pessoal",
+    "Jornada e escalas de trabalho",
+    "Finanças e folha de pagamento",
+    "Conformidade trabalhista e SST",
+    "Agenda e capacidade de atendimento"
+  ],
+  "audience_profiles": [
+    "Consultório pequeno",
+    "Clínica com equipe",
+    "Clínica em expansão",
+    "Rede/grupo",
+    "Clínica odontológica",
+    "Clínica médica",
+    "Clínica multiprofissional"
+  ],
+  "specialties": [],
+  "regions": [
+    "Brasil"
+  ],
+  "decision": "act_now",
+  "justification": "Fato: a Portaria MTE nº 2.041 foi publicada em 23/11/2026 (edição especial do DOU) e torna exigíveis, a partir de 16/12/2026, a jornada normal de até 8 horas diárias e 42 horas semanais com dois repousos semanais; em 16/12/2027 o limite cai para 40 horas. Cláusulas coletivas incompatíveis deixam de produzir efeitos nessa data e o saldo de banco de horas acumulado até 15/12/2026 será compensado ou pago. Interpretação: há prazo concreto e curto (pouco mais de três semanas) e risco de passivo trabalhista para clínicas com empregados celetistas em 44 horas ou escala 6x1, o que justifica agir já. Ressalva: a verificação se baseia apenas na notícia oficial do MTE, sem leitura do texto integral no DOU e sem confirmação independente; a existência e o alcance de liminar do STF citada (ADIs 8.041 e 8.042) não foram verificados. Por isso, as ações imediatas são de levantamento, simulação e validação com assessoria, deixando alterações contratuais definitivas para depois da conferência do texto publicado. Profissionais autônomos e clínicas sem empregados CLT não são alcançados por este ponto.",
+  "actions": [
+    "Imediato (esta semana): listar todos os empregados celetistas com função, tipo de remuneração (mensalista ou horista), jornada contratual, escala atual (6x1, 5x2, 12x36, domingos) e eventual atividade insalubre.",
+    "Imediato: pedir ao contador ou advogado trabalhista a leitura do texto integral da Portaria nº 2.041 no DOU e a confirmação da situação das ADIs 8.041 e 8.042 antes de alterar contratos de forma definitiva.",
+    "Imediato: extrair o saldo individual do banco de horas e provisionar o valor, planejando com a assessoria a compensação ou o pagamento do saldo acumulado até 15/12/2026.",
+    "Em 7 dias: redesenhar as escalas para no máximo 8 horas diárias, 42 horas semanais e dois repousos semanais, já simulando uma versão de 40 horas para evitar refazer a escala em 2027; ajustar a grade de atendimento quando a cobertura não fechar.",
+    "Em 7 dias: simular o custo da folha com os divisores 210 e 200, comparando três caminhos para cobrir as horas que faltarem: horas extras, nova contratação e redução ou reorganização do horário de atendimento. Fórmula: salário-hora = salário mensal ÷ divisor; custo adicional mensal ≈ horas de cobertura faltantes × salário-hora × (1 + adicional de hora extra aplicável). Exemplo explicitamente hipotético: salário de R$ 2.200 resulta em R$ 10,00/h com divisor 220, cerca de R$ 10,48/h com 210 e R$ 11,00/h com 200, caso o salário mensal seja mantido (a entrada não confirma regra sobre manutenção salarial).",
+    "Em 7 dias: revisar com o sindicato patronal ou advogado as cláusulas de jornada e compensação da convenção ou acordo coletivo aplicável e identificar quais deixam de valer em 16/12/2026.",
+    "Até 16/12/2026: comunicar as novas escalas à equipe, atualizar controle de ponto e, para serviços com trabalho aos domingos, publicar a escala mensal de revezamento.",
+    "Em 30 dias: solicitar ao responsável por SST a revisão do PGR (NR-01) alinhada às novas jornadas e verificar a situação de prorrogação de jornada em atividades insalubres (art. 64 da Portaria MTP nº 671/2021).",
+    "Em 30 dias: revisar precificação de procedimentos e condições com convênios à luz do novo custo por hora, e planejar orçamento de 2027 considerando a etapa de 40 horas."
+  ],
+  "indicators": [
+    "Número de empregados celetistas com jornada acima de 42 horas semanais ou em escala 6x1 antes e depois de 16/12/2026",
+    "Horas de cobertura de atendimento por semana antes e depois da nova escala",
+    "Custo mensal de folha e de horas extras projetado e realizado (dezembro de 2026 e 2027)",
+    "Variação percentual do salário-hora por função com divisores 210 e 200",
+    "Saldo total de banco de horas (horas e reais) quitado ou com plano até 15/12/2026",
+    "Número de cláusulas coletivas revisadas e de cláusulas identificadas como sem efeito",
+    "PGR revisado e datado após 23/11/2026; escala mensal de revezamento dominical publicada"
+  ],
+  "data_needed": [
+    "Texto integral da Portaria nº 2.041 publicado no DOU, especialmente regras sobre 12x36, revezamento dominical, PGR, insalubridade e forma e prazo de compensação ou pagamento do banco de horas",
+    "Confirmação da existência e do alcance da liminar do STF nas ADIs 8.041 e 8.042 e do conteúdo da notícia do MTE de 24/11/2026",
+    "Regra sobre manutenção ou não do salário mensal com a redução da jornada",
+    "Quadro de pessoal da clínica: funções, jornadas, escalas, salários, horistas e saldo de banco de horas",
+    "Convenção ou acordo coletivo aplicável e suas cláusulas de jornada",
+    "Horário de funcionamento e demanda real por faixa horária e dia da semana",
+    "Existência de regra específica para estabelecimentos de saúde (não localizada na fonte verificada)"
+  ],
+  "assumptions": [
+    "A notícia oficial do MTE reflete fielmente o texto publicado no DOU.",
+    "As datas de exigibilidade (16/12/2026 e 16/12/2027) não serão alteradas por decisão judicial ou ato posterior até a data de vigência; isso não foi verificado.",
+    "A clínica tem empregados celetistas; para autônomos, sócios sem empregados ou equipes apenas PJ, as ações não se aplicam.",
+    "O exemplo de salário-hora é hipotético e supõe manutenção do salário mensal, ponto não confirmado pela entrada.",
+    "Não há regra setorial diferenciada para saúde, conforme a fonte verificada, mas isso pode mudar após leitura do texto integral."
+  ],
+  "uncertainty": "medium",
+  "scores": {
+    "management_impact": 4,
+    "urgency": 5,
+    "audience_relevance": 4,
+    "evidence_strength": 3,
+    "practical_utility": 4,
+    "strategic_novelty": 3
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "category": "Regulação",
+  "management_areas": ["Regulação e conformidade", "Contratos com operadoras", "Faturamento e convênios", "Relações institucionais"],
+  "audience_profiles": ["Clínica com equipe", "Clínica em expansão", "Rede/grupo", "Clínica multiprofissional", "Clínica médica", "Clínica odontológica", "Consultório pequeno"],
+  "specialties": ["Todas as especialidades que atendem por convênio"],
+  "regions": ["Brasil"],
+  "decision": "evaluate_opportunity",
+  "justification": "Fato: a Diretoria Colegiada da ANS aprovou, em 24/11/2026, a abertura de audiência pública sobre proposta de nova resolução normativa de contratualização entre operadoras e prestadores (Processo nº 33910.000171/2025-91). Fato parcialmente confirmado (fonte secundária que reproduz o DOU): a audiência ocorre em 7/12/2026, das 14h às 18h, pelo Microsoft Teams, com inscrição eletrônica prévia até 17h de 6/12/2026. Interpretação: há uma janela concreta e curta para prestadores se manifestarem enquanto o texto é minuta, mas a participação é consultiva e o conteúdo da minuta não foi acessado, de modo que não é possível afirmar impacto financeiro ou operacional. Por isso a decisão é avaliar a oportunidade de participar (diretamente ou via entidade de classe) até o prazo de inscrição, sem alterar contratos ou práticas com base apenas na existência da audiência.",
+  "actions": [
+    "Imediato (até 6/12/2026, antes das 17h): confirmar na página de audiências públicas da ANS ou no DOU o Aviso de Audiência Pública nº 72, data, horário e forma de inscrição, pois esses dados vêm de uma única fonte secundária.",
+    "Imediato: decidir se a clínica se inscreve diretamente ou se aciona conselho, sindicato ou associação da especialidade para levar contribuição conjunta; para pequenos prestadores, a via da entidade tende a ter mais alcance (hipótese).",
+    "Imediato: tentar obter a minuta da proposta; sem ela, limitar a contribuição a problemas concretos já vividos nos contratos com operadoras.",
+    "7 dias: listar os contratos ativos com operadoras e consolidar em um único documento as principais dificuldades dos últimos meses (cláusulas, prazos de pagamento, critérios de reajuste, glosas, atrasos), com exemplos documentados.",
+    "30 dias: acompanhar a tramitação do processo na ANS e o relatório da audiência; quando houver texto, comparar a minuta com os contratos vigentes e estimar impacto com a fórmula: impacto mensal = receita mensal de convênios afetada x variação esperada (prazo, glosa ou reajuste). Exemplo hipotético: se R$ X de receita mensal for de convênios e a regra reduzir glosas em Y%, o ganho seria X x taxa de glosa atual x Y%.",
+    "Não renegociar nem alterar contratos ou práticas com base apenas na audiência: trata-se de minuta, sem efeito obrigatório."
+  ],
+  "indicators": [
+    "Inscrição realizada dentro do prazo (sim/não) ou contribuição encaminhada via entidade representativa.",
+    "Percentual de contratos com operadoras mapeados e revisados.",
+    "Taxa de glosa por operadora (valor glosado / valor faturado) nos últimos meses.",
+    "Prazo médio de recebimento por operadora (dias entre faturamento e pagamento).",
+    "Participação dos convênios na receita total da clínica.",
+    "Publicação de relatório da audiência ou de nova versão da minuta pela ANS."
+  ],
+  "data_needed": [
+    "Confirmação no DOU ou na página da ANS do Aviso de Audiência Pública nº 72, data, horário e prazo de inscrição.",
+    "Texto da minuta da nova resolução normativa (temas tratados: glosas, prazos de pagamento, reajuste ou outros).",
+    "Calendário da ANS para eventual aprovação e vigência da norma.",
+    "Receita mensal da clínica proveniente de convênios, por operadora.",
+    "Histórico interno de glosas, atrasos de pagamento e reajustes por operadora.",
+    "Posição da entidade de classe da especialidade sobre a proposta."
+  ],
+  "assumptions": [
+    "Hipótese: os dados de data, horário e prazo de inscrição divulgados pela Atlas Público refletem fielmente o DOU.",
+    "Hipótese: a minuta trata de temas relevantes para a relação comercial entre clínicas e operadoras; o conteúdo não foi verificado, e a informação de que vedaria glosa de procedimentos autorizados não foi confirmada.",
+    "Hipótese: entidades representativas de prestadores participarão da audiência e podem levar contribuições de pequenos prestadores.",
+    "A divergência '64ª' versus '646ª' no cabeçalho da pauta oficial é tratada como erro tipográfico, sem efeito sobre o fato central."
+  ],
+  "uncertainty": "high",
+  "scores": {
+    "management_impact": 2,
+    "urgency": 3,
+    "audience_relevance": 3,
+    "evidence_strength": 3,
+    "practical_utility": 3,
+    "strategic_novelty": 2
+  }
+}

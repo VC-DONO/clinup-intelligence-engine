@@ -1,0 +1,37 @@
+{
+  "no_material_opportunity": false,
+  "opportunities": [
+    {
+      "opportunity": "Participar da audiência pública para apresentar à ANS a perspectiva de clínicas e consultórios sobre a contratualização com operadoras, enquanto a proposta ainda está em fase consultiva. Interpretação: a etapa de minuta é o momento em que prestadores podem influenciar o texto; o efeito das manifestações não é garantido, porque a participação é consultiva e a decisão final cabe à ANS.",
+      "evidence": "Fato: a pauta oficial da 646ª Reunião Ordinária da Diretoria Colegiada (24/11/2026) registra a aprovação da abertura de audiência pública para 'colher subsídios relacionados à proposta de nova resolução normativa sobre a contratualização entre' operadoras e prestadores (Processo nº 33910.000171/2025-91). Data (7/12/2026, 14h às 18h, Microsoft Teams) e inscrição (até 17h de 6/12/2026) vêm apenas da Atlas Público, que reproduz o DOU; o ato original não foi aberto (parcialmente confirmado).",
+      "beneficiaries": [
+        "Clínicas e consultórios credenciados a operadoras de planos de saúde",
+        "Clínicas multiprofissionais com volume relevante de atendimento por convênio",
+        "Entidades representativas de prestadores (associações e conselhos) que possam falar em nome de pequenos prestadores"
+      ],
+      "capture_conditions": "Confirmar data, horário e forma de inscrição diretamente na página de audiências públicas da ANS ou no DOU antes de agir, pois esses dados não foram verificados na fonte primária; fazer a inscrição dentro do prazo informado; ter acesso ao conteúdo da minuta para preparar contribuição pertinente; apresentar pontos concretos baseados na experiência do próprio negócio com contratos de operadoras. Pequenos prestadores provavelmente terão mais alcance atuando por meio de entidades representativas (hipótese).",
+      "first_step": "Acessar a página de audiências públicas da ANS, conferir o Aviso de Audiência Pública nº 72 e o prazo de inscrição e, se confirmado, inscrever-se ou contatar a entidade representativa da categoria para alinhar uma contribuição conjunta.",
+      "metric": "Inscrição realizada dentro do prazo e contribuição (oral ou escrita) registrada; posteriormente, verificar se os pontos apresentados aparecem no relatório da audiência ou no texto final da norma.",
+      "horizon": "Imediato (até a audiência informada para 7/12/2026); efeitos sobre o texto final, se houver, dependem do calendário da ANS, que não foi divulgado nas fontes disponíveis."
+    },
+    {
+      "opportunity": "Usar o momento de revisão regulatória para levantar e organizar internamente os problemas atuais nos contratos com operadoras (cláusulas, prazos, critérios de reajuste, glosas), preparando a clínica para negociar ou se adequar quando a norma for definida. Recomendação de gestão: o benefício é de preparação, não de ganho garantido, já que o conteúdo da proposta não é conhecido.",
+      "evidence": "Fato: existe processo formal na ANS para nova resolução normativa sobre contratualização entre operadoras e prestadores, em fase de audiência pública. Limitação: o conteúdo da minuta não foi acessado; não foi verificado se ela trata de glosas, prazos de pagamento ou reajuste.",
+      "beneficiaries": [
+        "Gestores de clínicas e consultórios que atendem convênios",
+        "Responsáveis administrativos e de faturamento de clínicas"
+      ],
+      "capture_conditions": "Ter os contratos vigentes com operadoras organizados e histórico de ocorrências (por exemplo, glosas e atrasos) documentado; acompanhar a publicação da minuta e da norma final para comparar com os contratos atuais. Só há benefício concreto se a norma final trouxer regras aplicáveis aos pontos levantados, o que não pode ser afirmado hoje.",
+      "first_step": "Listar os contratos ativos com operadoras e reunir, em um único documento, as principais dificuldades contratuais e operacionais dos últimos meses.",
+      "metric": "Percentual de contratos com operadoras revisados e mapeados; existência de registro consolidado de ocorrências pronto para uso em negociação ou contribuição regulatória.",
+      "horizon": "Curto prazo (semanas) para o levantamento interno; o aproveitamento depende da aprovação e da vigência da norma, sem data conhecida."
+    }
+  ],
+  "cannot_conclude": [
+    "Não é possível concluir quais regras a minuta propõe (glosas, prazos de pagamento, reajuste de prestadores ou outros temas), porque o conteúdo não foi acessado; a informação de que a revisão vedaria glosa de procedimentos autorizados não foi verificada.",
+    "Não é possível afirmar benefício financeiro ou operacional para clínicas: a proposta é uma minuta em discussão, não é norma aprovada nem vigente, e pode ser alterada ou não aprovada.",
+    "Número do aviso, data, horário e prazo de inscrição constam apenas de fonte secundária (Atlas Público) que reproduz o DOU; o ato original não foi aberto.",
+    "Não há data prevista conhecida para aprovação ou entrada em vigor da eventual nova resolução normativa.",
+    "A pauta oficial apresenta divergência no cabeçalho ('64ª' versus '646ª' Reunião Ordinária), tratada como erro tipográfico sem efeito sobre o fato central."
+  ]
+}

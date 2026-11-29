@@ -1,0 +1,13 @@
+{
+  "signals": [
+    {
+      "organization": "Grupo Sabin (Sabin Clinic, com atendimento por profissionais da Amparo Saúde)",
+      "move": "Fato (segundo o NeoFeed, com base em informações da empresa): lançamento do Sabin Clinic, serviço de saúde metabólica com pacotes de avaliação clínica, consultas, acompanhamento médico e exames e, se preciso, entrega das canetas emagrecedoras na casa do paciente. Preço público informado: planos mensais de R$ 1,2 mil a R$ 2,7 mil, dependendo do caso, considerando ciclo de três meses; a matéria não diz se o medicamento está incluído. Início em Brasília, com plano declarado de expansão gradual a outras regiões a cada dois meses a partir de 2027. A empresa informa investimento de R$ 5 milhões e projeta receita de R$ 100 milhões em cinco anos; o Sabin tem hoje 377 unidades em 15 estados e no Distrito Federal.",
+      "source_url": "https://neofeed.com.br/negocios/sabin-entra-na-disputa-das-canetas-emagrecedoras-com-nova-unidade",
+      "event_id": "sabin-clinic-lancamento-saude-metabolica-glp1",
+      "competition": "direct",
+      "confirmation": "Fonte única: matéria do NeoFeed baseada em informações da própria empresa. Preços, investimento e projeção de receita são declarações do Sabin, não resultados verificados; a projeção de R$ 100 milhões é meta da empresa, não prova de desempenho. A inclusão do medicamento no preço não foi informada.",
+      "implication": "Interpretação: um grupo de medicina diagnóstica com rede ampla passa a oferecer acompanhamento metabólico em pacote mensal, com preço público e conveniência (exames, consultas e entrega em casa), concorrendo diretamente com consultórios de endocrinologia, nutrição e clínicas de emagrecimento, inicialmente em Brasília. Hipótese: se a expansão declarada ocorrer, a referência de preço em pacote pode influenciar a percepção dos pacientes sobre o valor de acompanhamentos avulsos em outras regiões. Recomendação: clínicas desse segmento podem revisar a clareza da própria oferta (o que inclui, periodicidade, preço) e acompanhar se e onde o serviço será efetivamente lançado, sem tomar a projeção da empresa como dado de mercado."
+    }
+  ]
+}

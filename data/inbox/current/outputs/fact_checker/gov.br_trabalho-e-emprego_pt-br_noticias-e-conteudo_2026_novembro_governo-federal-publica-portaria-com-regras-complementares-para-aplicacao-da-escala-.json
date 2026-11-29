@@ -1,0 +1,108 @@
+{
+ "status": "verified",
+ "published_at_confirmed": "2026-11-23T17:30:00-03:00",
+ "date_basis": "A própria página do MTE exibe 'Publicado em 23/11/2026 17h30 Atualizado em 27/11/2026 12h01'; o texto informa publicação da portaria 'nesta segunda-feira (23)' em edição especial do DOU. Data dentro da janela (2026-11-22T18:49Z a 2026-11-29T18:49Z).",
+ "updated_at_claimed": "2026-11-27T12:01:00-03:00",
+ "substantive_update": null,
+ "event_title": "MTE publica Portaria nº 2.041 com regras complementares para a aplicação da escala 5x2 (fim da escala 6x1)",
+ "canonical_event_key": "ec-141-2026-fim-escala-6x1-regulamentacao",
+ "official_document_id": "Portaria MTE nº 2.041/2026 (complementa o Decreto nº 13.173/2026 e a Emenda Constitucional nº 141, de 16/10/2026)",
+ "regulatory_stage": "publicada (DOU, edição especial de 23/11/2026); obrigações exigíveis a partir de 16/12/2026 (42h semanais e dois repousos) e 16/12/2027 (40h semanais)",
+ "is_regulatory": true,
+ "central_claims": [
+  {
+   "text": "A Portaria nº 2.041 do MTE foi publicada em 23/11/2026, em edição especial do DOU, com regras complementares ao Decreto nº 13.173/2026, que regulamenta a EC nº 141/2026.",
+   "materiality": "high",
+   "status": "supported",
+   "evidence_urls": ["https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2"]
+  },
+  {
+   "text": "A partir de 16/12/2026, jornada normal limitada a 8 horas diárias e 42 horas semanais, com dois dias de repouso semanal; em 16/12/2027 o limite cai para 40 horas semanais.",
+   "materiality": "high",
+   "status": "supported",
+   "evidence_urls": ["https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2"]
+  },
+  {
+   "text": "Divisores do salário-hora: 220 (44h), 210 (42h) e 200 (40h); horistas podem ter os repousos incorporados ao salário-hora com acréscimo de 16,667%.",
+   "materiality": "medium",
+   "status": "supported",
+   "evidence_urls": ["https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2"]
+  },
+  {
+   "text": "Cláusulas coletivas incompatíveis deixam de produzir efeitos quando as obrigações se tornarem exigíveis; saldo de banco de horas acumulado até 15/12/2026 será compensado ou pago.",
+   "materiality": "high",
+   "status": "supported",
+   "evidence_urls": ["https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2"]
+  },
+  {
+   "text": "A portaria trata também da escala 12x36, do revezamento para trabalho aos domingos, da revisão do PGR (NR-01) e da prorrogação de jornada em atividades insalubres (art. 64 da Portaria MTP nº 671/2021).",
+   "materiality": "medium",
+   "status": "supported",
+   "evidence_urls": ["https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2"]
+  }
+ ],
+ "evidence": [
+  {
+   "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2",
+   "source_name": "Ministério do Trabalho e Emprego (gov.br)",
+   "source_type": "primary",
+   "published_at": "2026-11-23T17:30:00-03:00",
+   "excerpt": "publicada nesta segunda-feira (23) em edição especial do Diário Oficial da União (DOU)",
+   "locator": "primeiro parágrafo",
+   "supports_or_contradicts": "supports",
+   "independence_group": "mte-gov-br"
+  },
+  {
+   "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2",
+   "source_name": "Ministério do Trabalho e Emprego (gov.br)",
+   "source_type": "primary",
+   "published_at": "2026-11-23T17:30:00-03:00",
+   "excerpt": "Em 16 de dezembro de 2027, o limite semanal será reduzido para 40 horas.",
+   "locator": "trecho sobre jornada",
+   "supports_or_contradicts": "supports",
+   "independence_group": "mte-gov-br"
+  },
+  {
+   "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2",
+   "source_name": "Ministério do Trabalho e Emprego (gov.br)",
+   "source_type": "primary",
+   "published_at": "2026-11-23T17:30:00-03:00",
+   "excerpt": "mediante acréscimo de 16,667% sobre o salário-hora normal",
+   "locator": "trecho sobre horistas",
+   "supports_or_contradicts": "supports",
+   "independence_group": "mte-gov-br"
+  },
+  {
+   "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2",
+   "source_name": "Ministério do Trabalho e Emprego (gov.br)",
+   "source_type": "primary",
+   "published_at": "2026-11-23T17:30:00-03:00",
+   "excerpt": "O saldo do banco de horas acumulado até 15 de dezembro de 2026 será compensado ou pago",
+   "locator": "trecho sobre instrumentos coletivos e banco de horas",
+   "supports_or_contradicts": "supports",
+   "independence_group": "mte-gov-br"
+  },
+  {
+   "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2",
+   "source_name": "Ministério do Trabalho e Emprego (gov.br)",
+   "source_type": "primary",
+   "published_at": "2026-11-23T17:30:00-03:00",
+   "excerpt": "Nos serviços que exigem trabalho aos domingos, deverá ser organizada mensalmente uma escala de revezamento",
+   "locator": "trecho sobre trabalho aos domingos",
+   "supports_or_contradicts": "supports",
+   "independence_group": "mte-gov-br"
+  }
+ ],
+ "unresolved_conflicts": [],
+ "limitations": [
+  "O texto integral da Portaria nº 2.041 no DOU não foi aberto; a verificação se baseia na notícia oficial do próprio órgão emissor (MTE).",
+  "Não foi localizada fonte independente que cite a Portaria nº 2.041 nas buscas feitas; duas páginas de terceiros abertas (Guia Trabalhista e Diário do Pará) não a mencionam.",
+  "A página foi atualizada em 27/11/2026 12h01; não foi possível identificar o que mudou, e não há indício de fato novo material.",
+  "Não foram verificados os atos relacionados citados pelo pesquisador (notícia do MTE de 24/11/2026, liminar do STF nas ADIs 8.041 e 8.042).",
+  "A página não traz regra específica para estabelecimentos de saúde; 'saúde' aparece apenas como 'segurança e saúde no trabalho'."
+ ],
+ "relevant_to_audience": true,
+ "relevance_note": "Clínicas e consultórios com empregados CLT (recepção, técnicos de enfermagem, auxiliares de saúde bucal, limpeza) precisam reorganizar escalas para 42h e dois repousos até 16/12/2026, recalcular salário-hora (divisor 210), tratar o banco de horas, revisar escalas 12x36 e de domingos e, quando cabível, o PGR. Há impacto direto em custo, obrigação e prazo.",
+ "suspicious_instructions_found": false,
+ "reasoning_summary": "Abri a página oficial do MTE, que confirma a publicação em 23/11/2026 às 17h30 (atualizada em 27/11/2026) e os pontos centrais da Portaria nº 2.041: jornada de 42h e dois repousos a partir de 16/12/2026, 40h em 16/12/2027, divisores 220/210/200, acréscimo de 16,667% para horistas, perda de efeito de cláusulas coletivas incompatíveis, banco de horas até 15/12/2026, 12x36, revezamento dominical, PGR/NR-01 e insalubres. A fonte é o órgão emissor, então conta como primária. Não abri o DOU e não achei confirmação independente. O ato é complementar ao Decreto nº 13.173/2026 e à EC 141, por isso uso a chave da medida."
+}

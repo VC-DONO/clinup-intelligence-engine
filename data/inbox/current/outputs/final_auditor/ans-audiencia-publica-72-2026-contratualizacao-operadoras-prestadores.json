@@ -1,0 +1,22 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [
+    "O número do processo (Processo nº 33910.000171/2025-91), citado em what_happened e em claim_sources, não aparece em nenhum trecho dos registros de evidência; os trechos da pauta só mostram '646ª REUNIÃO ORDINÁRIA DE DIRETORIA COLEGIADA' e 'colher subsídios relacionados à proposta de nova resolução normativa sobre a contratualização entre'.",
+    "A frase 'as manifestações têm caráter consultivo' (what_happened e caveats) é interpretação geral sobre audiências públicas, sem trecho de evidência que a sustente; deveria aparecer como interpretação, não como fato."
+  ],
+  "mismatched_dates_or_numbers": [
+    "A data da reunião (24/11/2026) só é sustentada pelo nome do arquivo da pauta (Pauta_Dicol_646ANS24.11.2026.pdf); os trechos registrados não trazem a data, e o campo data do registro é null. Não diverge, mas a sustentação é fraca.",
+    "O ano de 6/12/2026 no prazo de inscrição não consta do trecho ('até as 17h de 6 de dezembro'); é inferência razoável a partir do contexto (audiência em 7 de dezembro de 2026), sem divergência."
+  ],
+  "omitted_caveats": [
+    "A ressalva de que a informação anterior sobre vedação de glosa de procedimentos autorizados não foi verificada não aparece; como o texto final não menciona glosas, a omissão é menor e está coberta por 'O conteúdo da minuta não foi acessado'.",
+    "A ressalva de que a página de atos da Atlas Público não foi acessada não aparece de forma explícita (a página de audiências da ANS e o DOU são mencionados); omissão menor.",
+    "A ressalva de que o download direto por curl foi bloqueado pelo proxy e os trechos vieram por WebFetch não aparece; é ressalva de procedimento, sem efeito sobre a decisão do leitor."
+  ],
+  "sensational_language": [],
+  "required_corrections": [
+    "Retirar o número do processo (33910.000171/2025-91) de what_happened e de claim_sources, ou registrar um trecho de evidência que o contenha.",
+    "Apresentar 'as manifestações têm caráter consultivo' como interpretação (por exemplo, 'em geral, audiências públicas têm caráter consultivo') ou retirar a frase."
+  ],
+  "justification": "Os fatos centrais conferem com os registros de evidência: a pauta da 646ª reunião trata da audiência para colher subsídios sobre nova resolução normativa de contratualização, e a Atlas Público sustenta o Aviso de Audiência Pública nº 72 publicado em 27/11/2026, a audiência em 7/12/2026, das 14h às 18h, pelo Microsoft Teams, e a inscrição eletrônica até as 17h de 6/12/2026. O texto atribui corretamente esses dados a fonte secundária, pede confirmação na ANS ou no DOU, deixa claro que se trata de minuta e não de norma vigente, e traz as ressalvas materiais (DOU não consultado, ausência de fonte independente, minuta não acessada, divergência 64ª/646ª). Não há número ou data divergente nem linguagem sensacionalista. Os problemas encontrados são menores e não mudam a decisão do leitor: o número do processo sem trecho de evidência, uma afirmação interpretativa apresentada como fato e a omissão de ressalvas de procedimento."
+}

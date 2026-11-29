@@ -1,0 +1,73 @@
+{
+  "candidates": [
+    {
+      "title": "Sabin entra na disputa das canetas emagrecedoras com nova unidade",
+      "url": "https://neofeed.com.br/negocios/sabin-entra-na-disputa-das-canetas-emagrecedoras-com-nova-unidade",
+      "publisher": "NeoFeed",
+      "publisher_type": "news_outlet",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-23T18:16:00-03:00",
+      "updated_at_claimed": "2026-11-24",
+      "summary": "Fato: o Grupo Sabin lançou a Sabin Clinic, unidade digital que vende pacotes de saúde metabólica com avaliação clínica, teleconsultas com endocrinologista, nutricionista e enfermagem, exames (coleta ou medição em casa) e prescrição, venda e entrega de medicamentos GLP-1, com o custo do remédio incluído no plano. Os planos mensais vão de R$ 1,2 mil a R$ 2,7 mil, em ciclo de três meses. O investimento foi de cerca de R$ 5 milhões. O lançamento é em Brasília, com expansão prevista a cada dois meses em 2027 para outras regiões onde o grupo atua (377 unidades em 15 estados e DF). A meta é R$ 100 milhões de receita em cinco anos. A equipe vem da Amparo Saúde e da Rita Saúde, empresas do grupo. Segundo a matéria, a Dasa anunciou oferta semelhante cerca de dois meses antes. A matéria cita estimativa do Itaú BBA de R$ 27 bilhões para o mercado de canetas GLP-1 em 2026.",
+      "topic_categories": [
+        "novos_modelos_de_negocio",
+        "assinatura_saude",
+        "concorrencia",
+        "glp1_obesidade",
+        "telemedicina"
+      ],
+      "relevance_rationale": "Um grande grupo de diagnóstico passa a vender acompanhamento de obesidade em pacote mensal fechado, com consulta, exames e medicamento juntos. Isso compete diretamente com endocrinologistas, nutricionistas e clínicas de emagrecimento, e define um preço de referência (R$ 1,2 mil a R$ 2,7 mil por mês) para quem pensa em oferecer programas por assinatura.",
+      "republication_of_url": null
+    },
+    {
+      "title": "Healthtech usa IA para evitar glosas em clínicas médicas e abre primeira rodada de investimentos",
+      "url": "https://saudedigitalnews.com.br/24/11/2026/healthtech-usa-ia-para-evitar-glosas-em-clinicas-medicas-e-abre-primeira-rodada-de-investimentos/",
+      "publisher": "Saúde Digital News",
+      "publisher_type": "trade_press",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-24T19:14:51Z",
+      "updated_at_claimed": null,
+      "summary": "Fato, com números informados pela própria empresa: a Skedia, que se apresenta como 'Financial OS' para prestadores de saúde, usa IA para ler e validar guias, apontar inconsistências, conciliar com a agenda e priorizar exceções de faturamento. Pelo sistema passaram R$ 130 milhões em consultas, exames e procedimentos desde fevereiro de 2026. A empresa diz ter 'protegido' mais de R$ 2 milhões em receita e identificado mais de R$ 70 mil em risco de glosa em três meses. Está em cerca de 20 unidades de saúde e abre sua primeira rodada externa, sem valor, valuation ou investidores divulgados. Ressalva: a busca mostrou matérias sobre a mesma rodada em outros veículos (por exemplo, tvsimbrasil.com.br, com 19/11/2026 no endereço, e startupi.com.br). Essas páginas não foram abertas, e a primeira publicação pode ser anterior à janela.",
+      "topic_categories": [
+        "healthtech",
+        "investimento",
+        "faturamento_glosas",
+        "inteligencia_artificial"
+      ],
+      "relevance_rationale": "Glosa é perda direta de receita para clínicas que atendem convênio. O item mostra que já existem ferramentas de IA para auditar guias antes do envio, uma alternativa ou complemento à equipe de faturamento. Os resultados são da própria empresa e não têm verificação independente.",
+      "republication_of_url": null
+    },
+    {
+      "title": "EQUASENS enters into exclusive negotiations to acquire a majority stake in Synapse Medicine, the developer of MedGPT and a pharmaceutical database",
+      "url": "https://www.globenewswire.com/news-release/2026/11/25/3410003/0/en/equasens-enters-into-exclusive-negotiations-to-acquire-a-majority-stake-in-synapse-medicine-the-developer-of-medgpt-and-a-pharmaceutical-database.html",
+      "publisher": "EQUASENS (comunicado via GlobeNewswire)",
+      "publisher_type": "company",
+      "language": "en",
+      "region": "European Union",
+      "published_at_claimed": "2026-11-25T02:00:00-05:00",
+      "updated_at_claimed": null,
+      "summary": "Fato: a francesa EQUASENS, empresa de software de saúde listada na Euronext Paris, entrou em negociação exclusiva para adquirir participação majoritária na Synapse Medicine (Bordeaux, 2017). Percentual e preço não foram divulgados. A Synapse tem base de medicamentos certificada pela HAS, apoio à prescrição e à dispensação integrado a softwares de saúde e o MedGPT, assistente de IA generativa para clínicos que se conecta ao prontuário, funciona em oito idiomas e segue as diretrizes de cada país. Segundo o comunicado, o MedGPT está hospedado na França em infraestrutura HDS e seus dados não são usados para treinar modelos gerais. A empresa informa mais de 400 mil profissionais usuários (consultórios e instituições), presença em dez países europeus e um produto de e-prescrição certificado EPCS nos EUA.",
+      "topic_categories": [
+        "fusoes_aquisicoes",
+        "healthtech",
+        "inteligencia_artificial",
+        "prescricao_eletronica",
+        "tendencia_internacional"
+      ],
+      "relevance_rationale": "Interpretação: o negócio é um sinal de consolidação internacional. Fornecedores de software de gestão e prontuário estão comprando assistentes de IA clínica e bases de medicamentos para embuti-los no produto. Fornecedores de prontuário e prescrição no Brasil podem seguir o mesmo caminho, o que muda preço, dependência de fornecedor e exigências de proteção de dados (LGPD) para consultórios. É uma hipótese, sem evidência de movimento equivalente no Brasil.",
+      "republication_of_url": null
+    }
+  ],
+  "coverage_gaps": [
+    "Aquisições e fusões de redes de clínicas no Brasil dentro da janela: os negócios encontrados (Hapvida colocando à venda pacote de 8 hospitais e 21 clínicas em 18/11; FleuryOnco em 11/11; plano de 1.000 clínicas odontológicas próprias do Grupo ICOM em 09/11; Clínica SiM criando holding em 06/11; recuperação extrajudicial da Oncoclínicas com foco ambulatorial em 21/11) estão fora da janela.",
+    "Valor Econômico e Pipeline: sem acesso a matérias datadas na janela.",
+    "Fierce Healthcare e Modern Healthcare: a home do Fierce lida estava em versão antiga (cache) e não mostrou itens da janela. Negócios dos EUA vistos em agregadores (Inovalon/DrFirst em 11/11, Hone Health em 18/11, Wolters Kluwer/AgileMD em 13/11) estão fora da janela.",
+    "NHS England e Reino Unido: nenhum item datado na janela com impacto claro para clínicas privadas brasileiras foi confirmado (as páginas da GPonline e do Futuro da Saúde deram erro ao abrir).",
+    "CMS.gov: a regra final do Physician Fee Schedule 2027 saiu antes da janela. O anúncio da terceira rodada de negociação de preços de medicamentos do Medicare (STAT, 23/11) foi descartado por não ter mecanismo direto para clínicas no Brasil.",
+    "Cartões de desconto e clínicas populares: nenhum fato novo na janela. O chamamento da ANS é de junho a agosto de 2026, e a matéria do Futuro da Saúde sobre o tema não abriu.",
+    "Estudos clínicos que mudam demanda ou operação: nenhum estudo revisado por pares dentro da janela foi confirmado. A pesquisa sobre anúncios de GLP-1 (STAT, 25/11) foi descartada por impacto incerto.",
+    "América Latina (México, Colômbia, Chile): nenhum negócio de clínicas confirmado na janela. A compra da Banmédica pela Patria foi assinada no fim de novembro de 2025, conforme matéria de janeiro de 2026."
+  ]
+}

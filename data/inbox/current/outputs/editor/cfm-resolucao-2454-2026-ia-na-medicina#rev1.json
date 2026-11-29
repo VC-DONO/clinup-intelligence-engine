@@ -1,0 +1,51 @@
+{
+  "headline": "Regra do CFM sobre IA na medicina, em vigor desde 26/08/2026, prevê registro em prontuário e informação ao paciente",
+  "what_happened": "Segundo notícia oficial do portal do CFM, desde 26 de agosto de 2026 está em vigor resolução do conselho (identificada como nº 2.454/2026; número não conferido no texto do DOU) que regula o uso de IA como apoio à decisão médica: o médico deve registrar esse uso no prontuário do paciente, os sistemas são classificados em risco baixo, médio, alto ou inaceitável, e a norma vale também para sistemas que já estavam em desenvolvimento ou em uso. A mesma notícia determina que o paciente seja informado, de forma clara e acessível, quando a IA for apoio relevante; a possibilidade de o paciente recusar o uso consta do dossiê, mas não foi vista nos trechos consultados da notícia oficial. A novidade desta semana é apenas a retomada do tema por um artigo explicativo publicado em 25/11/2026 no Saúde Digital News, que é artigo de opinião de executivo de fornecedor de tecnologia (Access). Esse artigo afirma ainda que avaliações de risco e de impacto algorítmico, relatórios de auditoria e histórico de versões devem ser guardados e ficar disponíveis a conselhos de medicina, ponto apenas parcialmente confirmado.",
+  "why_it_matters": "Como a norma vigora desde 26/08/2026 e alcança também ferramentas adotadas antes dessa data, consultórios e clínicas com médicos que usam IA como apoio à decisão podem já ter um passivo de conformidade em curso, com atendimentos sem o registro exigido; nenhum prazo de transição foi identificado nas fontes. Interpretação: o primeiro passo é levantar quais ferramentas com IA são usadas pelos médicos, definir um modelo de registro no prontuário e um texto padrão de informação ao paciente, e pedir aos fornecedores como cada produto se enquadra na classificação de risco. Recomendação: confirmar escopo, critério de 'apoio relevante', responsabilidades e eventual prazo de adaptação no texto integral da resolução ou com assessoria jurídica antes de investir em rotinas de guarda documental. A resolução é do CFM e alcança médicos; não se aplica diretamente a dentistas, psicólogos ou nutricionistas.",
+  "summary": "Resolução do CFM em vigor desde 26/08/2026, retomada agora por artigo explicativo, prevê registro em prontuário do uso de IA como apoio à decisão médica, classificação de risco dos sistemas e informação ao paciente, inclusive para ferramentas já em uso.",
+  "caveats": [
+    "O texto integral da Resolução CFM nº 2.454/2026 no DOU não foi aberto; a confirmação veio da notícia oficial do portal do CFM, e o número da norma não foi conferido no DOU.",
+    "Parcialmente confirmado: a notícia do CFM confirma a avaliação preliminar de risco e a governança interna, mas não detalha a guarda de avaliações de risco e de impacto algorítmico, relatórios de auditoria e histórico de versões nem sua disponibilização a conselhos de medicina; esse ponto está sustentado apenas pelo artigo.",
+    "O artigo é de opinião de executivo de fornecedor (Access) e não cita o número da resolução; a byline (Romel Tolentino) difere do autor nos metadados (Claudiney Santos).",
+    "Não é fato novo: a norma está em vigor desde 26/08/2026; o artigo é explicativo.",
+    "O direito de o paciente recusar o uso de IA consta do dossiê, mas não foi visto nos trechos consultados da notícia oficial do CFM."
+  ],
+  "claim_sources": [
+    {
+      "claim": "Desde 26 de agosto de 2026 médicos e instituições de saúde devem observar a resolução do CFM sobre uso de IA como apoio à decisão médica.",
+      "url": "https://portal.cfm.org.br/noticias/regras-sobre-uso-da-ia-na-medicina-entram-em-vigor-no-dia-26-de-agosto"
+    },
+    {
+      "claim": "O médico deve registrar no prontuário do paciente o uso de sistemas de IA como apoio à decisão médica.",
+      "url": "https://portal.cfm.org.br/noticias/regras-sobre-uso-da-ia-na-medicina-entram-em-vigor-no-dia-26-de-agosto"
+    },
+    {
+      "claim": "O médico deve registrar no prontuário do paciente o uso de IA na decisão médica.",
+      "url": "https://saudedigitalnews.com.br/25/11/2026/uso-de-inteligencia-artificial-na-decisao-medica-passa-a-constar-do-prontuario/"
+    },
+    {
+      "claim": "Os sistemas são classificados em risco baixo, médio, alto ou inaceitável.",
+      "url": "https://portal.cfm.org.br/noticias/regras-sobre-uso-da-ia-na-medicina-entram-em-vigor-no-dia-26-de-agosto"
+    },
+    {
+      "claim": "A norma se aplica também a modelos, sistemas e aplicações de IA que já estavam em desenvolvimento ou em uso.",
+      "url": "https://portal.cfm.org.br/noticias/regras-sobre-uso-da-ia-na-medicina-entram-em-vigor-no-dia-26-de-agosto"
+    },
+    {
+      "claim": "A norma vale também para os sistemas que as instituições já usavam antes da vigência.",
+      "url": "https://saudedigitalnews.com.br/25/11/2026/uso-de-inteligencia-artificial-na-decisao-medica-passa-a-constar-do-prontuario/"
+    },
+    {
+      "claim": "O paciente deve ser informado, de forma clara e acessível, quando a IA for utilizada como apoio relevante.",
+      "url": "https://portal.cfm.org.br/noticias/regras-sobre-uso-da-ia-na-medicina-entram-em-vigor-no-dia-26-de-agosto"
+    },
+    {
+      "claim": "O tema foi retomado em artigo explicativo publicado em 25/11/2026 no Saúde Digital News.",
+      "url": "https://saudedigitalnews.com.br/25/11/2026/uso-de-inteligencia-artificial-na-decisao-medica-passa-a-constar-do-prontuario/"
+    },
+    {
+      "claim": "Segundo o artigo (ponto parcialmente confirmado), avaliações de risco e de impacto algorítmico, relatórios de auditoria e histórico de versões devem ser guardados e ficar disponíveis a conselhos de medicina.",
+      "url": "https://saudedigitalnews.com.br/25/11/2026/uso-de-inteligencia-artificial-na-decisao-medica-passa-a-constar-do-prontuario/"
+    }
+  ]
+}

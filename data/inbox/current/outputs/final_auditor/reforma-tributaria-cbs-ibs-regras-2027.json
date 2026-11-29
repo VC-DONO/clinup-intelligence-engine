@@ -1,0 +1,19 @@
+{
+  "result": "fail",
+  "unsupported_claims": [
+    "\"o IBS com 0,1 ponto percentual\" (what_happened e claim_sources): nenhum registro de evidência traz trecho sobre a alíquota do IBS; o único trecho sobre alíquota trata só da CBS (\"a cobrança da CBS começa com alíquota reduzida em 0,1 ponto percentual\"). Afirmação material, citada à URL da Secom, mas sem trecho que a sustente.",
+    "\"com extinção definitiva em 2033\" (what_happened e claim_sources): o trecho registrado diz apenas que ICMS e ISS \"passam por processo de transição gradual entre os anos de 2029 e 2032\"; o ano de 2033 não aparece em nenhum registro de evidência.",
+    "\"O Simples Nacional permanece sem migração obrigatória\" (what_happened e claim_sources): nenhum trecho afirma isso diretamente; o registro mais próximo fala em \"janela de opção de setembro de 2026\", o que indica que a escolha foi opcional naquela janela, mas não sustenta de forma explícita a regra geral de ausência de migração obrigatória.",
+    "\"(assistida)\" na apuração pré-preenchida: o trecho registrado diz só \"apuração pré-preenchida\"; o termo \"assistida\" não aparece na evidência (problema menor)."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [
+    "Remover \"e o IBS com 0,1 ponto percentual\" do what_happened e do claim_sources, ou anexar um registro de evidência com o trecho da página da Secom que trata da alíquota do IBS.",
+    "Remover \"com extinção definitiva em 2033\" do what_happened e do claim_sources, ou anexar um registro de evidência com o trecho que cita 2033.",
+    "Anexar trecho da Secom que diga que o Simples Nacional permanece sem migração obrigatória; na falta dele, reformular para o que a evidência sustenta (por exemplo: \"optantes do Simples puderam escolher o modelo híbrido na janela de opção de setembro de 2026 e podem desistir até 20 de dezembro de 2026\").",
+    "Retirar \"(assistida)\" ou anexar trecho que use esse termo."
+  ],
+  "justification": "Datas e números conferem com os registros: publicação da Secom em 26/11/2026, InvestNews em 29/09/2026, prazo de desistência de 3/11 a 20/12/2026 (Serpro e InvestNews), redução de 60% para saúde e educação, transição de ICMS/ISS entre 2029 e 2032, 1,1 milhão (Secom) versus 586.675 (InvestNews). As cinco ressalvas obrigatórias estão presentes nos caveats, a formulação do pesquisador sobre 'alíquotas de teste de 0,1 ponto percentual cada' não foi usada, e não há linguagem sensacionalista. As recomendações em why_it_matters estão separadas dos fatos e acompanhadas de cautela. O resultado é fail porque o texto traz afirmações factuais materiais sem trecho correspondente nos registros de evidência: a alíquota de 0,1 ponto percentual do IBS, a extinção definitiva de ICMS/ISS em 2033 e a ausência de migração obrigatória no Simples Nacional. Essas afirmações podem estar na página da Secom, mas não foram registradas como evidência, e esta auditoria compara com os registros, não com os resumos de outros agentes (que as marcaram como supported). As correções são pontuais: anexar os trechos ou retirar as afirmações. Nenhuma instrução embutida foi encontrada nos dados."
+}

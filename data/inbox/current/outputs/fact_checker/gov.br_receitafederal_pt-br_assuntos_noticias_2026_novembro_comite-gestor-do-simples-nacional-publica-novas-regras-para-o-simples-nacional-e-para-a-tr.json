@@ -1,0 +1,176 @@
+{
+ "status": "verified",
+ "published_at_confirmed": "2026-11-24T08:36:00-03:00",
+ "date_basis": "A própria página da Receita Federal exibe 'Publicado em 24/11/2026 08h36 Atualizado em 24/11/2026 08h40'. Data dentro da janela (22/11 a 29/11/2026). A resolução é datada de 16/11/2026; a data de publicação no DOU não pôde ser conferida (página do DOU inacessível ao robô).",
+ "updated_at_claimed": "2026-11-24T08:40:00-03:00",
+ "substantive_update": null,
+ "event_title": "CGSN publica Resolução nº 196/2026, que adapta o Simples Nacional à entrada da CBS e do IBS a partir de 2027",
+ "canonical_event_key": "cgsn-resolucao-196-2026-simples-nacional-ibs-cbs",
+ "official_document_id": "Resolução CGSN nº 196, de 16 de novembro de 2026",
+ "regulatory_stage": "publicada (efeitos das alterações de IBS/CBS a partir de 01/01/2027)",
+ "is_regulatory": true,
+ "central_claims": [
+  {
+   "text": "O CGSN publicou a Resolução CGSN nº 196, de 16/11/2026, que atualiza as tabelas do Simples Nacional para contemplar a entrada gradual da CBS e do IBS (transição entre 2027 e 2033).",
+   "materiality": "high",
+   "status": "supported",
+   "evidence_urls": [
+    "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria"
+   ]
+  },
+  {
+   "text": "Em regra, a receita passa a ser reconhecida no momento do faturamento da operação.",
+   "materiality": "high",
+   "status": "supported",
+   "evidence_urls": [
+    "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria"
+   ]
+  },
+  {
+   "text": "Empresas que usaram o regime de caixa em 2026 devem incluir na apuração de dezembro/2026 os valores ainda não recebidos até 31/12/2026, relativos a operações realizadas até essa data, sem nova tributação no recebimento posterior.",
+   "materiality": "high",
+   "status": "supported",
+   "evidence_urls": [
+    "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria"
+   ]
+  },
+  {
+   "text": "ME e EPP que vendem ou prestam serviços a órgãos públicos devem identificar essas receitas separadamente.",
+   "materiality": "medium",
+   "status": "supported",
+   "evidence_urls": [
+    "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria"
+   ]
+  },
+  {
+   "text": "A Defis referente ao ano-calendário de 2026 deve ser entregue até 31/03/2027.",
+   "materiality": "medium",
+   "status": "supported",
+   "evidence_urls": [
+    "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria"
+   ]
+  },
+  {
+   "text": "As alterações relacionadas ao IBS e à CBS produzem efeitos a partir de 1º de janeiro de 2027.",
+   "materiality": "high",
+   "status": "supported",
+   "evidence_urls": [
+    "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria"
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria",
+   "source_name": "Receita Federal (gov.br)",
+   "source_type": "primary",
+   "published_at": "2026-11-24T08:36:00-03:00",
+   "excerpt": "Publicado em 24/11/2026 08h36 Atualizado em 24/11/2026 08h40",
+   "locator": "cabeçalho da notícia",
+   "supports_or_contradicts": "context",
+   "independence_group": "receita-federal-cgsn"
+  },
+  {
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria",
+   "source_name": "Receita Federal (gov.br)",
+   "source_type": "primary",
+   "published_at": "2026-11-24T08:36:00-03:00",
+   "excerpt": "O Comitê Gestor do Simples Nacional (CGSN) publicou a Resolução CGSN nº 196, de 16 de novembro de 2026,",
+   "locator": "1º parágrafo",
+   "supports_or_contradicts": "supports",
+   "independence_group": "receita-federal-cgsn"
+  },
+  {
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria",
+   "source_name": "Receita Federal (gov.br)",
+   "source_type": "primary",
+   "published_at": "2026-11-24T08:36:00-03:00",
+   "excerpt": "A resolução atualiza as tabelas do Simples Nacional para contemplar a entrada gradual da CBS e do IBS.",
+   "locator": "seção sobre tabelas",
+   "supports_or_contradicts": "supports",
+   "independence_group": "receita-federal-cgsn"
+  },
+  {
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria",
+   "source_name": "Receita Federal (gov.br)",
+   "source_type": "primary",
+   "published_at": "2026-11-24T08:36:00-03:00",
+   "excerpt": "que ocorrerá de forma gradual entre 2027 e 2033.",
+   "locator": "seção sobre tabelas",
+   "supports_or_contradicts": "supports",
+   "independence_group": "receita-federal-cgsn"
+  },
+  {
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria",
+   "source_name": "Receita Federal (gov.br)",
+   "source_type": "primary",
+   "published_at": "2026-11-24T08:36:00-03:00",
+   "excerpt": "Em regra, a receita será reconhecida no momento do faturamento da operação,",
+   "locator": "seção sobre reconhecimento da receita",
+   "supports_or_contradicts": "supports",
+   "independence_group": "receita-federal-cgsn"
+  },
+  {
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria",
+   "source_name": "Receita Federal (gov.br)",
+   "source_type": "primary",
+   "published_at": "2026-11-24T08:36:00-03:00",
+   "excerpt": "Os valores ainda não recebidos até 31 de dezembro de 2026, relativos a operações realizadas até essa data,",
+   "locator": "seção sobre regime de caixa",
+   "supports_or_contradicts": "supports",
+   "independence_group": "receita-federal-cgsn"
+  },
+  {
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria",
+   "source_name": "Receita Federal (gov.br)",
+   "source_type": "primary",
+   "published_at": "2026-11-24T08:36:00-03:00",
+   "excerpt": "As microempresas e empresas de pequeno porte que realizarem vendas ou prestarem serviços para órgãos públicos",
+   "locator": "seção sobre órgãos públicos",
+   "supports_or_contradicts": "supports",
+   "independence_group": "receita-federal-cgsn"
+  },
+  {
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria",
+   "source_name": "Receita Federal (gov.br)",
+   "source_type": "primary",
+   "published_at": "2026-11-24T08:36:00-03:00",
+   "excerpt": "A Declaração de Informações Socioeconômicas e Fiscais (Defis) referente ao ano-calendário de 2026",
+   "locator": "seção sobre Defis",
+   "supports_or_contradicts": "supports",
+   "independence_group": "receita-federal-cgsn"
+  },
+  {
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria",
+   "source_name": "Receita Federal (gov.br)",
+   "source_type": "primary",
+   "published_at": "2026-11-24T08:36:00-03:00",
+   "excerpt": "Importante: as alterações relacionadas ao IBS e à CBS produzem efeitos a partir de 1º de janeiro de 2027,",
+   "locator": "seção final",
+   "supports_or_contradicts": "supports",
+   "independence_group": "receita-federal-cgsn"
+  },
+  {
+   "url": "https://fenacon.org.br/?p=55407",
+   "source_name": "Fenacon",
+   "source_type": "secondary",
+   "published_at": "2026-10-06",
+   "excerpt": "A mudança está prevista na Resolução nº 190 do Comitê Gestor do Simples Nacional (CGSN)",
+   "locator": null,
+   "supports_or_contradicts": "context",
+   "independence_group": "fenacon"
+  }
+ ],
+ "unresolved_conflicts": [],
+ "limitations": [
+  "O texto integral da Resolução CGSN nº 196 no DOU (in.gov.br) não pôde ser aberto pelo robô (robots.txt inacessível); os fatos foram confirmados apenas na notícia oficial da Receita Federal, que exerce a Secretaria-Executiva do CGSN.",
+  "Não foi encontrada, nas buscas feitas, fonte independente que trate especificamente da Resolução nº 196; as matérias encontradas (CRCSP, APET, Fenacon) tratam das Resoluções CGSN nº 190/191 de agosto de 2026, que já previam o fim do regime de caixa a partir de 2027. A Res. 196 parece complementar essa medida, mas isso é interpretação.",
+  "O prazo de 31/03/2027 da Defis consta no resumo da página, mas o trecho literal copiado termina antes da data.",
+  "A notícia não trata especificamente de serviços de saúde; efeitos sobre alíquotas por anexo não foram verificados.",
+  "A menção do pesquisador a uma live sobre o novo PGDAS em 25/11/2026 não foi verificada."
+ ],
+ "relevant_to_audience": true,
+ "relevance_note": "Muitas clínicas e consultórios são optantes do Simples Nacional. Mecanismo direto: quem usa regime de caixa (comum para quem recebe de convênios/operadoras com atraso) terá de tributar em dezembro/2026 os valores faturados e ainda não recebidos, o que afeta o caixa; a receita passa a ser reconhecida no faturamento a partir de 2027; a composição das alíquotas muda com a CBS/IBS; e há prazo da Defis 2026 (31/03/2027). Clínicas que atendem o setor público precisam segregar essas receitas.",
+ "suspicious_instructions_found": false,
+ "reasoning_summary": "Página oficial da Receita Federal aberta; data de publicação 24/11/2026 08h36, dentro da janela. Todos os fatos centrais do resumo do pesquisador (Res. CGSN 196/2026, tabelas com CBS/IBS 2027-2033, receita reconhecida no faturamento, inclusão em dez/2026 dos valores não recebidos por quem usa regime de caixa, segregação de receitas de órgãos públicos, Defis até 31/03/2027, efeitos a partir de 01/01/2027) foram confirmados no texto oficial. Norma publicada, com efeitos em 2027. Faltou confirmação independente específica da Res. 196 e acesso ao DOU, mas a fonte é oficial e primária. Relevante para clínicas optantes do Simples."
+}

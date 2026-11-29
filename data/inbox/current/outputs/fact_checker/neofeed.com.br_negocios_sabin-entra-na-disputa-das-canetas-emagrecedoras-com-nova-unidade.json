@@ -1,0 +1,183 @@
+{
+ "status": "partially_verified",
+ "published_at_confirmed": "2026-11-23T18:16:00-03:00",
+ "date_basis": "A página do NeoFeed mostra 23/11/26 18:16 (publicação 2026-11-23T21:16:27Z nos metadados), dentro da janela. Os metadados modified_time indicam atualização em 2026-11-24T14:15:02Z, sem data de atualização visível no corpo e sem fato novo identificado.",
+ "updated_at_claimed": "2026-11-24",
+ "substantive_update": null,
+ "event_title": "Grupo Sabin lança Sabin Clinic, unidade digital de saúde metabólica com canetas GLP-1 incluídas nos pacotes",
+ "canonical_event_key": "sabin-clinic-lancamento-saude-metabolica-glp1",
+ "official_document_id": null,
+ "regulatory_stage": null,
+ "is_regulatory": false,
+ "central_claims": [
+  {
+   "text": "O Grupo Sabin está lançando o Sabin Clinic, plataforma com pacotes de avaliação clínica, consultas, acompanhamento médico, exames e, se necessário, prescrição, venda e entrega de canetas emagrecedoras.",
+   "materiality": "high",
+   "status": "partially_supported",
+   "evidence_urls": ["https://neofeed.com.br/negocios/sabin-entra-na-disputa-das-canetas-emagrecedoras-com-nova-unidade"]
+  },
+  {
+   "text": "Os planos mensais variam de R$ 1,2 mil a R$ 2,7 mil, considerando um ciclo de três meses.",
+   "materiality": "medium",
+   "status": "partially_supported",
+   "evidence_urls": ["https://neofeed.com.br/negocios/sabin-entra-na-disputa-das-canetas-emagrecedoras-com-nova-unidade"]
+  },
+  {
+   "text": "O projeto exigiu investimento de cerca de R$ 5 milhões, começa em Brasília e deve se expandir a cada dois meses em 2027 para outras regiões onde o Sabin atua (377 unidades em 15 estados e DF).",
+   "materiality": "medium",
+   "status": "partially_supported",
+   "evidence_urls": ["https://neofeed.com.br/negocios/sabin-entra-na-disputa-das-canetas-emagrecedoras-com-nova-unidade"]
+  },
+  {
+   "text": "A meta é receita de R$ 100 milhões em cinco anos.",
+   "materiality": "low",
+   "status": "partially_supported",
+   "evidence_urls": ["https://neofeed.com.br/negocios/sabin-entra-na-disputa-das-canetas-emagrecedoras-com-nova-unidade"]
+  },
+  {
+   "text": "O atendimento será feito por profissionais da Amparo Saúde (atenção primária do Sabin) e da Rita Saúde.",
+   "materiality": "low",
+   "status": "partially_supported",
+   "evidence_urls": ["https://neofeed.com.br/negocios/sabin-entra-na-disputa-das-canetas-emagrecedoras-com-nova-unidade"]
+  },
+  {
+   "text": "A Dasa anunciou entrada no mesmo segmento cerca de dois meses antes; o Itaú BBA estima que as canetas movimentem R$ 27 bilhões em 2026 (contexto citado pela matéria).",
+   "materiality": "low",
+   "status": "partially_supported",
+   "evidence_urls": ["https://neofeed.com.br/negocios/sabin-entra-na-disputa-das-canetas-emagrecedoras-com-nova-unidade"]
+  }
+ ],
+ "evidence": [
+  {
+   "url": "https://neofeed.com.br/negocios/sabin-entra-na-disputa-das-canetas-emagrecedoras-com-nova-unidade",
+   "source_name": "NeoFeed",
+   "source_type": "secondary",
+   "published_at": "2026-11-23T18:16:00-03:00",
+   "excerpt": "Um dos principais nomes do mercado de medicina diagnóstica, o grupo está lançando o Sabin Clinic",
+   "locator": "corpo da matéria, início",
+   "supports_or_contradicts": "supports",
+   "independence_group": "neofeed"
+  },
+  {
+   "url": "https://neofeed.com.br/negocios/sabin-entra-na-disputa-das-canetas-emagrecedoras-com-nova-unidade",
+   "source_name": "NeoFeed",
+   "source_type": "secondary",
+   "published_at": "2026-11-23T18:16:00-03:00",
+   "excerpt": "A plataforma vai oferecer pacotes com avaliação clínica, consultas, acompanhamento médico e exames",
+   "locator": "corpo da matéria",
+   "supports_or_contradicts": "supports",
+   "independence_group": "neofeed"
+  },
+  {
+   "url": "https://neofeed.com.br/negocios/sabin-entra-na-disputa-das-canetas-emagrecedoras-com-nova-unidade",
+   "source_name": "NeoFeed",
+   "source_type": "secondary",
+   "published_at": "2026-11-23T18:16:00-03:00",
+   "excerpt": "e, se preciso, a entrega das canetas na casa do paciente",
+   "locator": "corpo da matéria",
+   "supports_or_contradicts": "supports",
+   "independence_group": "neofeed"
+  },
+  {
+   "url": "https://neofeed.com.br/negocios/sabin-entra-na-disputa-das-canetas-emagrecedoras-com-nova-unidade",
+   "source_name": "NeoFeed",
+   "source_type": "secondary",
+   "published_at": "2026-11-23T18:16:00-03:00",
+   "excerpt": "os planos mensais irão variar de R$ 1,2 mil a R$ 2,7 mil, dependendo de cada caso e considerando um ciclo de três meses.",
+   "locator": "corpo da matéria",
+   "supports_or_contradicts": "supports",
+   "independence_group": "neofeed"
+  },
+  {
+   "url": "https://neofeed.com.br/negocios/sabin-entra-na-disputa-das-canetas-emagrecedoras-com-nova-unidade",
+   "source_name": "NeoFeed",
+   "source_type": "secondary",
+   "published_at": "2026-11-23T18:16:00-03:00",
+   "excerpt": "o projeto demandou um investimento de apenas R$ 5 milhões",
+   "locator": "corpo da matéria",
+   "supports_or_contradicts": "supports",
+   "independence_group": "neofeed"
+  },
+  {
+   "url": "https://neofeed.com.br/negocios/sabin-entra-na-disputa-das-canetas-emagrecedoras-com-nova-unidade",
+   "source_name": "NeoFeed",
+   "source_type": "secondary",
+   "published_at": "2026-11-23T18:16:00-03:00",
+   "excerpt": "O projeto começará em Brasília e se expandirá para outras regiões.",
+   "locator": "corpo da matéria",
+   "supports_or_contradicts": "supports",
+   "independence_group": "neofeed"
+  },
+  {
+   "url": "https://neofeed.com.br/negocios/sabin-entra-na-disputa-das-canetas-emagrecedoras-com-nova-unidade",
+   "source_name": "NeoFeed",
+   "source_type": "secondary",
+   "published_at": "2026-11-23T18:16:00-03:00",
+   "excerpt": "Já em 2027, o plano é começar a estender gradativamente essa alternativa, a cada dois meses, a outras regiões",
+   "locator": "corpo da matéria",
+   "supports_or_contradicts": "supports",
+   "independence_group": "neofeed"
+  },
+  {
+   "url": "https://neofeed.com.br/negocios/sabin-entra-na-disputa-das-canetas-emagrecedoras-com-nova-unidade",
+   "source_name": "NeoFeed",
+   "source_type": "secondary",
+   "published_at": "2026-11-23T18:16:00-03:00",
+   "excerpt": "hoje, o Sabin tem 377 unidades em 15 estados e no Distrito Federal.",
+   "locator": "corpo da matéria",
+   "supports_or_contradicts": "context",
+   "independence_group": "neofeed"
+  },
+  {
+   "url": "https://neofeed.com.br/negocios/sabin-entra-na-disputa-das-canetas-emagrecedoras-com-nova-unidade",
+   "source_name": "NeoFeed",
+   "source_type": "secondary",
+   "published_at": "2026-11-23T18:16:00-03:00",
+   "excerpt": "A projeção é de que a unidade alcance uma receita de R$ 100 milhões no prazo de cinco anos.",
+   "locator": "corpo da matéria",
+   "supports_or_contradicts": "supports",
+   "independence_group": "neofeed"
+  },
+  {
+   "url": "https://neofeed.com.br/negocios/sabin-entra-na-disputa-das-canetas-emagrecedoras-com-nova-unidade",
+   "source_name": "NeoFeed",
+   "source_type": "secondary",
+   "published_at": "2026-11-23T18:16:00-03:00",
+   "excerpt": "O atendimento aos pacientes será feito por profissionais da Amparo Saúde, clínica de atenção primária do Sabin",
+   "locator": "corpo da matéria",
+   "supports_or_contradicts": "supports",
+   "independence_group": "neofeed"
+  },
+  {
+   "url": "https://neofeed.com.br/negocios/sabin-entra-na-disputa-das-canetas-emagrecedoras-com-nova-unidade",
+   "source_name": "NeoFeed",
+   "source_type": "secondary",
+   "published_at": "2026-11-23T18:16:00-03:00",
+   "excerpt": "Há dois meses, a Dasa também anunciou sua entrada nesse segmento com pacotes que agrupam exames laboratoriais",
+   "locator": "corpo da matéria",
+   "supports_or_contradicts": "context",
+   "independence_group": "neofeed"
+  },
+  {
+   "url": "https://neofeed.com.br/negocios/sabin-entra-na-disputa-das-canetas-emagrecedoras-com-nova-unidade",
+   "source_name": "NeoFeed",
+   "source_type": "secondary",
+   "published_at": "2026-11-23T18:16:00-03:00",
+   "excerpt": "O Itaú BBA estima que as canetas emagrecedoras vão movimentar R$ 27 bilhões em 2026.",
+   "locator": "corpo da matéria",
+   "supports_or_contradicts": "context",
+   "independence_group": "neofeed"
+  }
+ ],
+ "unresolved_conflicts": [],
+ "limitations": [
+  "Não foi encontrada fonte primária (comunicado do Grupo Sabin ou página do Sabin Clinic) nem cobertura independente em duas buscas; todos os fatos dependem de uma única matéria do NeoFeed, baseada em informações da empresa.",
+  "Valores de investimento e meta de receita são declarações/projeções da empresa, não dados auditados.",
+  "A participação da Rita Saúde na equipe aparece na matéria, mas não foi obtido trecho literal específico.",
+  "A estimativa do Itaú BBA e o anúncio da Dasa não foram conferidos nas fontes originais."
+ ],
+ "relevant_to_audience": true,
+ "relevance_note": "Um grande grupo de diagnóstico passa a vender pacotes de saúde metabólica com teleconsulta, exames e canetas GLP-1 incluídas, competindo diretamente com endocrinologistas, nutricionistas e clínicas de emagrecimento por pacientes particulares e pressionando preços de pacotes de tratamento de obesidade.",
+ "suspicious_instructions_found": false,
+ "reasoning_summary": "A matéria do NeoFeed foi aberta e confirma, com trechos literais, o lançamento do Sabin Clinic, preços, investimento, início em Brasília, expansão em 2027, meta de receita e contexto (Dasa, Itaú BBA). Data de publicação 2026-11-23 18:16 (-03:00), dentro da janela. Como não há fonte primária nem independente localizada, o status é partially_verified."
+}
