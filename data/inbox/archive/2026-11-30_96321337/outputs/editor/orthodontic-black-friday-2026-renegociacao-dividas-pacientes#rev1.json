@@ -1,0 +1,17 @@
+{
+  "headline": "OrthoDontic oferece descontos de até 80% na Black Friday para pacientes renegociarem dívidas, segundo a Exame",
+  "what_happened": "Segundo reportagem da Exame publicada em 27/11/2026, a OrthoDontic, rede de franquias de ortodontia com mais de 350 unidades e faturamento de R$ 570 milhões em 2025, oferece na Black Friday descontos de até 80% para pacientes regularizarem pendências financeiras. A campanha abrange atrasos de 60 a 90 dias, inadimplência acima de 90 dias e dívidas protestadas, e quem regulariza é convidado a retomar o tratamento. De acordo com a reportagem, mais de 200 clínicas da rede utilizam uma ferramenta que permite segmentar pacientes e automatizar comunicações. Os números foram informados pela própria empresa à Exame e não foram confirmados de forma independente.",
+  "why_it_matters": "Fato: a empresa diz esperar recuperar cerca de 30% do valor das dívidas em aberto, mas isso é projeção, sem resultados divulgados; por isso não deve ser tratado como referência de mercado. Interpretação: o caso mostra um formato de campanha de recuperação de crédito e reativação que pode ser avaliado por clínicas com tratamentos parcelados, especialmente em ortodontia e odontologia. Recomendação: em vez de copiar os percentuais de uma rede de franquias, o gestor pode testar um piloto com descontos calculados a partir dos próprios dados, conduzido por contato individual com o paciente, revisando antes LGPD, Código de Defesa do Consumidor e as regras de publicidade do conselho profissional.",
+  "summary": "Segundo a Exame, a OrthoDontic oferece descontos de até 80% na Black Friday para pacientes inadimplentes, em formato que clínicas com tratamentos parcelados podem avaliar com cautela, já que os números vêm da própria empresa e a meta de recuperação de 30% é apenas projeção.",
+  "caveats": [
+    "Única fonte encontrada é a matéria da Exame, baseada em informações da própria empresa; não foi localizado comunicado oficial da OrthoDontic nem cobertura independente.",
+    "A recuperação de 30% é projeção da empresa; não há resultados divulgados."
+  ],
+  "claim_sources": [
+    {"claim": "A OrthoDontic oferece na Black Friday descontos de até 80% para pacientes regularizarem pendências financeiras.", "url": "https://exame.com/negocios/orthodontic-desconto-renegociar-dividas-black-friday/"},
+    {"claim": "A OrthoDontic é uma rede de franquias de ortodontia com mais de 350 unidades e faturamento de R$ 570 milhões em 2025.", "url": "https://exame.com/negocios/orthodontic-desconto-renegociar-dividas-black-friday/"},
+    {"claim": "A campanha abrange atrasos de 60 a 90 dias, inadimplência acima de 90 dias e dívidas protestadas, e quem regulariza é convidado a retomar o tratamento.", "url": "https://exame.com/negocios/orthodontic-desconto-renegociar-dividas-black-friday/"},
+    {"claim": "Mais de 200 clínicas da rede utilizam uma ferramenta que permite segmentar pacientes e automatizar comunicações.", "url": "https://exame.com/negocios/orthodontic-desconto-renegociar-dividas-black-friday/"},
+    {"claim": "A empresa espera recuperar cerca de 30% do valor das dívidas em aberto, sem resultados divulgados.", "url": "https://exame.com/negocios/orthodontic-desconto-renegociar-dividas-black-friday/"}
+  ]
+}

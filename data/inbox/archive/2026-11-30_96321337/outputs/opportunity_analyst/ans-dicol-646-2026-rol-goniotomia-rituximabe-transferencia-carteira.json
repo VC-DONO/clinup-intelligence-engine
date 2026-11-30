@@ -1,0 +1,37 @@
+{
+  "no_material_opportunity": false,
+  "opportunities": [
+    {
+      "opportunity": "Clínicas e serviços de oftalmologia credenciados a operadoras podem se preparar para oferecer, por convênio, a cirurgia antiglaucomatosa via angular (goniotomia excisional ou trabeculotomia transluminal) combinada à facectomia com facoemulsificação, para pacientes com catarata e glaucoma primário de ângulo aberto controlado com colírios. Interpretação: a inclusão na DUT 149 tende a ampliar a demanda coberta por planos para esse procedimento combinado. Hipótese: pode haver espaço para negociar inclusão do procedimento na tabela contratual com operadoras. Nada disso é garantido: a vigência e a norma que formaliza a mudança não foram informadas.",
+      "evidence": "Fato: a ANS informou em 27/11/2026 que a Diretoria Colegiada, na 646ª Reunião Ordinária de 24/11/2026, alterou a DUT 149 do Rol para incluir a cirurgia antiglaucomatosa via angular com goniotomia excisional ou trabeculotomia transluminal, realizada durante facectomia com facoemulsificação, para pacientes com catarata e glaucoma primário de ângulo aberto controlado com colírios (fonte primária oficial, sem confirmação independente).",
+      "beneficiaries": [
+        "Clínicas e consultórios de oftalmologia credenciados a operadoras de planos de saúde",
+        "Cirurgiões oftalmologistas que realizam facectomia com facoemulsificação",
+        "Pacientes de planos de saúde com catarata e glaucoma primário de ângulo aberto controlado com colírios"
+      ],
+      "capture_conditions": "Depende da publicação da resolução normativa que formaliza a mudança e de sua data de vigência (não informadas), da capacitação técnica e do equipamento/insumos para a técnica, da elegibilidade do paciente segundo a DUT e da negociação de valores e códigos com cada operadora. Sem contrato que contemple o procedimento, a cobertura obrigatória para o beneficiário não se traduz automaticamente em remuneração adequada ao prestador.",
+      "first_step": "Acompanhar no site da ANS e no DOU a publicação da RN com a nova redação da DUT 149 e, em paralelo, levantar na base de pacientes da clínica quantos têm catarata associada a glaucoma primário de ângulo aberto controlado com colírios e convênio.",
+      "metric": "Número de procedimentos combinados autorizados por operadoras após a vigência; número de contratos com operadoras que passaram a prever o procedimento com valor definido.",
+      "horizon": "Médio prazo: a partir da vigência da RN correspondente, em data não informada."
+    },
+    {
+      "opportunity": "Clínicas de dermatologia e centros de infusão credenciados podem se preparar para atender, por convênio, adultos com pênfigo vulgar moderado a grave em terapia com rituximabe, incluído em novo subitem da DUT 65 (Terapia Imunobiológica Endovenosa, Intramuscular ou Subcutânea). Interpretação: a cobertura pode ampliar o acesso ao tratamento e a demanda por acompanhamento especializado e por serviço de aplicação. Hipótese: o ganho para a clínica depende de ela ter estrutura de infusão ou parceria com quem tenha.",
+      "evidence": "Fato: a ANS informou que a Diretoria Colegiada, na 646ª reunião (24/11/2026), incluiu o rituximabe para pênfigo vulgar moderado a grave em adultos, com novo subitem na DUT 65 (fonte primária oficial, sem confirmação independente).",
+      "beneficiaries": [
+        "Dermatologistas que acompanham pacientes com pênfigo vulgar",
+        "Clínicas e centros de infusão credenciados a operadoras",
+        "Pacientes adultos de planos de saúde com pênfigo vulgar moderado a grave"
+      ],
+      "capture_conditions": "Depende da publicação da RN e da vigência (não informadas), dos critérios de elegibilidade da DUT 65, de a clínica dispor de estrutura habilitada para infusão ou de parceria com serviço que a tenha, e dos fluxos de autorização e remuneração definidos com cada operadora. A doença é pouco frequente, então o volume tende a ser limitado.",
+      "first_step": "Verificar a redação final do novo subitem da DUT 65 quando publicada e identificar, na carteira da clínica, pacientes com pênfigo vulgar que poderiam ser elegíveis, além de mapear o fluxo de autorização de imunobiológicos com as operadoras credenciadas.",
+      "metric": "Número de pacientes com pênfigo vulgar com tratamento com rituximabe autorizado por operadora após a vigência; tempo médio de autorização.",
+      "horizon": "Médio prazo: a partir da vigência da RN correspondente, em data não informada."
+    }
+  ],
+  "cannot_conclude": [
+    "Não é possível informar a data de vigência das incorporações ao Rol nem o número da resolução normativa que as formalizará; a página não traz esses dados.",
+    "Não é possível estimar o volume de pacientes elegíveis nem o impacto financeiro para clínicas, pois não há dados sobre isso nas evidências.",
+    "Não é possível avaliar oportunidade para clínicas na proposta de RN sobre transferência de carteira: ela foi apenas apreciada, sem aprovação final ou publicação informada, e seu efeito direto recai sobre operadoras e beneficiários; eventual reflexo para prestadores (continuidade de atendimento de pacientes cuja carteira for transferida) é hipótese não verificada.",
+    "Não foi encontrada fonte independente cobrindo a reunião; a análise se apoia apenas na fonte primária oficial da ANS."
+  ]
+}

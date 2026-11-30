@@ -1,0 +1,25 @@
+{
+  "decision": "correct",
+  "problems": [
+    "O caveat sobre o divisor de horas expõe linguagem interna do processo ('como diz o resumo do pesquisador'), o que não faz sentido para o leitor e não é fonte; o problema real é que o dossiê só sustenta que o Sindhosp menciona a mudança de 220 para 210 na jornada de 42 horas, sem confirmar se é orientação definitiva.",
+    "A frase 'manter o desenho atual depois do prazo indicado pelo Sindhosp pode gerar passivo trabalhista' e a recomendação de mapear equipes aparecem em why_it_matters antes do rótulo 'Interpretação:', misturando interpretação/recomendação com fato; o risco de passivo é inferência do texto, não afirmação literal das fontes.",
+    "O headline e o summary falam em 'estabelecimentos de saúde' sem indicar que o Sindhosp representa a base do estado de São Paulo; a emenda é nacional, mas a orientação (inclusive sobre convenções coletivas) é de entidade paulista.",
+    "Os trechos literais da Fenacon no dossiê cobrem apenas a promulgação em 16/10 e a aplicação em até 60 dias; a redução para 42 e depois 40 horas e os dois dias de repouso remunerado são atribuídos à Fenacon em claim_sources sem trecho literal correspondente no dossiê (o status de verificação é 'supported', mas a evidência citada não mostra esses pontos).",
+    "O texto oficial da EC 141/2026 não foi consultado; a norma é tratada como vigente com base em fonte secundária (Fenacon) e em entidade setorial (Sindhosp). A ressalva existe, mas a decisão act_now depende inteiramente dessa confirmação."
+  ],
+  "contrary_evidence": [],
+  "fragile_assumptions": [
+    "Que as ações judiciais em curso citadas pelo Sindhosp não suspenderão a aplicação da emenda até 16/12/2026; as ações não foram identificadas nem verificadas.",
+    "Que a data de 16/12/2026 seja o marco aplicável a todos os empregadores do país; ela vem apenas do Sindhosp (a Fenacon fala em 'até 60 dias após a promulgação').",
+    "Que orientações de uma entidade paulista sirvam como referência para clínicas de outros estados, sujeitas a convenções coletivas diferentes.",
+    "Que a aplicação do divisor 210 na jornada de 42 horas seja o tratamento correto para a folha; não há confirmação de orientação definitiva."
+  ],
+  "required_corrections": [
+    "Reescrever o caveat do divisor sem mencionar 'resumo do pesquisador', por exemplo: 'O Sindhosp menciona a mudança do divisor de horas de 220 para 210 na jornada semanal de 42 horas; não foi possível confirmar se essa é uma orientação jurídica definitiva. Confirme com a contabilidade e a assessoria trabalhista.'",
+    "Em why_it_matters, rotular como interpretação o risco de passivo trabalhista e como recomendação o mapeamento de equipes e a validação com contador e jurídico, separando-os do fato.",
+    "Indicar no headline ou no summary que o Sindhosp é a entidade de hospitais, clínicas e laboratórios de São Paulo (ex.: 'Sindhosp (SP) orienta...').",
+    "Atribuir à Fenacon apenas o que os trechos citados sustentam (promulgação em 16/10/2026 e aplicação em até 60 dias) ou incluir trecho literal da Fenacon que sustente a redução para 42/40 horas e os dois dias de repouso; se não houver, manter esses pontos como 'segundo as fontes consultadas' com a ressalva de que o texto oficial não foi aberto.",
+    "Manter explícito que o texto oficial da EC 141/2026 não foi consultado e recomendar que o leitor confirme prazo e regras de transição antes de alterar contratos."
+  ],
+  "violated_rule": null
+}

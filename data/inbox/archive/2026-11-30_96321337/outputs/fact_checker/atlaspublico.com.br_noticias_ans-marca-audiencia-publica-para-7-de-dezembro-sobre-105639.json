@@ -1,0 +1,109 @@
+{
+  "status": "partially_verified",
+  "published_at_confirmed": "2026-11-27T06:49:00-03:00",
+  "date_basis": "A própria página do Atlas Público exibe '27 de novembro de 2026 às 06:49' (Redação Atlas Público), dentro da janela. Não há data de atualização. O aviso no DOU de 27/11/2026 (seção 3, p. 1077) é citado pela página, mas não pôde ser aberto nesta verificação; a decisão da Diretoria Colegiada consta da pauta da 646ª Reunião Ordinária de 24/11/2026.",
+  "updated_at_claimed": null,
+  "substantive_update": null,
+  "event_title": "ANS convoca Audiência Pública nº 72, em 7/12/2026, sobre proposta de nova resolução normativa de contratualização entre operadoras e prestadores",
+  "canonical_event_key": "ans-audiencia-publica-72-2026-contratualizacao-operadoras-prestadores",
+  "official_document_id": "Aviso de Audiência Pública nº 72/2026 (ANS), DOU de 27/11/2026, seção 3",
+  "regulatory_stage": "audiência pública (proposta de resolução normativa; ainda não aprovada nem vigente)",
+  "is_regulatory": true,
+  "central_claims": [
+    {
+      "text": "A ANS publicou em 27/11/2026 o Aviso de Audiência Pública nº 72 sobre proposta de nova resolução normativa de contratualização entre operadoras e prestadores.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://atlaspublico.com.br/noticias/ans-marca-audiencia-publica-para-7-de-dezembro-sobre-105639",
+        "https://www.gov.br/ans/pt-br/arquivos/assuntos/noticias/Pauta_Dicol_646ANS24.11.2026.pdf"
+      ]
+    },
+    {
+      "text": "A abertura da audiência foi aprovada pela Diretoria Colegiada na 646ª Reunião Ordinária, em 24/11/2026.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.gov.br/ans/pt-br/arquivos/assuntos/noticias/Pauta_Dicol_646ANS24.11.2026.pdf"
+      ]
+    },
+    {
+      "text": "A audiência será em 7/12/2026, das 14h às 18h, pelo Microsoft Teams, com inscrição prévia até 17h de 6/12/2026.",
+      "materiality": "high",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://atlaspublico.com.br/noticias/ans-marca-audiencia-publica-para-7-de-dezembro-sobre-105639"
+      ]
+    },
+    {
+      "text": "O aviso é assinado pelo diretor-presidente Wadih Damous.",
+      "materiality": "low",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://atlaspublico.com.br/noticias/ans-marca-audiencia-publica-para-7-de-dezembro-sobre-105639"
+      ]
+    },
+    {
+      "text": "As manifestações na audiência são consultivas e não vinculantes.",
+      "materiality": "low",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://atlaspublico.com.br/noticias/ans-marca-audiencia-publica-para-7-de-dezembro-sobre-105639"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://atlaspublico.com.br/noticias/ans-marca-audiencia-publica-para-7-de-dezembro-sobre-105639",
+      "source_name": "Atlas Público",
+      "source_type": "secondary",
+      "published_at": "2026-11-27T06:49:00-03:00",
+      "excerpt": "Ela será realizada em 7 de dezembro de 2026, das 14h às 18h, pela plataforma Microsoft Teams.",
+      "locator": "corpo da notícia",
+      "supports_or_contradicts": "supports",
+      "independence_group": "atlaspublico-dou"
+    },
+    {
+      "url": "https://atlaspublico.com.br/noticias/ans-marca-audiencia-publica-para-7-de-dezembro-sobre-105639",
+      "source_name": "Atlas Público",
+      "source_type": "secondary",
+      "published_at": "2026-11-27T06:49:00-03:00",
+      "excerpt": "O aviso é assinado pelo diretor-presidente, Wadih Damous.",
+      "locator": "corpo da notícia",
+      "supports_or_contradicts": "supports",
+      "independence_group": "atlaspublico-dou"
+    },
+    {
+      "url": "https://atlaspublico.com.br/noticias/ans-marca-audiencia-publica-para-7-de-dezembro-sobre-105639",
+      "source_name": "Atlas Público",
+      "source_type": "secondary",
+      "published_at": "2026-11-27T06:49:00-03:00",
+      "excerpt": "A ANS publicou em 27 de novembro de 2026 o Aviso de Audiência Pública nº 72,",
+      "locator": "primeiro parágrafo",
+      "supports_or_contradicts": "supports",
+      "independence_group": "atlaspublico-dou"
+    },
+    {
+      "url": "https://www.gov.br/ans/pt-br/arquivos/assuntos/noticias/Pauta_Dicol_646ANS24.11.2026.pdf",
+      "source_name": "ANS – Pauta da 646ª Reunião Ordinária da Diretoria Colegiada",
+      "source_type": "primary",
+      "published_at": "2026-11-24",
+      "excerpt": "APROVAÇÃO da proposta de abertura de Audiência Pública visando colher subsídios",
+      "locator": "item 6 da pauta",
+      "supports_or_contradicts": "supports",
+      "independence_group": "ans-gov-br"
+    }
+  ],
+  "unresolved_conflicts": [],
+  "limitations": [
+    "O PDF do DOU de 27/11/2026 (seção 3, p. 1077) com o texto do Aviso nº 72 não pôde ser aberto: a cota de leitura de páginas esgotou. Data, horário, plataforma, prazo de inscrição e signatário dependem só da página do Atlas Público.",
+    "Acesso direto ao site do Atlas Público foi bloqueado pelo proxy; a leitura foi feita pela ferramenta de busca de páginas, que limita citações longas, por isso os trechos podem não ser integrais.",
+    "A pauta da Dicol confirma a aprovação da abertura de audiência pública sobre contratualização, mas não traz número do aviso, data ou horário da audiência.",
+    "A ligação com a Consulta Pública nº 170, citada no resumo do pesquisador, não aparece na página e não foi verificada.",
+    "Não foi encontrada fonte jornalística independente sobre a Audiência Pública nº 72."
+  ],
+  "relevant_to_audience": true,
+  "relevance_note": "Clínicas e consultórios credenciados a planos são prestadores: a futura norma de contratualização pode mudar contratos, faturamento, glosas e reajustes com as operadoras. A audiência é um prazo concreto (inscrição até 6/12) para quem quiser se manifestar. É proposta, não regra vigente.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "A página candidata foi aberta e mostra data de 27/11/2026, dentro da janela, com os detalhes da Audiência Pública nº 72 (7/12/2026, 14h-18h, Teams, inscrição até 17h de 6/12, assinatura de Wadih Damous, caráter consultivo). A pauta oficial da 646ª reunião da Dicol (24/11/2026) confirma, por fonte primária, a aprovação da abertura da audiência sobre contratualização. O aviso no DOU não pôde ser aberto porque a cota esgotou. Por isso os detalhes operacionais não têm confirmação primária e o status é partially_verified. Etapa: audiência pública de proposta de RN, sem obrigação vigente."
+}

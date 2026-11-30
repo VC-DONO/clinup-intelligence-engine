@@ -1,0 +1,90 @@
+{
+ "status": "partially_verified",
+ "published_at_confirmed": "2026-11-25T15:09:40-03:00",
+ "date_basis": "A página mostra 'por Redação 25 de novembro de 2026' e o metadado article:published_time 2026-11-25T18:09:40+00:00 (convertido para -03:00). Não há data de atualização. Data dentro da janela.",
+ "updated_at_claimed": null,
+ "substantive_update": null,
+ "event_title": "Hospital São Camilo Pompeia divulga resultados de seis meses de uso da IA IntelliDoctor.ai no pronto-socorro",
+ "canonical_event_key": "sao-camilo-pompeia-intellidoctor-ia-pronto-socorro-resultados-2026",
+ "official_document_id": null,
+ "regulatory_stage": null,
+ "is_regulatory": false,
+ "central_claims": [
+  {
+   "text": "A plataforma brasileira IntelliDoctor.ai, levada ao hospital pela Hexa (provedora de TI), opera desde fevereiro de 2026 em todas as salas e turnos do pronto-socorro do Hospital São Camilo.",
+   "materiality": "medium",
+   "status": "partially_supported",
+   "evidence_urls": ["https://saudedigitalnews.com.br/25/11/2026/em-seis-meses-ia-do-hospital-sao-camilo-acompanhou-2-mil-atendimentos-e-transformou-prontuarios-em-inteligencia-de-gestao/"]
+  },
+  {
+   "text": "A ferramenta apoiou cerca de 2 mil atendimentos conduzidos por 30 médicos, com avaliação média de 4,3 em 5.",
+   "materiality": "high",
+   "status": "partially_supported",
+   "evidence_urls": ["https://saudedigitalnews.com.br/25/11/2026/em-seis-meses-ia-do-hospital-sao-camilo-acompanhou-2-mil-atendimentos-e-transformou-prontuarios-em-inteligencia-de-gestao/"]
+  },
+  {
+   "text": "A História da Doença Atual passou a ter mais de 40% de conteúdo adicional e a mediana da jornada clínica ficou abaixo de 7 minutos, contra referência institucional de 13 minutos.",
+   "materiality": "high",
+   "status": "partially_supported",
+   "evidence_urls": ["https://saudedigitalnews.com.br/25/11/2026/em-seis-meses-ia-do-hospital-sao-camilo-acompanhou-2-mil-atendimentos-e-transformou-prontuarios-em-inteligencia-de-gestao/"]
+  },
+  {
+   "text": "A decisão clínica permanece com o médico, que revisa, ajusta ou descarta as sugestões da IA.",
+   "materiality": "medium",
+   "status": "partially_supported",
+   "evidence_urls": ["https://saudedigitalnews.com.br/25/11/2026/em-seis-meses-ia-do-hospital-sao-camilo-acompanhou-2-mil-atendimentos-e-transformou-prontuarios-em-inteligencia-de-gestao/"]
+  }
+ ],
+ "evidence": [
+  {
+   "url": "https://saudedigitalnews.com.br/25/11/2026/em-seis-meses-ia-do-hospital-sao-camilo-acompanhou-2-mil-atendimentos-e-transformou-prontuarios-em-inteligencia-de-gestao/",
+   "source_name": "Saúde Digital News",
+   "source_type": "secondary",
+   "published_at": "2026-11-25T15:09:40-03:00",
+   "excerpt": "Desde fevereiro de 2026, a plataforma opera em todas as salas e turnos do pronto-socorro",
+   "locator": null,
+   "supports_or_contradicts": "supports",
+   "independence_group": "saudedigitalnews-sao-camilo-intellidoctor"
+  },
+  {
+   "url": "https://saudedigitalnews.com.br/25/11/2026/em-seis-meses-ia-do-hospital-sao-camilo-acompanhou-2-mil-atendimentos-e-transformou-prontuarios-em-inteligencia-de-gestao/",
+   "source_name": "Saúde Digital News",
+   "source_type": "secondary",
+   "published_at": "2026-11-25T15:09:40-03:00",
+   "excerpt": "tendo apoiado cerca de 2 mil atendimentos conduzidos por 30 médicos",
+   "locator": null,
+   "supports_or_contradicts": "supports",
+   "independence_group": "saudedigitalnews-sao-camilo-intellidoctor"
+  },
+  {
+   "url": "https://saudedigitalnews.com.br/25/11/2026/em-seis-meses-ia-do-hospital-sao-camilo-acompanhou-2-mil-atendimentos-e-transformou-prontuarios-em-inteligencia-de-gestao/",
+   "source_name": "Saúde Digital News",
+   "source_type": "secondary",
+   "published_at": "2026-11-25T15:09:40-03:00",
+   "excerpt": "A mediana da jornada clínica completa dentro do sistema ficou abaixo de 7 minutos",
+   "locator": null,
+   "supports_or_contradicts": "supports",
+   "independence_group": "saudedigitalnews-sao-camilo-intellidoctor"
+  },
+  {
+   "url": "https://saudedigitalnews.com.br/25/11/2026/em-seis-meses-ia-do-hospital-sao-camilo-acompanhou-2-mil-atendimentos-e-transformou-prontuarios-em-inteligencia-de-gestao/",
+   "source_name": "Saúde Digital News",
+   "source_type": "secondary",
+   "published_at": "2026-11-25T15:09:40-03:00",
+   "excerpt": "A decisão permanece com o médico, que revisa, ajusta ou descarta as sugestões.",
+   "locator": null,
+   "supports_or_contradicts": "supports",
+   "independence_group": "saudedigitalnews-sao-camilo-intellidoctor"
+  }
+ ],
+ "unresolved_conflicts": [],
+ "limitations": [
+  "Só a matéria da Saúde Digital News foi aberta; uma busca não encontrou comunicado do Hospital São Camilo, da Hexa ou da IntelliDoctor.ai nem outra cobertura independente.",
+  "Os números (2 mil atendimentos, 30 médicos, nota 4,3, +40% de HDA, mediana abaixo de 7 minutos contra 13) são dados autodeclarados pelas empresas e pelo hospital, sem metodologia publicada nem auditoria independente.",
+  "A matéria tem tom de divulgação institucional (publicada pela 'Redação'), possivelmente baseada em release."
+ ],
+ "relevant_to_audience": true,
+ "relevance_note": "Caso brasileiro de IA de documentação clínica (transcrição, anamnese, prescrição) com números de tempo por atendimento; serve de referência para gestores de clínicas que avaliam ferramentas de IA no prontuário. A relevância é moderada: o contexto é um pronto-socorro hospitalar, não um consultório.",
+ "suspicious_instructions_found": false,
+ "reasoning_summary": "A página original foi aberta e confirma a data (25/11/2026, dentro da janela) e todos os fatos do resumo do pesquisador, de forma literal. Não houve fonte primária nem fonte independente que confirme os números, que vêm das partes interessadas. Por isso o status é partially_verified, e não verified."
+}

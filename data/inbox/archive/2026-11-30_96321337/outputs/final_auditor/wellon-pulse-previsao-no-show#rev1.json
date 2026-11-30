@@ -1,0 +1,13 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [
+    "O nome da empresa (Wellon), sua caracterização como 'healthtech brasileira' e o nome completo 'Wellon Pulse' não aparecem literalmente nos trechos de evidência; o segundo trecho menciona apenas 'Pulse'. A afirmação está marcada como parcialmente confirmada e o texto a atribui à matéria.",
+    "O complemento 'têm maior risco de falta (no-show)' vai além do primeiro trecho registrado, que termina em 'quais horários e perfis'; o sentido é compatível com o trecho e com o tema da matéria, mas essa parte não está no trecho.",
+    "A afirmação de que 'a matéria não informa a data de lançamento do produto' é uma constatação de ausência que os trechos registrados não permitem conferir; está apresentada como ressalva, sem alterar a decisão do leitor."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [],
+  "justification": "A fonte (Saúde Digital News) e a data da matéria (2026-11-26, descrita como 'novembro de 2026') coincidem com os registros de evidência. As afirmações centrais (análise do histórico de agendamentos para identificar com antecedência horários e perfis; integração do modelo preditivo do Pulse ao WhatsApp via Atende e a assistente Letícia) correspondem aos trechos literais. A menção ao módulo Opine e ao pré-cadastro digital foi mantida fora do corpo do texto e registrada como não confirmada. As cinco ressalvas obrigatórias constam em caveats, e o corpo do texto informa fonte única, ausência de fonte primária, caráter de divulgação, confirmação parcial e ausência de resultados. O título é neutro e informa que não houve resultados; não há números nem linguagem sensacionalista, e a recomendação está separada dos fatos. Restam apenas ressalvas menores (identificação da empresa como healthtech brasileira, complemento 'maior risco de falta' e a menção à data de lançamento), cobertas pelo status de confirmação parcial e que não mudam a decisão do leitor."
+}

@@ -1,0 +1,14 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [
+    "Em why_it_matters, a menção a 'injetáveis para obesidade, estética ou testosterona' pressupõe quais produtos a resolução alcança, mas nenhum trecho de evidência nomeia os produtos alvo das proibições (só o lote 999511 de Durateston). A frase está rotulada como interpretação e a ressalva sobre a ausência dos nomes dos produtos está presente, por isso não é bloqueante."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [
+    "Recomendado (não bloqueante): em what_happened, deixar explícito que a menção à retatrutida vem da cobertura da Agência Brasil e que os trechos disponíveis da resolução não confirmam se ela está entre os produtos alcançados, para o leitor não inferir o escopo a partir dessa frase.",
+    "Recomendado (não bloqueante): em why_it_matters, trocar 'injetáveis para obesidade, estética ou testosterona' por formulação que não pressuponha os produtos alcançados (por exemplo, 'quem trabalha com os produtos listados na resolução e com testosterona'), mantendo o rótulo de interpretação."
+  ],
+  "justification": "Comparando o texto final com os registros de evidência: número e data da Resolução-RE nº 4.622 (24/11/2026) batem com o trecho do Anvisalegis; a publicação no DOU em 26/11/2026 bate com o trecho da Agência Brasil ('nesta quinta-feira (26)', matéria de 2026-11-26, e 26/11/2026 foi quinta-feira); a linha de proibição (comercialização, distribuição, importação, propaganda e uso), o alcance a quaisquer pessoas físicas ou jurídicas, a apreensão do lote 999511 de Durateston à base de testosterona e a descrição da retatrutida como experimental, atribuída à Agência Brasil, têm trecho literal correspondente, e cada claim_source aponta para um registro cujo trecho sustenta a afirmação. Os pontos que levaram à reprovação da versão anterior (nomes dos produtos, falsificação e Aspen Pharma, proibições específicas do lote, veículos de comunicação, menção ao dossiê) foram retirados. As quatro ressalvas obrigatórias estão no texto, junto com ressalvas adicionais pertinentes (produtos não nomeados nos trechos, origem jornalística da descrição da retatrutida, sanções não verificadas). Não há linguagem sensacionalista; interpretação e recomendação estão separadas. Restam apenas ajustes de redação que não mudam a decisão do leitor de ler a íntegra da resolução e conferir estoque e lote, por isso o resultado é pass_with_warnings."
+}

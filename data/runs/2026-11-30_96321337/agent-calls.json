@@ -1,0 +1,1895 @@
+[
+  {
+    "agent": "researcher",
+    "subject": "financas_estrategia",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:32.737Z"
+  },
+  {
+    "agent": "researcher",
+    "subject": "comercial_operacoes_pessoas",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:32.737Z"
+  },
+  {
+    "agent": "researcher",
+    "subject": "regulacao",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:32.737Z"
+  },
+  {
+    "agent": "researcher",
+    "subject": "tecnologia_ia",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:32.737Z"
+  },
+  {
+    "agent": "researcher",
+    "subject": "internacional_competitivo",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:32.739Z"
+  },
+  {
+    "agent": "fact_checker",
+    "subject": "https://gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:33.265Z"
+  },
+  {
+    "agent": "fact_checker",
+    "subject": "https://gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-publica-sobre-regulamentacao-da-tributacao-minima-das-altas-rendas-e-da-tributacao-dos-lucros-e-dividendos-distribuidos",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:33.363Z"
+  },
+  {
+    "agent": "fact_checker",
+    "subject": "https://tmc.com.br/economia/brasileiro-gastos-aliemntacao-saude-ibge",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:33.703Z"
+  },
+  {
+    "agent": "fact_checker",
+    "subject": "https://gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:33.712Z"
+  },
+  {
+    "agent": "fact_checker",
+    "subject": "https://atlaspublico.com.br/noticias/ans-marca-audiencia-publica-para-7-de-dezembro-sobre-105639",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:34.288Z"
+  },
+  {
+    "agent": "fact_checker",
+    "subject": "https://cofen.gov.br/ministerio-da-saude-revoga-portaria-que-reduzia-repasses-para-o-pagamento-do-piso-da-enfermagem",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:34.537Z"
+  },
+  {
+    "agent": "fact_checker",
+    "subject": "https://exame.com/negocios/orthodontic-desconto-renegociar-dividas-black-friday",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:34.777Z"
+  },
+  {
+    "agent": "fact_checker",
+    "subject": "https://gov.br/ans/pt-br/assuntos/noticias/sociedade/ans-debate-regras-para-contratos-entre-operadoras-e-prestadores",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:34.980Z"
+  },
+  {
+    "agent": "fact_checker",
+    "subject": "https://gov.br/ans/pt-br/assuntos/noticias/sobre-ans/deliberacoes-da-646a-reuniao-da-diretoria-colegiada",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:35.178Z"
+  },
+  {
+    "agent": "fact_checker",
+    "subject": "https://ncnews.com.br/2026/11/29/planos-de-saude-corporativos-devem-ficar-mais-caros-no-brasil-em-2027-aponta-projecao",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:35.282Z"
+  },
+  {
+    "agent": "fact_checker",
+    "subject": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/anvisa-proibe-tirzepatida-e-retatrutida-sem-registro",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:35.555Z"
+  },
+  {
+    "agent": "fact_checker",
+    "subject": "https://saudedigitalnews.com.br/23/11/2026/salux-e-telepatia-levam-inteligencia-artificial-clinica-ao-prontuario-do-initia",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:35.792Z"
+  },
+  {
+    "agent": "fact_checker",
+    "subject": "https://saudedigitalnews.com.br/25/11/2026/em-seis-meses-ia-do-hospital-sao-camilo-acompanhou-2-mil-atendimentos-e-transformou-prontuarios-em-inteligencia-de-gestao",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:36.206Z"
+  },
+  {
+    "agent": "fact_checker",
+    "subject": "https://portal.cfm.org.br/sessoes-plenarias/11a-sessao-plenaria-ordinaria-do-cfm-gestao-2024-2029-24-25-26-e-27-de-novembro-de-2026",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:36.712Z"
+  },
+  {
+    "agent": "fact_checker",
+    "subject": "https://saudedigitalnews.com.br/26/11/2026/inteligencia-artificial-substitui-confirmacoes-manuais-e-combate-no-show-na-saude",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:37.126Z"
+  },
+  {
+    "agent": "fact_checker",
+    "subject": "https://saudedigitalnews.com.br/25/11/2026/uso-de-inteligencia-artificial-na-decisao-medica-passa-a-constar-do-prontuario",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:37.602Z"
+  },
+  {
+    "agent": "fact_checker",
+    "subject": "https://sindhosp.org.br/gt-juridico-orienta-setor-sobre-o-fim-da-6x1",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:37.637Z"
+  },
+  {
+    "agent": "fact_checker",
+    "subject": "https://saudedigitalnews.com.br/27/11/2026/somente-18-dos-estabelecimentos-de-saude-brasileiros-utilizam-ia",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:39.365Z"
+  },
+  {
+    "agent": "fact_checker",
+    "subject": "https://saudedigitalnews.com.br/24/11/2026/healthtech-usa-ia-para-evitar-glosas-em-clinicas-medicas-e-abre-primeira-rodada-de-investimentos",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:39.650Z"
+  },
+  {
+    "agent": "fact_checker",
+    "subject": "https://revolver.news/2026/11/before-you-tell-your-doctor-anything-too-personal-you-might-want-to-ask-if-ai-is-recording",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:40.131Z"
+  },
+  {
+    "agent": "fact_checker",
+    "subject": "https://lawrenceevans.com/2026/11/23/healthcare-news-deals-and-investments-update-november-23rd-2026",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:40.343Z"
+  },
+  {
+    "agent": "fact_checker",
+    "subject": "https://healthitanswers.net/health-it-business-news-financial-edition-november-25-2026",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.295Z"
+  },
+  {
+    "agent": "risk_analyst",
+    "subject": "cgsn-resolucao-196-2026-simples-nacional-ibs-cbs",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.334Z"
+  },
+  {
+    "agent": "opportunity_analyst",
+    "subject": "cgsn-resolucao-196-2026-simples-nacional-ibs-cbs",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.334Z"
+  },
+  {
+    "agent": "risk_analyst",
+    "subject": "rfb-consulta-publica-in-lei-15270-irpf-minimo-dividendos",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.334Z"
+  },
+  {
+    "agent": "opportunity_analyst",
+    "subject": "rfb-consulta-publica-in-lei-15270-irpf-minimo-dividendos",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.334Z"
+  },
+  {
+    "agent": "risk_analyst",
+    "subject": "ans-audiencia-publica-72-2026-contratualizacao-operadoras-prestadores",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.334Z"
+  },
+  {
+    "agent": "opportunity_analyst",
+    "subject": "ans-audiencia-publica-72-2026-contratualizacao-operadoras-prestadores",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.334Z"
+  },
+  {
+    "agent": "risk_analyst",
+    "subject": "ibge-pof-2024-2025-despesas-familias",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.334Z"
+  },
+  {
+    "agent": "opportunity_analyst",
+    "subject": "ibge-pof-2024-2025-despesas-familias",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.334Z"
+  },
+  {
+    "agent": "clinic_strategy_analyst",
+    "subject": "cgsn-resolucao-196-2026-simples-nacional-ibs-cbs",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.349Z"
+  },
+  {
+    "agent": "clinic_strategy_analyst",
+    "subject": "rfb-consulta-publica-in-lei-15270-irpf-minimo-dividendos",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.349Z"
+  },
+  {
+    "agent": "clinic_strategy_analyst",
+    "subject": "ans-audiencia-publica-72-2026-contratualizacao-operadoras-prestadores",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.349Z"
+  },
+  {
+    "agent": "clinic_strategy_analyst",
+    "subject": "ibge-pof-2024-2025-despesas-familias",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.349Z"
+  },
+  {
+    "agent": "risk_analyst",
+    "subject": "aon-global-medical-trend-rates-2027-brasil",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.365Z"
+  },
+  {
+    "agent": "opportunity_analyst",
+    "subject": "aon-global-medical-trend-rates-2027-brasil",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.365Z"
+  },
+  {
+    "agent": "risk_analyst",
+    "subject": "ec-141-2026-regulamentacao-escala-5x2",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.365Z"
+  },
+  {
+    "agent": "opportunity_analyst",
+    "subject": "ec-141-2026-regulamentacao-escala-5x2",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.365Z"
+  },
+  {
+    "agent": "risk_analyst",
+    "subject": "ec-141-2026-fim-escala-6x1",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.365Z"
+  },
+  {
+    "agent": "opportunity_analyst",
+    "subject": "ec-141-2026-fim-escala-6x1",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.365Z"
+  },
+  {
+    "agent": "risk_analyst",
+    "subject": "orthodontic-black-friday-2026-renegociacao-dividas-pacientes",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.365Z"
+  },
+  {
+    "agent": "opportunity_analyst",
+    "subject": "orthodontic-black-friday-2026-renegociacao-dividas-pacientes",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.365Z"
+  },
+  {
+    "agent": "clinic_strategy_analyst",
+    "subject": "aon-global-medical-trend-rates-2027-brasil",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.373Z"
+  },
+  {
+    "agent": "clinic_strategy_analyst",
+    "subject": "ec-141-2026-regulamentacao-escala-5x2",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.373Z"
+  },
+  {
+    "agent": "clinic_strategy_analyst",
+    "subject": "ec-141-2026-fim-escala-6x1",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.373Z"
+  },
+  {
+    "agent": "clinic_strategy_analyst",
+    "subject": "orthodontic-black-friday-2026-renegociacao-dividas-pacientes",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.373Z"
+  },
+  {
+    "agent": "risk_analyst",
+    "subject": "ans-dicol-646-2026-rol-goniotomia-rituximabe-transferencia-carteira",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.389Z"
+  },
+  {
+    "agent": "opportunity_analyst",
+    "subject": "ans-dicol-646-2026-rol-goniotomia-rituximabe-transferencia-carteira",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.389Z"
+  },
+  {
+    "agent": "risk_analyst",
+    "subject": "sao-camilo-pompeia-intellidoctor-ia-pronto-socorro-resultados-2026",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.389Z"
+  },
+  {
+    "agent": "opportunity_analyst",
+    "subject": "sao-camilo-pompeia-intellidoctor-ia-pronto-socorro-resultados-2026",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.389Z"
+  },
+  {
+    "agent": "risk_analyst",
+    "subject": "cfm-res-2454-2026-ia-medicina",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.389Z"
+  },
+  {
+    "agent": "opportunity_analyst",
+    "subject": "cfm-res-2454-2026-ia-medicina",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.389Z"
+  },
+  {
+    "agent": "risk_analyst",
+    "subject": "wellon-pulse-previsao-no-show",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.389Z"
+  },
+  {
+    "agent": "opportunity_analyst",
+    "subject": "wellon-pulse-previsao-no-show",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.389Z"
+  },
+  {
+    "agent": "clinic_strategy_analyst",
+    "subject": "ans-dicol-646-2026-rol-goniotomia-rituximabe-transferencia-carteira",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.396Z"
+  },
+  {
+    "agent": "clinic_strategy_analyst",
+    "subject": "sao-camilo-pompeia-intellidoctor-ia-pronto-socorro-resultados-2026",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.396Z"
+  },
+  {
+    "agent": "clinic_strategy_analyst",
+    "subject": "cfm-res-2454-2026-ia-medicina",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.396Z"
+  },
+  {
+    "agent": "clinic_strategy_analyst",
+    "subject": "wellon-pulse-previsao-no-show",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.396Z"
+  },
+  {
+    "agent": "editor",
+    "subject": "cgsn-resolucao-196-2026-simples-nacional-ibs-cbs",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.407Z"
+  },
+  {
+    "agent": "editor",
+    "subject": "rfb-consulta-publica-in-lei-15270-irpf-minimo-dividendos",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.407Z"
+  },
+  {
+    "agent": "editor",
+    "subject": "ans-audiencia-publica-72-2026-contratualizacao-operadoras-prestadores",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.407Z"
+  },
+  {
+    "agent": "editor",
+    "subject": "ibge-pof-2024-2025-despesas-familias",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.407Z"
+  },
+  {
+    "agent": "adversarial_reviewer",
+    "subject": "cgsn-resolucao-196-2026-simples-nacional-ibs-cbs",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.416Z"
+  },
+  {
+    "agent": "adversarial_reviewer",
+    "subject": "rfb-consulta-publica-in-lei-15270-irpf-minimo-dividendos",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.416Z"
+  },
+  {
+    "agent": "adversarial_reviewer",
+    "subject": "ans-audiencia-publica-72-2026-contratualizacao-operadoras-prestadores",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.416Z"
+  },
+  {
+    "agent": "adversarial_reviewer",
+    "subject": "ibge-pof-2024-2025-despesas-familias",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.416Z"
+  },
+  {
+    "agent": "editor",
+    "subject": "cgsn-resolucao-196-2026-simples-nacional-ibs-cbs#rev1",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.422Z"
+  },
+  {
+    "agent": "editor",
+    "subject": "rfb-consulta-publica-in-lei-15270-irpf-minimo-dividendos#rev1",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.422Z"
+  },
+  {
+    "agent": "editor",
+    "subject": "ans-audiencia-publica-72-2026-contratualizacao-operadoras-prestadores#rev1",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.422Z"
+  },
+  {
+    "agent": "editor",
+    "subject": "aon-global-medical-trend-rates-2027-brasil",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.424Z"
+  },
+  {
+    "agent": "editor",
+    "subject": "ec-141-2026-regulamentacao-escala-5x2",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.433Z"
+  },
+  {
+    "agent": "editor",
+    "subject": "ec-141-2026-fim-escala-6x1",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.433Z"
+  },
+  {
+    "agent": "editor",
+    "subject": "orthodontic-black-friday-2026-renegociacao-dividas-pacientes",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.433Z"
+  },
+  {
+    "agent": "adversarial_reviewer",
+    "subject": "aon-global-medical-trend-rates-2027-brasil",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.433Z"
+  },
+  {
+    "agent": "editor",
+    "subject": "aon-global-medical-trend-rates-2027-brasil#rev1",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.440Z"
+  },
+  {
+    "agent": "adversarial_reviewer",
+    "subject": "ec-141-2026-regulamentacao-escala-5x2",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.440Z"
+  },
+  {
+    "agent": "adversarial_reviewer",
+    "subject": "ec-141-2026-fim-escala-6x1",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.440Z"
+  },
+  {
+    "agent": "adversarial_reviewer",
+    "subject": "orthodontic-black-friday-2026-renegociacao-dividas-pacientes",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.440Z"
+  },
+  {
+    "agent": "editor",
+    "subject": "ec-141-2026-regulamentacao-escala-5x2#rev1",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.446Z"
+  },
+  {
+    "agent": "editor",
+    "subject": "ec-141-2026-fim-escala-6x1#rev1",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.446Z"
+  },
+  {
+    "agent": "editor",
+    "subject": "orthodontic-black-friday-2026-renegociacao-dividas-pacientes#rev1",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.446Z"
+  },
+  {
+    "agent": "editor",
+    "subject": "ans-dicol-646-2026-rol-goniotomia-rituximabe-transferencia-carteira",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.449Z"
+  },
+  {
+    "agent": "editor",
+    "subject": "sao-camilo-pompeia-intellidoctor-ia-pronto-socorro-resultados-2026",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.457Z"
+  },
+  {
+    "agent": "editor",
+    "subject": "cfm-res-2454-2026-ia-medicina",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.457Z"
+  },
+  {
+    "agent": "editor",
+    "subject": "wellon-pulse-previsao-no-show",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.457Z"
+  },
+  {
+    "agent": "adversarial_reviewer",
+    "subject": "ans-dicol-646-2026-rol-goniotomia-rituximabe-transferencia-carteira",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.457Z"
+  },
+  {
+    "agent": "adversarial_reviewer",
+    "subject": "sao-camilo-pompeia-intellidoctor-ia-pronto-socorro-resultados-2026",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.463Z"
+  },
+  {
+    "agent": "adversarial_reviewer",
+    "subject": "cfm-res-2454-2026-ia-medicina",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.463Z"
+  },
+  {
+    "agent": "adversarial_reviewer",
+    "subject": "wellon-pulse-previsao-no-show",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.463Z"
+  },
+  {
+    "agent": "editor",
+    "subject": "sao-camilo-pompeia-intellidoctor-ia-pronto-socorro-resultados-2026#rev1",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.469Z"
+  },
+  {
+    "agent": "editor",
+    "subject": "cfm-res-2454-2026-ia-medicina#rev1",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.469Z"
+  },
+  {
+    "agent": "editor",
+    "subject": "wellon-pulse-previsao-no-show#rev1",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.469Z"
+  },
+  {
+    "agent": "final_auditor",
+    "subject": "cgsn-resolucao-196-2026-simples-nacional-ibs-cbs",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.479Z"
+  },
+  {
+    "agent": "final_auditor",
+    "subject": "rfb-consulta-publica-in-lei-15270-irpf-minimo-dividendos",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.479Z"
+  },
+  {
+    "agent": "final_auditor",
+    "subject": "ans-audiencia-publica-72-2026-contratualizacao-operadoras-prestadores",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.479Z"
+  },
+  {
+    "agent": "final_auditor",
+    "subject": "ibge-pof-2024-2025-despesas-familias",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.479Z"
+  },
+  {
+    "agent": "editor",
+    "subject": "ans-audiencia-publica-72-2026-contratualizacao-operadoras-prestadores#rev2",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.489Z"
+  },
+  {
+    "agent": "editor",
+    "subject": "ibge-pof-2024-2025-despesas-familias#rev1",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.489Z"
+  },
+  {
+    "agent": "final_auditor",
+    "subject": "aon-global-medical-trend-rates-2027-brasil",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.489Z"
+  },
+  {
+    "agent": "final_auditor",
+    "subject": "ec-141-2026-regulamentacao-escala-5x2",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.489Z"
+  },
+  {
+    "agent": "final_auditor",
+    "subject": "ans-audiencia-publica-72-2026-contratualizacao-operadoras-prestadores#rev1",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.496Z"
+  },
+  {
+    "agent": "final_auditor",
+    "subject": "ibge-pof-2024-2025-despesas-familias#rev1",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.496Z"
+  },
+  {
+    "agent": "final_auditor",
+    "subject": "ec-141-2026-fim-escala-6x1",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.496Z"
+  },
+  {
+    "agent": "final_auditor",
+    "subject": "orthodontic-black-friday-2026-renegociacao-dividas-pacientes",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.496Z"
+  },
+  {
+    "agent": "editor",
+    "subject": "ec-141-2026-fim-escala-6x1#rev2",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.504Z"
+  },
+  {
+    "agent": "editor",
+    "subject": "orthodontic-black-friday-2026-renegociacao-dividas-pacientes#rev2",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.504Z"
+  },
+  {
+    "agent": "final_auditor",
+    "subject": "ans-dicol-646-2026-rol-goniotomia-rituximabe-transferencia-carteira",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.504Z"
+  },
+  {
+    "agent": "final_auditor",
+    "subject": "sao-camilo-pompeia-intellidoctor-ia-pronto-socorro-resultados-2026",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.504Z"
+  },
+  {
+    "agent": "editor",
+    "subject": "sao-camilo-pompeia-intellidoctor-ia-pronto-socorro-resultados-2026#rev2",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.512Z"
+  },
+  {
+    "agent": "final_auditor",
+    "subject": "ec-141-2026-fim-escala-6x1#rev1",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.512Z"
+  },
+  {
+    "agent": "final_auditor",
+    "subject": "orthodontic-black-friday-2026-renegociacao-dividas-pacientes#rev1",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.512Z"
+  },
+  {
+    "agent": "final_auditor",
+    "subject": "cfm-res-2454-2026-ia-medicina",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.512Z"
+  },
+  {
+    "agent": "editor",
+    "subject": "cfm-res-2454-2026-ia-medicina#rev2",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.519Z"
+  },
+  {
+    "agent": "final_auditor",
+    "subject": "sao-camilo-pompeia-intellidoctor-ia-pronto-socorro-resultados-2026#rev1",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.519Z"
+  },
+  {
+    "agent": "final_auditor",
+    "subject": "wellon-pulse-previsao-no-show",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.519Z"
+  },
+  {
+    "agent": "editor",
+    "subject": "wellon-pulse-previsao-no-show#rev2",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.523Z"
+  },
+  {
+    "agent": "final_auditor",
+    "subject": "cfm-res-2454-2026-ia-medicina#rev1",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.523Z"
+  },
+  {
+    "agent": "final_auditor",
+    "subject": "wellon-pulse-previsao-no-show#rev1",
+    "ok": true,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.525Z"
+  },
+  {
+    "agent": "competitive_intelligence_analyst",
+    "subject": "semana",
+    "ok": false,
+    "error": "Entrada de outputs/competitive_intelligence_analyst/semana.json mudou após a checagem de fontes; resposta descartada",
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.529Z"
+  },
+  {
+    "agent": "weak_signal_analyst",
+    "subject": "semana",
+    "ok": false,
+    "error": "Entrada de outputs/weak_signal_analyst/semana.json mudou após a checagem de fontes; resposta descartada",
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.531Z"
+  },
+  {
+    "agent": "summary",
+    "subject": "resumo",
+    "ok": false,
+    "error": "Entrada de outputs/summary/resumo.json mudou após a checagem de fontes; resposta descartada",
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "cost_usd": 0
+    },
+    "at": "2026-11-30T14:53:41.533Z"
+  }
+]

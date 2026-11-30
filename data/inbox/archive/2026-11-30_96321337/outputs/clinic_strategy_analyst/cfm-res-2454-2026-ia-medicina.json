@@ -1,0 +1,69 @@
+{
+  "category": "Regulação",
+  "management_areas": [
+    "Conformidade regulatória e ético-profissional",
+    "Prontuário eletrônico e registros clínicos",
+    "Tecnologia e IA no atendimento",
+    "Contratos com fornecedores de software",
+    "Comunicação e consentimento do paciente"
+  ],
+  "audience_profiles": [
+    "Clínica médica",
+    "Consultório pequeno",
+    "Clínica com equipe",
+    "Clínica em expansão",
+    "Rede/grupo",
+    "Clínica multiprofissional"
+  ],
+  "specialties": [
+    "Medicina (todas as especialidades que usam IA como apoio à decisão clínica)"
+  ],
+  "regions": [
+    "Brasil"
+  ],
+  "decision": "act_now",
+  "justification": "Fato: segundo fontes primárias do CFM, a Resolução CFM nº 2.454/2026 está em vigor desde 26/08/2026, pede que o médico registre no prontuário o uso de IA como apoio à decisão médica, determina que o paciente seja informado quando a IA for apoio relevante, exige que instituições médicas mantenham auditoria e monitoramento contínuos e alcança sistemas de IA já em uso antes da vigência. Interpretação: não há fato normativo novo na semana (a publicação de 25/11/2026 é artigo de opinião de executivo de empresa fornecedora do setor), mas a obrigação já está valendo; clínicas médicas que usam IA no atendimento e ainda não se adequaram já estão expostas, o que justifica ação imediata, ainda que as medidas iniciais sejam de baixo custo (inventário, registro em prontuário, orientação da equipe). Ressalvas: o alcance do direito de recusa do paciente, o enquadramento de consultórios pequenos como 'instituições médicas', a existência de obrigação direta a fornecedores e as sanções aplicáveis não foram esclarecidos pelas fontes. A norma é do CFM; dentistas, psicólogos e nutricionistas não são alcançados por ela, e não há evidência sobre regras equivalentes de seus conselhos.",
+  "actions": [
+    "Imediato: verificar se médicos da clínica usam alguma ferramenta de IA com função de apoio à decisão clínica (sugestão diagnóstica, terapêutica, triagem, laudos) e, se sim, orientar a equipe a registrar esse uso no prontuário do paciente.",
+    "Imediato: tomar como referência o texto oficial da Resolução CFM nº 2.454/2026 e as comunicações do portal do CFM, não artigos de opinião ou material de fornecedores.",
+    "7 dias: montar inventário de todas as ferramentas de IA usadas por médicos da clínica, incluindo as adotadas antes de 26/08/2026 e as contratadas individualmente, indicando função, fornecedor e responsável.",
+    "7 dias: criar no prontuário eletrônico um campo ou modelo padrão para registrar o uso de IA como apoio à decisão; se o sistema não permitir, solicitar ao fornecedor.",
+    "30 dias: definir com assessoria jurídica a rotina de informação ao paciente quando a IA for apoio relevante, com termo baseado no texto oficial (Art. 5º, §3º, sobre recusa informada), e validar se a clínica se enquadra como 'instituição médica' para a exigência de auditoria e monitoramento contínuos.",
+    "30 dias: nomear um responsável pelo monitoramento dos sistemas de IA e iniciar registro periódico de desempenho e incidentes de cada sistema.",
+    "30 dias: enviar a cada fornecedor de IA e de prontuário solicitação formal de documentação sobre parâmetros, métricas de desempenho e configuração (mencionados no Anexo III do texto oficial) e prever essa entrega em contrato nas próximas renovações."
+  ],
+  "indicators": [
+    "Percentual das ferramentas de IA em uso que estão inventariadas.",
+    "Percentual de atendimentos com uso de IA como apoio à decisão que têm o registro correspondente no prontuário, medido por amostragem mensal.",
+    "Existência de rotina documentada de informação ao paciente, validada juridicamente.",
+    "Número de fornecedores de IA que entregaram documentação técnica suficiente para a auditoria interna, sobre o total de fornecedores contratados.",
+    "Número de revisões periódicas de monitoramento registradas por sistema de IA."
+  ],
+  "data_needed": [
+    "Lista das ferramentas de IA efetivamente usadas pelos médicos da clínica e a função de cada uma.",
+    "Capacidade do prontuário eletrônico atual de registrar o uso de IA de forma padronizada.",
+    "Critérios para definir 'apoio relevante' ao cuidado, que determinam quando informar o paciente e registrar no prontuário.",
+    "Alcance exato do direito de recusa do paciente segundo o texto oficial.",
+    "Enquadramento de consultórios individuais e clínicas pequenas como 'instituições médicas' para fins de auditoria e monitoramento.",
+    "Sanções aplicáveis e forma de fiscalização pelos CRMs.",
+    "Cláusulas atuais dos contratos com fornecedores de IA e de prontuário sobre transparência técnica.",
+    "Existência de normas equivalentes de outros conselhos (odontologia, psicologia, nutrição), para clínicas multiprofissionais.",
+    "Custo da adequação, que pode ser estimado como: (horas da equipe para inventário, ajuste de prontuário e monitoramento × custo-hora) + honorários de assessoria jurídica + eventuais custos de ajuste cobrados pelo fornecedor; exemplo hipotético, sem valores verificados."
+  ],
+  "assumptions": [
+    "Hipótese: parte relevante das clínicas médicas já usa alguma ferramenta de IA no atendimento, inclusive de forma descentralizada por médicos individualmente.",
+    "Interpretação: a ausência de registro em prontuário pode ser apontada em sindicância ou processo ético, sobretudo quando houver questionamento sobre a conduta.",
+    "Interpretação: as medidas iniciais (inventário, registro, orientação) têm baixo custo relativo frente à exposição ético-profissional.",
+    "Hipótese: fornecedores atenderão a pedidos formais de documentação técnica quando houver cláusula contratual ou renovação em curso.",
+    "Premissa: as obrigações citadas foram confirmadas pelo portal do CFM e pelo texto oficial; afirmações apenas do artigo de opinião (recusa ampla, obrigação de fornecedores sobre versão) não foram tratadas como fato."
+  ],
+  "uncertainty": "medium",
+  "scores": {
+    "management_impact": 4,
+    "urgency": 3,
+    "audience_relevance": 3,
+    "evidence_strength": 4,
+    "practical_utility": 4,
+    "strategic_novelty": 2
+  }
+}

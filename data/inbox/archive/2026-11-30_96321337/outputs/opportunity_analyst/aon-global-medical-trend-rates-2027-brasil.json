@@ -1,0 +1,38 @@
+{
+  "no_material_opportunity": false,
+  "opportunities": [
+    {
+      "opportunity": "Hipótese: empresas pressionadas pela alta projetada dos custos de planos corporativos podem buscar parceiros locais para atenção primária, prevenção e acompanhamento de doenças crônicas de seus colaboradores, abrindo espaço para clínicas e consultórios oferecerem programas corporativos (check-ups, saúde mental, nutrição, odontologia preventiva) contratados diretamente pelo empregador.",
+      "evidence": "Fato: o relatório Global Medical Trend Rates 2027, da Aon, projeta alta de 11,1% nos custos de planos de saúde corporativos no Brasil em 2027, ante 9,7% em 2026, na contramão da média global (de 9,8% para 9%). Interpretação: a pressão de custo tende a aumentar o interesse das empresas por gestão de saúde e prevenção; o dossiê não traz dado verificado sobre demanda efetiva por esse tipo de serviço.",
+      "beneficiaries": [
+        "Clínicas multiprofissionais",
+        "Consultórios de psicologia e nutrição",
+        "Clínicas odontológicas",
+        "Clínicas de medicina do trabalho e atenção primária"
+      ],
+      "capture_conditions": "Depende de a clínica ter oferta estruturada para empresas (pacotes com preço fechado, agenda dedicada, relatórios agregados e anonimizados de adesão, respeito ao sigilo e à LGPD), de existir na região empresas de porte médio com plano corporativo e de o serviço complementar, e não substituir, a cobertura do plano. A projeção não significa reajuste automático de 11,1% em todos os contratos, então o efeito varia por empresa.",
+      "first_step": "Mapear de 5 a 10 empresas próximas com plano de saúde corporativo e apresentar ao RH uma proposta piloto de programa preventivo com escopo, preço e indicadores definidos.",
+      "metric": "Número de contratos corporativos fechados e receita mensal recorrente vinda de empresas em 6 a 12 meses.",
+      "horizon": "Médio prazo (6 a 12 meses), alinhado às negociações de reajuste dos contratos corporativos de 2027."
+    },
+    {
+      "opportunity": "Hipótese: com o custo do plano mais alto, empregadores e beneficiários podem ficar mais sensíveis a preço, favorecendo clínicas que ofereçam consultas particulares com preço acessível e transparente ou modelos de assinatura/pacote como complemento ao plano.",
+      "evidence": "Fato: projeção da Aon de alta de 11,1% nos custos médicos dos planos corporativos no Brasil em 2027. Interpretação: maior custo pode levar empresas a rever coberturas ou coparticipação; o dossiê não contém evidência verificada de que isso ocorrerá.",
+      "beneficiaries": [
+        "Consultórios médicos de atendimento particular",
+        "Clínicas populares e de baixo custo",
+        "Clínicas multiprofissionais"
+      ],
+      "capture_conditions": "Só se concretiza se as empresas efetivamente aumentarem coparticipação, reduzirem cobertura ou trocarem de produto, deslocando parte da demanda para o particular; exige precificação clara e capacidade de agenda. Se os reajustes contratuais ficarem abaixo da projeção, o efeito pode ser pequeno.",
+      "first_step": "Revisar a tabela de preços particulares e testar um pacote de acompanhamento (por exemplo, consultas de retorno ou programa de crônicos) comunicado a pacientes que usam plano corporativo.",
+      "metric": "Participação de atendimentos particulares/pacotes no faturamento e taxa de conversão de pacientes de plano para pacotes.",
+      "horizon": "Médio prazo (2027), dependente dos reajustes efetivamente aplicados."
+    }
+  ],
+  "cannot_conclude": [
+    "Não é possível concluir qual será o reajuste efetivo de cada contrato corporativo em 2027; a projeção da Aon não equivale a reajuste automático.",
+    "O relatório original da Aon não foi aberto; os números vêm da republicação do comunicado (Legismap) e da cobertura da Risk & Insurance e da NC News.",
+    "Não há evidência verificada no dossiê de que empresas brasileiras estejam aumentando a contratação direta de clínicas ou de programas preventivos em resposta aos custos.",
+    "Os números da ANS (38,9 milhões de beneficiários em coletivos empresariais) e da Lockton não foram conferidos em fonte primária e não foram usados."
+  ]
+}

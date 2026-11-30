@@ -1,0 +1,26 @@
+{
+  "decision": "correct",
+  "problems": [
+    "Em why_it_matters, a frase 'a exigência de auditoria e monitoramento contínuos pesa mais para estruturas pequenas' pressupõe que consultórios e clínicas pequenas estão sujeitos a essa exigência, mas o texto oficial dirige a obrigação às 'instituições médicas' e o próprio dossiê e os caveats registram que não foi possível concluir se consultórios individuais e clínicas pequenas se enquadram nesse conceito. A interpretação contradiz a ressalva do próprio texto.",
+    "Em claim_sources, a afirmação 'A norma vale também para os sistemas que as instituições já usavam antes da vigência' tem como fonte apenas o artigo de opinião assinado por executivo de empresa fornecedora do setor (potencial conflito de interesse). O mesmo fato tem fonte primária (texto oficial: 'aplicam-se também aos modelos, sistemas e aplicações de IA em desenvolvimento ou em uso'), que deveria ser a fonte atribuída.",
+    "Os fatos sobre auditoria e monitoramento contínuos e sobre aplicação a sistemas já em uso dependem só de trechos do PDF oficial, cuja conferência automática pode falhar (limitação registrada no dossiê). Se esses trechos forem descartados pela checagem, as duas afirmações ficam sem evidência primária conferida no texto.",
+    "A decisão act_now com strategic_novelty 2 se apoia em obrigação vigente desde 26/08/2026, não em fato novo; o texto já diz isso, mas o gatilho editorial da semana é um artigo de opinião de fornecedor, o que deve ficar claro para não sugerir novidade regulatória."
+  ],
+  "contrary_evidence": [
+    "Segundo o próprio dossiê, a notícia do CFM limita o direito de recusa a sistemas de IA que não apresentem validação científica adequada e o texto oficial fala em recusa informada (Art. 5º, §3º); o artigo de opinião descreve a recusa de forma mais ampla.",
+    "Segundo o próprio dossiê, a leitura do texto oficial não encontrou menção expressa a informações de versão nem obrigação dirigida nominalmente ao fornecedor; a afirmação do artigo sobre fornecedores é apenas parcialmente sustentada."
+  ],
+  "fragile_assumptions": [
+    "Que consultórios individuais e clínicas pequenas sejam 'instituições médicas' para fins da exigência de auditoria e monitoramento contínuos.",
+    "Interpretação de que a ausência de registro em prontuário pode ser apontada em apuração ético-profissional: não há evidência no dossiê sobre sanções ou forma de fiscalização pelos CRMs.",
+    "Que a conferência automática dos trechos do PDF oficial confirme as afirmações sobre auditoria e sobre sistemas já em uso.",
+    "Que os fornecedores sejam obrigados a entregar documentação técnica: o Anexo III fala em transparência sobre parâmetros, métricas e configuração, sem obrigação nominal ao fornecedor; a recomendação de pedir documentação é prudente, mas não deve ser apresentada como exigência legal a terceiros."
+  ],
+  "required_corrections": [
+    "Reescrever em why_it_matters o trecho sobre estruturas pequenas de forma condicional, por exemplo: 'Interpretação: se consultórios e clínicas pequenas forem enquadrados como instituições médicas, a exigência de auditoria e monitoramento contínuos pesará mais para estruturas pequenas; esse enquadramento não foi esclarecido pelas fontes.'",
+    "Trocar a fonte da afirmação sobre sistemas já usados antes da vigência para o texto oficial (https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2454_2026.pdf) ou fundir com a afirmação equivalente já atribuída a ele, deixando o artigo de opinião apenas como fonte da existência do artigo.",
+    "Se os trechos do PDF oficial forem descartados na conferência automática, retirar as afirmações factuais sobre auditoria e monitoramento contínuos e sobre aplicação a sistemas já em uso, ou apresentá-las como não confirmadas.",
+    "Manter explícito, em what_happened e summary, que não há novidade normativa na semana e que a publicação é artigo de opinião de executivo de empresa fornecedora, como já consta; não reforçar o tom de urgência além da obrigação já vigente."
+  ],
+  "violated_rule": null
+}

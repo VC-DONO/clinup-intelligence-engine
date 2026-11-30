@@ -1,0 +1,18 @@
+{
+  "decision": "keep",
+  "problems": [
+    "Toda a base factual vem de uma única página (TMC), republicação de conteúdo da Agência Brasil; nem a matéria original nem a divulgação oficial do IBGE foram abertas. O texto já declara isso no corpo e nas ressalvas, de forma adequada.",
+    "A atribuição do conteúdo à Agência Brasil apoia-se no rótulo da fonte no dossiê, não em trecho literal da página; a claim_source 'O conteúdo da Agência Brasil foi republicado pelo TMC em 27 de novembro de 2026' não tem trecho de evidência correspondente no dossiê. Não é falha material, pois o texto não extrai consequência dessa atribuição.",
+    "A fala da pesquisadora Isabel Cristina Santos está incompleta na evidência; o texto corretamente limita-se a dizer que ela 'mencionou o envelhecimento da população' e não atribui a ela relação causal.",
+    "A lista de ressalvas repete as quatro afirmações 'Parcialmente confirmado' e os limites de acesso; é redundante, mas não induz a erro."
+  ],
+  "contrary_evidence": [],
+  "fragile_assumptions": [
+    "Que a republicação no TMC reproduz fielmente os números da divulgação do IBGE (8% para 9,6%, R$ 765,71, R$ 1.113,00); não conferido na fonte oficial.",
+    "Que 'despesas mensais com saúde' (R$ 765,71) e 'assistência à saúde' (8% para 9,6%) se referem ao mesmo agregado e à mesma unidade (por família); a evidência não deixa isso explícito.",
+    "Que as edições 2017-2018 e 2024-2025 da POF são diretamente comparáveis na classificação de despesas; o dossiê não traz informação metodológica sobre isso.",
+    "Que a média nacional é informativa para o público, a região e a especialidade de cada clínica; o próprio texto já trata isso como limitação."
+  ],
+  "required_corrections": [],
+  "violated_rule": null
+}

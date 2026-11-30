@@ -1,0 +1,1088 @@
+[
+  {
+    "candidate": {
+      "candidate_id": "0484ea66-82a3-4dff-a0e5-cfb983cb9775",
+      "run_id": "96321337-ebe2-4126-8792-51b3706b596c",
+      "title_original": "Comitê Gestor do Simples Nacional publica novas regras para o Simples Nacional e para a transição da Reforma Tributária",
+      "title_translated": null,
+      "url_discovered": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria",
+      "canonical_url": "https://gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria",
+      "publisher": "Receita Federal",
+      "publisher_type": "official",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-24T08:36:00-03:00",
+      "updated_at_claimed": "2026-11-24T08:40:00-03:00",
+      "event_date_claimed": null,
+      "first_seen_at": "2026-11-30T14:53:32.740Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "A Receita Federal divulgou a Resolução CGSN nº 196, de 16 de novembro de 2026, que adequa o Simples Nacional à implantação da CBS e do IBS, com transição gradual entre 2027 e 2033. Pontos destacados: em regra, a receita passa a ser reconhecida na emissão do documento fiscal; empresas que usaram regime de caixa em 2026 devem incluir na apuração de dezembro de 2026 os valores não recebidos até 31/12/2026 referentes a operações até essa data, sem nova tributação no recebimento posterior; receitas com órgãos públicos devem ser identificadas de forma específica; a Defis referente a 2026 deve ser entregue até 31/03/2027. As alterações ligadas a IBS/CBS produzem efeitos a partir de 1º/01/2027. A página não detalha regras para serviços de saúde, Fator R ou Anexos III/V.",
+      "search_queries": [],
+      "topic_categories": [
+        "reforma tributária",
+        "Simples Nacional",
+        "IBS/CBS",
+        "fluxo de caixa",
+        "financas_estrategia"
+      ],
+      "relevance_rationale": "Grande parte das clínicas e consultórios está no Simples Nacional; quem usa regime de caixa terá de antecipar na apuração de dezembro de 2026 o tributo sobre valores ainda não recebidos (ex.: repasses de convênios em aberto), o que afeta o caixa de janeiro de 2027 e exige planejamento com o contador.",
+      "provenance_parent_ids": [],
+      "limitations": []
+    },
+    "event_key": "cgsn-resolucao-196-2026-simples-nacional-ibs-cbs",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": "NEW",
+    "vetoes": [],
+    "incomplete": null,
+    "score": {
+      "score": 71,
+      "band": "alta",
+      "not_evaluable": []
+    }
+  },
+  {
+    "candidate": {
+      "candidate_id": "68e5d977-f6d4-4933-94cc-40c13a6b244b",
+      "run_id": "96321337-ebe2-4126-8792-51b3706b596c",
+      "title_original": "Receita Federal abre consulta pública sobre regulamentação da tributação mínima das altas rendas e da tributação dos lucros e dividendos distribuídos",
+      "title_translated": null,
+      "url_discovered": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-publica-sobre-regulamentacao-da-tributacao-minima-das-altas-rendas-e-da-tributacao-dos-lucros-e-dividendos-distribuidos",
+      "canonical_url": "https://gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-publica-sobre-regulamentacao-da-tributacao-minima-das-altas-rendas-e-da-tributacao-dos-lucros-e-dividendos-distribuidos",
+      "publisher": "Receita Federal",
+      "publisher_type": "official",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-27T20:18:00-03:00",
+      "updated_at_claimed": "2026-11-27T20:45:00-03:00",
+      "event_date_claimed": null,
+      "first_seen_at": "2026-11-30T14:53:32.741Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "A Receita Federal colocou em consulta pública minuta de Instrução Normativa que regulamenta a Lei nº 15.270/2025: tributação mínima do IRPF para pessoas físicas residentes com rendimentos anuais acima de R$ 600 mil (alíquota progressiva que chega a 10% a partir de R$ 1,2 milhão), redutor para dividendos recebidos por residentes, retenção na fonte sobre dividendos pagos a residentes acima do limite mensal legal e tributação de dividendos pagos ao exterior. As contribuições podem ser enviadas de 27 de novembro a 9 de dezembro de 2026, pelo portal Brasil Participativo ou por formulário eletrônico da Receita.",
+      "search_queries": [],
+      "topic_categories": [
+        "tributação",
+        "dividendos",
+        "IRPF",
+        "Receita Federal",
+        "financas_estrategia"
+      ],
+      "relevance_rationale": "Sócios de clínicas que recebem a maior parte da remuneração como distribuição de lucros são diretamente afetados pela retenção sobre dividendos e pelo imposto mínimo; a regulamentação define como planejar pró-labore x dividendos em 2027, e há prazo curto (9/12) para entidades do setor contribuírem.",
+      "provenance_parent_ids": [],
+      "limitations": []
+    },
+    "event_key": "rfb-consulta-publica-in-lei-15270-irpf-minimo-dividendos",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": "NEW",
+    "vetoes": [],
+    "incomplete": null,
+    "score": {
+      "score": 63,
+      "band": "moderada",
+      "not_evaluable": []
+    }
+  },
+  {
+    "candidate": {
+      "candidate_id": "3e558497-1a90-4a23-a0d1-dbad3500c1c1",
+      "run_id": "96321337-ebe2-4126-8792-51b3706b596c",
+      "title_original": "ANS marca audiência pública para 7 de dezembro sobre contratos entre operadoras e prestadores de saúde",
+      "title_translated": null,
+      "url_discovered": "https://atlaspublico.com.br/noticias/ans-marca-audiencia-publica-para-7-de-dezembro-sobre-105639",
+      "canonical_url": "https://atlaspublico.com.br/noticias/ans-marca-audiencia-publica-para-7-de-dezembro-sobre-105639",
+      "publisher": "Atlas Público",
+      "publisher_type": "other",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-27",
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-11-30T14:53:32.741Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "Segundo a página, com base no Diário Oficial da União de 27/11/2026, a ANS publicou o Aviso de Audiência Pública nº 72, assinado em 25 de novembro pelo diretor-presidente Wadih Damous, sobre proposta de nova resolução normativa de contratualização entre operadoras e prestadores de serviços de saúde. A audiência será em 7 de dezembro de 2026, das 14h às 18h, pelo Microsoft Teams, com inscrição até 17h de 6 de dezembro; as manifestações são consultivas. Contexto (fontes anteriores à janela, não verificadas nesta página): a proposta deriva da Consulta Pública nº 170, que tratou de contratos escritos, faturamento, glosas, reajustes, fatores de qualidade e um índice de reembolso.",
+      "search_queries": [],
+      "topic_categories": [
+        "saúde suplementar",
+        "contratualização",
+        "glosas",
+        "reajuste de prestadores",
+        "ANS",
+        "financas_estrategia"
+      ],
+      "relevance_rationale": "Clínicas credenciadas a planos dependem das regras de contrato, reajuste e glosa com operadoras; a audiência é uma das últimas etapas antes da nova norma e permite que prestadores e entidades se manifestem.",
+      "provenance_parent_ids": [],
+      "limitations": []
+    },
+    "event_key": "ans-audiencia-publica-72-2026-contratualizacao-operadoras-prestadores",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": "NEW",
+    "vetoes": [
+      {
+        "code": "V011_EDITORIAL_FIDELITY_FAILURE",
+        "reason": "Auditoria final reprovou após correção: Incluir nos registros de evidência um trecho literal (da pauta da Dicol, do Atlas Público ou do aviso oficial) que ligue a audiência pública / Aviso nº 72 à contratualização entre operadoras e prestadores. Sem esse trecho, retirar o tema da manchete e do texto ou apresentá-lo explicitamente como não verificado.; Trocar 'aprovou [...] conforme a pauta oficial da reunião' por formulação fiel ao documento, por exemplo: 'A pauta da 646ª Reunião Ordinária da Diretoria Colegiada, de 24/11/2026, incluiu a aprovação da proposta de abertura de audiência pública', ou apresentar a aprovação como inferência a partir da publicação do aviso informada pelo Atlas Público.; Marcar 'A proposta ainda não foi aprovada nem está em vigor' como interpretação (por exemplo: 'Por estar em fase de audiência pública, a proposta ainda não deve estar em vigor'), já que não há evidência direta sobre a situação da norma.",
+        "evidence_ids": [],
+        "actor": "final_auditor",
+        "at": "2026-11-30T14:53:41.496Z"
+      }
+    ],
+    "incomplete": null,
+    "score": {
+      "score": 51,
+      "band": "moderada",
+      "not_evaluable": []
+    }
+  },
+  {
+    "candidate": {
+      "candidate_id": "b5e79a0f-7e4f-4355-a99a-81b06a3cc90d",
+      "run_id": "96321337-ebe2-4126-8792-51b3706b596c",
+      "title_original": "Brasileiros estão gastando mais com alimentação e saúde, aponta IBGE",
+      "title_translated": null,
+      "url_discovered": "https://tmc.com.br/economia/brasileiro-gastos-aliemntacao-saude-ibge/",
+      "canonical_url": "https://tmc.com.br/economia/brasileiro-gastos-aliemntacao-saude-ibge",
+      "publisher": "TMC (conteúdo da Agência Brasil)",
+      "publisher_type": "news_outlet",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-27T13:06:00-03:00",
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-11-30T14:53:32.741Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "Reportagem creditada à Agência Brasil sobre a Pesquisa de Orçamentos Familiares (POF) 2024-2025 do IBGE: os gastos com assistência à saúde passaram de 8% do total das despesas familiares em 2017-2018 para 9,6% em 2024-2025, o maior avanço entre os grupos de consumo analisados; a despesa mensal média com saúde ficou em R$ 765,71. A pesquisadora do IBGE Isabel Cristina Santos associa parte do aumento ao envelhecimento da população.",
+      "search_queries": [],
+      "topic_categories": [
+        "consumo de saúde privada",
+        "IBGE",
+        "POF",
+        "demanda",
+        "financas_estrategia"
+      ],
+      "relevance_rationale": "Mostra que a saúde ganhou peso no orçamento das famílias, sinal relevante para demanda, precificação e mix de serviços de clínicas particulares; a POF também atualiza os pesos do IPCA, o que pode alterar a leitura de inflação de saúde usada em reajustes.",
+      "provenance_parent_ids": [
+        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/brasileiros-estao-gastando-mais-com-alimentacao-e-saude-aponta-ibge"
+      ],
+      "limitations": []
+    },
+    "event_key": "ibge-pof-2024-2025-despesas-familias",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": "NEW",
+    "vetoes": [],
+    "incomplete": null,
+    "score": {
+      "score": 40,
+      "band": "fora_do_principal",
+      "not_evaluable": []
+    }
+  },
+  {
+    "candidate": {
+      "candidate_id": "224a3a60-793f-4891-857f-af1354ad9b5b",
+      "run_id": "96321337-ebe2-4126-8792-51b3706b596c",
+      "title_original": "Planos de saúde corporativos devem ficar mais caros no Brasil em 2027, aponta projeção",
+      "title_translated": null,
+      "url_discovered": "https://ncnews.com.br/2026/11/29/planos-de-saude-corporativos-devem-ficar-mais-caros-no-brasil-em-2027-aponta-projecao/",
+      "canonical_url": "https://ncnews.com.br/2026/11/29/planos-de-saude-corporativos-devem-ficar-mais-caros-no-brasil-em-2027-aponta-projecao",
+      "publisher": "NC News",
+      "publisher_type": "news_outlet",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-29T18:48:00-03:00",
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-11-30T14:53:32.741Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "Com base no relatório Global Medical Trend Rates 2027, da Aon, a matéria informa projeção de alta de 11,1% nos custos de planos de saúde corporativos no Brasil em 2027, enquanto a média global cai de 9,8% (2026) para 9% (2027). Cita dados da ANS (38,9 milhões de beneficiários em coletivos empresariais até setembro de 2026) e levantamento da Lockton: custo mensal mediano de plano básico de enfermaria de R$ 206 (2017) para R$ 403 (2025). A própria matéria ressalva que a projeção não significa reajuste automático nesse percentual. Observação: o relatório da Aon foi divulgado antes da janela (há cobertura de 04/11/2026); a matéria é um texto novo sobre ele.",
+      "search_queries": [],
+      "topic_categories": [
+        "planos de saúde",
+        "custo médico",
+        "reajuste",
+        "saúde suplementar",
+        "financas_estrategia"
+      ],
+      "relevance_rationale": "Pressão de custo nos planos coletivos tende a intensificar o controle de utilização, glosas e negociação de valores com prestadores, e a afetar o custo de benefício de saúde dos próprios funcionários das clínicas; útil para planejar negociações com operadoras em 2027.",
+      "provenance_parent_ids": [],
+      "limitations": []
+    },
+    "event_key": "aon-global-medical-trend-rates-2027-brasil",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": "NEW",
+    "vetoes": [],
+    "incomplete": null,
+    "score": {
+      "score": 58,
+      "band": "moderada",
+      "not_evaluable": []
+    }
+  },
+  {
+    "candidate": {
+      "candidate_id": "631be6ea-e03a-4b25-bbab-32471eaf0658",
+      "run_id": "96321337-ebe2-4126-8792-51b3706b596c",
+      "title_original": "Governo Federal publica portaria com regras complementares para aplicação da escala 5x2",
+      "title_translated": null,
+      "url_discovered": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2",
+      "canonical_url": "https://gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2",
+      "publisher": "Ministério do Trabalho e Emprego",
+      "publisher_type": "official",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-23T17:30:00-03:00",
+      "updated_at_claimed": "2026-11-27T12:01:00-03:00",
+      "event_date_claimed": null,
+      "first_seen_at": "2026-11-30T14:53:32.742Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "Fato: o MTE publicou, em edição especial do DOU, a Portaria MTE nº 2.041, que complementa o Decreto nº 13.173/2026 e regulamenta a Emenda Constitucional nº 141/2026 (fim da escala 6x1). Segundo a página, a partir de 16 de dezembro de 2026 todos os empregados terão dois dias de repouso semanal de 24 horas consecutivas, preferencialmente um deles aos domingos; a jornada normal passa a 42 horas semanais (limite de 8 horas diárias) e cai para 40 horas em 16 de dezembro de 2027. Para horistas, a remuneração dos dois repousos pode ser incorporada ao salário-hora com acréscimo de 16,667%. Na escala 12x36, quando a média mensal superar o limite semanal, as horas excedentes devem ser compensadas ou pagas, conforme convenção ou acordo coletivo. Há seção sobre revisão do PGR (NR-01) e atividades insalubres. Contexto: no mesmo dia a AGU informou ao STF que o decreto tornaria desnecessária a liminar do ministro Flávio Dino nas ADIs sobre o tema (JOTA, 23/11/2026); análise do escritório Vernalha Pereira (26/11/2026) aponta que o limite médio é aferido no mês-calendário, inclusive em escalas especiais, e cita o PL nº 5.830/2026 sobre regime especial para serviços de saúde, ainda em tramitação.",
+      "search_queries": [],
+      "topic_categories": [
+        "pessoas",
+        "CLT",
+        "jornada de trabalho",
+        "escalas",
+        "custo de pessoal",
+        "comercial_operacoes_pessoas"
+      ],
+      "relevance_rationale": "Clínicas e consultórios com empregados CLT (recepção, técnicos de enfermagem, auxiliares de saúde bucal, administrativo) precisam rever escalas, banco de horas, folha de horistas e 12x36 antes de 16/12/2026; a mudança afeta custo de pessoal, cobertura de agenda (inclusive sábados) e risco trabalhista.",
+      "provenance_parent_ids": [],
+      "limitations": []
+    },
+    "event_key": "ec-141-2026-regulamentacao-escala-5x2",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": "NEW",
+    "vetoes": [],
+    "incomplete": null,
+    "score": {
+      "score": 83,
+      "band": "alta",
+      "not_evaluable": []
+    }
+  },
+  {
+    "candidate": {
+      "candidate_id": "1028367e-4a82-4f00-a6d2-9dcb13b7889e",
+      "run_id": "96321337-ebe2-4126-8792-51b3706b596c",
+      "title_original": "GT Jurídico orienta setor sobre o fim da 6x1",
+      "title_translated": null,
+      "url_discovered": "https://sindhosp.org.br/gt-juridico-orienta-setor-sobre-o-fim-da-6x1/",
+      "canonical_url": "https://sindhosp.org.br/gt-juridico-orienta-setor-sobre-o-fim-da-6x1",
+      "publisher": "Sindhosp",
+      "publisher_type": "association",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-26",
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-11-30T14:53:32.742Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "Fato: o grupo de trabalho jurídico do Sindhosp (sindicato patronal de hospitais, clínicas e laboratórios de SP) orienta os estabelecimentos a revisar escalas e regimes de compensação sem aguardar o desfecho das ações judiciais, avaliar bancos de horas, acompanhar negociações de aditamentos às convenções coletivas e observar os dois descansos semanais remunerados a partir de 16/12/2026. Alerta para riscos de horas extras e dobras de plantão na 12x36, que podem afetar a validade do regime. Segundo a matéria, o novo divisor de horas (de 220 para 210) ainda está em análise jurídica, sem orientação definitiva.",
+      "search_queries": [],
+      "topic_categories": [
+        "pessoas",
+        "CLT",
+        "jornada de trabalho",
+        "escalas",
+        "convenção coletiva",
+        "comercial_operacoes_pessoas"
+      ],
+      "relevance_rationale": "Orientação setorial específica para prestadores privados de saúde, incluindo clínicas e laboratórios, com checklist prático para adequação à nova jornada e alerta sobre plantões 12x36 e negociação coletiva.",
+      "provenance_parent_ids": [],
+      "limitations": []
+    },
+    "event_key": "ec-141-2026-fim-escala-6x1",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": "NEW",
+    "vetoes": [],
+    "incomplete": null,
+    "score": {
+      "score": 80,
+      "band": "alta",
+      "not_evaluable": []
+    }
+  },
+  {
+    "candidate": {
+      "candidate_id": "15712b4e-df55-4afc-be0d-014e85d377be",
+      "run_id": "96321337-ebe2-4126-8792-51b3706b596c",
+      "title_original": "Ministério da Saúde revoga portaria que reduzia repasses para o pagamento do piso da Enfermagem",
+      "title_translated": null,
+      "url_discovered": "https://www.cofen.gov.br/ministerio-da-saude-revoga-portaria-que-reduzia-repasses-para-o-pagamento-do-piso-da-enfermagem/",
+      "canonical_url": "https://cofen.gov.br/ministerio-da-saude-revoga-portaria-que-reduzia-repasses-para-o-pagamento-do-piso-da-enfermagem",
+      "publisher": "Conselho Federal de Enfermagem (Cofen)",
+      "publisher_type": "official",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-28",
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-11-30T14:53:32.742Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "Fato: a Portaria GM/MS nº 12.611/2026, publicada em edição extra do DOU em 27/11/2026, tornou sem efeito a Portaria GM/MS nº 12.566/2026 (de 25/11/2026), que reduzia em 30% a Assistência Financeira Complementar (AFC) da União para o piso nacional da enfermagem já na competência de novembro de 2026, com cortes progressivos até a extinção dos repasses em 2033 (Atlas Público detalha a escala de 40% em 2027 a 90% em 2032 e 100% em 2033). Segundo o Cofen, a portaria revogada transferia aos empregadores o custeio do piso de profissionais cadastrados a partir de novembro de 2026. Fato não verificado nas páginas: quais categorias de prestadores recebem a AFC.",
+      "search_queries": [],
+      "topic_categories": [
+        "pessoas",
+        "piso salarial",
+        "enfermagem",
+        "custo de pessoal",
+        "regulação",
+        "comercial_operacoes_pessoas"
+      ],
+      "relevance_rationale": "Clínicas que empregam enfermeiros e técnicos de enfermagem, sobretudo as conveniadas ao SUS ou filantrópicas que dependem da complementação federal, ficam sem o corte anunciado por ora; o episódio sinaliza risco de transferência futura do custo do piso ao empregador e merece acompanhamento no planejamento de folha de 2027.",
+      "provenance_parent_ids": [],
+      "limitations": []
+    },
+    "event_key": "ms-portaria-12566-2026-reducao-afc-piso-enfermagem-revogada",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": null,
+    "vetoes": [
+      {
+        "code": "V010_REGULATORY_STATUS_UNCLEAR",
+        "reason": "Notícia regulatória sem documento oficial aberto",
+        "evidence_ids": [],
+        "actor": "fact_checker",
+        "at": "2026-11-30T14:53:34.538Z"
+      }
+    ],
+    "incomplete": null,
+    "score": null
+  },
+  {
+    "candidate": {
+      "candidate_id": "174dcd0d-1135-4877-9944-2a88e4722eeb",
+      "run_id": "96321337-ebe2-4126-8792-51b3706b596c",
+      "title_original": "Black Friday das dívidas: rede de ortodontia de R$ 570 mi dá até 80% de desconto para inadimplentes",
+      "title_translated": null,
+      "url_discovered": "https://exame.com/negocios/orthodontic-desconto-renegociar-dividas-black-friday/",
+      "canonical_url": "https://exame.com/negocios/orthodontic-desconto-renegociar-dividas-black-friday",
+      "publisher": "Exame",
+      "publisher_type": "news_outlet",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-27T11:23:00-03:00",
+      "updated_at_claimed": "2026-11-27T12:07:00-03:00",
+      "event_date_claimed": null,
+      "first_seen_at": "2026-11-30T14:53:32.742Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "Fato: a OrthoDontic, rede de franquias de ortodontia com mais de 350 unidades e R$ 570 milhões de receita em 2025, oferece na Black Friday descontos de até 80% para pacientes com dívidas em atraso (60 a 90 dias, mais de 90 dias e títulos protestados ou em protesto), com acordos que podem chegar a R$ 99,90. As unidades devem convidar quem quitar a retomar o tratamento, preferencialmente na mesma semana, após avaliação clínica; mais de 200 clínicas usam ferramenta de segmentação e mensagens automatizadas em sequência padronizada. A empresa espera recuperar 30% dos valores em aberto, mas ainda não divulgou resultados consolidados, e planeja estender a regularização até dezembro.",
+      "search_queries": [],
+      "topic_categories": [
+        "comercial",
+        "retenção de pacientes",
+        "inadimplência",
+        "odontologia",
+        "processos",
+        "comercial_operacoes_pessoas"
+      ],
+      "relevance_rationale": "Caso concreto de recuperação de inadimplência combinada com reativação de pacientes em tratamento longo (ortodontia), replicável em consultórios odontológicos e clínicas com planos de tratamento parcelados; os resultados ainda são expectativa da empresa, não dado verificado.",
+      "provenance_parent_ids": [],
+      "limitations": []
+    },
+    "event_key": "orthodontic-black-friday-2026-renegociacao-dividas-pacientes",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": "NEW",
+    "vetoes": [],
+    "incomplete": null,
+    "score": {
+      "score": 55,
+      "band": "moderada",
+      "not_evaluable": []
+    }
+  },
+  {
+    "candidate": {
+      "candidate_id": "f69468d9-461e-46db-b23f-b46f7b9cd6a8",
+      "run_id": "96321337-ebe2-4126-8792-51b3706b596c",
+      "title_original": "ANS debate regras para contratos entre operadoras e prestadores",
+      "title_translated": null,
+      "url_discovered": "https://www.gov.br/ans/pt-br/assuntos/noticias/sociedade/ans-debate-regras-para-contratos-entre-operadoras-e-prestadores",
+      "canonical_url": "https://gov.br/ans/pt-br/assuntos/noticias/sociedade/ans-debate-regras-para-contratos-entre-operadoras-e-prestadores",
+      "publisher": "Agência Nacional de Saúde Suplementar (ANS)",
+      "publisher_type": "official",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-27T16:21:00-03:00",
+      "updated_at_claimed": "2026-11-27T16:22:00-03:00",
+      "event_date_claimed": null,
+      "first_seen_at": "2026-11-30T14:53:32.742Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "Fato: a ANS fará em 7/12/2026, das 14h às 18h, a Audiência Pública 72, virtual (Microsoft Teams, com transmissão no YouTube), sobre a proposta de nova resolução normativa que trata da contratualização entre operadoras de planos de saúde e prestadores de serviços. Segundo a agência, a minuta trata das informações obrigatórias nos contratos, das formas de pagamento pelos serviços prestados e dos critérios de reajuste em condições específicas. A audiência complementa a Consulta Pública nº 170. Quem quiser fazer contribuição oral deve se inscrever pelo formulário até as 17h de 6/12. A abertura foi aprovada na 646ª Reunião da Diretoria Colegiada, em 24/11/2026; a nota 'Deliberações da 646ª Reunião da Diretoria Colegiada' (27/11/2026) e o aviso publicado no DOU de 27/11/2026, seção 3, tratam do mesmo ato.",
+      "search_queries": [],
+      "topic_categories": [
+        "saúde suplementar",
+        "contratualização com operadoras",
+        "consulta/audiência pública",
+        "ANS",
+        "regulacao"
+      ],
+      "relevance_rationale": "Clínicas e consultórios credenciados a planos de saúde terão as regras dos contratos com operadoras alteradas, incluindo as formas de pagamento e os critérios de reajuste. O prazo de inscrição é curto (6/12) e a audiência é a próxima oportunidade de influenciar o texto antes que a norma seja aprovada.",
+      "provenance_parent_ids": [],
+      "limitations": []
+    },
+    "event_key": "ans-audiencia-publica-72-2026-contratualizacao-operadoras-prestadores",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": null,
+    "vetoes": [
+      {
+        "code": "V008_DUPLICATE_NO_NEW_DEVELOPMENT",
+        "reason": "Mesmo acontecimento (ans-audiencia-publica-72-2026-contratualizacao-operadoras-prestadores) já coberto nesta execução",
+        "evidence_ids": [],
+        "actor": "deduplication",
+        "at": "2026-11-30T14:53:41.297Z"
+      }
+    ],
+    "incomplete": null,
+    "score": null
+  },
+  {
+    "candidate": {
+      "candidate_id": "49c77924-a82b-498d-a6cf-c103ee7ad028",
+      "run_id": "96321337-ebe2-4126-8792-51b3706b596c",
+      "title_original": "Anvisa proíbe tirzepatida e retatrutida sem registro",
+      "title_translated": null,
+      "url_discovered": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/anvisa-proibe-tirzepatida-e-retatrutida-sem-registro",
+      "canonical_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/anvisa-proibe-tirzepatida-e-retatrutida-sem-registro",
+      "publisher": "Agência Brasil (EBC)",
+      "publisher_type": "news_outlet",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-26",
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-11-30T14:53:32.742Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "Fato: segundo a Agência Brasil, a Anvisa publicou no DOU de 26/11/2026 uma resolução, que o link da matéria indica ser a RE nº 4.622/2026. Ela determina apreensão e proíbe importar, vender, distribuir, divulgar e usar os produtos TZ Gold (tirzepatida, sem registro), Retatrutide e GHK-CU da Ayus Genetics (sem registro; a retatrutida é experimental), além do lote 999511 de Durateston (testosterona), que a detentora do registro informou ter unidades falsificadas no mercado. As ações de fiscalização valem para quaisquer pessoas físicas ou jurídicas, inclusive veículos de divulgação. O número da resolução não foi conferido no texto oficial.",
+      "search_queries": [],
+      "topic_categories": [
+        "vigilância sanitária",
+        "medicamentos irregulares",
+        "Anvisa",
+        "emagrecimento e estética",
+        "regulacao"
+      ],
+      "relevance_rationale": "Clínicas de emagrecimento, estética, endocrinologia e nutrição que compram, aplicam ou divulgam análogos de GLP-1, peptídeos ou testosterona ficam sujeitas à fiscalização e a sanções se usarem esses produtos ou esse lote. A medida pede revisão de estoque e de fornecedores e cuidado com a publicidade.",
+      "provenance_parent_ids": [],
+      "limitations": [
+        "Evidências citadas sem abertura confirmada (descartadas): https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=RES&numeroAto=00004622&seqAto=000&valorAno=2026&orgao=RE/GGFIS/ANVISA/MS&codTipo=&desItem=&desItemFim=&cod_menu=1696&cod_modulo=134&pesquisa=true, https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=RES&numeroAto=00004622&seqAto=000&valorAno=2026&orgao=RE/GGFIS/ANVISA/MS&codTipo=&desItem=&desItemFim=&cod_menu=1696&cod_modulo=134&pesquisa=true, https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=RES&numeroAto=00004622&seqAto=000&valorAno=2026&orgao=RE/GGFIS/ANVISA/MS&codTipo=&desItem=&desItemFim=&cod_menu=1696&cod_modulo=134&pesquisa=true",
+        "1 tentativa(s) de abrir páginas falharam na verificação"
+      ]
+    },
+    "event_key": "anvisa-re-4622-2026-apreensao-tirzepatida-retatrutida-durateston",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": null,
+    "vetoes": [
+      {
+        "code": "V010_REGULATORY_STATUS_UNCLEAR",
+        "reason": "Notícia regulatória sem documento oficial aberto",
+        "evidence_ids": [],
+        "actor": "fact_checker",
+        "at": "2026-11-30T14:53:35.557Z"
+      }
+    ],
+    "incomplete": null,
+    "score": null
+  },
+  {
+    "candidate": {
+      "candidate_id": "f6933617-acba-4ade-a374-77c68d857a53",
+      "run_id": "96321337-ebe2-4126-8792-51b3706b596c",
+      "title_original": "Deliberações da 646ª Reunião da Diretoria Colegiada",
+      "title_translated": null,
+      "url_discovered": "https://www.gov.br/ans/pt-br/assuntos/noticias/sobre-ans/deliberacoes-da-646a-reuniao-da-diretoria-colegiada",
+      "canonical_url": "https://gov.br/ans/pt-br/assuntos/noticias/sobre-ans/deliberacoes-da-646a-reuniao-da-diretoria-colegiada",
+      "publisher": "Agência Nacional de Saúde Suplementar (ANS)",
+      "publisher_type": "official",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-27T13:22:00-03:00",
+      "updated_at_claimed": "2026-11-27T13:23:00-03:00",
+      "event_date_claimed": null,
+      "first_seen_at": "2026-11-30T14:53:32.742Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "Fato: na reunião de 24/11/2026, a Diretoria Colegiada da ANS incorporou ao Rol duas tecnologias recomendadas pela Conitec. A primeira é a cirurgia antiglaucomatosa (goniotomia ou trabeculotomia durante facectomia com facoemulsificação), para pacientes com catarata e glaucoma primário de ângulo aberto controlado com colírios, com alteração da DUT 149. A segunda é o rituximabe para pênfigo vulgar moderado a grave em adultos, com alteração da DUT 65. A diretoria também aprovou o relatório da Consulta Pública 165 e apreciou a proposta de resolução normativa sobre transferência de carteira entre operadoras: análise pela ANS em até 120 dias e vedação de novas carências e de cobertura parcial temporária. A página não informa a vigência das incorporações. A audiência pública sobre contratualização com prestadores, aprovada na mesma reunião, está descrita em outro candidato.",
+      "search_queries": [],
+      "topic_categories": [
+        "Rol de procedimentos",
+        "saúde suplementar",
+        "ANS",
+        "oftalmologia",
+        "dermatologia",
+        "regulacao"
+      ],
+      "relevance_rationale": "Clínicas de oftalmologia e dermatologia que atendem planos de saúde passam a ter novas coberturas obrigatórias, o que afeta o faturamento com operadoras e as negociações de tabela. As regras de transferência de carteira podem mudar a base de pacientes de operadoras em transição. Hipótese: a data de início da cobertura ainda precisa ser confirmada no ato oficial.",
+      "provenance_parent_ids": [],
+      "limitations": []
+    },
+    "event_key": "ans-dicol-646-2026-rol-goniotomia-rituximabe-transferencia-carteira",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": "NEW",
+    "vetoes": [],
+    "incomplete": null,
+    "score": {
+      "score": 49,
+      "band": "fora_do_principal",
+      "not_evaluable": []
+    }
+  },
+  {
+    "candidate": {
+      "candidate_id": "d1775cfb-7b1f-4477-8336-213c5105361e",
+      "run_id": "96321337-ebe2-4126-8792-51b3706b596c",
+      "title_original": "11ª Sessão Plenária Ordinária do CFM – Gestão 2024-2029 (24, 25, 26 e 27 de novembro de 2026)",
+      "title_translated": null,
+      "url_discovered": "https://portal.cfm.org.br/sessoes-plenarias/11a-sessao-plenaria-ordinaria-do-cfm-gestao-2024-2029-24-25-26-e-27-de-novembro-de-2026/",
+      "canonical_url": "https://portal.cfm.org.br/sessoes-plenarias/11a-sessao-plenaria-ordinaria-do-cfm-gestao-2024-2029-24-25-26-e-27-de-novembro-de-2026",
+      "publisher": "Conselho Federal de Medicina (CFM)",
+      "publisher_type": "official",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": null,
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-11-30T14:53:32.742Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "Fato: a pauta da sessão plenária de 24 a 27/11/2026 inclui propostas de resolução sobre microinfusão de medicamentos na pele (MMP), sobre procedimentos endoscópicos, sobre a revogação da Resolução CFM nº 2.418/2024 e sobre a publicação dos relatórios de fiscalização. Inclui também um processo-consulta sobre administração parenteral de vitaminas, minerais e outros nutrientes ('soroterapia') e terapias hormonais. A página é uma pauta: não informa resultados nem traz data de publicação. Nenhuma aprovação foi confirmada.",
+      "search_queries": [],
+      "topic_categories": [
+        "CFM",
+        "ética médica",
+        "soroterapia",
+        "estética",
+        "fiscalização",
+        "regulacao"
+      ],
+      "relevance_rationale": "Se aprovadas, as normas sobre MMP, soroterapia e terapias hormonais afetam diretamente a oferta desses serviços por clínicas médicas de estética e bem-estar. A publicação dos relatórios de fiscalização pode expor a reputação das clínicas fiscalizadas. Por ora é apenas um sinal de pauta, a acompanhar.",
+      "provenance_parent_ids": [],
+      "limitations": []
+    },
+    "event_key": "cfm-11a-sessao-plenaria-2026-11-pauta",
+    "temporal": {
+      "category": "date_unverified",
+      "eligible": false,
+      "veto": "V002_DATE_UNVERIFIED",
+      "reason": "Sem data de publicação confirmada"
+    },
+    "history_status": null,
+    "vetoes": [
+      {
+        "code": "V002_DATE_UNVERIFIED",
+        "reason": "Sem data de publicação confirmada. Base: A página da pauta não exibe data de publicação nem de atualização (só o rodapé 'Copyright 2026 CFM'). A página de convocação da mesma sessão também não traz data de publicação ou de assinatura. As datas 24 a 27/11/2026 são as da realização da sessão, não da publicação da pauta, que tipicamente é divulgada antes da sessão e pode ser anterior ao início da janela (23/11/2026). Sem data de publicação verificável.",
+        "evidence_ids": [],
+        "actor": "temporal_filter",
+        "at": "2026-11-30T14:53:36.712Z"
+      },
+      {
+        "code": "V005_UNSUPPORTED_CENTRAL_CLAIM",
+        "reason": "Afirmação central sem sustentação rastreável: \"Alguma dessas propostas foi aprovada pelo plenário.\"",
+        "evidence_ids": [],
+        "actor": "fact_checker",
+        "at": "2026-11-30T14:53:36.712Z"
+      }
+    ],
+    "incomplete": null,
+    "score": null
+  },
+  {
+    "candidate": {
+      "candidate_id": "9c55a044-918f-42b0-9209-10fd1250b59c",
+      "run_id": "96321337-ebe2-4126-8792-51b3706b596c",
+      "title_original": "Salux e Telepatia levam inteligência artificial clínica ao prontuário do INITIA",
+      "title_translated": null,
+      "url_discovered": "https://saudedigitalnews.com.br/23/11/2026/salux-e-telepatia-levam-inteligencia-artificial-clinica-ao-prontuario-do-initia/",
+      "canonical_url": "https://saudedigitalnews.com.br/23/11/2026/salux-e-telepatia-levam-inteligencia-artificial-clinica-ao-prontuario-do-initia",
+      "publisher": "Saúde Digital News",
+      "publisher_type": "trade_press",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-23",
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-11-30T14:53:32.743Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "A Salux (integradora de tecnologias para gestão em saúde, Grupo Bringel) firmou parceria com a Telepatia, desenvolvedora de IA clínica, para incorporar a IA ao INITIA, plataforma web de gestão em saúde da Salux. Durante a consulta, o sistema apresenta orientações ao médico considerando o histórico do paciente e os protocolos da instituição; o médico continua responsável pelas decisões e pela assinatura dos registros. A integração oferece auditoria de prontuários e painéis de adesão a protocolos, recomendações aceitas ou rejeitadas e lacunas de registro. É o primeiro acordo do Programa de Parceiros do Ecossistema Salux. A matéria não traz métricas de resultado.",
+      "search_queries": [],
+      "topic_categories": [
+        "software de gestão",
+        "prontuário eletrônico",
+        "IA clínica",
+        "documentação médica",
+        "tecnologia_ia"
+      ],
+      "relevance_rationale": "Mostra a IA de documentação e apoio à decisão chegando embutida em software de gestão já usado por estabelecimentos de saúde, com recursos de auditoria de prontuário. Útil para gestores que avaliam fornecedores e precisam registrar o uso de IA e manter a responsabilidade médica conforme a Resolução CFM 2.454/2026.",
+      "provenance_parent_ids": [],
+      "limitations": []
+    },
+    "event_key": "salux-telepatia-ia-clinica-initia",
+    "temporal": {
+      "category": "date_unverified",
+      "eligible": false,
+      "veto": "V002_DATE_UNVERIFIED",
+      "reason": "Só há o dia da publicação e ele cruza o início da janela; a hora decide a elegibilidade"
+    },
+    "history_status": null,
+    "vetoes": [
+      {
+        "code": "V002_DATE_UNVERIFIED",
+        "reason": "Só há o dia da publicação e ele cruza o início da janela; a hora decide a elegibilidade. Base: A página da Saúde Digital News exibe a data \"23 de novembro de 2026\" e a URL contém 23/11/2026; não há data de atualização. A data está dentro da janela (2026-11-23T08:42:02Z a 2026-11-30T08:42:02Z) segundo o horário de metadados informado (16:56 UTC), que não foi conferido no texto visível.",
+        "evidence_ids": [],
+        "actor": "temporal_filter",
+        "at": "2026-11-30T14:53:35.793Z"
+      },
+      {
+        "code": "V009_LOW_AUDIENCE_RELEVANCE",
+        "reason": "Parceria comercial entre fornecedores de software de gestão em saúde, com foco declarado em protocolos hospitalares e auditoria institucional. Não há mecanismo direto (custo, obrigação, prazo ou risco) para donos de clínicas e consultórios, nem indicação de oferta voltada a esse público.",
+        "evidence_ids": [],
+        "actor": "fact_checker",
+        "at": "2026-11-30T14:53:35.793Z"
+      }
+    ],
+    "incomplete": null,
+    "score": null
+  },
+  {
+    "candidate": {
+      "candidate_id": "8d9c4d20-5d3c-425a-a1df-c264027b648b",
+      "run_id": "96321337-ebe2-4126-8792-51b3706b596c",
+      "title_original": "Healthtech usa IA para evitar glosas em clínicas médicas e abre primeira rodada de investimentos",
+      "title_translated": null,
+      "url_discovered": "https://saudedigitalnews.com.br/24/11/2026/healthtech-usa-ia-para-evitar-glosas-em-clinicas-medicas-e-abre-primeira-rodada-de-investimentos/",
+      "canonical_url": "https://saudedigitalnews.com.br/24/11/2026/healthtech-usa-ia-para-evitar-glosas-em-clinicas-medicas-e-abre-primeira-rodada-de-investimentos",
+      "publisher": "Saúde Digital News",
+      "publisher_type": "trade_press",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-24",
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-11-30T14:53:32.743Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "A healthtech Skedia, que se posiciona como sistema operacional financeiro para prestadores, usa IA para ler e validar guias de faturamento, apontar inconsistências, conciliar dados com a agenda e priorizar exceções para revisão da equipe. Segundo a empresa, processou R$ 130 milhões em consultas, exames e procedimentos desde fevereiro de 2026, atende cerca de 20 unidades e identificou mais de R$ 70 mil em risco de glosa em três meses com clientes. A empresa abriu sua primeira rodada de investimento externo. Os números são declarações da própria empresa.",
+      "search_queries": [],
+      "topic_categories": [
+        "automação",
+        "faturamento e glosas",
+        "IA aplicada a clínicas",
+        "software de gestão",
+        "tecnologia_ia"
+      ],
+      "relevance_rationale": "Glosa de convênio é perda direta de receita para clínicas que atendem planos; a matéria descreve um mecanismo concreto (validação automatizada de guias antes do envio) que gestores podem comparar com seu processo atual de faturamento. Números não auditados, declarados pelo fornecedor.",
+      "provenance_parent_ids": [],
+      "limitations": []
+    },
+    "event_key": "skedia-primeira-rodada-investimento-2026",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": null,
+    "vetoes": [
+      {
+        "code": "V009_LOW_AUDIENCE_RELEVANCE",
+        "reason": "Notícia de captação de uma startup pequena, baseada em números autodeclarados. O tema (glosas no faturamento de convênios) interessa a clínicas, mas a abertura da rodada não cria obrigação, custo, prazo nem mudança operacional para gestores; tem caráter promocional de fornecedor.",
+        "evidence_ids": [],
+        "actor": "fact_checker",
+        "at": "2026-11-30T14:53:39.654Z"
+      }
+    ],
+    "incomplete": null,
+    "score": null
+  },
+  {
+    "candidate": {
+      "candidate_id": "24c8fe53-9c5c-4a5d-802b-ee086dc4c31a",
+      "run_id": "96321337-ebe2-4126-8792-51b3706b596c",
+      "title_original": "Em seis meses, IA do Hospital São Camilo acompanhou 2 mil atendimentos e transformou prontuários em inteligência de gestão",
+      "title_translated": null,
+      "url_discovered": "https://saudedigitalnews.com.br/25/11/2026/em-seis-meses-ia-do-hospital-sao-camilo-acompanhou-2-mil-atendimentos-e-transformou-prontuarios-em-inteligencia-de-gestao/",
+      "canonical_url": "https://saudedigitalnews.com.br/25/11/2026/em-seis-meses-ia-do-hospital-sao-camilo-acompanhou-2-mil-atendimentos-e-transformou-prontuarios-em-inteligencia-de-gestao",
+      "publisher": "Saúde Digital News",
+      "publisher_type": "trade_press",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-25",
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-11-30T14:53:32.743Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "No pronto-socorro do Hospital São Camilo Pompeia (São Paulo), a plataforma brasileira IntelliDoctor.ai, indicada pela Hexa, prepara resumo do histórico do paciente, transcreve a consulta, estrutura a anamnese e sugere hipótese diagnóstica, CID-10 e condutas com base em protocolos institucionais, além de gerar prescrições e pedidos de exames. Desde fevereiro de 2026, foram cerca de 2 mil atendimentos por 30 médicos, avaliação média de 4,3 de 5, mais de 40% de conteúdo adicional na HDA e mediana da jornada clínica abaixo de 7 minutos, contra referência institucional de 13 minutos. O texto afirma que a decisão permanece com o médico.",
+      "search_queries": [],
+      "topic_categories": [
+        "transcrição de consultas",
+        "prontuário eletrônico",
+        "IA clínica",
+        "produtividade",
+        "tecnologia_ia"
+      ],
+      "relevance_rationale": "Caso brasileiro com números de uso real de transcrição e estruturação de prontuário por IA, referência para clínicas que avaliam scribes de IA (tempo de consulta, qualidade do registro). É ambiente hospitalar e os dados vêm da instituição e do fornecedor, sem estudo independente.",
+      "provenance_parent_ids": [],
+      "limitations": []
+    },
+    "event_key": "sao-camilo-pompeia-intellidoctor-ia-pronto-socorro-resultados-2026",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": "NEW",
+    "vetoes": [],
+    "incomplete": null,
+    "score": {
+      "score": 48,
+      "band": "fora_do_principal",
+      "not_evaluable": []
+    }
+  },
+  {
+    "candidate": {
+      "candidate_id": "8e7d429c-72a8-4555-9f4a-4b83983093b0",
+      "run_id": "96321337-ebe2-4126-8792-51b3706b596c",
+      "title_original": "Uso de inteligência artificial na decisão médica passa a constar do prontuário",
+      "title_translated": null,
+      "url_discovered": "https://saudedigitalnews.com.br/25/11/2026/uso-de-inteligencia-artificial-na-decisao-medica-passa-a-constar-do-prontuario/",
+      "canonical_url": "https://saudedigitalnews.com.br/25/11/2026/uso-de-inteligencia-artificial-na-decisao-medica-passa-a-constar-do-prontuario",
+      "publisher": "Saúde Digital News",
+      "publisher_type": "trade_press",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-25",
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-11-30T14:53:32.743Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "Artigo assinado por executivo da Access (fornecedora do setor) sobre obrigações da resolução do CFM que regula IA na medicina, em vigor desde 26 de agosto: o médico que usa IA como apoio à decisão clínica precisa registrar esse uso no prontuário; a norma vale também para sistemas já usados antes da vigência e exige auditoria e monitoramento contínuos; pacientes devem ser informados quando a IA for apoio relevante e podem recusar; fornecedores devem entregar informações de versão, configuração e desempenho. O texto não cita o número da resolução (a norma do CFM sobre IA é a Resolução 2.454/2026). Não traz fato normativo novo; é leitura prática da regra vigente.",
+      "search_queries": [],
+      "topic_categories": [
+        "regulação de IA em saúde",
+        "CFM",
+        "prontuário",
+        "conformidade",
+        "tecnologia_ia"
+      ],
+      "relevance_rationale": "Lista obrigações operacionais concretas (registro em prontuário, inventário de sistemas de IA, informação ao paciente, exigências contratuais a fornecedores) que se aplicam a consultórios e clínicas que já usam IA. Artigo de opinião de autor com vínculo comercial; conferir na resolução original.",
+      "provenance_parent_ids": [],
+      "limitations": []
+    },
+    "event_key": "cfm-res-2454-2026-ia-medicina",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": "NEW",
+    "vetoes": [],
+    "incomplete": null,
+    "score": {
+      "score": 70,
+      "band": "alta",
+      "not_evaluable": []
+    }
+  },
+  {
+    "candidate": {
+      "candidate_id": "9afa63cc-7048-419d-9c35-d617eb538be9",
+      "run_id": "96321337-ebe2-4126-8792-51b3706b596c",
+      "title_original": "Inteligência artificial substitui confirmações manuais e combate no-show na saúde",
+      "title_translated": null,
+      "url_discovered": "https://saudedigitalnews.com.br/26/11/2026/inteligencia-artificial-substitui-confirmacoes-manuais-e-combate-no-show-na-saude/",
+      "canonical_url": "https://saudedigitalnews.com.br/26/11/2026/inteligencia-artificial-substitui-confirmacoes-manuais-e-combate-no-show-na-saude",
+      "publisher": "Saúde Digital News",
+      "publisher_type": "trade_press",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-26",
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-11-30T14:53:32.743Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "A healthtech Wellon apresenta o Wellon Pulse, que analisa o histórico de agendamentos para prever horários e perfis de pacientes com maior chance de falta, permitindo reforçar a confirmação de forma direcionada e remanejar horários. A solução se integra ao WhatsApp (Atende e a assistente Letícia) para orientações de preparo, pré-cadastro digital e pesquisa pós-atendimento (Opine). A matéria não apresenta números de redução de faltas; tem caráter de divulgação da empresa.",
+      "search_queries": [],
+      "topic_categories": [
+        "agenda e no-show",
+        "automação de atendimento",
+        "WhatsApp",
+        "IA aplicada a clínicas",
+        "tecnologia_ia"
+      ],
+      "relevance_rationale": "Faltas em consultas e exames são perda de receita recorrente em clínicas; o texto descreve o mecanismo (predição de risco de falta + confirmação direcionada via WhatsApp) que gestores podem testar ou exigir de seus sistemas de agenda. Sem dados de eficácia publicados.",
+      "provenance_parent_ids": [],
+      "limitations": []
+    },
+    "event_key": "wellon-pulse-previsao-no-show",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": "NEW",
+    "vetoes": [],
+    "incomplete": null,
+    "score": {
+      "score": 45,
+      "band": "fora_do_principal",
+      "not_evaluable": []
+    }
+  },
+  {
+    "candidate": {
+      "candidate_id": "e9592d6f-df30-46eb-acfa-c71202512df7",
+      "run_id": "96321337-ebe2-4126-8792-51b3706b596c",
+      "title_original": "Somente 18% dos estabelecimentos de saúde brasileiros utilizam IA",
+      "title_translated": null,
+      "url_discovered": "https://saudedigitalnews.com.br/27/11/2026/somente-18-dos-estabelecimentos-de-saude-brasileiros-utilizam-ia/",
+      "canonical_url": "https://saudedigitalnews.com.br/27/11/2026/somente-18-dos-estabelecimentos-de-saude-brasileiros-utilizam-ia",
+      "publisher": "Saúde Digital News",
+      "publisher_type": "trade_press",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-27",
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-11-30T14:53:32.743Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "Texto cita a pesquisa TIC Saúde 2025 para afirmar que 18% dos estabelecimentos de saúde brasileiros já utilizavam IA, comparando com 71% dos hospitais dos EUA com IA preditiva integrada ao prontuário. Um especialista ouvido aponta a ausência de marco legal estrito sobre IA como obstáculo e defende que a proteção de dados não seja atribuição exclusiva da TI. A matéria não traz recorte para consultórios ou clínicas nem identifica a instituição responsável pela pesquisa.",
+      "search_queries": [],
+      "topic_categories": [
+        "adoção de IA",
+        "dados de mercado",
+        "proteção de dados",
+        "tecnologia_ia"
+      ],
+      "relevance_rationale": "Dá referência de adoção de IA no setor brasileiro, útil para dimensionar a posição competitiva de uma clínica; o dado primário deve ser conferido na publicação TIC Saúde original.",
+      "provenance_parent_ids": [],
+      "limitations": []
+    },
+    "event_key": "cetic-tic-saude-2025-uso-ia-18-por-cento",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": null,
+    "vetoes": [
+      {
+        "code": "V009_LOW_AUDIENCE_RELEVANCE",
+        "reason": "Fato central é dado da TIC Saúde 2025 divulgado em 12/05/2026, fora da janela; a matéria de 27/11 apenas o retoma com opinião de especialista, sem fato novo, obrigação, prazo ou mecanismo direto de custo/receita para clínicas e consultórios.",
+        "evidence_ids": [],
+        "actor": "fact_checker",
+        "at": "2026-11-30T14:53:39.367Z"
+      }
+    ],
+    "incomplete": null,
+    "score": null
+  },
+  {
+    "candidate": {
+      "candidate_id": "ab1741dc-5da8-441b-b042-444ad9ade2c4",
+      "run_id": "96321337-ebe2-4126-8792-51b3706b596c",
+      "title_original": "Before you tell your doctor anything too personal, you might want to ask if AI is recording...",
+      "title_translated": null,
+      "url_discovered": "https://revolver.news/2026/11/before-you-tell-your-doctor-anything-too-personal-you-might-want-to-ask-if-ai-is-recording",
+      "canonical_url": "https://revolver.news/2026/11/before-you-tell-your-doctor-anything-too-personal-you-might-want-to-ask-if-ai-is-recording",
+      "publisher": "Revolver News",
+      "publisher_type": "other",
+      "language": "en",
+      "region": "United States",
+      "published_at_claimed": "2026-11-24",
+      "updated_at_claimed": "2026-11-25",
+      "event_date_claimed": null,
+      "first_seen_at": "2026-11-30T14:53:32.743Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "Texto alerta pacientes de que escribas de IA (ambient AI) podem registrar no prontuário informações sensíveis que o paciente pediu para não constar. Cita levantamento da Tebra segundo o qual 64% dos pacientes querem ser consultados antes de cada consulta, mas só 26% dos prestadores que usam ambient AI fazem isso, e menciona ação judicial na Califórnia (abril de 2026) sobre consentimento para gravação. Veículo de opinião; os dados vêm de terceiros (relatório da Tebra).",
+      "search_queries": [],
+      "topic_categories": [
+        "transcrição de consultas",
+        "consentimento",
+        "privacidade",
+        "tecnologia_ia"
+      ],
+      "relevance_rationale": "Indica um risco reputacional e jurídico concreto para clínicas que adotam transcrição por IA: consentimento por consulta e controle do que entra no prontuário. No Brasil, a Resolução CFM 2.454/2026 e a LGPD tornam a informação ao paciente relevante. Fonte de baixa confiabilidade editorial; preferir o relatório original da Tebra.",
+      "provenance_parent_ids": [],
+      "limitations": []
+    },
+    "event_key": "tebra-ambient-ai-report-2026-consentimento-pacientes",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": null,
+    "vetoes": [
+      {
+        "code": "V005_UNSUPPORTED_CENTRAL_CLAIM",
+        "reason": "Afirmação central sem sustentação rastreável: \"Escribas de IA podem registrar no prontuário informações sensíveis que o paciente pediu para não constar.\"",
+        "evidence_ids": [],
+        "actor": "fact_checker",
+        "at": "2026-11-30T14:53:40.133Z"
+      }
+    ],
+    "incomplete": null,
+    "score": null
+  },
+  {
+    "candidate": {
+      "candidate_id": "ccfee285-53d8-44b1-9bcb-0ce67b63a2ec",
+      "run_id": "96321337-ebe2-4126-8792-51b3706b596c",
+      "title_original": "Healthcare News, Deals, and Investments Update November 23rd, 2026",
+      "title_translated": null,
+      "url_discovered": "https://lawrenceevans.com/2026/11/23/healthcare-news-deals-and-investments-update-november-23rd-2026",
+      "canonical_url": "https://lawrenceevans.com/2026/11/23/healthcare-news-deals-and-investments-update-november-23rd-2026",
+      "publisher": "Lawrence, Evans & Co. LLC",
+      "publisher_type": "company",
+      "language": "en",
+      "region": "United States",
+      "published_at_claimed": "2026-11-23",
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-11-30T14:53:32.743Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "Boletim semanal de um banco de investimento especializado em saúde, com as transações de 16 a 23/11/2026 nos EUA. Entre as operações com clínicas e consultórios estão: Pearl Street Dental Partners incorpora quatro clínicas odontológicas em Houston e chega a 50 unidades; Straine fecha parceria com a Washington Street Dentistry (Indianápolis); JAG Physical Therapy incorpora seis clínicas de fisioterapia da Island Sports em Long Island, numa rede com mais de 190 unidades; Resolve Pain Solutions compra a clínica de dor Cahaba Pain and Spine Care; e a Vy Aesthetic Partners compra uma clínica de cirurgia plástica e um centro cirúrgico em Maryland, chegando a dez unidades. Há ainda fusões de fornecedores de software para consultórios (Credo Health/Affineon, que vira Pajama.ai; Vivo Care/Onpoint). O boletim é uma página agregadora: cada operação tem fonte própria (releases e veículos), e a página não informa a data de cada item.",
+      "search_queries": [],
+      "topic_categories": [
+        "fusoes_aquisicoes",
+        "consolidacao_redes_clinicas",
+        "odontologia",
+        "fisioterapia",
+        "internacional",
+        "internacional_competitivo"
+      ],
+      "relevance_rationale": "Fato: a consolidação de clínicas odontológicas (DSOs), de fisioterapia e de estética por grupos com capital de private equity continua nos EUA, com várias operações na mesma semana. Interpretação: é um sinal fraco do modelo de roll-up que já chega ao Brasil em odontologia e fisioterapia. Para donos de clínicas, isso indica possíveis compradores ou parceiros e serve de referência para precificar e preparar a clínica (gestão, indicadores, contratos) para uma venda ou associação. Hipótese: o reflexo no Brasil não é imediato e depende de capital local.",
+      "provenance_parent_ids": [],
+      "limitations": []
+    },
+    "event_key": "lawrence-evans-boletim-ma-saude-eua-2026-11-23",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": null,
+    "vetoes": [
+      {
+        "code": "V009_LOW_AUDIENCE_RELEVANCE",
+        "reason": "Transações de consolidação de clínicas e softwares nos EUA (e outros países), sem menção ao Brasil. Não há mecanismo direto de custo, receita, obrigação, prazo ou risco operacional para gestores de clínicas e consultórios brasileiros. Serve no máximo como contexto genérico de tendência de consolidação.",
+        "evidence_ids": [],
+        "actor": "fact_checker",
+        "at": "2026-11-30T14:53:40.344Z"
+      }
+    ],
+    "incomplete": null,
+    "score": null
+  },
+  {
+    "candidate": {
+      "candidate_id": "bfb7181d-e897-4d9f-96ed-5705f923a104",
+      "run_id": "96321337-ebe2-4126-8792-51b3706b596c",
+      "title_original": "Health IT Business News, Financial Edition - November 25, 2026",
+      "title_translated": null,
+      "url_discovered": "https://www.healthitanswers.net/health-it-business-news-financial-edition-november-25-2026/",
+      "canonical_url": "https://healthitanswers.net/health-it-business-news-financial-edition-november-25-2026",
+      "publisher": "Health IT Answers",
+      "publisher_type": "trade_press",
+      "language": "en",
+      "region": "United States",
+      "published_at_claimed": "2026-11-25",
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-11-30T14:53:32.743Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "Resumo financeiro semanal de health tech. Entre os itens: a Duet capta US$ 15 milhões (Série A) para apoiar mais de 130 clínicas de atenção primária de propriedade de enfermeiros de prática avançada (nurse practitioners) em 21 estados; a Hone Health capta US$ 228 milhões para cuidado de longevidade virtual liderado por médicos; a Commure compra a Elaborate e a Credo Health compra a Affineon (que vira Pajama.ai), ambas para automatizar a caixa de entrada e a preparação de prontuário de clínicos; a Charta Health capta US$ 55 milhões para revisão de prontuários e faturamento por IA. Os itens são de datas anteriores (alguns links indicam 12 a 18/11/2026); a página reúne releases de terceiros.",
+      "search_queries": [],
+      "topic_categories": [
+        "healthtech",
+        "novos_modelos_de_negocio",
+        "atencao_primaria",
+        "investimentos",
+        "internacional",
+        "internacional_competitivo"
+      ],
+      "relevance_rationale": "Fato: nos EUA, o capital tem ido para modelos de clínica de atenção primária com estrutura enxuta, operada por outros profissionais além do médico (Duet), e para automação administrativa de consultórios (caixa de entrada, prontuário, faturamento). Interpretação: são tendências a acompanhar por clínicas brasileiras que buscam reduzir custo administrativo e ampliar o acesso. Hipótese: no Brasil, o equivalente direto depende de regras de escopo profissional dos conselhos, que são diferentes. Importância como sinal fraco, não como fato com efeito imediato.",
+      "provenance_parent_ids": [],
+      "limitations": []
+    },
+    "event_key": "healthitanswers-financial-edition-2026-11-25",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": null,
+    "vetoes": [
+      {
+        "code": "V009_LOW_AUDIENCE_RELEVANCE",
+        "reason": "Captações e aquisições de startups de health tech nos EUA, sem atuação, preço, obrigação ou produto disponível para clínicas e consultórios no Brasil. Não há mecanismo direto de custo, receita, obrigação, prazo ou risco operacional para o público.",
+        "evidence_ids": [],
+        "actor": "fact_checker",
+        "at": "2026-11-30T14:53:41.297Z"
+      }
+    ],
+    "incomplete": null,
+    "score": null
+  }
+]

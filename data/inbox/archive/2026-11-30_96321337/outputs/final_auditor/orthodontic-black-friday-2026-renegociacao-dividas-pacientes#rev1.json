@@ -1,0 +1,17 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [
+    "'mais de 350 unidades': o número não aparece em nenhum trecho dos registros de evidência; só o faturamento de R$ 570 milhões em 2025 tem trecho literal.",
+    "'A campanha abrange atrasos de 60 a 90 dias, inadimplência acima de 90 dias e dívidas protestadas, e quem regulariza é convidado a retomar o tratamento': nenhum trecho literal dos registros de evidência sustenta o escopo da campanha nem o convite para retomar o tratamento.",
+    "Nas ressalvas, 'pretende manter a regularização em dezembro' não tem trecho literal nos registros de evidência (aparece apenas como afirmação parcialmente confirmada)."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [
+    "Retirar 'mais de 350 unidades' ou obter trecho literal da Exame que sustente o número.",
+    "Retirar o escopo da campanha (60 a 90 dias, acima de 90 dias, dívidas protestadas) e o convite para retomar o tratamento, ou obter trecho literal da Exame que os sustente.",
+    "Opcional: retirar das ressalvas a menção à manutenção da regularização em dezembro, ou obter trecho literal que a sustente."
+  ],
+  "justification": "Os números centrais do texto final (descontos de até 80%, faturamento de R$ 570 milhões em 2025, mais de 200 clínicas com ferramenta de segmentação e comunicação automatizada, expectativa de recuperar cerca de 30%) conferem com trechos literais da Exame, e a data de publicação (2026-11-27, sexta-feira de Black Friday) confere com o registro. A meta de 30% aparece como projeção sem resultados divulgados, e todas as ressalvas obrigatórias estão em caveats, inclusive a de que os trechos são fragmentos literais curtos, omitida na versão anterior. O texto deixa claro que os números vêm da própria empresa e não foram confirmados de forma independente. Não há linguagem sensacionalista, e fato, interpretação e recomendação estão separados. Restam avisos menores: o número de unidades e o escopo da campanha não têm trecho literal nos registros. Como estão dentro de trecho atribuído à reportagem da Exame e não mudam a decisão do leitor, não justificam reprovação."
+}

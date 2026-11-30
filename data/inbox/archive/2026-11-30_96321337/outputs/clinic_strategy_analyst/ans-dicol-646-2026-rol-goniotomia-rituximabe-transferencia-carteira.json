@@ -1,0 +1,65 @@
+{
+  "category": "Regulação",
+  "management_areas": [
+    "Relacionamento com operadoras e credenciamento",
+    "Faturamento e prevenção de glosas",
+    "Autorização prévia e documentação clínica",
+    "Atendimento e comunicação com pacientes"
+  ],
+  "audience_profiles": [
+    "Clínica médica",
+    "Clínica com equipe",
+    "Consultório pequeno",
+    "Profissional autônomo"
+  ],
+  "specialties": [
+    "Oftalmologia",
+    "Dermatologia"
+  ],
+  "regions": [
+    "Brasil"
+  ],
+  "decision": "prepare",
+  "justification": "Fato: a ANS informou em 27/11/2026 que a Diretoria Colegiada, na 646ª reunião (24/11/2026), alterou a DUT 149 do Rol para incluir a cirurgia antiglaucomatosa via angular (goniotomia excisional ou trabeculotomia transluminal) realizada durante facectomia com facoemulsificação, incluiu o rituximabe para pênfigo vulgar em novo subitem da DUT 65 e apreciou a proposta de RN sobre transferência de carteira. Fato: a página não informa vigência nem o número da resolução normativa, e a proposta de transferência de carteira não tem aprovação final ou publicação informada. Interpretação: não há prazo concreto que justifique ação imediata; o efeito prático para clínicas depende da publicação da norma, dos critérios finais das DUTs e da negociação com operadoras. Recomendação: preparar contratos, fluxos de autorização e comunicação com pacientes, restrito a clínicas de oftalmologia e dermatologia/infusão credenciadas a operadoras; para os demais perfis, apenas acompanhar. A transferência de carteira deve ser apenas monitorada.",
+  "actions": [
+    "Imediato: orientar recepção e equipe de clínicas de oftalmologia e dermatologia a informar aos pacientes que as inclusões foram aprovadas pela Diretoria Colegiada da ANS, mas dependem de publicação e vigência da norma; não prometer cobertura em materiais de comunicação.",
+    "Imediato: não realizar a cirurgia antiglaucomatosa combinada nem administrar rituximabe para pênfigo vulgar por convênio com base nesta notícia sem autorização prévia formal da operadora.",
+    "7 dias: verificar nos contratos vigentes com cada operadora se há código e valor para o procedimento combinado (facectomia com facoemulsificação associada a goniotomia ou trabeculotomia) e para administração de imunobiológicos; listar lacunas a negociar.",
+    "7 dias: levantar na base de pacientes conveniados os casos potencialmente elegíveis (catarata com glaucoma primário de ângulo aberto controlado com colírios; adultos com pênfigo vulgar moderado a grave), sem contato comercial até a vigência.",
+    "30 dias: acompanhar no site da ANS e no Diário Oficial da União a publicação da RN com a redação final das DUTs 149 e 65 e a data de vigência; ao publicar, atualizar protocolos de prontuário e relatórios médicos com os critérios exigidos.",
+    "30 dias: para estimar o potencial, usar a fórmula receita adicional = pacientes elegíveis conveniados × taxa de autorização × valor contratado por procedimento − custos diretos (insumos, equipe, sala); exemplo hipotético: 10 elegíveis × 70% × valor contratado, com valores a preencher a partir dos contratos reais.",
+    "Monitorar: acompanhar a tramitação da proposta de RN sobre transferência de carteira e, se publicada, verificar efeitos sobre credenciamento e continuidade de atendimento de pacientes cuja carteira for transferida."
+  ],
+  "indicators": [
+    "Publicação da RN que formaliza as alterações nas DUTs 149 e 65 e respectiva data de vigência",
+    "Número de contratos com operadoras que preveem código e valor para o procedimento combinado e para administração de rituximabe",
+    "Número de procedimentos e tratamentos autorizados por operadoras após a vigência",
+    "Taxa de negativas e glosas relacionadas às novas coberturas",
+    "Tempo médio de autorização prévia",
+    "Situação da proposta de RN de transferência de carteira (aprovação final, publicação)"
+  ],
+  "data_needed": [
+    "Número e data de vigência da resolução normativa que formalizará as incorporações",
+    "Texto final das DUTs 149 e 65 com os critérios de elegibilidade",
+    "Valores e códigos pactuados com cada operadora para os procedimentos",
+    "Número de pacientes conveniados potencialmente elegíveis na carteira da clínica",
+    "Custos diretos do procedimento combinado e da infusão (insumos, equipamento, equipe)",
+    "Texto final e situação da RN sobre transferência de carteira"
+  ],
+  "assumptions": [
+    "Hipótese: a cobertura obrigatória só valerá após publicação e vigência da RN, ainda não informadas.",
+    "Hipótese: a inclusão no Rol não garante remuneração adequada ao prestador sem previsão contratual com a operadora.",
+    "Hipótese: o volume de pacientes com pênfigo vulgar tende a ser limitado por se tratar de doença pouco frequente.",
+    "Hipótese: a clínica que pretende oferecer o procedimento combinado dispõe ou poderá dispor de capacitação técnica e equipamento para a técnica.",
+    "A verificação se apoia em uma única fonte primária oficial (ANS), sem confirmação independente."
+  ],
+  "uncertainty": "medium",
+  "scores": {
+    "management_impact": 2,
+    "urgency": 2,
+    "audience_relevance": 2,
+    "evidence_strength": 4,
+    "practical_utility": 3,
+    "strategic_novelty": 2
+  }
+}

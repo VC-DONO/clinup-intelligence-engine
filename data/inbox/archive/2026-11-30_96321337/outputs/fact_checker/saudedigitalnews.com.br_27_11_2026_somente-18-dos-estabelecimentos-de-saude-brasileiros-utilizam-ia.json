@@ -1,0 +1,93 @@
+{
+  "status": "partially_verified",
+  "published_at_confirmed": "2026-11-27",
+  "date_basis": "A própria página da Saúde Digital News exibe a data \"27 de novembro de 2026\" (autor Guilherme B. Abude), dentro da janela. Porém o dado central (18% dos estabelecimentos usam IA, TIC Saúde 2025) foi divulgado pelo Cetic.br em 12/05/2026 e noticiado pela Agência Brasil na mesma data; a matéria de 27/11 apenas retoma esse dado antigo, sem fato novo.",
+  "updated_at_claimed": null,
+  "substantive_update": null,
+  "event_title": "Artigo retoma dado da TIC Saúde 2025: 18% dos estabelecimentos de saúde usam IA (dado divulgado em maio de 2026)",
+  "canonical_event_key": "cetic-tic-saude-2025-uso-ia-18-por-cento",
+  "official_document_id": null,
+  "regulatory_stage": null,
+  "is_regulatory": false,
+  "central_claims": [
+    {
+      "text": "Segundo a pesquisa TIC Saúde 2025, 18% dos estabelecimentos de saúde brasileiros já utilizavam IA.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://saudedigitalnews.com.br/27/11/2026/somente-18-dos-estabelecimentos-de-saude-brasileiros-utilizam-ia/",
+        "https://cetic.br/en/noticia/uso-de-inteligencia-artificial-avanca-na-saude-brasileira-mas-ainda-se-concentra-em-tarefas-operacionais/",
+        "https://agenciabrasil.ebc.com.br/saude/noticia/2026-05/uso-de-ia-na-saude-chega-18-dos-estabelecimentos-do-pais"
+      ]
+    },
+    {
+      "text": "Nos EUA, 71% dos hospitais usam IA preditiva integrada aos prontuários eletrônicos.",
+      "materiality": "low",
+      "status": "unsupported",
+      "evidence_urls": [
+        "https://saudedigitalnews.com.br/27/11/2026/somente-18-dos-estabelecimentos-de-saude-brasileiros-utilizam-ia/"
+      ]
+    },
+    {
+      "text": "Especialista (advogado José Luiz Barbosa Pimenta Jr.) aponta a ausência de marco legal estrito sobre IA como obstáculo e afirma que a proteção de dados não pode ser atribuição exclusiva da TI.",
+      "materiality": "low",
+      "status": "supported",
+      "evidence_urls": [
+        "https://saudedigitalnews.com.br/27/11/2026/somente-18-dos-estabelecimentos-de-saude-brasileiros-utilizam-ia/"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://saudedigitalnews.com.br/27/11/2026/somente-18-dos-estabelecimentos-de-saude-brasileiros-utilizam-ia/",
+      "source_name": "Saúde Digital News",
+      "source_type": "secondary",
+      "published_at": "2026-11-27",
+      "excerpt": "Segundo a pesquisa TIC Saúde 2025, 18% dos estabelecimentos de saúde brasileiros já utilizavam IA.",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "saudedigitalnews"
+    },
+    {
+      "url": "https://saudedigitalnews.com.br/27/11/2026/somente-18-dos-estabelecimentos-de-saude-brasileiros-utilizam-ia/",
+      "source_name": "Saúde Digital News",
+      "source_type": "secondary",
+      "published_at": "2026-11-27",
+      "excerpt": "a proteção de dados não pode ser uma atribuição exclusiva do setor de tecnologia da informação",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "saudedigitalnews"
+    },
+    {
+      "url": "https://cetic.br/en/noticia/uso-de-inteligencia-artificial-avanca-na-saude-brasileira-mas-ainda-se-concentra-em-tarefas-operacionais/",
+      "source_name": "Cetic.br / NIC.br",
+      "source_type": "primary",
+      "published_at": "2026-05-12",
+      "excerpt": "18% of healthcare facilities in the country already use AI",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "cetic-br"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-05/uso-de-ia-na-saude-chega-18-dos-estabelecimentos-do-pais",
+      "source_name": "Agência Brasil",
+      "source_type": "secondary",
+      "published_at": "2026-05-12T19:06:00-03:00",
+      "excerpt": "A utilização de inteligência artificial (IA) no setor da saúde já atinge 18% dos estabelecimentos brasileiros de atendimento",
+      "locator": null,
+      "supports_or_contradicts": "context",
+      "independence_group": "agencia-brasil"
+    }
+  ],
+  "unresolved_conflicts": [],
+  "limitations": [
+    "O dado de 71% dos hospitais dos EUA não traz fonte na matéria e não foi verificado.",
+    "A matéria não identifica a instituição responsável pela TIC Saúde (Cetic.br/NIC.br) nem traz links para a pesquisa.",
+    "A página do Cetic.br aberta foi a versão em inglês; o resumo executivo em PDF não foi aberto.",
+    "As fontes consultadas não trazem recorte específico para consultórios ou clínicas; os recortes publicados são por porte (leitos), SADT, UBS e setor público/privado."
+  ],
+  "relevant_to_audience": false,
+  "relevance_note": "Fato central é dado da TIC Saúde 2025 divulgado em 12/05/2026, fora da janela; a matéria de 27/11 apenas o retoma com opinião de especialista, sem fato novo, obrigação, prazo ou mecanismo direto de custo/receita para clínicas e consultórios.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "A matéria existe e está datada de 27/11/2026. O número de 18% confere com a fonte primária (Cetic.br, 12/05/2026) e com a Agência Brasil. O dado dos EUA (71%) não tem fonte e não foi confirmado. Como o fato central foi divulgado há mais de seis meses e o texto não acrescenta fato novo nem impacto concreto para gestores de clínicas, ele foi marcado como parcialmente verificado e sem relevância para o público nesta janela."
+}

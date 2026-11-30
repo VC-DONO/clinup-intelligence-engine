@@ -1,0 +1,36 @@
+{
+  "no_material_opportunity": false,
+  "opportunities": [
+    {
+      "opportunity": "Usar o próprio histórico de agendamentos da clínica para identificar horários, dias e perfis de pacientes com mais faltas e concentrar neles ações de confirmação ativa, lista de espera ou encaixe. Interpretação: o lançamento do Wellon Pulse sinaliza que ferramentas de previsão de no-show estão chegando ao mercado brasileiro, mas a lógica básica (olhar o histórico para antecipar faltas) pode ser aplicada pela clínica mesmo sem contratar um produto específico.",
+      "evidence": "Fato, parcialmente confirmado: segundo a Saúde Digital News (26/11/2026), a healthtech brasileira Wellon oferece o Wellon Pulse, que \"analisa o histórico de agendamentos para identificar, com antecedência, quais horários e perfis\" têm maior risco de falta. Fonte única, de caráter de divulgação da empresa, sem números de redução de faltas nem casos verificáveis.",
+      "beneficiaries": [
+        "Clínicas e consultórios com agenda cheia e taxa de faltas relevante (médicos, dentistas, psicólogos, nutricionistas, fisioterapeutas)",
+        "Clínicas multiprofissionais com várias agendas a gerenciar",
+        "Pacientes em lista de espera, que podem ser encaixados em horários liberados"
+      ],
+      "capture_conditions": "A clínica precisa ter histórico de agendamentos registrado em sistema (com marcação de comparecimento e falta) em volume suficiente para revelar padrões. O uso de dados de pacientes para esse fim deve ter base legal adequada sob a LGPD, considerando que dados de saúde são sensíveis, e eventual contratação de fornecedor exige contrato que trate do tratamento desses dados. Hipótese: identificar padrões de falta pode reduzir horários ociosos, mas a fonte não apresenta resultado que comprove isso para o Wellon Pulse.",
+      "first_step": "Exportar do sistema de agendamento os últimos 6 a 12 meses de consultas com status de comparecimento e calcular a taxa de faltas por dia da semana, faixa de horário, profissional e tipo de paciente (primeira consulta ou retorno).",
+      "metric": "Taxa de no-show (faltas sobre consultas agendadas) por segmento, antes e depois das ações direcionadas, e número de horários liberados reocupados por encaixe.",
+      "horizon": "Curto a médio prazo: a análise do histórico pode ser feita em semanas; efeito sobre a taxa de faltas observável em 2 a 3 meses."
+    },
+    {
+      "opportunity": "Avaliar a automação de confirmações e do pré-cadastro digital pelo WhatsApp, substituindo confirmações manuais da recepção. Interpretação: a matéria descreve uma oferta de mercado que integra previsão de faltas, assistente virtual e pré-cadastro; clínicas podem comparar soluções semelhantes, inclusive as já oferecidas pelo seu software de gestão.",
+      "evidence": "Fato, parcialmente confirmado: segundo a Saúde Digital News (26/11/2026), a Wellon afirma ser possível \"integrar o modelo preditivo do Pulse a canais como o WhatsApp, via Atende e a assistente Letícia\", com pré-cadastro digital e escuta do paciente pelo módulo Opine. As capacidades descritas são alegações da própria empresa, sem fonte primária ou cobertura independente localizada.",
+      "beneficiaries": [
+        "Equipes de recepção e secretariado de clínicas com alto volume de confirmações manuais",
+        "Gestores de clínicas que buscam reduzir tempo administrativo por consulta"
+      ],
+      "capture_conditions": "Depende de a clínica ter base de contatos atualizada, consentimento ou base legal para comunicação por WhatsApp e orçamento para a ferramenta. Antes de contratar, é preciso verificar custo, integração com o sistema de agenda em uso, tratamento de dados de saúde conforme a LGPD e evidência de resultado em clientes reais, que a matéria não apresenta. O ganho não é garantido.",
+      "first_step": "Medir o tempo semanal que a recepção gasta com confirmações manuais e solicitar a dois ou três fornecedores (incluindo o atual software de gestão) demonstração, preço e casos de clientes com dados de redução de faltas.",
+      "metric": "Horas de recepção dedicadas a confirmações por semana, percentual de consultas confirmadas automaticamente e taxa de no-show antes e depois da automação.",
+      "horizon": "Médio prazo (3 a 6 meses), incluindo avaliação de fornecedores, implantação e período de comparação."
+    }
+  ],
+  "cannot_conclude": [
+    "Não é possível afirmar que o Wellon Pulse reduz faltas: a matéria não traz números de redução de no-show nem casos verificáveis, e as capacidades são alegações da própria empresa.",
+    "Não foi localizada fonte primária da Wellon nem cobertura independente; a informação vem de uma única matéria de caráter de divulgação.",
+    "A fonte não informa preço, modelo de contratação, requisitos de integração nem o tratamento de dados de pacientes pelo produto.",
+    "Não é possível estimar o ganho financeiro para uma clínica típica, pois depende da taxa de faltas atual e do valor médio da consulta de cada clínica."
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "status": "verified",
+  "published_at_confirmed": "2026-11-26",
+  "date_basis": "A página do Sindhosp exibe a data \"novembro 26, 2026\" junto ao título; dentro da janela de 2026-11-23 a 2026-11-30. Não foi exibida hora.",
+  "updated_at_claimed": null,
+  "substantive_update": null,
+  "event_title": "Sindhosp orienta hospitais, clínicas e laboratórios sobre adaptação ao fim da escala 6x1 (EC 141/2026)",
+  "canonical_event_key": "ec-141-2026-fim-escala-6x1",
+  "official_document_id": "Emenda Constitucional nº 141/2026",
+  "regulatory_stage": "promulgada (16/10/2026), com aplicação em até 60 dias; segundo o Sindhosp, os dois descansos semanais devem ser observados a partir de 16/12/2026",
+  "is_regulatory": true,
+  "central_claims": [
+    {
+      "text": "O GT Jurídico do Sindhosp orienta os estabelecimentos de saúde a revisar escalas, regimes de compensação de horas e instrumentos coletivos sem aguardar o desfecho das ações judiciais em curso.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": ["https://sindhosp.org.br/gt-juridico-orienta-setor-sobre-o-fim-da-6x1/"]
+    },
+    {
+      "text": "A Emenda Constitucional nº 141/2026, promulgada pelo Congresso em 16/10/2026, extingue a escala 6x1, reduz a jornada (inicialmente para 42 horas, depois 40) e estabelece dois dias de repouso remunerado por semana, com aplicação em até 60 dias.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://fenacon.org.br/noticias/congresso-promulga-emenda-que-extingue-a-escala-6x1-e-reduz-jornada-para-40-horas-semanais/",
+        "https://sindhosp.org.br/gt-juridico-orienta-setor-sobre-o-fim-da-6x1/"
+      ]
+    },
+    {
+      "text": "Os dois descansos semanais remunerados deverão ser observados a partir de 16 de dezembro de 2026.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": ["https://sindhosp.org.br/gt-juridico-orienta-setor-sobre-o-fim-da-6x1/"]
+    },
+    {
+      "text": "Bancos de horas devem ser avaliados e há acompanhamento de possíveis aditamentos às convenções coletivas; na 12x36, horas extras e dobras de plantão podem comprometer a validade do regime.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": ["https://sindhosp.org.br/gt-juridico-orienta-setor-sobre-o-fim-da-6x1/"]
+    },
+    {
+      "text": "O divisor de horas muda de 220 para 210 na jornada semanal de 42 horas, tema que, segundo o resumo do pesquisador, ainda estaria em análise jurídica sem orientação definitiva.",
+      "materiality": "low",
+      "status": "partially_supported",
+      "evidence_urls": ["https://sindhosp.org.br/gt-juridico-orienta-setor-sobre-o-fim-da-6x1/"]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://sindhosp.org.br/gt-juridico-orienta-setor-sobre-o-fim-da-6x1/",
+      "source_name": "Sindhosp",
+      "source_type": "primary",
+      "published_at": "2026-11-26",
+      "excerpt": "sem aguardar o desfecho das ações judiciais em curso.",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "sindhosp"
+    },
+    {
+      "url": "https://sindhosp.org.br/gt-juridico-orienta-setor-sobre-o-fim-da-6x1/",
+      "source_name": "Sindhosp",
+      "source_type": "primary",
+      "published_at": "2026-11-26",
+      "excerpt": "que deverão ser observados a partir de 16 de dezembro de 2026.",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "sindhosp"
+    },
+    {
+      "url": "https://sindhosp.org.br/gt-juridico-orienta-setor-sobre-o-fim-da-6x1/",
+      "source_name": "Sindhosp",
+      "source_type": "primary",
+      "published_at": "2026-11-26",
+      "excerpt": "os riscos das horas extras e das dobras de plantão, que podem comprometer a validade desse regime",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "sindhosp"
+    },
+    {
+      "url": "https://sindhosp.org.br/gt-juridico-orienta-setor-sobre-o-fim-da-6x1/",
+      "source_name": "Sindhosp",
+      "source_type": "primary",
+      "published_at": "2026-11-26",
+      "excerpt": "Os bancos de horas também devem ser avaliados, respeitando-se os limites legais",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "sindhosp"
+    },
+    {
+      "url": "https://sindhosp.org.br/gt-juridico-orienta-setor-sobre-o-fim-da-6x1/",
+      "source_name": "Sindhosp",
+      "source_type": "primary",
+      "published_at": "2026-11-26",
+      "excerpt": "na jornada semanal de 42 horas de 220 para 210.",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "sindhosp"
+    },
+    {
+      "url": "https://fenacon.org.br/noticias/congresso-promulga-emenda-que-extingue-a-escala-6x1-e-reduz-jornada-para-40-horas-semanais/",
+      "source_name": "Fenacon",
+      "source_type": "secondary",
+      "published_at": "2026-10-19",
+      "excerpt": "O Congresso Nacional promulgou, na sexta-feira (16), a Emenda Constitucional nº 141/2026",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "fenacon"
+    },
+    {
+      "url": "https://fenacon.org.br/noticias/congresso-promulga-emenda-que-extingue-a-escala-6x1-e-reduz-jornada-para-40-horas-semanais/",
+      "source_name": "Fenacon",
+      "source_type": "secondary",
+      "published_at": "2026-10-19",
+      "excerpt": "deverão ser aplicadas em até 60 dias após a promulgação",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "fenacon"
+    }
+  ],
+  "unresolved_conflicts": [],
+  "limitations": [
+    "O texto oficial da EC 141/2026 (Diário Oficial / site do Congresso) não foi aberto; a promulgação foi confirmada por fonte secundária independente (Fenacon).",
+    "A página da Fenacon não menciona a data de 16/12/2026 nem o divisor de horas; essas informações vêm apenas do Sindhosp.",
+    "Não foi possível confirmar literalmente que o divisor 220→210 ainda está 'em análise jurídica, sem orientação definitiva', como diz o resumo do pesquisador.",
+    "As ações judiciais em curso mencionadas pelo Sindhosp não foram identificadas nem verificadas.",
+    "O Sindhosp representa hospitais, clínicas e laboratórios do estado de São Paulo; as orientações sobre convenções coletivas dizem respeito a essa base."
+  ],
+  "relevant_to_audience": true,
+  "relevance_note": "Mecanismo direto para clínicas e consultórios com funcionários CLT: revisão de escalas, banco de horas, regime 12x36 e cálculo de horas (divisor), com prazo próximo (16/12/2026) e risco trabalhista/custo de pessoal.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "A página do Sindhosp foi aberta e traz a data de 26/11/2026, dentro da janela. As orientações centrais (revisar escalas sem aguardar ações judiciais, avaliar bancos de horas, acompanhar aditamentos, riscos na 12x36, descansos a partir de 16/12/2026, divisor 220→210) foram confirmadas com trechos literais. A base normativa, a EC 141/2026 promulgada em 16/10/2026 com aplicação em até 60 dias e jornada transitória de 42 horas, foi confirmada de forma independente pela Fenacon. Apenas a afirmação de que o divisor segue 'em análise' não foi confirmada literalmente."
+}

@@ -1,0 +1,45 @@
+{
+  "headline": "Relatório da Aon divulgado em outubro projeta alta de 11,1% nos custos médicos de planos corporativos no Brasil em 2027",
+  "what_happened": "Segundo o relatório Global Medical Trend Rates 2027, da Aon, divulgado entre outubro e o início de novembro de 2026 e noticiado novamente nesta semana, os custos dos planos de saúde corporativos no Brasil devem subir 11,1% em 2027; o comunicado da Aon compara esse número com 9,7% em 2026. No mesmo relatório, a média global de tendência de custos médicos deve recuar de 9,8% em 2026 para 9% em 2027. A projeção é uma tendência de custo médico e não significa reajuste automático de 11,1% em todos os contratos em 2027.",
+  "why_it_matters": "Interpretação: para clínicas que oferecem plano coletivo empresarial à equipe, a projeção é um sinal para incluir a pressão de custo no orçamento de 2027 e preparar a negociação da renovação. Hipótese: a tendência de custo médico pode pesar na negociação de reajuste; o percentual efetivo depende de cada contrato. Recomendação: levantar a data de aniversário e o histórico de reajustes do contrato, pedir à operadora ou à corretora a sinistralidade e a memória de cálculo do reajuste e comparar alternativas (coparticipação, outra rede ou produto) antes da renovação. Hipóteses sem evidência verificada, que pedem apenas acompanhamento: operadoras podem endurecer a negociação com a rede credenciada, e empresas podem buscar programas preventivos de clínicas locais.",
+  "summary": "Relatório da Aon divulgado em outubro e noticiado novamente agora projeta alta de 11,1% nos custos de planos de saúde corporativos no Brasil em 2027, contra recuo da média global para 9%, o que não equivale a reajuste automático, mas é sinal para clínicas com plano coletivo prepararem o orçamento e a negociação da renovação.",
+  "caveats": [
+    "O relatório original da Aon não foi aberto; a confirmação vem da republicação do comunicado da Aon/FSB (Legismap) e da cobertura da Risk & Insurance.",
+    "A Aon atua como consultoria e corretora de benefícios; a projeção é dela e não foi confirmada de forma independente pelo relatório original.",
+    "O dossiê não esclarece se os 9,7% atribuídos a 2026 no comunicado da Aon são custo observado ou projeção.",
+    "A data do Legismap diverge entre o texto (04.11.2026) e os metadados (2026-11-05T03:20:54+00:00); usou-se a data do texto.",
+    "A matéria da NC News é nova (29/11/2026), mas o relatório da Aon que ela noticia foi divulgado antes da janela (outubro e início de novembro de 2026).",
+    "A projeção da Aon é tendência de custo médico, não índice de reajuste: o reajuste efetivo de cada contrato coletivo empresarial em 2027 não pode ser deduzido dela.",
+    "Não foi possível verificar se a projeção se aplica a contratos de pequenas e médias empresas, como clínicas, na mesma intensidade que a contratos de grandes empresas."
+  ],
+  "claim_sources": [
+    {
+      "claim": "Segundo o relatório Global Medical Trend Rates 2027, da Aon, os custos dos planos de saúde corporativos no Brasil devem subir 11,1% em 2027.",
+      "url": "https://ncnews.com.br/2026/11/29/planos-de-saude-corporativos-devem-ficar-mais-caros-no-brasil-em-2027-aponta-projecao/"
+    },
+    {
+      "claim": "O comunicado da Aon compara a projeção de 11,1% para 2027 no Brasil com 9,7% em 2026.",
+      "url": "https://legismap.com.br/conteudos/artigos-e-noticias/custos-medicos-dos-planos-de-saude-corporativos-devem-subir-11-1-no-brasil-em-2027-na-contramao-da-tendencia-global-aponta-aon"
+    },
+    {
+      "claim": "O relatório da Aon foi divulgado entre outubro e o início de novembro de 2026.",
+      "url": "https://riskandinsurance.com/global-medical-trend-eases-to-9-0-for-2027-but-cost-pressures-remain-far-above-inflation/"
+    },
+    {
+      "claim": "O comunicado da Aon foi republicado em 04/11/2026.",
+      "url": "https://legismap.com.br/conteudos/artigos-e-noticias/custos-medicos-dos-planos-de-saude-corporativos-devem-subir-11-1-no-brasil-em-2027-na-contramao-da-tendencia-global-aponta-aon"
+    },
+    {
+      "claim": "A média global de tendência de custos médicos deve recuar de 9,8% em 2026 para 9% em 2027.",
+      "url": "https://riskandinsurance.com/global-medical-trend-eases-to-9-0-for-2027-but-cost-pressures-remain-far-above-inflation/"
+    },
+    {
+      "claim": "A média global de tendência de custos médicos deve recuar de 9,8% para 9% no próximo ano, em contraste com o Brasil.",
+      "url": "https://legismap.com.br/conteudos/artigos-e-noticias/custos-medicos-dos-planos-de-saude-corporativos-devem-subir-11-1-no-brasil-em-2027-na-contramao-da-tendencia-global-aponta-aon"
+    },
+    {
+      "claim": "A projeção não significa reajuste automático de 11,1% em todos os contratos em 2027.",
+      "url": "https://ncnews.com.br/2026/11/29/planos-de-saude-corporativos-devem-ficar-mais-caros-no-brasil-em-2027-aponta-projecao/"
+    }
+  ]
+}

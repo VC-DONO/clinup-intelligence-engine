@@ -1,0 +1,36 @@
+{
+  "no_material_opportunity": false,
+  "opportunities": [
+    {
+      "opportunity": "Organizar uma campanha própria e pontual de renegociação de débitos de pacientes (por exemplo, no fim de ano), segmentando por faixa de atraso e oferecendo condições de acordo previamente definidas, com convite para retomar o tratamento interrompido. Interpretação: o caso da OrthoDontic mostra um formato aplicável a clínicas com tratamentos parcelados (ortodontia, odontologia, estética, programas de acompanhamento); não há resultado divulgado que comprove a eficácia do modelo.",
+      "evidence": "Fato: segundo a Exame (27/11/2026), a OrthoDontic, rede com mais de 350 unidades e faturamento de R$ 570 milhões em 2025, oferece na Black Friday descontos de até 80% para pacientes regularizarem dívidas, abrangendo atrasos de 60 a 90 dias, inadimplência acima de 90 dias e dívidas protestadas, com acordos que podem chegar a R$ 99,90; quem regulariza é convidado a retomar o tratamento. Parcialmente confirmado: a empresa espera recuperar cerca de 30% do valor em aberto, mas isso é projeção, sem resultados divulgados. Fonte única, baseada em informações da própria empresa.",
+      "beneficiaries": [
+        "Clínicas odontológicas e de ortodontia com tratamentos parcelados e carteira de inadimplência",
+        "Clínicas e consultórios de outras especialidades com pagamentos recorrentes ou parcelados (estética, fisioterapia, programas de acompanhamento)",
+        "Pacientes com tratamento interrompido por dívida"
+      ],
+      "capture_conditions": "A clínica precisa ter carteira de recebíveis em atraso identificável e margem para conceder desconto sem prejuízo relevante. Os percentuais de desconto da OrthoDontic (até 80%) refletem a escala e a política de uma rede de franquias e não devem ser copiados sem cálculo próprio. A comunicação de cobrança deve respeitar o Código de Defesa do Consumidor (sem constrangimento ou exposição do paciente), a LGPD no uso dos dados de contato e as regras de publicidade e ética do respectivo conselho profissional, que podem restringir o uso de apelos promocionais como 'Black Friday'. Hipótese: a retomada do tratamento pode gerar receita adicional além do valor recuperado, mas isso não foi demonstrado pela fonte.",
+      "first_step": "Extrair do sistema financeiro a lista de pacientes em atraso, separada por faixa (até 90 dias, acima de 90 dias, protestados), com valor em aberto e status do tratamento, e definir com o contador o desconto máximo aceitável por faixa.",
+      "metric": "Percentual do valor em aberto recuperado na campanha, número de acordos fechados por faixa de atraso e número de pacientes que retomaram o tratamento após o acordo.",
+      "horizon": "Curto prazo (semanas): a campanha pode ser montada e executada em um ou dois meses; a própria OrthoDontic pretende manter a regularização em dezembro."
+    },
+    {
+      "opportunity": "Avaliar o uso de segmentação de pacientes e comunicação automatizada (lembretes de pagamento, avisos de parcela vencida, convites de retorno) para prevenir a inadimplência antes que ela chegue a faixas de atraso longas. Interpretação: a fonte relata o uso dessa ferramenta pela rede, mas não informa o impacto dela sobre a inadimplência.",
+      "evidence": "Fato: segundo a Exame, mais de 200 clínicas da rede OrthoDontic utilizam uma ferramenta que permite segmentar pacientes e automatizar comunicações.",
+      "beneficiaries": [
+        "Clínicas e consultórios com volume de pacientes que torne a cobrança manual custosa",
+        "Gestores financeiros e equipes de recepção de clínicas"
+      ],
+      "capture_conditions": "Depende de a clínica ter cadastro de pacientes atualizado, consentimento ou base legal adequada sob a LGPD para envio de mensagens e um sistema de gestão ou de comunicação que permita a automação. O ganho não é garantido: a fonte não traz dados de efeito da ferramenta sobre a recuperação de crédito.",
+      "first_step": "Verificar se o software de gestão já usado pela clínica oferece lembretes automáticos de cobrança e de retorno e, se oferecer, ativá-los para um grupo piloto de pacientes com parcelas a vencer.",
+      "metric": "Taxa de inadimplência (percentual de parcelas pagas com mais de 30 dias de atraso) antes e depois da automação, e taxa de comparecimento a retornos agendados.",
+      "horizon": "Médio prazo (3 a 6 meses) para observar efeito na taxa de inadimplência."
+    }
+  ],
+  "cannot_conclude": [
+    "Não é possível afirmar que o modelo de renegociação da OrthoDontic funciona: a recuperação de cerca de 30% é projeção da empresa, sem resultados divulgados.",
+    "Não é possível estimar quanto uma clínica independente recuperaria com uma campanha semelhante, nem qual desconto seria financeiramente viável.",
+    "Não há confirmação independente nem comunicado oficial da OrthoDontic; todas as informações vêm de uma única matéria da Exame baseada em dados da própria empresa.",
+    "A fonte não informa o nome, o custo nem o efeito da ferramenta de segmentação e comunicação automatizada usada pela rede."
+  ]
+}

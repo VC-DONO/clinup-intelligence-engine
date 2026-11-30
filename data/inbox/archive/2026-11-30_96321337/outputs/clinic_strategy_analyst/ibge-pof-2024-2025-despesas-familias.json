@@ -1,0 +1,56 @@
+{
+  "category": "Mercado",
+  "management_areas": [
+    "Planejamento estratégico",
+    "Precificação",
+    "Mix de serviços",
+    "Análise de demanda"
+  ],
+  "audience_profiles": [
+    "Clínica em expansão",
+    "Clínica com equipe",
+    "Clínica multiprofissional",
+    "Consultório pequeno"
+  ],
+  "specialties": [],
+  "regions": [
+    "Brasil"
+  ],
+  "decision": "monitor",
+  "justification": "Fato (parcialmente confirmado, via republicação de conteúdo da Agência Brasil no TMC em 2026-11-27): segundo a POF 2024-2025 do IBGE, a participação da assistência à saúde nas despesas das famílias passou de 8% (2017-2018) para 9,6%, com despesa mensal média com saúde de R$ 765,71. Interpretação: é um dado de contexto de mercado, agregado e nacional, sem prazo nem obrigação associada; não informa quanto do aumento vai para consultas e procedimentos em clínicas versus planos de saúde ou medicamentos, nem se reflete mais consumo ou só alta de preços. Os números ainda não foram conferidos na publicação oficial do IBGE. Recomendação: monitorar e usar como insumo do planejamento de 2027 só depois de conferir a fonte oficial e cruzar com os indicadores da própria clínica; não justifica, sozinho, reajuste de preços ou expansão.",
+  "actions": [
+    "Imediato: não usar os números (8% para 9,6%, R$ 765,71) em decisões, materiais comerciais ou comunicação com pacientes até conferi-los na divulgação oficial da POF 2024-2025 no IBGE.",
+    "7 dias: consultar a divulgação oficial do IBGE e anotar a composição da despesa com assistência à saúde (planos, medicamentos, consultas, exames, tratamentos) e os recortes por região e faixa de renda aplicáveis ao público da clínica.",
+    "30 dias: cruzar o recorte da POF aplicável com os indicadores próprios (volume de atendimentos particulares, ticket médio, taxa de ocupação da agenda, inadimplência e perfil etário da base) antes de revisar preços ou mix de serviços no planejamento de 2027.",
+    "30 dias (clínicas com público mais velho): após ler a declaração completa da pesquisadora do IBGE sobre envelhecimento, avaliar como hipótese a participação de pacientes acima de 60 anos no atendimento e na receita."
+  ],
+  "indicators": [
+    "Volume mensal de atendimentos particulares",
+    "Ticket médio por atendimento particular",
+    "Taxa de ocupação da agenda",
+    "Inadimplência",
+    "Participação de pacientes acima de 60 anos no total de atendimentos e na receita",
+    "Gasto mensal com saúde do recorte da POF (região e faixa de renda) compatível com o público da clínica, comparado ao ticket médio da clínica"
+  ],
+  "data_needed": [
+    "Divulgação oficial da POF 2024-2025 pelo IBGE, para confirmar 8% para 9,6%, R$ 765,71 e R$ 1.113,00",
+    "Decomposição da despesa com assistência à saúde por componente (planos de saúde, medicamentos, consultas, exames, tratamentos)",
+    "Recortes da POF por região e por faixa de renda",
+    "Declaração completa da pesquisadora do IBGE Isabel Cristina Santos sobre envelhecimento da população",
+    "Indicadores internos da clínica: agenda, ticket médio, inadimplência e perfil etário dos pacientes"
+  ],
+  "assumptions": [
+    "Os números da republicação no TMC reproduzem fielmente a divulgação do IBGE (não conferido na fonte oficial).",
+    "Parte do aumento da participação da saúde no orçamento pode vir de preços de planos e medicamentos, e não de maior uso de clínicas e consultórios (hipótese não verificada).",
+    "A média nacional pode não representar o público, a região e a especialidade de cada clínica."
+  ],
+  "uncertainty": "high",
+  "scores": {
+    "management_impact": 2,
+    "urgency": 1,
+    "audience_relevance": 3,
+    "evidence_strength": 2,
+    "practical_utility": 2,
+    "strategic_novelty": 2
+  }
+}

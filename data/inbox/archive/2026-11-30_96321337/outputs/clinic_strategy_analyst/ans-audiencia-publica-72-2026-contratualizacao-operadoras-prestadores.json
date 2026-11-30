@@ -1,0 +1,61 @@
+{
+  "category": "Regulação",
+  "management_areas": [
+    "Relacionamento com operadoras e convênios",
+    "Contratos de credenciamento",
+    "Acompanhamento regulatório"
+  ],
+  "audience_profiles": [
+    "Profissional autônomo",
+    "Consultório pequeno",
+    "Clínica com equipe",
+    "Clínica em expansão",
+    "Rede/grupo",
+    "Clínica médica",
+    "Clínica odontológica",
+    "Clínica multiprofissional"
+  ],
+  "specialties": [],
+  "regions": [
+    "Brasil"
+  ],
+  "decision": "prepare",
+  "justification": "Fato: a ANS publicou em 27/11/2026 o Aviso de Audiência Pública nº 72 sobre proposta de nova resolução normativa de contratualização entre operadoras e prestadores, com abertura aprovada pela Diretoria Colegiada em 24/11/2026 (confirmado em pauta oficial). Fato parcialmente confirmado (fonte secundária única): a audiência seria em 7/12/2026, com inscrição prévia até 17h de 6/12/2026. Interpretação: trata-se de proposta, ainda não aprovada nem vigente, e o conteúdo da minuta não foi lido; por isso não cabe agir sobre contratos agora. Recomendação: preparar-se, conferindo o aviso oficial, decidindo em poucos dias se vale participar (diretamente ou via entidade de classe) e mapeando os contratos vigentes com operadoras para comparar com o texto final. Não é act_now porque a participação é opcional e consultiva e os riscos identificados são de baixa severidade.",
+  "actions": [
+    "Imediato: conferir no DOU de 27/11/2026 ou no site da ANS o texto do Aviso nº 72 (data, horário, plataforma, prazo de inscrição) e, se disponível, ler a minuta da resolução proposta.",
+    "Imediato (antes do prazo de inscrição informado, 6/12/2026, a confirmar): decidir se a clínica participa diretamente ou se encaminha suas contribuições ao conselho profissional, sindicato ou associação da especialidade.",
+    "7 dias: se for participar, listar de 3 a 5 problemas contratuais concretos com operadoras (por exemplo, reajuste, prazo de pagamento, glosas, descredenciamento) e enviar à entidade ou levar à audiência.",
+    "30 dias: levantar todos os contratos ativos com operadoras e registrar, em planilha, prazo de pagamento, índice de reajuste, regras de glosa e de rescisão de cada um.",
+    "Contínuo: acompanhar a publicação do texto final da resolução e não assinar aditivos enviados por operadoras sem leitura atenta e, se necessário, orientação jurídica."
+  ],
+  "indicators": [
+    "Aviso oficial conferido em fonte primária (sim/não).",
+    "Contribuição enviada dentro do prazo, diretamente ou via entidade (sim/não).",
+    "Percentual de contratos com operadoras mapeados = contratos mapeados / contratos ativos x 100.",
+    "Publicação da resolução normativa final e data de vigência (acompanhar).",
+    "Após a norma final: número de contratos que exigiram aditivo ou renegociação."
+  ],
+  "data_needed": [
+    "Texto integral do Aviso de Audiência Pública nº 72 no DOU ou no site da ANS.",
+    "Minuta da proposta de resolução normativa de contratualização.",
+    "Confirmação do prazo de inscrição e da forma de participação.",
+    "Relação, se houver, com a Consulta Pública nº 170 (não verificada).",
+    "Contratos vigentes da clínica com operadoras e participação de convênios na receita da clínica.",
+    "Previsão de aprovação e de prazos de adequação da norma final."
+  ],
+  "assumptions": [
+    "Hipótese: a data da audiência e o prazo de inscrição informados pela fonte secundária estão corretos; não foram conferidos no DOU.",
+    "Hipótese: uma nova norma de contratualização pode exigir revisão ou aditamento de contratos vigentes; o conteúdo da proposta não foi verificado.",
+    "Hipótese: a análise vale principalmente para clínicas e consultórios que atendem por convênio; quem atende só particulares tende a não ser afetado diretamente.",
+    "Interpretação: as manifestações na audiência são consultivas e não vinculantes (afirmação apenas parcialmente confirmada)."
+  ],
+  "uncertainty": "high",
+  "scores": {
+    "management_impact": 2,
+    "urgency": 3,
+    "audience_relevance": 3,
+    "evidence_strength": 2,
+    "practical_utility": 3,
+    "strategic_novelty": 2
+  }
+}

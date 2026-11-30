@@ -1,0 +1,85 @@
+{
+  "candidates": [
+    {
+      "title": "Comitê Gestor do Simples Nacional publica novas regras para o Simples Nacional e para a transição da Reforma Tributária",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria",
+      "publisher": "Receita Federal",
+      "publisher_type": "official",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-24T08:36:00-03:00",
+      "updated_at_claimed": "2026-11-24T08:40:00-03:00",
+      "summary": "A Receita Federal divulgou a Resolução CGSN nº 196, de 16 de novembro de 2026, que adequa o Simples Nacional à implantação da CBS e do IBS, com transição gradual entre 2027 e 2033. Pontos destacados: em regra, a receita passa a ser reconhecida na emissão do documento fiscal; empresas que usaram regime de caixa em 2026 devem incluir na apuração de dezembro de 2026 os valores não recebidos até 31/12/2026 referentes a operações até essa data, sem nova tributação no recebimento posterior; receitas com órgãos públicos devem ser identificadas de forma específica; a Defis referente a 2026 deve ser entregue até 31/03/2027. As alterações ligadas a IBS/CBS produzem efeitos a partir de 1º/01/2027. A página não detalha regras para serviços de saúde, Fator R ou Anexos III/V.",
+      "topic_categories": ["reforma tributária", "Simples Nacional", "IBS/CBS", "fluxo de caixa"],
+      "relevance_rationale": "Grande parte das clínicas e consultórios está no Simples Nacional; quem usa regime de caixa terá de antecipar na apuração de dezembro de 2026 o tributo sobre valores ainda não recebidos (ex.: repasses de convênios em aberto), o que afeta o caixa de janeiro de 2027 e exige planejamento com o contador.",
+      "republication_of_url": null
+    },
+    {
+      "title": "Receita Federal abre consulta pública sobre regulamentação da tributação mínima das altas rendas e da tributação dos lucros e dividendos distribuídos",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-publica-sobre-regulamentacao-da-tributacao-minima-das-altas-rendas-e-da-tributacao-dos-lucros-e-dividendos-distribuidos",
+      "publisher": "Receita Federal",
+      "publisher_type": "official",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-27T20:18:00-03:00",
+      "updated_at_claimed": "2026-11-27T20:45:00-03:00",
+      "summary": "A Receita Federal colocou em consulta pública minuta de Instrução Normativa que regulamenta a Lei nº 15.270/2025: tributação mínima do IRPF para pessoas físicas residentes com rendimentos anuais acima de R$ 600 mil (alíquota progressiva que chega a 10% a partir de R$ 1,2 milhão), redutor para dividendos recebidos por residentes, retenção na fonte sobre dividendos pagos a residentes acima do limite mensal legal e tributação de dividendos pagos ao exterior. As contribuições podem ser enviadas de 27 de novembro a 9 de dezembro de 2026, pelo portal Brasil Participativo ou por formulário eletrônico da Receita.",
+      "topic_categories": ["tributação", "dividendos", "IRPF", "Receita Federal"],
+      "relevance_rationale": "Sócios de clínicas que recebem a maior parte da remuneração como distribuição de lucros são diretamente afetados pela retenção sobre dividendos e pelo imposto mínimo; a regulamentação define como planejar pró-labore x dividendos em 2027, e há prazo curto (9/12) para entidades do setor contribuírem.",
+      "republication_of_url": null
+    },
+    {
+      "title": "ANS marca audiência pública para 7 de dezembro sobre contratos entre operadoras e prestadores de saúde",
+      "url": "https://atlaspublico.com.br/noticias/ans-marca-audiencia-publica-para-7-de-dezembro-sobre-105639",
+      "publisher": "Atlas Público",
+      "publisher_type": "other",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-27",
+      "updated_at_claimed": null,
+      "summary": "Segundo a página, com base no Diário Oficial da União de 27/11/2026, a ANS publicou o Aviso de Audiência Pública nº 72, assinado em 25 de novembro pelo diretor-presidente Wadih Damous, sobre proposta de nova resolução normativa de contratualização entre operadoras e prestadores de serviços de saúde. A audiência será em 7 de dezembro de 2026, das 14h às 18h, pelo Microsoft Teams, com inscrição até 17h de 6 de dezembro; as manifestações são consultivas. Contexto (fontes anteriores à janela, não verificadas nesta página): a proposta deriva da Consulta Pública nº 170, que tratou de contratos escritos, faturamento, glosas, reajustes, fatores de qualidade e um índice de reembolso.",
+      "topic_categories": ["saúde suplementar", "contratualização", "glosas", "reajuste de prestadores", "ANS"],
+      "relevance_rationale": "Clínicas credenciadas a planos dependem das regras de contrato, reajuste e glosa com operadoras; a audiência é uma das últimas etapas antes da nova norma e permite que prestadores e entidades se manifestem.",
+      "republication_of_url": null
+    },
+    {
+      "title": "Brasileiros estão gastando mais com alimentação e saúde, aponta IBGE",
+      "url": "https://tmc.com.br/economia/brasileiro-gastos-aliemntacao-saude-ibge/",
+      "publisher": "TMC (conteúdo da Agência Brasil)",
+      "publisher_type": "news_outlet",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-27T13:06:00-03:00",
+      "updated_at_claimed": null,
+      "summary": "Reportagem creditada à Agência Brasil sobre a Pesquisa de Orçamentos Familiares (POF) 2024-2025 do IBGE: os gastos com assistência à saúde passaram de 8% do total das despesas familiares em 2017-2018 para 9,6% em 2024-2025, o maior avanço entre os grupos de consumo analisados; a despesa mensal média com saúde ficou em R$ 765,71. A pesquisadora do IBGE Isabel Cristina Santos associa parte do aumento ao envelhecimento da população.",
+      "topic_categories": ["consumo de saúde privada", "IBGE", "POF", "demanda"],
+      "relevance_rationale": "Mostra que a saúde ganhou peso no orçamento das famílias, sinal relevante para demanda, precificação e mix de serviços de clínicas particulares; a POF também atualiza os pesos do IPCA, o que pode alterar a leitura de inflação de saúde usada em reajustes.",
+      "republication_of_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/brasileiros-estao-gastando-mais-com-alimentacao-e-saude-aponta-ibge"
+    },
+    {
+      "title": "Planos de saúde corporativos devem ficar mais caros no Brasil em 2027, aponta projeção",
+      "url": "https://ncnews.com.br/2026/11/29/planos-de-saude-corporativos-devem-ficar-mais-caros-no-brasil-em-2027-aponta-projecao/",
+      "publisher": "NC News",
+      "publisher_type": "news_outlet",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-29T18:48:00-03:00",
+      "updated_at_claimed": null,
+      "summary": "Com base no relatório Global Medical Trend Rates 2027, da Aon, a matéria informa projeção de alta de 11,1% nos custos de planos de saúde corporativos no Brasil em 2027, enquanto a média global cai de 9,8% (2026) para 9% (2027). Cita dados da ANS (38,9 milhões de beneficiários em coletivos empresariais até setembro de 2026) e levantamento da Lockton: custo mensal mediano de plano básico de enfermaria de R$ 206 (2017) para R$ 403 (2025). A própria matéria ressalva que a projeção não significa reajuste automático nesse percentual. Observação: o relatório da Aon foi divulgado antes da janela (há cobertura de 04/11/2026); a matéria é um texto novo sobre ele.",
+      "topic_categories": ["planos de saúde", "custo médico", "reajuste", "saúde suplementar"],
+      "relevance_rationale": "Pressão de custo nos planos coletivos tende a intensificar o controle de utilização, glosas e negociação de valores com prestadores, e a afetar o custo de benefício de saúde dos próprios funcionários das clínicas; útil para planejar negociações com operadoras em 2027.",
+      "republication_of_url": null
+    }
+  ],
+  "coverage_gaps": [
+    "Versão 2.0 dos regulamentos de IBS/CBS: aprovada em 10/11/2026, mas até 24/11/2026 não havia publicação confirmada; não foi encontrada publicação dentro da janela.",
+    "Regras específicas de IBS/CBS para serviços de saúde (redução de 60%, sociedades de profissionais) sem fato novo verificável na janela.",
+    "Juros e crédito: a última decisão do Copom (Selic mantida em 13,75%) é de 04/11/2026, fora da janela; não foram encontrados dados novos de crédito para clínicas.",
+    "Inflação de insumos médicos e medicamentos: IPCA-15 de novembro saiu na janela, mas a página do IBGE não pôde ser lida para conferir o grupo saúde.",
+    "Página da Agência Brasil (original da reportagem sobre a POF) e páginas do IBGE não puderam ser abertas (limite de taxa/erro do site).",
+    "ANS: nenhuma notícia oficial da agência entre 23 e 30/11/2026 na sala de imprensa; dados de beneficiários de outubro e resultados econômico-financeiros do 3º trimestre não localizados com data na janela.",
+    "Glosas: nenhum dado novo publicado na janela.",
+    "Fontes internacionais (EUA, UE, Reino Unido, América Latina): não foram encontrados itens na janela com mecanismo direto para clínicas brasileiras.",
+    "Valor Econômico, Folha, Estadão, Saúde Business e Medicina S/A: nenhum item datado na janela localizado sobre o tema."
+  ]
+}

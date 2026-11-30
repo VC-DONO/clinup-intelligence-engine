@@ -1,0 +1,898 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "96321337-ebe2-4126-8792-51b3706b596c",
+  "run_state": "completed_with_warnings",
+  "generated_at": "2026-11-30T14:53:41.533Z",
+  "window": {
+    "start": "2026-11-23T08:42:02.209Z",
+    "end": "2026-11-30T08:42:02.209Z",
+    "hours": 168,
+    "timezone": "America/Sao_Paulo"
+  },
+  "coverage": {
+    "categories_searched": [
+      "Estratégia, finanças, tributos e economia",
+      "Comercial, marketing, operações e pessoas",
+      "Regulamentação, ética, LGPD e obrigações",
+      "Tecnologia, IA, automação e cibersegurança",
+      "Internacional, competitivo, sinais fracos e evidência clínica com impacto de negócio"
+    ],
+    "categories_not_searched": [],
+    "queries": 0
+  },
+  "limitations": [
+    "Lacuna em \"Estratégia, finanças, tributos e economia\": Versão 2.0 dos regulamentos de IBS/CBS: aprovada em 10/11/2026, mas até 24/11/2026 não havia publicação confirmada; não foi encontrada publicação dentro da janela.",
+    "Lacuna em \"Estratégia, finanças, tributos e economia\": Regras específicas de IBS/CBS para serviços de saúde (redução de 60%, sociedades de profissionais) sem fato novo verificável na janela.",
+    "Lacuna em \"Estratégia, finanças, tributos e economia\": Juros e crédito: a última decisão do Copom (Selic mantida em 13,75%) é de 04/11/2026, fora da janela; não foram encontrados dados novos de crédito para clínicas.",
+    "Lacuna em \"Estratégia, finanças, tributos e economia\": Inflação de insumos médicos e medicamentos: IPCA-15 de novembro saiu na janela, mas a página do IBGE não pôde ser lida para conferir o grupo saúde.",
+    "Lacuna em \"Estratégia, finanças, tributos e economia\": Página da Agência Brasil (original da reportagem sobre a POF) e páginas do IBGE não puderam ser abertas (limite de taxa/erro do site).",
+    "Lacuna em \"Estratégia, finanças, tributos e economia\": ANS: nenhuma notícia oficial da agência entre 23 e 30/11/2026 na sala de imprensa; dados de beneficiários de outubro e resultados econômico-financeiros do 3º trimestre não localizados com data na janela.",
+    "Lacuna em \"Estratégia, finanças, tributos e economia\": Glosas: nenhum dado novo publicado na janela.",
+    "Lacuna em \"Estratégia, finanças, tributos e economia\": Fontes internacionais (EUA, UE, Reino Unido, América Latina): não foram encontrados itens na janela com mecanismo direto para clínicas brasileiras.",
+    "Lacuna em \"Estratégia, finanças, tributos e economia\": Valor Econômico, Folha, Estadão, Saúde Business e Medicina S/A: nenhum item datado na janela localizado sobre o tema.",
+    "Lacuna em \"Comercial, marketing, operações e pessoas\": Agendamento e no-show: não encontrei estudo ou dado novo publicado dentro da janela; o levantamento BoaConsulta/Pixeon sobre tempo de resposta e perda de agendamentos (Medicina S/A) é de 19/11/2026, fora da janela.",
+    "Lacuna em \"Comercial, marketing, operações e pessoas\": Marketing e publicidade em saúde: nenhuma norma nova do CFM, CFO ou CFP sobre publicidade encontrada na janela.",
+    "Lacuna em \"Comercial, marketing, operações e pessoas\": Pejotização/TST: nenhuma decisão nova do TST ou do STF (Tema 1.389) envolvendo médicos ou clínicas confirmada na janela.",
+    "Lacuna em \"Comercial, marketing, operações e pessoas\": Experiência do paciente, produtividade e liderança: sem publicação relevante e datada na janela em Medicina S/A, Saúde Business ou MIT Sloan Review Brasil.",
+    "Lacuna em \"Comercial, marketing, operações e pessoas\": Estados Unidos, União Europeia e Reino Unido: os itens de MGMA, AMGA e Medical Economics sobre equipes, vagas administrativas e no-show encontrados são de agosto a 12/11/2026, fora da janela.",
+    "Lacuna em \"Comercial, marketing, operações e pessoas\": Regulamentação específica da escala 5x2 para o setor de saúde (PL nº 5.830/2026) não foi verificada em fonte primária.",
+    "Lacuna em \"Regulamentação, ética, LGPD e obrigações\": Anvisa: não foi possível ver a pauta nem os resultados da 22ª Reunião Ordinária Pública da Diretoria Colegiada (25/11/2026). A notícia oficial de 23/11 apenas remete a links, e a listagem de notícias da Anvisa não carregou.",
+    "Lacuna em \"Regulamentação, ética, LGPD e obrigações\": Anvisa RDC nº 1.002/2025 (serviços odontológicos): o prazo de adequação vence em dezembro de 2026. Não foi encontrada notícia dentro da janela sobre prorrogação ou flexibilização.",
+    "Lacuna em \"Regulamentação, ética, LGPD e obrigações\": CFM: não foram encontrados resultados divulgados da sessão plenária de 24 a 27/11/2026, nem resolução publicada no DOU dentro da janela. A listagem de notícias do portal não mostra datas.",
+    "Lacuna em \"Regulamentação, ética, LGPD e obrigações\": CFO: a listagem de notícias não mostra datas, e não foi confirmada nenhuma resolução ou nota normativa dentro da janela.",
+    "Lacuna em \"Regulamentação, ética, LGPD e obrigações\": CFP e CFN: as notícias da janela são institucionais ou de eventos, sem norma nova com efeito para consultórios. A Resolução CFN nº 868 é de 11/11/2026, fora da janela.",
+    "Lacuna em \"Regulamentação, ética, LGPD e obrigações\": ANPD/LGPD em saúde: a consulta pública sobre dosimetria de sanções (prazo até 30/11/2026) foi aberta em 15/10, fora da janela. Não foi encontrado ato novo da ANPD na janela.",
+    "Lacuna em \"Regulamentação, ética, LGPD e obrigações\": Ministério da Saúde (telessaúde, RNDS, prontuário eletrônico): nenhum ato encontrado dentro da janela.",
+    "Lacuna em \"Regulamentação, ética, LGPD e obrigações\": Internacional: a regra final da HIPAA Privacy Rule (HHS/OCR) foi emitida em 16/11/2026, fora da janela. Não foram verificadas novidades na janela para UE (EHDS), Reino Unido e América Latina.",
+    "Lacuna em \"Regulamentação, ética, LGPD e obrigações\": Publicidade médica e odontológica: nenhuma norma nova encontrada dentro da janela.",
+    "Lacuna em \"Tecnologia, IA, automação e cibersegurança\": Atos novos da ANPD, CFM, ANS, Anvisa ou Ministério da Saúde sobre IA, dados ou telessaúde publicados dentro da janela: não encontrados (Portarias GM/MS 12.301 e 12.503 são de 27/10 e 13/11, fora da janela).",
+    "Lacuna em \"Tecnologia, IA, automação e cibersegurança\": Incidentes de segurança ou vazamentos em saúde no Brasil dentro da janela: não encontrado caso novo verificável (matéria do Correio Braziliense sobre ransomware é de 09/11; caso Isac é de julho).",
+    "Lacuna em \"Tecnologia, IA, automação e cibersegurança\": Incidentes nos EUA: os encontrados eram de fora da janela (Premise Health, 12/11) ou de fonte agregadora de baixa qualidade (Eskenazi Health, 30/11), não incluídos.",
+    "Lacuna em \"Tecnologia, IA, automação e cibersegurança\": União Europeia e Reino Unido (AI Act em saúde, NHS): não cobertos.",
+    "Lacuna em \"Tecnologia, IA, automação e cibersegurança\": América Latina fora do Brasil: não coberta.",
+    "Lacuna em \"Tecnologia, IA, automação e cibersegurança\": Andamento do PL 2338/2023 (marco legal da IA) na semana: sem notícia verificada dentro da janela.",
+    "Lacuna em \"Tecnologia, IA, automação e cibersegurança\": Futuro da Saúde, Saúde Business, Fierce Healthcare e Healthcare IT News: páginas iniciais retornaram conteúdo desatualizado em cache; sem itens confirmados na janela.",
+    "Lacuna em \"Tecnologia, IA, automação e cibersegurança\": Telessaúde: só foram encontrados artigos de opinião (regra dos 180 dias da Resolução CFM 2.314/2022; texto do Em Tempo sobre IA na telessaúde), sem fato novo, não incluídos.",
+    "Lacuna em \"Internacional, competitivo, sinais fracos e evidência clínica com impacto de negócio\": Brasil: não foi encontrada, com data verificada dentro da janela (23 a 30/11/2026), nenhuma aquisição, fusão ou parceria de rede de clínicas ou healthtech. Itens relevantes encontrados ficaram FORA da janela e foram descartados: Clínica SiM cria a holding FLUA (NeoFeed, 06/11/2026), Fleury e Bradesco Saúde criam a FleuryOnco (11/11/2026), Cartão de TODOS/AmorSaúde expande para cidades médias (Brasil Inovador, 13/11/2026), Hapvida busca comprador para oito hospitais e 21 clínicas (Business Moment, 19/11/2026, citando Exame e Broadcast) e Oncoclínicas foca em clínicas ambulatoriais na recuperação judicial (Rio Times, 21/11/2026).",
+    "Lacuna em \"Internacional, competitivo, sinais fracos e evidência clínica com impacto de negócio\": Modelos de assinatura, cartão de desconto e clínica popular no Brasil: nenhuma publicação com data verificada dentro da janela.",
+    "Lacuna em \"Internacional, competitivo, sinais fracos e evidência clínica com impacto de negócio\": Valor Econômico e Pipeline: não foi possível consultar as páginas (acesso restrito e cota de leitura); nenhum item verificado.",
+    "Lacuna em \"Internacional, competitivo, sinais fracos e evidência clínica com impacto de negócio\": Futuro da Saúde: as páginas retornaram erro de acesso (inclusive a matéria sobre clínicas populares no programa Agora Tem Especialistas, cuja data não foi verificada).",
+    "Lacuna em \"Internacional, competitivo, sinais fracos e evidência clínica com impacto de negócio\": Fierce Healthcare, Modern Healthcare e STAT News: as páginas iniciais lidas estavam desatualizadas (em cache) e não mostraram matérias da janela; a semana coincidiu com o feriado de Ação de Graças nos EUA, com menos notícias.",
+    "Lacuna em \"Internacional, competitivo, sinais fracos e evidência clínica com impacto de negócio\": CMS.gov: a norma final da tabela de honorários médicos do Medicare de 2027 (Physician Fee Schedule) é de antes da janela (13/11/2026); não foi encontrado ato novo do CMS dentro da janela.",
+    "Lacuna em \"Internacional, competitivo, sinais fracos e evidência clínica com impacto de negócio\": NHS England / Reino Unido, União Europeia e América Latina (exceto Brasil): nenhum item com data verificada dentro da janela.",
+    "Lacuna em \"Internacional, competitivo, sinais fracos e evidência clínica com impacto de negócio\": Estudos clínicos que mudam demanda ou operação (ex.: GLP-1): nenhum estudo publicado na janela foi verificado; a matéria da eMarketer sobre a pressão da demanda por GLP-1 nos consultórios não tinha data na página.",
+    "Lacuna em \"Internacional, competitivo, sinais fracos e evidência clínica com impacto de negócio\": A cota de leitura de páginas (web fetch) se esgotou durante a pesquisa, o que limitou a verificação de outros resultados (ex.: CVS fechando clínicas Oak Street; aquisições de consultórios na Becker's).",
+    "Agente competitive_intelligence_analyst falhou em \"semana\": Entrada de outputs/competitive_intelligence_analyst/semana.json mudou após a checagem de fontes; resposta descartada",
+    "Agente weak_signal_analyst falhou em \"semana\": Entrada de outputs/weak_signal_analyst/semana.json mudou após a checagem de fontes; resposta descartada",
+    "Agente summary falhou em \"resumo\": Entrada de outputs/summary/resumo.json mudou após a checagem de fontes; resposta descartada"
+  ],
+  "executive_summary": "Segundo o MTE, a Portaria nº 2.041 complementa a regulamentação da escala 5x2 e limita a jornada normal a 42 horas semanais a partir de 16/12/2026, com redução para 40 horas em 16/12/2027. Com a EC 141/2026, que extingue a escala 6x1, o Sindhosp (SP), entidade de hospitais, clínicas e laboratórios de São Paulo, orienta revisar escalas, bancos de horas e o regime 12x36 para observar os dois descansos semanais a partir de 16/12/2026. Segundo a Receita Federal, a Resolução CGSN nº 196/2026 prepara o Simples Nacional para o IBS e a CBS e exige que optantes em regime de caixa em 2026 incluam na apuração de dezembro os valores ainda não recebidos, o que pede revisão de recebíveis e de caixa até 31/12/2026. Sem novidade normativa na semana, artigo de opinião de executivo de empresa fornecedora retoma a Resolução CFM nº 2.454/2026, em vigor desde 26 de agosto de 2026, que pede registro em prontuário do uso de IA como apoio à decisão médica e alcança sistemas já em uso. A Receita Federal colocou em consulta pública, até 9 de dezembro de 2026, a minuta de IN que regulamenta a tributação mínima das altas rendas e a tributação de lucros e dividendos prevista na Lei nº 15.270/2025, tema que pode afetar sócios de clínicas que distribuem lucros. Relatório da Aon divulgado em outubro e noticiado novamente agora projeta alta de 11,1% nos custos de planos de saúde corporativos no Brasil em 2027, contra recuo da média global para 9%, o que não equivale a reajuste automático, mas é sinal para clínicas com plano coletivo prepararem o orçamento e a negociação da renovação. Segundo a Exame, a OrthoDontic oferece descontos de até 80% na Black Friday para pacientes inadimplentes, em formato que clínicas com tratamentos parcelados podem avaliar com cautela, já que os números vêm da própria empresa e a meta de recuperação de 30% é apenas projeção.",
+  "news": [
+    {
+      "event_id": "ec-141-2026-regulamentacao-escala-5x2",
+      "title": "MTE publica portaria com regras complementares para a escala 5x2; jornada normal passa a 42 horas semanais em 16/12/2026, segundo o ministério",
+      "priority": "alta",
+      "score": 83,
+      "category": "Pessoas",
+      "published_at": "2026-11-23T17:30:00-03:00",
+      "event_date": null,
+      "temporal_category": "new_publication",
+      "history_status": "NEW",
+      "regions": [
+        "Brasil"
+      ],
+      "specialties": [],
+      "audience_profiles": [
+        "Clínica com equipe",
+        "Clínica em expansão",
+        "Rede/grupo",
+        "Clínica multiprofissional",
+        "Clínica odontológica",
+        "Clínica médica",
+        "Consultório pequeno"
+      ],
+      "verification_status": "verified",
+      "main_source": {
+        "name": "Ministério do Trabalho e Emprego (gov.br)",
+        "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2"
+      },
+      "independent_confirmations": [
+        {
+          "name": "Jornal do Comércio",
+          "url": "https://www.jornaldocomercio.com/politica/2026/11/1271148-serao-publicadas-portarias-para-complementar-decreto-de-regulamentacao-da-5x2-diz-ministro.html"
+        }
+      ],
+      "what_happened": "Segundo notícia oficial do Ministério do Trabalho e Emprego, a Portaria nº 2.041 foi publicada em 23/11/2026, em edição especial do Diário Oficial da União, com regras complementares ao Decreto nº 13.173/2026 para aplicar a escala 5x2 prevista na Emenda Constitucional nº 141/2026. De acordo com o MTE, a duração normal do trabalho será limitada a oito horas diárias e 42 horas semanais a partir de 16 de dezembro de 2026, e o limite semanal será reduzido para 40 horas em 16 de dezembro de 2027. Para horistas, a notícia menciona acréscimo de 16,667% sobre o salário-hora normal; o texto também trata da escala 12x36 e da atualização do Programa de Gerenciamento de Riscos (PGR), nos termos da NR-01.",
+      "why_it_matters": "Clínicas e consultórios com empregados CLT em jornada de 44 horas semanais precisam revisar escalas antes de 16/12/2026, prazo de cerca de duas semanas; por exemplo, clínicas que mantêm recepção e equipe de apoio aos sábados com a mesma equipe da semana podem ter escalas acima do novo limite. Interpretação: horas acima do limite podem gerar horas extras, passivo trabalhista e aumento do custo de pessoal, especialmente na etapa de 40 horas em 2027, e a folha de horistas e o PGR também devem ser revistos com contador e responsável por saúde e segurança do trabalho. Interpretação: em princípio, profissionais sem empregados CLT não são afetados diretamente. Antes de decidir, recomenda-se conferir o texto integral da portaria no DOU e a convenção coletiva aplicável.",
+      "risks": [
+        "Descumprimento do novo limite de jornada e dos dois dias de repouso semanal a partir de 16/12/2026, com passivo trabalhista (horas extras e repousos não concedidos) para clínicas que mantiverem escalas atuais. (alta gravidade): Mapear até 16/12/2026 a jornada e os dias de repouso de cada empregado; redesenhar escalas (revezamento, reforço pontual, ajuste de horário de atendimento) e revisar contratos e controle de ponto com contador ou advogado trabalhista. Consultar o texto integral da portaria no DOU antes de decidir.",
+        "Aumento do custo de pessoal por hora trabalhada e necessidade de contratação ou de horas extras para manter o mesmo horário de atendimento. (média gravidade): Simular o custo da folha nos cenários de 42 e 40 horas, avaliar ajuste de horário de atendimento, agendamento por demanda e revisão de preços, e planejar com antecedência a etapa de 16/12/2027.",
+        "Erro no cálculo da remuneração de empregados horistas, gerando diferenças salariais. (média gravidade): Pedir ao contador a revisão da forma de pagamento dos horistas e da parametrização da folha antes da competência de dezembro de 2026.",
+        "Inadequação das escalas 12x36 às novas regras de compensação ou pagamento de horas que excedam o limite semanal médio. (média gravidade): Ler a regra no texto integral da portaria no DOU e verificar a convenção coletiva da categoria e o sindicato competente antes de manter ou alterar a escala 12x36.",
+        "Desatualização documental de saúde e segurança do trabalho (PGR da NR-01) e da prorrogação de jornada em atividades insalubres. (baixa gravidade): Acionar o responsável por SST para revisar o PGR conforme as novas escalas e conferir no texto da portaria e no art. 64 da Portaria MTP nº 671/2021 os requisitos para prorrogação em atividades insalubres."
+      ],
+      "opportunities": [
+        "Usar o prazo até 16/12/2026 para redesenhar as escalas da equipe (recepção, técnicos, auxiliares e demais empregados CLT) em turnos que respeitem dois dias de repouso semanal e o limite de 42 horas, aproveitando a revisão para alinhar a cobertura de pessoal aos horários de maior demanda da agenda. Interpretação: a mudança é obrigatória e traz custo de adequação; o ganho possível é organizacional (escala planejada, menos horas extras não previstas e menor exposição a passivo trabalhista), não financeiro. Hipótese: em algumas clínicas a reorganização em turnos pode permitir manter ou ampliar o horário de atendimento sem horas extras habituais, o que depende do porte da equipe e da demanda.. Primeiro passo: Listar cada empregado CLT com jornada diária, jornada semanal e dias de repouso atuais, identificar quem ultrapassa 42 horas ou tem apenas um dia de repouso, e montar com o contador uma escala de teste para vigorar a partir de 16/12/2026.",
+        "Para empregados horistas, adotar a regra objetiva de incorporar a remuneração dos dois dias de repouso ao valor da hora (acréscimo de 16,667% sobre o salário-hora normal), o que dá previsibilidade ao cálculo da folha e facilita orçar o custo da mudança. Interpretação: o benefício é de clareza e planejamento de custo; o acréscimo em si representa aumento de despesa, não economia.. Primeiro passo: Pedir ao contador uma simulação do custo mensal da folha de horistas com o acréscimo de 16,667% e conferir se os contratos precisam de aditivo.",
+        "Aproveitar a atualização do Programa de Gerenciamento de Riscos (PGR) prevista na regulamentação para revisar, na mesma rodada, os riscos ligados a jornada e organização do trabalho da equipe, consolidando a documentação de saúde e segurança do trabalho da clínica. Interpretação: é uma obrigação; o ganho é reduzir retrabalho ao fazer as duas adequações (escala e PGR) juntas.. Primeiro passo: Encaminhar ao responsável pelo PGR da clínica a notícia oficial do MTE e a nova escala proposta, pedindo avaliação da necessidade de atualizar o PGR e das regras para atividades insalubres."
+      ],
+      "recommended_decision": "act_now",
+      "actions": [
+        "Imediato: levantar, para cada empregado CLT, jornada diária, jornada semanal, dias de repouso atuais e forma de remuneração (mensalista ou horista), marcando quem ultrapassa 42 horas semanais ou tem apenas um dia de repouso.",
+        "Imediato: obter e enviar ao contador ou advogado trabalhista o texto integral da Portaria MTE nº 2.041 no DOU e a convenção coletiva aplicável, pedindo confirmação de exceções, regras de transição e da regra para a escala 12x36.",
+        "Em 7 dias: montar a nova escala (revezamento, turnos ou ajuste do horário de atendimento, inclusive aos sábados) que garanta até 42 horas semanais e dois dias de repouso, e comparar com a agenda para preservar os horários de maior demanda.",
+        "Em 7 dias: simular o custo da folha com a fórmula: custo adicional mensal = horas semanais de atendimento a cobrir acima da nova capacidade da equipe × 4,33 × custo da hora extra ou da nova contratação. Exemplo hipotético: 6 horas semanais descobertas × 4,33 × R$ 30,00 = cerca de R$ 779 por mês (valores ilustrativos, não dados reais).",
+        "Em 7 dias: para horistas, pedir ao contador a parametrização do acréscimo de 16,667% sobre o salário-hora normal (ou outra forma regular de pagar os dois repousos) e verificar se os contratos precisam de aditivo antes da competência de dezembro de 2026.",
+        "Até 16/12/2026: formalizar as novas escalas, ajustar o controle de ponto, comunicar a equipe e pedir ao responsável por SST a revisão do PGR (NR-01) e a checagem das regras de prorrogação de jornada em atividades insalubres (art. 64 da Portaria MTP nº 671/2021).",
+        "Em 30 dias: comparar horas extras, horas de atendimento e custo da folha do primeiro mês com a simulação e iniciar o planejamento da etapa de 40 horas semanais prevista para 16/12/2027."
+      ],
+      "indicators": [
+        "Percentual de empregados CLT com escala de até 42 horas semanais e dois dias de repouso em 16/12/2026",
+        "Horas extras mensais antes e depois da nova escala",
+        "Horas semanais de atendimento ao paciente mantidas após o ajuste",
+        "Custo mensal da folha (total e por hora de atendimento) comparado à simulação",
+        "Diferença entre custo orçado e efetivo da folha de horistas no primeiro mês de vigência",
+        "PGR revisado e datado após a nova escala (sim/não)"
+      ],
+      "clinup_fit": {
+        "fit": "none",
+        "note": "Catálogo de serviços do CLIN-UP ainda não aprovado; sem CTA comercial.",
+        "cta": null
+      },
+      "editorial": {
+        "headline": "MTE publica portaria com regras complementares para a escala 5x2; jornada normal passa a 42 horas semanais em 16/12/2026, segundo o ministério",
+        "summary": "Segundo o MTE, a Portaria nº 2.041 complementa a regulamentação da escala 5x2 e limita a jornada normal a 42 horas semanais a partir de 16/12/2026, com redução para 40 horas em 16/12/2027.",
+        "caveats": [
+          "Os fatos sobre a Portaria nº 2.041 vêm de uma única fonte, a notícia oficial do MTE (fonte primária do órgão emissor); o Jornal do Comércio (19/11/2026) confirma apenas o anúncio prévio do ministro de que portarias complementares seriam publicadas e a redução da jornada de 44 para 42 horas semanais, não a portaria em si.",
+          "O texto integral da Portaria MTE nº 2.041 no Diário Oficial da União não foi aberto; detalhes, exceções, regras de transição e penalidades não puderam ser confirmados.",
+          "A regra exata da escala 12x36 (compensação ou pagamento das horas excedentes conforme convenção ou acordo coletivo) foi apenas parcialmente confirmada: o trecho completo não foi copiado literalmente, apenas o início da regra.",
+          "Categorias da saúde com jornada própria em lei ou em convenção coletiva, e a escala 12x36, podem ter regras específicas, que precisam ser conferidas no texto da portaria e na convenção aplicável.",
+          "Não foram verificadas as informações sobre eventual contestação judicial e legislativa (manifestação da AGU ao STF, segundo o JOTA em 23/11/2026, e o PL nº 5.830/2026), nem a análise do escritório Vernalha Pereira (26/11/2026); não se sabe se há risco de alteração ou suspensão das regras.",
+          "O impacto financeiro varia conforme porte, folha e horário de funcionamento de cada clínica; não há dados para estimá-lo."
+        ]
+      },
+      "sources": [
+        {
+          "claim": "A Portaria nº 2.041 foi publicada em edição especial do DOU com regras complementares ao Decreto nº 13.173/2026.",
+          "name": "Ministério do Trabalho e Emprego (gov.br)",
+          "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2"
+        },
+        {
+          "claim": "A duração normal do trabalho será limitada a oito horas diárias e 42 horas semanais a partir de 16/12/2026.",
+          "name": "Ministério do Trabalho e Emprego (gov.br)",
+          "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2"
+        },
+        {
+          "claim": "O limite semanal será reduzido para 40 horas em 16/12/2027.",
+          "name": "Ministério do Trabalho e Emprego (gov.br)",
+          "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2"
+        },
+        {
+          "claim": "Para horistas, há acréscimo de 16,667% sobre o salário-hora normal.",
+          "name": "Ministério do Trabalho e Emprego (gov.br)",
+          "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2"
+        },
+        {
+          "claim": "O texto trata da escala 12x36.",
+          "name": "Ministério do Trabalho e Emprego (gov.br)",
+          "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2"
+        },
+        {
+          "claim": "O texto trata da atualização do PGR, nos termos da NR-01.",
+          "name": "Ministério do Trabalho e Emprego (gov.br)",
+          "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2"
+        },
+        {
+          "claim": "O ministro anunciou que portarias complementares ao decreto de regulamentação da escala 5x2 seriam publicadas.",
+          "name": "Jornal do Comércio",
+          "url": "https://www.jornaldocomercio.com/politica/2026/11/1271148-serao-publicadas-portarias-para-complementar-decreto-de-regulamentacao-da-5x2-diz-ministro.html"
+        },
+        {
+          "claim": "A jornada de trabalho cai de 44 para 42 horas semanais.",
+          "name": "Jornal do Comércio",
+          "url": "https://www.jornaldocomercio.com/politica/2026/11/1271148-serao-publicadas-portarias-para-complementar-decreto-de-regulamentacao-da-5x2-diz-ministro.html"
+        }
+      ]
+    },
+    {
+      "event_id": "ec-141-2026-fim-escala-6x1",
+      "title": "Sindhosp (SP) orienta hospitais, clínicas e laboratórios a revisar escalas antes de 16/12/2026 com o fim da escala 6x1",
+      "priority": "alta",
+      "score": 80,
+      "category": "Pessoas",
+      "published_at": "2026-11-26",
+      "event_date": null,
+      "temporal_category": "new_publication",
+      "history_status": "NEW",
+      "regions": [
+        "Brasil",
+        "São Paulo (orientações do Sindhosp e convenções coletivas)"
+      ],
+      "specialties": [],
+      "audience_profiles": [
+        "Clínica com equipe",
+        "Clínica em expansão",
+        "Rede/grupo",
+        "Clínica odontológica",
+        "Clínica médica",
+        "Clínica multiprofissional"
+      ],
+      "verification_status": "verified",
+      "main_source": {
+        "name": "Sindhosp",
+        "url": "https://sindhosp.org.br/gt-juridico-orienta-setor-sobre-o-fim-da-6x1/"
+      },
+      "independent_confirmations": [
+        {
+          "name": "Fenacon",
+          "url": "https://fenacon.org.br/noticias/congresso-promulga-emenda-que-extingue-a-escala-6x1-e-reduz-jornada-para-40-horas-semanais/"
+        }
+      ],
+      "what_happened": "O Congresso Nacional promulgou em 16/10/2026 a Emenda Constitucional nº 141/2026, cujas mudanças deverão ser aplicadas em até 60 dias após a promulgação, segundo a Fenacon; de acordo com as fontes consultadas, a emenda extingue a escala 6x1, reduz a jornada (inicialmente para 42 horas, depois 40) e estabelece dois dias de repouso remunerado por semana. Em publicação recente, o GT Jurídico do Sindhosp, entidade que representa hospitais, clínicas e laboratórios do estado de São Paulo, orientou os estabelecimentos de saúde a revisar escalas, regimes de compensação de horas e instrumentos coletivos sem aguardar o desfecho das ações judiciais em curso. Segundo o Sindhosp, os dois descansos semanais remunerados deverão ser observados a partir de 16 de dezembro de 2026. A entidade também recomenda avaliar os bancos de horas, acompanha possíveis aditamentos às convenções coletivas e alerta que, na 12x36, horas extras e dobras de plantão podem comprometer a validade do regime.",
+      "why_it_matters": "Interpretação: para clínicas e consultórios com empregados CLT em escala 6x1, especialmente com atendimento aos sábados ou horário estendido, manter o desenho atual depois da data indicada pelo Sindhosp pode gerar passivo trabalhista; com jornada menor, cobrir a mesma grade de horários pode exigir contratação, horas extras ou ajuste de agenda, com impacto de custo que varia conforme cada operação e não foi quantificado pelas fontes. Recomendação: mapear agora quem está em 6x1, 12x36 ou banco de horas e validar as novas escalas e os parâmetros de folha com o contador e a assessoria jurídica trabalhista, conferindo a convenção coletiva aplicável e confirmando prazo e regras de transição no texto oficial da emenda antes de alterar contratos. Interpretação: a revisão também pode ser usada para alinhar as escalas ao fluxo real de pacientes, sem garantia de ganho. Consultórios sem empregados, ou que trabalham só com autônomos ou sócios, tendem a ser pouco afetados diretamente.",
+      "risks": [
+        "Descumprimento dos dois descansos semanais remunerados a partir de 16/12/2026 em clínicas que mantêm escalas 6x1 para recepção, enfermagem, técnicos e apoio. (alta gravidade): Mapear agora quais funções estão em 6x1, redesenhar escalas e horários de funcionamento antes de 16/12/2026 e validar o novo desenho com assessoria jurídica trabalhista e com a convenção coletiva aplicável.",
+        "Aumento de custo de pessoal ou redução de capacidade de atendimento com a jornada menor (42 horas, depois 40) para manter o mesmo horário de funcionamento. (média gravidade): Simular a nova grade de horários com a jornada de 42 horas e com a futura de 40 horas, estimar o custo de cada alternativa (contratação, ajuste de agenda, revezamento) e rever preços ou horários com antecedência.",
+        "Invalidação do regime 12x36 por horas extras e dobras de plantão. (média gravidade): Controlar e limitar dobras e horas extras no 12x36, revisar a base de pessoal para cobrir ausências sem dobras e conferir com assessoria jurídica a validade do regime diante das novas regras.",
+        "Erros de cálculo na folha e em bancos de horas após a mudança de jornada e do divisor de horas. (média gravidade): Pedir à contabilidade ou ao departamento pessoal que revise parâmetros de folha (divisor, jornada contratual), saldos e regras dos bancos de horas, e formalize ajustes contratuais e coletivos com orientação jurídica.",
+        "Desalinhamento com a convenção coletiva por mudanças ainda em negociação (aditamentos). (baixa gravidade): Acompanhar comunicados do sindicato patronal e laboral da categoria, documentar as mudanças de escala adotadas e revisá-las quando houver aditamento à convenção."
+      ],
+      "opportunities": [
+        "Usar a revisão obrigatória das escalas, que precisa estar pronta antes de 16/12/2026, para redesenhar a grade de trabalho da equipe CLT de acordo com a demanda real da agenda (horários e dias de pico e de baixa ocupação). Interpretação: como a clínica terá de mexer nas escalas de qualquer forma, o custo extra de alinhá-las ao fluxo de pacientes é menor agora do que em outro momento. Isso pode reduzir horas ociosas e horas extras, mas não há garantia de ganho: depende do perfil de cada clínica.. Primeiro passo: Levantar, ainda nesta semana, quais funcionários estão hoje em 6x1, 12x36 ou banco de horas e cruzar com o volume de atendimentos por dia da semana e turno dos últimos meses, levando esse mapa à assessoria contábil/trabalhista antes de fechar as novas escalas.",
+        "Aproveitar a revisão de bancos de horas e do regime 12x36 para reduzir o passivo trabalhista latente ligado a horas extras e dobras de plantão. Interpretação: regularizar agora o que o próprio Sindhosp aponta como risco pode evitar condenações futuras; trata-se de prevenção de perda, não de ganho de receita, e o valor evitado não pode ser estimado com os dados disponíveis.. Primeiro passo: Pedir à contabilidade um relatório dos últimos 6 meses com horas extras, dobras de plantão e saldo de banco de horas por funcionário, para identificar casos fora dos limites legais antes de 16/12/2026."
+      ],
+      "recommended_decision": "act_now",
+      "actions": [
+        "Imediato: listar todos os empregados CLT e o regime de cada um (6x1, 5x2, 12x36, banco de horas, compensação), identificando quem está em 6x1 e precisará de dois descansos semanais a partir de 16/12/2026.",
+        "Imediato: acionar o contador ou o departamento pessoal e a assessoria jurídica trabalhista para validar o novo desenho de escalas e conferir a convenção coletiva aplicável à categoria e à região da clínica.",
+        "Até 7 dias: redesenhar escalas e, se necessário, o horário de funcionamento (especialmente sábados e horário estendido) cruzando a nova grade com o volume de atendimentos por dia da semana e turno.",
+        "Até 7 dias: no regime 12x36, levantar horas extras e dobras de plantão dos últimos meses e definir como cobrir ausências sem dobras habituais.",
+        "Até 7 dias: pedir à contabilidade a revisão dos parâmetros de folha (jornada contratual, divisor de horas, cálculo de horas extras) e dos saldos e regras dos bancos de horas, registrando que a aplicação do divisor 220→210 ainda precisa de confirmação jurídica.",
+        "Antes de 16/12/2026: comunicar formalmente as novas escalas à equipe e documentar as alterações contratuais ou acordos necessários.",
+        "Até 30 dias: estimar o impacto de custo com a fórmula: custo adicional mensal = horas de cobertura que deixam de ser feitas pela equipe atual × custo por hora da alternativa escolhida (contratação, horas extras ou redução de agenda). Exemplo hipotético: se faltarem 40 horas por mês de cobertura e o custo por hora da alternativa for R$ X, o custo adicional é 40 × R$ X; refazer a conta para a futura jornada de 40 horas.",
+        "Contínuo: acompanhar comunicados do sindicato patronal e laboral sobre aditamentos às convenções coletivas e o andamento das ações judiciais, revisando as escalas se houver mudança."
+      ],
+      "indicators": [
+        "Percentual de empregados CLT com escala já adequada aos dois descansos semanais em 16/12/2026",
+        "Horas extras pagas por mês, antes e depois da nova escala",
+        "Número de dobras de plantão por mês na equipe em 12x36",
+        "Número de empregados com saldo de banco de horas fora dos limites legais",
+        "Taxa de ocupação da agenda por turno e número de horários de atendimento ofertados por semana",
+        "Custo total de pessoal como percentual do faturamento, comparando o último trimestre de 2026 com o primeiro trimestre de 2027"
+      ],
+      "clinup_fit": {
+        "fit": "none",
+        "note": "Catálogo de serviços do CLIN-UP ainda não aprovado; sem CTA comercial.",
+        "cta": null
+      },
+      "editorial": {
+        "headline": "Sindhosp (SP) orienta hospitais, clínicas e laboratórios a revisar escalas antes de 16/12/2026 com o fim da escala 6x1",
+        "summary": "Com a EC 141/2026, que extingue a escala 6x1, o Sindhosp (SP), entidade de hospitais, clínicas e laboratórios de São Paulo, orienta revisar escalas, bancos de horas e o regime 12x36 para observar os dois descansos semanais a partir de 16/12/2026.",
+        "caveats": [
+          "O texto oficial da EC 141/2026 (Diário Oficial / site do Congresso) não foi consultado; a promulgação foi confirmada por fonte secundária independente (Fenacon). Confirme prazo e regras de transição no texto oficial antes de alterar contratos.",
+          "A página da Fenacon não menciona a data de 16/12/2026 nem o divisor de horas; essas informações vêm apenas do Sindhosp.",
+          "O Sindhosp menciona a mudança do divisor de horas de 220 para 210 na jornada semanal de 42 horas; não foi possível confirmar se essa é uma orientação jurídica definitiva. Confirme com a contabilidade e a assessoria trabalhista.",
+          "As ações judiciais em curso mencionadas pelo Sindhosp não foram identificadas nem verificadas; não é possível avaliar se podem alterar a aplicação da emenda.",
+          "O Sindhosp representa hospitais, clínicas e laboratórios do estado de São Paulo; as orientações sobre convenções coletivas dizem respeito a essa base. Em outros estados, vale conferir a convenção coletiva local."
+        ]
+      },
+      "sources": [
+        {
+          "claim": "O Congresso Nacional promulgou a Emenda Constitucional nº 141/2026 em 16/10/2026.",
+          "name": "Fenacon",
+          "url": "https://fenacon.org.br/noticias/congresso-promulga-emenda-que-extingue-a-escala-6x1-e-reduz-jornada-para-40-horas-semanais/"
+        },
+        {
+          "claim": "As mudanças da EC 141/2026 deverão ser aplicadas em até 60 dias após a promulgação.",
+          "name": "Fenacon",
+          "url": "https://fenacon.org.br/noticias/congresso-promulga-emenda-que-extingue-a-escala-6x1-e-reduz-jornada-para-40-horas-semanais/"
+        },
+        {
+          "claim": "Segundo as fontes consultadas, a EC 141/2026 extingue a escala 6x1, reduz a jornada (inicialmente para 42 horas, depois 40) e estabelece dois dias de repouso remunerado por semana.",
+          "name": "Fenacon",
+          "url": "https://fenacon.org.br/noticias/congresso-promulga-emenda-que-extingue-a-escala-6x1-e-reduz-jornada-para-40-horas-semanais/"
+        },
+        {
+          "claim": "O GT Jurídico do Sindhosp orienta os estabelecimentos de saúde a revisar escalas, regimes de compensação de horas e instrumentos coletivos sem aguardar o desfecho das ações judiciais em curso.",
+          "name": "Sindhosp",
+          "url": "https://sindhosp.org.br/gt-juridico-orienta-setor-sobre-o-fim-da-6x1/"
+        },
+        {
+          "claim": "Segundo o Sindhosp, os dois descansos semanais remunerados deverão ser observados a partir de 16 de dezembro de 2026.",
+          "name": "Sindhosp",
+          "url": "https://sindhosp.org.br/gt-juridico-orienta-setor-sobre-o-fim-da-6x1/"
+        },
+        {
+          "claim": "Segundo o Sindhosp, os bancos de horas devem ser avaliados e há acompanhamento de possíveis aditamentos às convenções coletivas.",
+          "name": "Sindhosp",
+          "url": "https://sindhosp.org.br/gt-juridico-orienta-setor-sobre-o-fim-da-6x1/"
+        },
+        {
+          "claim": "O Sindhosp alerta que, na 12x36, horas extras e dobras de plantão podem comprometer a validade do regime.",
+          "name": "Sindhosp",
+          "url": "https://sindhosp.org.br/gt-juridico-orienta-setor-sobre-o-fim-da-6x1/"
+        },
+        {
+          "claim": "O Sindhosp menciona a mudança do divisor de horas de 220 para 210 na jornada semanal de 42 horas.",
+          "name": "Sindhosp",
+          "url": "https://sindhosp.org.br/gt-juridico-orienta-setor-sobre-o-fim-da-6x1/"
+        }
+      ]
+    },
+    {
+      "event_id": "cgsn-resolucao-196-2026-simples-nacional-ibs-cbs",
+      "title": "Resolução CGSN nº 196/2026 adequa o Simples Nacional ao IBS e à CBS; receita passa, em regra, a ser reconhecida na emissão da nota",
+      "priority": "alta",
+      "score": 71,
+      "category": "Tributos",
+      "published_at": "2026-11-24T08:36:00-03:00",
+      "event_date": null,
+      "temporal_category": "new_publication",
+      "history_status": "NEW",
+      "regions": [
+        "Brasil"
+      ],
+      "specialties": [],
+      "audience_profiles": [
+        "Profissional autônomo",
+        "Consultório pequeno",
+        "Clínica com equipe",
+        "Clínica odontológica",
+        "Clínica médica",
+        "Consultório de psicologia",
+        "Consultório de nutrição",
+        "Clínica multiprofissional"
+      ],
+      "verification_status": "verified",
+      "main_source": {
+        "name": "Receita Federal (gov.br)",
+        "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria"
+      },
+      "independent_confirmations": [],
+      "what_happened": "O Comitê Gestor do Simples Nacional (CGSN) publicou a Resolução CGSN nº 196, de 16 de novembro de 2026, que atualiza as regras do Simples Nacional para a implantação da CBS e do IBS, com transição gradual entre 2027 e 2033. Segundo a Receita Federal, em regra a receita passa a ser reconhecida no faturamento, representado pela emissão do documento fiscal, e empresas que usaram o regime de caixa em 2026 devem incluir na apuração de dezembro de 2026 os valores não recebidos até 31/12/2026 relativos a operações até essa data; recebimentos posteriores não geram nova tributação. Também segundo a Receita Federal, ME e EPP que vendem ou prestam serviços a órgãos públicos devem identificar essas receitas de forma específica nas declarações, a Defis do ano-calendário 2026 deve ser entregue até 31/03/2027 e as alterações ligadas a IBS/CBS produzem efeitos a partir de 1º/01/2027.",
+      "why_it_matters": "Para clínicas e consultórios optantes pelo Simples que usaram regime de caixa em 2026, o saldo a receber em 31/12/2026 entra na apuração de dezembro, o que pode concentrar o recolhimento sobre valores que ainda não entraram no caixa (interpretação; o efeito depende do volume de recebíveis de cada clínica, por exemplo de convênios ou parcelamentos). Interpretação: a partir de 2027, com a receita reconhecida na emissão da nota fiscal, quem fatura antes de receber tende a precisar de mais capital de giro. A recomendação é confirmar com a contabilidade o regime usado em 2026, levantar as notas emitidas e não recebidas, provisionar caixa para o DAS referente à apuração de dezembro de 2026 (com vencimento a confirmar com a contabilidade) e separar eventuais receitas de órgãos públicos. A análise se apoia em uma única fonte oficial, o texto integral da resolução não foi lido e não foi possível concluir se há efeitos específicos para serviços de saúde, Fator R ou Anexos III/V.",
+      "risks": [
+        "Pressão de caixa na apuração de dezembro de 2026 para clínicas do Simples Nacional que usavam regime de caixa. (média gravidade): Recomendação: levantar com a contabilidade o saldo de recebíveis previsto para 31/12/2026, estimar o imposto adicional na apuração de dezembro e provisionar caixa para o DAS correspondente; conferir o texto da Resolução CGSN nº 196/2026 antes de decidir.",
+        "Tributação antes do recebimento a partir de 2027, com reconhecimento da receita na emissão do documento fiscal. (média gravidade): Recomendação: revisar com a contabilidade o momento de emissão das notas e o fluxo de caixa para 2027; acompanhar prazos de recebimento e inadimplência; verificar no texto da Resolução como ficam cancelamentos e glosas.",
+        "Erro em obrigação acessória para clínicas que prestam serviços a órgãos públicos. (baixa gravidade): Recomendação: separar no cadastro e no faturamento as receitas de órgãos públicos e alinhar com a contabilidade o preenchimento das declarações."
+      ],
+      "opportunities": [
+        "Usar o fechamento obrigatório de 2026 para sanear o contas a receber e alinhar emissão de nota fiscal e cobrança (hipótese de ganho de gestão, não de economia tributária). Como a receita passa, em regra, a ser reconhecida na emissão do documento fiscal, e quem usou regime de caixa em 2026 terá de incluir em dezembro de 2026 os valores ainda não recebidos, a clínica optante pelo Simples tem um motivo concreto para levantar, antes de 31/12/2026, tudo o que foi faturado e não recebido (pacientes particulares, parcelamentos, convênios, glosas pendentes). Isso pode melhorar a previsibilidade de caixa e reduzir pendências antigas; o benefício depende da situação de cada clínica e não é garantido.. Primeiro passo: Pedir ao contador, ainda em dezembro de 2026, a confirmação de qual regime (caixa ou competência) a clínica usou em 2026 e gerar a lista de notas emitidas e não recebidas até 31/12/2026, por pagador (convênio, particular, órgão público)."
+      ],
+      "recommended_decision": "act_now",
+      "actions": [
+        "Imediato: perguntar ao contador se a clínica é optante pelo Simples Nacional e se usou regime de caixa ou de competência em 2026, e pedir que confira o texto da Resolução CGSN nº 196/2026 quanto a exceções e a efeitos para serviços de saúde.",
+        "Em 7 dias: gerar a lista de notas fiscais emitidas e não recebidas até a data, por pagador (convênio, particular parcelado, órgão público), e projetar o saldo em aberto em 31/12/2026.",
+        "Em 7 dias: estimar o imposto adicional na apuração de dezembro de 2026 com a fórmula: recebíveis em aberto em 31/12/2026 × alíquota efetiva do Simples da clínica. Exemplo hipotético: R$ 50.000 × 10% = R$ 5.000 a provisionar para o DAS de dezembro (valores apenas ilustrativos).",
+        "Até 31/12/2026: provisionar caixa para o DAS de dezembro e priorizar a cobrança de recebíveis antigos (glosas pendentes, parcelas em atraso).",
+        "Até 31/12/2026: se houver receita de órgãos públicos, separar essa receita no cadastro e no faturamento e alinhar com a contabilidade o preenchimento específico nas declarações.",
+        "Em 30 dias: revisar com a contabilidade o momento de emissão das notas fiscais a partir de 1º/01/2027 (reconhecimento da receita na emissão) e ajustar o planejamento de capital de giro para prazos de convênios e parcelamentos; esclarecer o tratamento de glosas e cancelamentos.",
+        "Até 31/03/2027: garantir a entrega da Defis do ano-calendário 2026."
+      ],
+      "indicators": [
+        "Valor total de recebíveis em aberto em 31/12/2026, conciliado com as notas emitidas",
+        "Imposto adicional estimado na apuração de dezembro de 2026 versus caixa provisionado",
+        "Percentual de recebíveis com mais de 90 dias em relação ao levantamento inicial",
+        "Prazo médio de recebimento por pagador (convênio, particular, órgão público) a partir de 2027",
+        "Diferença entre data de emissão da nota fiscal e data de recebimento",
+        "Defis 2026 entregue até 31/03/2027"
+      ],
+      "clinup_fit": {
+        "fit": "none",
+        "note": "Catálogo de serviços do CLIN-UP ainda não aprovado; sem CTA comercial.",
+        "cta": null
+      },
+      "editorial": {
+        "headline": "Resolução CGSN nº 196/2026 adequa o Simples Nacional ao IBS e à CBS; receita passa, em regra, a ser reconhecida na emissão da nota",
+        "summary": "Segundo a Receita Federal, a Resolução CGSN nº 196/2026 prepara o Simples Nacional para o IBS e a CBS e exige que optantes em regime de caixa em 2026 incluam na apuração de dezembro os valores ainda não recebidos, o que pede revisão de recebíveis e de caixa até 31/12/2026.",
+        "caveats": [
+          "A página do DOU com o texto da Resolução CGSN nº 196/2026 (in.gov.br) não pôde ser lida (robots.txt inacessível); a verificação se apoia na notícia oficial da Receita Federal, que é fonte primária do órgão que integra o CGSN.",
+          "Não foi possível abrir fonte independente (cota de leitura de páginas esgotada); resultados de busca indicam cobertura por CRC-SP, LegisWeb e outros, mas não foram abertos.",
+          "A ferramenta de leitura devolveu o texto parcialmente; os trechos citados são curtos para garantir literalidade.",
+          "A notícia não detalha efeitos específicos para serviços de saúde, Fator R ou Anexos III/V.",
+          "Não foi possível concluir como o IBS e a CBS alteram a carga tributária efetiva das clínicas do Simples na transição de 2027 a 2033, nem como glosas, cancelamentos e devoluções serão tratados no reconhecimento da receita pela emissão do documento fiscal."
+        ]
+      },
+      "sources": [
+        {
+          "claim": "O CGSN publicou a Resolução CGSN nº 196, de 16 de novembro de 2026, que atualiza as regras do Simples Nacional para a implantação da CBS e do IBS, com transição gradual entre 2027 e 2033.",
+          "name": "Receita Federal (gov.br)",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria"
+        },
+        {
+          "claim": "Em regra, a receita passa a ser reconhecida no faturamento, representado pela emissão do documento fiscal.",
+          "name": "Receita Federal (gov.br)",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria"
+        },
+        {
+          "claim": "Empresas que usaram regime de caixa em 2026 devem incluir na apuração de dezembro de 2026 os valores não recebidos até 31/12/2026 relativos a operações até essa data; recebimentos posteriores não geram nova tributação.",
+          "name": "Receita Federal (gov.br)",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria"
+        },
+        {
+          "claim": "ME e EPP que vendem ou prestam serviços a órgãos públicos devem identificar essas receitas de forma específica nas declarações.",
+          "name": "Receita Federal (gov.br)",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria"
+        },
+        {
+          "claim": "A Defis do ano-calendário 2026 deve ser entregue até 31/03/2027, e as alterações ligadas a IBS/CBS produzem efeitos a partir de 1º/01/2027.",
+          "name": "Receita Federal (gov.br)",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria"
+        }
+      ]
+    },
+    {
+      "event_id": "cfm-res-2454-2026-ia-medicina",
+      "title": "Artigo de opinião retoma obrigações da Resolução CFM nº 2.454/2026 sobre IA na medicina, em vigor desde 26 de agosto",
+      "priority": "alta",
+      "score": 70,
+      "category": "Regulação",
+      "published_at": "2026-11-25",
+      "event_date": null,
+      "temporal_category": "new_publication",
+      "history_status": "NEW",
+      "regions": [
+        "Brasil"
+      ],
+      "specialties": [
+        "Medicina (todas as especialidades que usam IA como apoio à decisão clínica)"
+      ],
+      "audience_profiles": [
+        "Clínica médica",
+        "Consultório pequeno",
+        "Clínica com equipe",
+        "Clínica em expansão",
+        "Rede/grupo",
+        "Clínica multiprofissional"
+      ],
+      "verification_status": "verified",
+      "main_source": {
+        "name": "Saúde Digital News",
+        "url": "https://saudedigitalnews.com.br/25/11/2026/uso-de-inteligencia-artificial-na-decisao-medica-passa-a-constar-do-prontuario/"
+      },
+      "independent_confirmations": [
+        {
+          "name": "Conselho Federal de Medicina (portal CFM)",
+          "url": "https://portal.cfm.org.br/noticias/regras-sobre-uso-da-ia-na-medicina-entram-em-vigor-no-dia-26-de-agosto"
+        }
+      ],
+      "what_happened": "Em novembro de 2026, o Saúde Digital News publicou artigo de opinião de Romel Tolentino, vice-presidente comercial para a América Latina da Access, empresa fornecedora do setor, sobre as obrigações práticas da regra do CFM para uso de inteligência artificial na medicina; não há novidade normativa na semana. A Resolução CFM nº 2.454/2026 está em vigor desde 26 de agosto de 2026 e, segundo o portal do CFM, pede que o médico registre no prontuário do paciente o uso de sistemas de IA como apoio à decisão médica e que o paciente seja informado, de forma clara e acessível, quando a IA for utilizada como apoio relevante. O texto oficial determina que as instituições médicas implementem mecanismos de auditoria especializada e monitoramento contínuos e diz que as regras se aplicam também a modelos, sistemas e aplicações de IA em desenvolvimento ou em uso, inclusive os adotados antes da vigência. O alcance do direito de recusa do paciente e as obrigações de fornecedores aparecem no artigo de forma mais ampla do que nas fontes do CFM.",
+      "why_it_matters": "Para clínicas e consultórios médicos que já usam ferramentas de IA no atendimento, a obrigação de registro em prontuário e de informação ao paciente já está valendo, inclusive para sistemas implantados antes de agosto. Interpretação: se consultórios e clínicas pequenas forem enquadrados como instituições médicas, a exigência de auditoria e monitoramento contínuos pesará mais para estruturas pequenas; esse enquadramento não foi esclarecido pelas fontes. Recomendação: fazer inventário das ferramentas de IA em uso, padronizar o registro no prontuário e basear termos de informação ao paciente e pedidos a fornecedores no texto oficial da resolução, não em artigos de opinião ou material de fornecedores. A norma é do CFM; dentistas, psicólogos e nutricionistas não são alcançados por ela, e não há evidência sobre regras equivalentes de seus conselhos.",
+      "risks": [
+        "Exposição ético-disciplinar do médico que usa IA como apoio à decisão clínica sem registrar esse uso no prontuário. (média gravidade): Recomendação: mapear quais ferramentas usadas no atendimento têm função de apoio à decisão, criar campo ou modelo padrão no prontuário eletrônico para registrar o uso e orientar a equipe médica.",
+        "Ferramentas de IA adotadas antes de 26/08/2026 ficarem fora de conformidade sem que a clínica perceba. (média gravidade): Recomendação: fazer inventário dos sistemas de IA em uso, inclusive os adotados antes de agosto de 2026, e revisar cada um quanto a registro em prontuário, informação ao paciente e monitoramento.",
+        "Custo operacional e de gestão para manter auditoria e monitoramento contínuos de sistemas de IA. (média gravidade): Recomendação: definir um responsável pelo monitoramento, registrar periodicamente desempenho e incidentes de cada sistema e verificar com assessoria jurídica se o porte da clínica a enquadra como instituição para esse fim.",
+        "Dependência do fornecedor para obter informações de configuração e desempenho necessárias à auditoria. (baixa gravidade): Recomendação: na contratação ou renovação, pedir por escrito documentação de parâmetros, métricas de desempenho e configuração do sistema, e prever essa entrega em contrato.",
+        "Implementação inadequada do dever de informar o paciente, por incerteza sobre o alcance do direito de recusa. (baixa gravidade): Recomendação: basear termos de informação e consentimento no texto oficial da resolução (Art. 5º, §3º) e não em artigos de opinião; validar o texto com assessoria jurídica.",
+        "Decisões de compra induzidas por leitura ampliada da norma em conteúdo de fornecedor do setor. (baixa gravidade): Recomendação: conferir cada obrigação alegada no texto oficial da Resolução CFM nº 2.454/2026 antes de contratar soluções de adequação."
+      ],
+      "opportunities": [
+        "Usar a adequação obrigatória à Resolução CFM nº 2.454/2026 para organizar um inventário das ferramentas de IA já em uso na clínica (transcrição de consulta, apoio diagnóstico, triagem, laudos, chatbots) e padronizar o registro no prontuário e a informação ao paciente. Interpretação: além de reduzir exposição ético-profissional, esse trabalho tende a dar à clínica clareza sobre quais ferramentas de fato agregam valor e quais podem ser descontinuadas. É ganho de gestão e de segurança, não resultado garantido nem receita nova.. Primeiro passo: Levantar, com o diretor técnico, a lista de todas as ferramentas de IA usadas por médicos da clínica (inclusive as contratadas individualmente) e verificar se o prontuário eletrônico tem campo ou modelo para registrar o uso de IA como apoio à decisão.",
+        "Usar a exigência de auditoria e monitoramento contínuos como argumento de negociação com fornecedores de IA e de prontuário: pedir, em contrato ou aditivo, documentação técnica sobre parâmetros, métricas de desempenho e configuração do sistema, e apoio à auditoria. Hipótese: clínicas que formalizarem essas exigências terão mais poder de comparação entre fornecedores e menos dependência de soluções opacas.. Primeiro passo: Revisar os contratos vigentes com fornecedores de IA e de prontuário e enviar a cada um uma solicitação formal da documentação de parâmetros, métricas de desempenho e configuração mencionada no Anexo III da resolução, registrando quem responde e em que prazo."
+      ],
+      "recommended_decision": "act_now",
+      "actions": [
+        "Imediato: verificar se médicos da clínica usam alguma ferramenta de IA com função de apoio à decisão clínica (sugestão diagnóstica, terapêutica, triagem, laudos) e, se sim, orientar a equipe a registrar esse uso no prontuário do paciente.",
+        "Imediato: tomar como referência o texto oficial da Resolução CFM nº 2.454/2026 e as comunicações do portal do CFM, não artigos de opinião ou material de fornecedores.",
+        "7 dias: montar inventário de todas as ferramentas de IA usadas por médicos da clínica, incluindo as adotadas antes de 26/08/2026 e as contratadas individualmente, indicando função, fornecedor e responsável.",
+        "7 dias: criar no prontuário eletrônico um campo ou modelo padrão para registrar o uso de IA como apoio à decisão; se o sistema não permitir, solicitar ao fornecedor.",
+        "30 dias: definir com assessoria jurídica a rotina de informação ao paciente quando a IA for apoio relevante, com termo baseado no texto oficial (Art. 5º, §3º, sobre recusa informada), e validar se a clínica se enquadra como 'instituição médica' para a exigência de auditoria e monitoramento contínuos.",
+        "30 dias: nomear um responsável pelo monitoramento dos sistemas de IA e iniciar registro periódico de desempenho e incidentes de cada sistema.",
+        "30 dias: enviar a cada fornecedor de IA e de prontuário solicitação formal de documentação sobre parâmetros, métricas de desempenho e configuração (mencionados no Anexo III do texto oficial) e prever essa entrega em contrato nas próximas renovações."
+      ],
+      "indicators": [
+        "Percentual das ferramentas de IA em uso que estão inventariadas.",
+        "Percentual de atendimentos com uso de IA como apoio à decisão que têm o registro correspondente no prontuário, medido por amostragem mensal.",
+        "Existência de rotina documentada de informação ao paciente, validada juridicamente.",
+        "Número de fornecedores de IA que entregaram documentação técnica suficiente para a auditoria interna, sobre o total de fornecedores contratados.",
+        "Número de revisões periódicas de monitoramento registradas por sistema de IA."
+      ],
+      "clinup_fit": {
+        "fit": "none",
+        "note": "Catálogo de serviços do CLIN-UP ainda não aprovado; sem CTA comercial.",
+        "cta": null
+      },
+      "editorial": {
+        "headline": "Artigo de opinião retoma obrigações da Resolução CFM nº 2.454/2026 sobre IA na medicina, em vigor desde 26 de agosto",
+        "summary": "Sem novidade normativa na semana, artigo de opinião de executivo de empresa fornecedora retoma a Resolução CFM nº 2.454/2026, em vigor desde 26 de agosto de 2026, que pede registro em prontuário do uso de IA como apoio à decisão médica e alcança sistemas já em uso.",
+        "caveats": [
+          "O artigo é texto de opinião assinado por Romel Tolentino, vice-presidente comercial para a América Latina da Access, empresa fornecedora do setor; há potencial conflito de interesse.",
+          "O artigo não cita o número da resolução; a identificação como Resolução CFM nº 2.454/2026 foi feita pelas fontes do CFM.",
+          "O texto oficial foi lido em PDF por ferramenta de extração; a conferência automática de trechos em PDF pode falhar. Se esses trechos não forem confirmados, as afirmações sobre auditoria e monitoramento contínuos e sobre aplicação a sistemas já em uso devem ser tratadas como não confirmadas.",
+          "Não há fato normativo novo na semana: a norma está em vigor desde 26/08/2026.",
+          "Parcialmente confirmado: O paciente deve ser informado quando a IA for apoio relevante ao cuidado e pode recusar esse uso.",
+          "Direito de recusa: o artigo diz que o paciente pode recusar o uso de IA; a notícia do CFM menciona o direito de recusar sistemas de IA que não apresentem validação científica adequada, e o texto oficial fala em recusa informada (Art. 5, §3º). O alcance exato do direito de recusa é descrito de forma mais ampla no artigo do que na comunicação do CFM.",
+          "Fornecedores: o texto oficial menciona transparência sobre parâmetros, métricas de desempenho e informações de configuração (Anexo III), mas a leitura feita não encontrou menção expressa a informações de versão nem obrigação dirigida nominalmente ao fornecedor.",
+          "Não foi possível concluir se consultórios individuais e clínicas pequenas se enquadram como instituições médicas para a exigência de auditoria e monitoramento, nem quais sanções se aplicam ao descumprimento."
+        ]
+      },
+      "sources": [
+        {
+          "claim": "Em novembro de 2026, o Saúde Digital News publicou artigo de opinião sobre as obrigações práticas da regra do CFM para uso de IA na medicina.",
+          "name": "Saúde Digital News",
+          "url": "https://saudedigitalnews.com.br/25/11/2026/uso-de-inteligencia-artificial-na-decisao-medica-passa-a-constar-do-prontuario/"
+        },
+        {
+          "claim": "A Resolução CFM nº 2.454/2026 está em vigor desde 26 de agosto de 2026.",
+          "name": "Conselho Federal de Medicina (portal CFM)",
+          "url": "https://portal.cfm.org.br/noticias/regras-sobre-uso-da-ia-na-medicina-entram-em-vigor-no-dia-26-de-agosto"
+        },
+        {
+          "claim": "O médico deve registrar no prontuário do paciente o uso de sistemas de IA como apoio à decisão médica.",
+          "name": "Conselho Federal de Medicina (portal CFM)",
+          "url": "https://portal.cfm.org.br/noticias/regras-sobre-uso-da-ia-na-medicina-entram-em-vigor-no-dia-26-de-agosto"
+        },
+        {
+          "claim": "O paciente deverá ser informado, de forma clara e acessível, quando a IA for utilizada como apoio relevante.",
+          "name": "Conselho Federal de Medicina (portal CFM)",
+          "url": "https://portal.cfm.org.br/noticias/regras-sobre-uso-da-ia-na-medicina-entram-em-vigor-no-dia-26-de-agosto"
+        },
+        {
+          "claim": "As instituições médicas deverão implementar mecanismos de auditoria especializada e monitoramento contínuos.",
+          "name": "Resolução CFM nº 2.454/2026 (texto oficial)",
+          "url": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2454_2026.pdf"
+        },
+        {
+          "claim": "As regras aplicam-se também aos modelos, sistemas e aplicações de IA em desenvolvimento ou em uso, inclusive os adotados antes da vigência.",
+          "name": "Resolução CFM nº 2.454/2026 (texto oficial)",
+          "url": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2454_2026.pdf"
+        }
+      ]
+    },
+    {
+      "event_id": "rfb-consulta-publica-in-lei-15270-irpf-minimo-dividendos",
+      "title": "Receita Federal abre consulta pública sobre minuta de IN da tributação mínima das altas rendas e de lucros e dividendos",
+      "priority": "moderada",
+      "score": 63,
+      "category": "Tributos",
+      "published_at": "2026-11-27T20:18:00-03:00",
+      "event_date": null,
+      "temporal_category": "new_publication",
+      "history_status": "NEW",
+      "regions": [
+        "Brasil"
+      ],
+      "specialties": [
+        "Medicina",
+        "Odontologia",
+        "Multiprofissional"
+      ],
+      "audience_profiles": [
+        "Clínica com equipe",
+        "Clínica em expansão",
+        "Rede/grupo",
+        "Clínica médica",
+        "Clínica odontológica",
+        "Clínica multiprofissional"
+      ],
+      "verification_status": "verified",
+      "main_source": {
+        "name": "Receita Federal (gov.br)",
+        "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-publica-sobre-regulamentacao-da-tributacao-minima-das-altas-rendas-e-da-tributacao-dos-lucros-e-dividendos-distribuidos"
+      },
+      "independent_confirmations": [],
+      "what_happened": "A Receita Federal abriu consulta pública sobre minuta de Instrução Normativa que regulamenta a tributação mínima do IRPF das altas rendas e a tributação de lucros e dividendos distribuídos, com base na Lei nº 15.270, de 26 de novembro de 2025. A tributação mínima alcança pessoas físicas residentes cuja soma dos rendimentos no ano-calendário, observadas as exclusões previstas em lei, supere R$ 600 mil, com alíquota progressiva que chega a 10% quando a base de cálculo é igual ou superior a R$ 1,2 milhão. Segundo a Receita Federal, a minuta também trata do redutor para dividendos recebidos por residentes, da retenção do IRRF sobre lucros e dividendos pagos a residentes acima do limite mensal legal e da tributação de dividendos pagos ao exterior. As contribuições podem ser enviadas de 27 de novembro a 9 de dezembro de 2026.",
+      "why_it_matters": "Interpretação: sócios de clínicas e consultórios que recebem parte relevante da remuneração como lucros distribuídos e têm rendimentos anuais acima de R$ 600 mil podem passar a apurar o imposto mínimo, e a clínica que pagar lucros e dividendos a sócios residentes acima do limite mensal previsto em lei pode precisar reter e recolher IRRF (o critério exato de apuração deve ser conferido na lei e na minuta com o contador). A Lei nº 15.270/2025 já foi publicada e o que está em consulta é a sua regulamentação por IN; a data a partir da qual a tributação mínima e a retenção se aplicam não foi conferida nas evidências e deve ser verificada com o contador. Recomendação: avisar o contador, levantar as distribuições e retiradas de cada sócio nos últimos 12 meses e pedir uma simulação, sem reorganizar a estrutura societária ou de remuneração com base apenas na minuta. Quem tiver dúvidas práticas pode enviar contribuição até 9 de dezembro de 2026, diretamente ou por meio de contador ou entidade de classe, conferindo o canal na página oficial da Receita Federal.",
+      "risks": [
+        "Aumento da carga de IRPF para sócios de clínicas e consultórios com renda anual elevada, sujeitos à tributação mínima das altas rendas. (média gravidade): Recomendação: revisar com contador a projeção de rendimentos anuais dos sócios e a política de distribuição de lucros e pró-labore; acompanhar a versão final da IN antes de mudar a estrutura de remuneração.",
+        "Nova obrigação de retenção de IRRF sobre lucros e dividendos pagos a sócios residentes, com efeito no caixa dos sócios e risco de erro operacional da clínica como fonte pagadora. (média gravidade): Recomendação: mapear com a contabilidade a periodicidade e os valores das distribuições por sócio, conferir o limite mensal no texto da Lei nº 15.270/2025 e preparar a rotina de retenção conforme a IN definitiva.",
+        "Decisões tomadas com base na minuta podem ficar desatualizadas, pois o texto ainda está em consulta pública. (baixa gravidade): Recomendação: tratar a minuta como sinalização, não como regra definitiva; se houver interesse, enviar contribuições por meio de entidade de classe ou contador dentro do prazo e aguardar a publicação da IN para decisões estruturais."
+      ],
+      "opportunities": [
+        "Enviar contribuição à consulta pública da minuta de IN, individualmente ou por meio de entidade de classe ou contador, para apontar dúvidas práticas de clínicas e consultórios organizados como pessoa jurídica (por exemplo, como o redutor e a retenção na fonte se aplicam a lucros distribuídos a sócios profissionais de saúde). Interpretação: a influência de uma contribuição sobre o texto final não é garantida.. Primeiro passo: Pedir ao contador ou à entidade de classe que leia a minuta e consolide, ainda nesta semana, as dúvidas específicas da clínica para envio pelo canal oficial indicado pela Receita Federal.",
+        "Usar a minuta como base para revisar, com o contador, a política de distribuição de lucros e de retiradas dos sócios da clínica e simular o impacto da tributação mínima e da retenção na fonte sobre a renda anual de cada sócio, reduzindo o risco de surpresa e permitindo planejamento lícito do fluxo de caixa. Hipótese: sócios com renda anual acima de R$ 600 mil, comuns em clínicas médicas e odontológicas de maior porte, são os mais afetados.. Primeiro passo: Levantar os lucros distribuídos e as retiradas de cada sócio nos últimos 12 meses e pedir ao contador uma simulação com base na Lei nº 15.270/2025 e na minuta em consulta."
+      ],
+      "recommended_decision": "prepare",
+      "actions": [
+        "Imediato: avisar o contador da clínica sobre a consulta pública e pedir leitura da minuta da IN e do texto da Lei nº 15.270/2025, com atenção ao limite mensal de retenção na fonte, ao redutor para dividendos e à data de vigência.",
+        "Imediato (até 09/12/2026, opcional): se houver dúvida prática relevante, consolidar perguntas da clínica e enviá-las pelo canal oficial indicado na página da Receita Federal, diretamente ou por meio de entidade de classe ou contador; conferir o canal na página oficial, pois ele foi apenas parcialmente confirmado.",
+        "7 dias: levantar, por sócio, os lucros distribuídos e as retiradas (pró-labore) dos últimos 12 meses, com a periodicidade mensal das distribuições.",
+        "7 dias: identificar quais sócios têm soma de rendimentos anuais próxima ou acima de R$ 600 mil e quais recebem distribuições mensais que podem superar o limite legal de retenção, depois que o contador conferir esse limite na lei.",
+        "30 dias: pedir ao contador uma simulação por sócio. Fórmula de referência a ser validada pelo contador: imposto mínimo adicional estimado = max(0, alíquota mínima aplicável sobre a base de cálculo − IRPF já devido − redutor para dividendos). Exemplo explicitamente hipotético: um sócio com base de cálculo de R$ X e IRPF já devido de R$ Y terá adicional = alíquota(X) × X − Y − redutor, se positivo; os valores reais dependem da lei e da IN final.",
+        "30 dias: desenhar com a contabilidade a rotina de controle mensal das distribuições por sócio e de retenção e recolhimento do IRRF, para ser ativada conforme a IN definitiva.",
+        "Até a publicação da IN final: não fazer reorganização societária nem mudar a forma de remuneração com base apenas na minuta; acompanhar a publicação da IN e revisar a simulação quando sair o texto definitivo."
+      ],
+      "indicators": [
+        "Publicação da Instrução Normativa definitiva e sua data de vigência",
+        "Diferenças entre a minuta e a IN final nos pontos de redutor, retenção na fonte e exclusões",
+        "Número de sócios da clínica com soma de rendimentos anuais acima de R$ 600 mil",
+        "Valor mensal distribuído por sócio em relação ao limite legal de retenção",
+        "Imposto adicional estimado por sócio na simulação versus o apurado na declaração seguinte",
+        "Contribuição à consulta pública enviada dentro do prazo (sim/não), se a clínica decidir participar"
+      ],
+      "clinup_fit": {
+        "fit": "none",
+        "note": "Catálogo de serviços do CLIN-UP ainda não aprovado; sem CTA comercial.",
+        "cta": null
+      },
+      "editorial": {
+        "headline": "Receita Federal abre consulta pública sobre minuta de IN da tributação mínima das altas rendas e de lucros e dividendos",
+        "summary": "A Receita Federal colocou em consulta pública, até 9 de dezembro de 2026, a minuta de IN que regulamenta a tributação mínima das altas rendas e a tributação de lucros e dividendos prevista na Lei nº 15.270/2025, tema que pode afetar sócios de clínicas que distribuem lucros.",
+        "caveats": [
+          "Não foi encontrada fonte jornalística independente sobre a consulta pública na busca realizada; a verificação se apoia na fonte primária oficial.",
+          "A página do Brasil Participativo e o texto da minuta da IN não foram consultados diretamente; as informações vêm da notícia oficial da Receita Federal.",
+          "A notícia não informa número oficial da consulta pública nem da futura Instrução Normativa; o texto da minuta não foi lido diretamente.",
+          "O limite mensal legal de dividendos para retenção na fonte não foi conferido no texto da Lei nº 15.270/2025.",
+          "O texto ainda é minuta em consulta pública: as regras finais e o funcionamento detalhado do redutor para dividendos e da tributação de dividendos pagos ao exterior (temas tratados pela minuta, segundo a Receita Federal) não foram informados nas evidências e podem mudar.",
+          "A Lei nº 15.270/2025 já foi publicada; o que está em consulta é a regulamentação por IN. A data a partir da qual a tributação mínima e a retenção na fonte se aplicam não foi conferida nas evidências e deve ser verificada com o contador.",
+          "Não foi verificado se há tratamento diferente conforme o regime tributário da clínica (Simples Nacional, lucro presumido ou lucro real).",
+          "Os canais de envio das contribuições (portal Brasil Participativo e formulário eletrônico da Receita Federal) foram apenas parcialmente confirmados; confira na página oficial."
+        ]
+      },
+      "sources": [
+        {
+          "claim": "A Receita Federal abriu consulta pública sobre minuta de Instrução Normativa que regulamenta a tributação mínima do IRPF das altas rendas e a tributação de lucros e dividendos, com base na Lei nº 15.270, de 26 de novembro de 2025.",
+          "name": "Receita Federal (gov.br)",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-publica-sobre-regulamentacao-da-tributacao-minima-das-altas-rendas-e-da-tributacao-dos-lucros-e-dividendos-distribuidos"
+        },
+        {
+          "claim": "A tributação mínima alcança pessoas físicas residentes cuja soma dos rendimentos no ano-calendário, observadas as exclusões previstas em lei, supere R$ 600 mil.",
+          "name": "Receita Federal (gov.br)",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-publica-sobre-regulamentacao-da-tributacao-minima-das-altas-rendas-e-da-tributacao-dos-lucros-e-dividendos-distribuidos"
+        },
+        {
+          "claim": "A alíquota cresce progressivamente e chega a 10% quando a base de cálculo é igual ou superior a R$ 1,2 milhão.",
+          "name": "Receita Federal (gov.br)",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-publica-sobre-regulamentacao-da-tributacao-minima-das-altas-rendas-e-da-tributacao-dos-lucros-e-dividendos-distribuidos"
+        },
+        {
+          "claim": "Segundo a Receita Federal, a minuta trata do redutor para dividendos recebidos por residentes, da retenção do IRRF sobre lucros e dividendos pagos a residentes acima do limite mensal legal e da tributação de dividendos pagos ao exterior.",
+          "name": "Receita Federal (gov.br)",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-publica-sobre-regulamentacao-da-tributacao-minima-das-altas-rendas-e-da-tributacao-dos-lucros-e-dividendos-distribuidos"
+        },
+        {
+          "claim": "As contribuições podem ser enviadas de 27 de novembro a 9 de dezembro de 2026.",
+          "name": "Receita Federal (gov.br)",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-publica-sobre-regulamentacao-da-tributacao-minima-das-altas-rendas-e-da-tributacao-dos-lucros-e-dividendos-distribuidos"
+        },
+        {
+          "claim": "Lei nº 15.270, de 26 de novembro de 2025.",
+          "name": "Receita Federal (gov.br)",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-publica-sobre-regulamentacao-da-tributacao-minima-das-altas-rendas-e-da-tributacao-dos-lucros-e-dividendos-distribuidos"
+        }
+      ]
+    },
+    {
+      "event_id": "aon-global-medical-trend-rates-2027-brasil",
+      "title": "Relatório da Aon divulgado em outubro projeta alta de 11,1% nos custos médicos de planos corporativos no Brasil em 2027",
+      "priority": "moderada",
+      "score": 58,
+      "category": "Finanças",
+      "published_at": "2026-11-29T18:48:13-03:00",
+      "event_date": null,
+      "temporal_category": "new_publication",
+      "history_status": "NEW",
+      "regions": [
+        "Brasil"
+      ],
+      "specialties": [
+        "Todas as especialidades",
+        "Medicina do trabalho e atenção primária",
+        "Psicologia",
+        "Nutrição",
+        "Odontologia"
+      ],
+      "audience_profiles": [
+        "Clínica com equipe",
+        "Clínica em expansão",
+        "Rede/grupo",
+        "Clínica multiprofissional"
+      ],
+      "verification_status": "verified",
+      "main_source": {
+        "name": "NC News",
+        "url": "https://ncnews.com.br/2026/11/29/planos-de-saude-corporativos-devem-ficar-mais-caros-no-brasil-em-2027-aponta-projecao/"
+      },
+      "independent_confirmations": [
+        {
+          "name": "Legismap (fonte: Aon/FSB)",
+          "url": "https://legismap.com.br/conteudos/artigos-e-noticias/custos-medicos-dos-planos-de-saude-corporativos-devem-subir-11-1-no-brasil-em-2027-na-contramao-da-tendencia-global-aponta-aon"
+        },
+        {
+          "name": "Risk & Insurance",
+          "url": "https://riskandinsurance.com/global-medical-trend-eases-to-9-0-for-2027-but-cost-pressures-remain-far-above-inflation/"
+        }
+      ],
+      "what_happened": "Segundo o relatório Global Medical Trend Rates 2027, da Aon, divulgado entre outubro e o início de novembro de 2026 e noticiado novamente nesta semana, os custos dos planos de saúde corporativos no Brasil devem subir 11,1% em 2027; o comunicado da Aon compara esse número com 9,7% em 2026. No mesmo relatório, a média global de tendência de custos médicos deve recuar de 9,8% em 2026 para 9% em 2027. A projeção é uma tendência de custo médico e não significa reajuste automático de 11,1% em todos os contratos em 2027.",
+      "why_it_matters": "Interpretação: para clínicas que oferecem plano coletivo empresarial à equipe, a projeção é um sinal para incluir a pressão de custo no orçamento de 2027 e preparar a negociação da renovação. Hipótese: a tendência de custo médico pode pesar na negociação de reajuste; o percentual efetivo depende de cada contrato. Recomendação: levantar a data de aniversário e o histórico de reajustes do contrato, pedir à operadora ou à corretora a sinistralidade e a memória de cálculo do reajuste e comparar alternativas (coparticipação, outra rede ou produto) antes da renovação. Hipóteses sem evidência verificada, que pedem apenas acompanhamento: operadoras podem endurecer a negociação com a rede credenciada, e empresas podem buscar programas preventivos de clínicas locais.",
+      "risks": [
+        "Aumento do custo do plano de saúde oferecido como benefício aos funcionários da própria clínica na renovação de 2027. (média gravidade): Levantar a data de aniversário e o histórico de reajustes do contrato, reservar margem no orçamento de 2027, pedir à operadora ou corretora a memória de cálculo do reajuste e comparar alternativas (coparticipação, outra rede, outro produto) antes da renovação.",
+        "Pressão de operadoras sobre prestadores credenciados (valores de procedimentos, glosas e autorizações) em um cenário de custos médicos em alta. (baixa gravidade): Acompanhar indicadores de glosa e prazos de pagamento por operadora, diversificar fontes de receita (particular, mais de uma operadora) e documentar bem as solicitações e contas para reduzir glosas."
+      ],
+      "opportunities": [
+        "Hipótese: empresas pressionadas pela alta projetada dos custos de planos corporativos podem buscar parceiros locais para atenção primária, prevenção e acompanhamento de doenças crônicas de seus colaboradores, abrindo espaço para clínicas e consultórios oferecerem programas corporativos (check-ups, saúde mental, nutrição, odontologia preventiva) contratados diretamente pelo empregador.. Primeiro passo: Mapear de 5 a 10 empresas próximas com plano de saúde corporativo e apresentar ao RH uma proposta piloto de programa preventivo com escopo, preço e indicadores definidos.",
+        "Hipótese: com o custo do plano mais alto, empregadores e beneficiários podem ficar mais sensíveis a preço, favorecendo clínicas que ofereçam consultas particulares com preço acessível e transparente ou modelos de assinatura/pacote como complemento ao plano.. Primeiro passo: Revisar a tabela de preços particulares e testar um pacote de acompanhamento (por exemplo, consultas de retorno ou programa de crônicos) comunicado a pacientes que usam plano corporativo."
+      ],
+      "recommended_decision": "prepare",
+      "actions": [
+        "Imediato: verificar se a clínica oferece plano coletivo empresarial à equipe e anotar a data de aniversário do contrato e os reajustes aplicados nos últimos anos.",
+        "Em 7 dias: estimar o impacto no orçamento de 2027 com a fórmula custo adicional anual = mensalidade média por vida x número de vidas x 12 x percentual de reajuste; exemplo hipotético: R$ 600 x 10 vidas x 12 x 11,1% = R$ 7.992 por ano (o percentual efetivo depende do contrato e não pode ser deduzido da projeção).",
+        "Em 7 dias: pedir à operadora ou à corretora a sinistralidade do contrato e a memória de cálculo do último reajuste.",
+        "Em 30 dias: comparar alternativas antes da renovação (coparticipação, outra rede ou produto, regra de rateio com funcionários) e definir o limite de reajuste aceitável no orçamento.",
+        "Em 30 dias: para clínicas com receita relevante de convênios, acompanhar mensalmente glosas, prazos de pagamento e mudanças em regras de autorização por operadora, como sinal precoce de contenção de custos.",
+        "Opcional, em 30 dias: clínicas multiprofissionais, de atenção primária, psicologia, nutrição ou odontologia podem avaliar um piloto de programa preventivo para 5 a 10 empresas da região, com escopo, preço e indicadores definidos, antes de qualquer investimento maior."
+      ],
+      "indicators": [
+        "Percentual de reajuste efetivo proposto pela operadora na renovação do contrato da clínica",
+        "Custo de benefícios de saúde como percentual da folha de pagamento",
+        "Sinistralidade do contrato coletivo empresarial da clínica",
+        "Taxa de glosa e prazo médio de recebimento por operadora",
+        "Número de propostas e contratos corporativos fechados (se houver piloto de programa preventivo)"
+      ],
+      "clinup_fit": {
+        "fit": "none",
+        "note": "Catálogo de serviços do CLIN-UP ainda não aprovado; sem CTA comercial.",
+        "cta": null
+      },
+      "editorial": {
+        "headline": "Relatório da Aon divulgado em outubro projeta alta de 11,1% nos custos médicos de planos corporativos no Brasil em 2027",
+        "summary": "Relatório da Aon divulgado em outubro e noticiado novamente agora projeta alta de 11,1% nos custos de planos de saúde corporativos no Brasil em 2027, contra recuo da média global para 9%, o que não equivale a reajuste automático, mas é sinal para clínicas com plano coletivo prepararem o orçamento e a negociação da renovação.",
+        "caveats": [
+          "O relatório original da Aon não foi aberto; a confirmação vem da republicação do comunicado da Aon/FSB (Legismap) e da cobertura da Risk & Insurance.",
+          "A Aon atua como consultoria e corretora de benefícios; a projeção é dela e não foi confirmada de forma independente pelo relatório original.",
+          "O dossiê não esclarece se os 9,7% atribuídos a 2026 no comunicado da Aon são custo observado ou projeção.",
+          "A data do Legismap diverge entre o texto (04.11.2026) e os metadados (2026-11-05T03:20:54+00:00); usou-se a data do texto.",
+          "A matéria da NC News é nova (29/11/2026), mas o relatório da Aon que ela noticia foi divulgado antes da janela (outubro e início de novembro de 2026).",
+          "A projeção da Aon é tendência de custo médico, não índice de reajuste: o reajuste efetivo de cada contrato coletivo empresarial em 2027 não pode ser deduzido dela.",
+          "Não foi possível verificar se a projeção se aplica a contratos de pequenas e médias empresas, como clínicas, na mesma intensidade que a contratos de grandes empresas."
+        ]
+      },
+      "sources": [
+        {
+          "claim": "Segundo o relatório Global Medical Trend Rates 2027, da Aon, os custos dos planos de saúde corporativos no Brasil devem subir 11,1% em 2027.",
+          "name": "NC News",
+          "url": "https://ncnews.com.br/2026/11/29/planos-de-saude-corporativos-devem-ficar-mais-caros-no-brasil-em-2027-aponta-projecao/"
+        },
+        {
+          "claim": "O comunicado da Aon compara a projeção de 11,1% para 2027 no Brasil com 9,7% em 2026.",
+          "name": "Legismap (fonte: Aon/FSB)",
+          "url": "https://legismap.com.br/conteudos/artigos-e-noticias/custos-medicos-dos-planos-de-saude-corporativos-devem-subir-11-1-no-brasil-em-2027-na-contramao-da-tendencia-global-aponta-aon"
+        },
+        {
+          "claim": "O relatório da Aon foi divulgado entre outubro e o início de novembro de 2026.",
+          "name": "Risk & Insurance",
+          "url": "https://riskandinsurance.com/global-medical-trend-eases-to-9-0-for-2027-but-cost-pressures-remain-far-above-inflation/"
+        },
+        {
+          "claim": "O comunicado da Aon foi republicado em 04/11/2026.",
+          "name": "Legismap (fonte: Aon/FSB)",
+          "url": "https://legismap.com.br/conteudos/artigos-e-noticias/custos-medicos-dos-planos-de-saude-corporativos-devem-subir-11-1-no-brasil-em-2027-na-contramao-da-tendencia-global-aponta-aon"
+        },
+        {
+          "claim": "A média global de tendência de custos médicos deve recuar de 9,8% em 2026 para 9% em 2027.",
+          "name": "Risk & Insurance",
+          "url": "https://riskandinsurance.com/global-medical-trend-eases-to-9-0-for-2027-but-cost-pressures-remain-far-above-inflation/"
+        },
+        {
+          "claim": "A média global de tendência de custos médicos deve recuar de 9,8% para 9% no próximo ano, em contraste com o Brasil.",
+          "name": "Legismap (fonte: Aon/FSB)",
+          "url": "https://legismap.com.br/conteudos/artigos-e-noticias/custos-medicos-dos-planos-de-saude-corporativos-devem-subir-11-1-no-brasil-em-2027-na-contramao-da-tendencia-global-aponta-aon"
+        },
+        {
+          "claim": "A projeção não significa reajuste automático de 11,1% em todos os contratos em 2027.",
+          "name": "NC News",
+          "url": "https://ncnews.com.br/2026/11/29/planos-de-saude-corporativos-devem-ficar-mais-caros-no-brasil-em-2027-aponta-projecao/"
+        }
+      ]
+    },
+    {
+      "event_id": "orthodontic-black-friday-2026-renegociacao-dividas-pacientes",
+      "title": "OrthoDontic oferece descontos de até 80% na Black Friday para pacientes renegociarem dívidas, segundo a Exame",
+      "priority": "moderada",
+      "score": 55,
+      "category": "Finanças",
+      "published_at": "2026-11-27T11:23:00-03:00",
+      "event_date": null,
+      "temporal_category": "new_publication",
+      "history_status": "NEW",
+      "regions": [
+        "Brasil"
+      ],
+      "specialties": [
+        "Ortodontia",
+        "Odontologia",
+        "Estética",
+        "Fisioterapia"
+      ],
+      "audience_profiles": [
+        "Clínica odontológica",
+        "Consultório pequeno",
+        "Clínica com equipe",
+        "Clínica multiprofissional",
+        "Rede/grupo"
+      ],
+      "verification_status": "partially_verified",
+      "main_source": {
+        "name": "Exame",
+        "url": "https://exame.com/negocios/orthodontic-desconto-renegociar-dividas-black-friday/"
+      },
+      "independent_confirmations": [],
+      "what_happened": "Segundo reportagem da Exame publicada nesta Black Friday, a OrthoDontic, rede de franquias de ortodontia com mais de 350 unidades e faturamento de R$ 570 milhões em 2025, oferece na Black Friday descontos de até 80% para pacientes regularizarem pendências financeiras. A campanha abrange atrasos de 60 a 90 dias, inadimplência acima de 90 dias e dívidas protestadas, e quem regulariza é convidado a retomar o tratamento. De acordo com a reportagem, mais de 200 clínicas da rede utilizam uma ferramenta que permite segmentar pacientes e automatizar comunicações. Os números foram informados pela própria empresa à Exame e não foram confirmados de forma independente.",
+      "why_it_matters": "Fato: a empresa diz esperar recuperar cerca de 30% do valor das dívidas em aberto, mas isso é projeção, sem resultados divulgados; por isso não deve ser tratado como referência de mercado. Interpretação: o caso mostra um formato de campanha de recuperação de crédito e reativação que pode ser avaliado por clínicas com tratamentos parcelados, especialmente em ortodontia e odontologia. Recomendação: em vez de copiar os percentuais de uma rede de franquias, o gestor pode testar um piloto com descontos calculados a partir dos próprios dados, conduzido por contato individual com o paciente, revisando antes LGPD, Código de Defesa do Consumidor e as regras de publicidade do conselho profissional.",
+      "risks": [
+        "Pressão competitiva e expectativa de desconto sobre clínicas independentes de ortodontia e odontologia que também carregam carteira de inadimplentes. (baixa gravidade): Recomendação: revisar a política de renegociação com limites de desconto definidos com antecedência, priorizar acordos ligados à retomada do tratamento e não replicar percentuais de terceiros sem calcular o impacto no caixa.",
+        "Planejamento financeiro baseado em taxa de recuperação que ainda é apenas projeção. (média gravidade): Recomendação: tratar os 30% como meta declarada da empresa, não como benchmark; testar a campanha em parte da carteira e medir a recuperação real antes de ampliar.",
+        "Exposição regulatória e reputacional ao replicar comunicação automatizada e segmentada de cobrança com pacientes. (média gravidade): Recomendação: antes de automatizar cobrança e reativação, validar com assessoria jurídica a base legal do uso dos dados, limitar o conteúdo ao mínimo necessário, oferecer canal de descadastro e evitar mensagens que exponham a dívida a terceiros.",
+        "Possível conflito com regras ético-publicitárias da odontologia ao divulgar descontos e condições de pagamento. (baixa gravidade): Recomendação: conduzir renegociações por canal individual com o paciente e consultar as normas de publicidade do respectivo conselho antes de divulgar descontos publicamente."
+      ],
+      "opportunities": [
+        "Organizar uma campanha própria e pontual de renegociação de débitos de pacientes (por exemplo, no fim de ano), segmentando por faixa de atraso e oferecendo condições de acordo previamente definidas, com convite para retomar o tratamento interrompido. Interpretação: o caso da OrthoDontic mostra um formato aplicável a clínicas com tratamentos parcelados (ortodontia, odontologia, estética, programas de acompanhamento); não há resultado divulgado que comprove a eficácia do modelo.. Primeiro passo: Extrair do sistema financeiro a lista de pacientes em atraso, separada por faixa (até 90 dias, acima de 90 dias, protestados), com valor em aberto e status do tratamento, e definir com o contador o desconto máximo aceitável por faixa.",
+        "Avaliar o uso de segmentação de pacientes e comunicação automatizada (lembretes de pagamento, avisos de parcela vencida, convites de retorno) para prevenir a inadimplência antes que ela chegue a faixas de atraso longas. Interpretação: a fonte relata o uso dessa ferramenta pela rede, mas não informa o impacto dela sobre a inadimplência.. Primeiro passo: Verificar se o software de gestão já usado pela clínica oferece lembretes automáticos de cobrança e de retorno e, se oferecer, ativá-los para um grupo piloto de pacientes com parcelas a vencer."
+      ],
+      "recommended_decision": "evaluate_opportunity",
+      "actions": [
+        "Imediato: não replicar os percentuais da OrthoDontic (até 80%) nem usar a projeção de 30% como referência; tratar o caso como formato a avaliar, não como benchmark.",
+        "7 dias: extrair do sistema financeiro a lista de pacientes em atraso por faixa (até 90 dias, acima de 90 dias, protestados), com valor em aberto e status do tratamento.",
+        "7 dias: definir com o contador o desconto máximo por faixa usando a fórmula: resultado da campanha = (valor em aberto da faixa x taxa de adesão esperada x (1 - desconto)) - custos da campanha; exemplo hipotético: R$ 50.000 em aberto x 20% de adesão x (1 - 40%) = R$ 6.000 recuperados, menos custos de comunicação.",
+        "7 dias: validar com assessoria jurídica a base legal (LGPD) para usar dados de contato na cobrança, o tom das mensagens (CDC, sem constrangimento nem exposição a terceiros) e as normas de publicidade do conselho profissional sobre descontos.",
+        "30 dias: executar piloto em parte da carteira por canal individual (contato direto com o paciente, sem anúncio público de descontos), com condições pré-definidas por faixa e convite para retomar o tratamento.",
+        "30 dias: verificar se o software de gestão já oferece lembretes automáticos de parcela a vencer e vencida e ativá-los para um grupo piloto, com opção de descadastro.",
+        "Após o piloto: comparar recuperação real com a meta e decidir se amplia para o restante da carteira."
+      ],
+      "indicators": [
+        "Percentual do valor em aberto recuperado no piloto, por faixa de atraso",
+        "Número de acordos fechados por faixa de atraso",
+        "Desconto médio concedido por acordo",
+        "Número de pacientes que retomaram o tratamento após o acordo",
+        "Taxa de inadimplência (parcelas com mais de 30 dias de atraso) antes e depois da automação de lembretes",
+        "Número de reclamações ou pedidos de descadastro gerados pelas mensagens"
+      ],
+      "clinup_fit": {
+        "fit": "none",
+        "note": "Catálogo de serviços do CLIN-UP ainda não aprovado; sem CTA comercial.",
+        "cta": null
+      },
+      "editorial": {
+        "headline": "OrthoDontic oferece descontos de até 80% na Black Friday para pacientes renegociarem dívidas, segundo a Exame",
+        "summary": "Segundo a Exame, a OrthoDontic oferece descontos de até 80% na Black Friday para pacientes inadimplentes, em formato que clínicas com tratamentos parcelados podem avaliar com cautela, já que os números vêm da própria empresa e a meta de recuperação de 30% é apenas projeção.",
+        "caveats": [
+          "Única fonte encontrada é a matéria da Exame, baseada em informações da própria empresa; não foi localizado comunicado oficial da OrthoDontic nem cobertura independente.",
+          "A recuperação de 30% é projeção da empresa; não há resultados divulgados.",
+          "O leitor de páginas não reproduziu o texto integral; os trechos citados são fragmentos literais curtos.",
+          "Parcialmente confirmado: a empresa espera recuperar cerca de 30% do valor em aberto (projeção, sem resultados divulgados) e pretende manter a regularização em dezembro."
+        ]
+      },
+      "sources": [
+        {
+          "claim": "A OrthoDontic oferece na Black Friday descontos de até 80% para pacientes regularizarem pendências financeiras.",
+          "name": "Exame",
+          "url": "https://exame.com/negocios/orthodontic-desconto-renegociar-dividas-black-friday/"
+        },
+        {
+          "claim": "A OrthoDontic é uma rede de franquias de ortodontia com mais de 350 unidades e faturamento de R$ 570 milhões em 2025.",
+          "name": "Exame",
+          "url": "https://exame.com/negocios/orthodontic-desconto-renegociar-dividas-black-friday/"
+        },
+        {
+          "claim": "A campanha abrange atrasos de 60 a 90 dias, inadimplência acima de 90 dias e dívidas protestadas, e quem regulariza é convidado a retomar o tratamento.",
+          "name": "Exame",
+          "url": "https://exame.com/negocios/orthodontic-desconto-renegociar-dividas-black-friday/"
+        },
+        {
+          "claim": "Mais de 200 clínicas da rede utilizam uma ferramenta que permite segmentar pacientes e automatizar comunicações.",
+          "name": "Exame",
+          "url": "https://exame.com/negocios/orthodontic-desconto-renegociar-dividas-black-friday/"
+        },
+        {
+          "claim": "A empresa espera recuperar cerca de 30% do valor das dívidas em aberto, sem resultados divulgados.",
+          "name": "Exame",
+          "url": "https://exame.com/negocios/orthodontic-desconto-renegociar-dividas-black-friday/"
+        }
+      ]
+    }
+  ],
+  "weak_signals": [],
+  "competitive_moves": [],
+  "follow_up": [],
+  "exclusions": {
+    "total_candidates": 22,
+    "by_veto": {
+      "V011_EDITORIAL_FIDELITY_FAILURE": 1,
+      "V010_REGULATORY_STATUS_UNCLEAR": 2,
+      "V008_DUPLICATE_NO_NEW_DEVELOPMENT": 1,
+      "V002_DATE_UNVERIFIED": 2,
+      "V005_UNSUPPORTED_CENTRAL_CLAIM": 2,
+      "V009_LOW_AUDIENCE_RELEVANCE": 5
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [
+    "\"estabelece dois dias de repouso remunerado por semana\" e \"os dois descansos semanais remunerados deverão ser observados a partir de 16 de dezembro de 2026\": nenhum trecho registrado menciona literalmente os dois descansos; o trecho do Sindhosp traz só \"que deverão ser observados a partir de 16 de dezembro de 2026\", sem o objeto. A data confere; o conteúdo depende do contexto da página, que o verificador marcou como supported.",
+    "\"reduz a jornada (inicialmente para 42 horas, depois 40)\": a transição 42→40 não aparece em nenhum trecho; 42 horas consta só no trecho do Sindhosp sobre o divisor, e 40 horas só no título/URL da Fenacon.",
+    "\"revisar escalas, regimes de compensação de horas e instrumentos coletivos\" e \"acompanha possíveis aditamentos às convenções coletivas\": os trechos registrados cobrem \"sem aguardar o desfecho das ações judiciais em curso\" e a avaliação dos bancos de horas, mas não listam literalmente esses itens nem os aditamentos.",
+    "\"na 12x36, horas extras e dobras de plantão podem comprometer a validade do regime\": o trecho fala em \"desse regime\" sem nomear a 12x36 literalmente."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [
+    "Opcional: em claim_sources, a afirmação sobre extinção da 6x1, jornada 42→40 e dois dias de repouso cita só a Fenacon, cujos trechos cobrem apenas a promulgação e o prazo de 60 dias; acrescentar a URL do Sindhosp a essa afirmação.",
+    "Opcional: registrar trechos literais que cubram os dois descansos semanais remunerados, a transição 42→40 horas e a menção à 12x36, para que a evidência registrada sustente esses detalhes por si só."
+  ],
+  "justification": "Datas e números do texto conferem com os registros: promulgação na sexta-feira (16) em notícia de 19/10/2026 (16/10/2026 foi sexta-feira), aplicação em até 60 dias, 16/12/2026 e divisor 220→210 na jornada de 42 horas. As cinco ressalvas obrigatórias estão presentes nos caveats, inclusive a de que o divisor não tem confirmação como orientação definitiva e a de que o texto oficial não foi consultado, com recomendação de conferi-lo. Não há linguagem sensacionalista; interpretação e recomendação estão rotuladas, e o impacto de custo é declarado como não quantificado. Os avisos se referem a detalhes atribuídos às fontes e marcados como supported pelo verificador, mas cujos trechos registrados são fragmentos que não os contêm literalmente. Como as datas e os números centrais estão nos trechos, esses avisos não mudam a decisão do leitor."
+}

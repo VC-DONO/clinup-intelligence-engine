@@ -1,0 +1,47 @@
+{
+  "no_material_risk": false,
+  "risks": [
+    {
+      "risk": "Decisão de contratação baseada em promessa de desempenho não comprovada.",
+      "supporting_fact": "A matéria de 2026-11-26 (Saúde Digital News) descreve que o Pulse 'analisa o histórico de agendamentos para identificar, com antecedência, quais horários e perfis' têm maior risco de falta, mas não apresenta números de redução de faltas nem casos verificáveis; as capacidades são alegações da própria empresa e não há fonte primária nem cobertura independente.",
+      "mechanism": "Interpretação: a clínica pode contratar e reorganizar agenda ou equipe de recepção esperando queda de faltas que não se confirme no seu contexto, gerando custo sem retorno.",
+      "conditions": "Clínica que contrata a ferramenta sem período de teste, sem medir a taxa de faltas antes e depois e sem exigir dados de desempenho do fornecedor.",
+      "exposed_profiles": [
+        "Clínicas e consultórios que avaliam ferramentas de redução de no-show",
+        "Gestores que pretendem reduzir a equipe de confirmação manual"
+      ],
+      "severity": "low",
+      "mitigation": "Recomendação: pedir ao fornecedor resultados documentados, negociar período piloto, medir a taxa de faltas antes e depois e manter a confirmação manual até haver evidência no próprio consultório."
+    },
+    {
+      "risk": "Tratamento de dados de pacientes para identificar 'perfis' de risco de falta sem governança adequada.",
+      "supporting_fact": "Segundo a matéria, o modelo usa o histórico de agendamentos para identificar 'horários e perfis' com maior risco de falta e se integra ao WhatsApp via Atende e a assistente Letícia.",
+      "mechanism": "Hipótese: o uso de histórico do paciente para classificá-lo e o envio de dados a canais de mensagem de terceiros ampliam as obrigações de proteção de dados da clínica (base legal, transparência, contrato com operador, segurança). Lacunas contratuais ou de informação ao paciente podem gerar questionamentos de pacientes ou de órgãos de proteção de dados.",
+      "conditions": "Clínica que ativa a integração sem revisar o contrato de tratamento de dados com o fornecedor, sem informar os pacientes e sem saber quais dados são compartilhados com os canais de mensagem.",
+      "exposed_profiles": [
+        "Clínicas e consultórios que adotam soluções de agendamento com IA integradas ao WhatsApp",
+        "Especialidades com dados mais sensíveis, como saúde mental"
+      ],
+      "severity": "medium",
+      "mitigation": "Recomendação: antes de contratar, solicitar ao fornecedor descrição dos dados usados, local de armazenamento e cláusulas de proteção de dados; atualizar o aviso de privacidade e envolver o responsável por proteção de dados da clínica."
+    },
+    {
+      "risk": "Tratamento desigual de pacientes classificados como de alto risco de falta.",
+      "supporting_fact": "A matéria afirma que a ferramenta identifica 'perfis' com maior risco de falta, sem detalhar quais variáveis compõem esses perfis.",
+      "mechanism": "Hipótese: se a agenda passar a restringir horários, exigir confirmações extras ou praticar encaixe excessivo com base na classificação, pacientes de determinados perfis podem ter acesso pior ao atendimento e a clínica pode sofrer reclamações ou atrasos por superlotação de agenda.",
+      "conditions": "Clínica que usa a classificação automaticamente para negar ou deslocar horários ou para sobreagendar, sem revisão humana.",
+      "exposed_profiles": [
+        "Clínicas com agenda de alta demanda que praticam encaixe",
+        "Clínicas multiprofissionais com grande volume de atendimentos"
+      ],
+      "severity": "low",
+      "mitigation": "Recomendação: usar a previsão apenas para priorizar lembretes e contatos, não para negar atendimento; revisar periodicamente quem é afetado pela classificação."
+    }
+  ],
+  "cannot_conclude": [
+    "Eficácia real do Wellon Pulse na redução de faltas: a matéria não traz números nem casos verificáveis.",
+    "Preço, condições contratuais e requisitos técnicos de implantação.",
+    "Quais dados e variáveis o modelo utiliza e como a empresa trata a proteção desses dados.",
+    "Se a ferramenta está disponível para todos os portes e especialidades: não há fonte primária da empresa."
+  ]
+}

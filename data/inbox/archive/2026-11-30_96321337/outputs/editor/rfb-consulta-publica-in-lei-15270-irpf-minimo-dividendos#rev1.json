@@ -1,0 +1,42 @@
+{
+  "headline": "Receita Federal abre consulta pública sobre minuta de IN da tributação mínima das altas rendas e de lucros e dividendos",
+  "what_happened": "A Receita Federal abriu consulta pública sobre minuta de Instrução Normativa que regulamenta a tributação mínima do IRPF das altas rendas e a tributação de lucros e dividendos distribuídos, com base na Lei nº 15.270, de 26 de novembro de 2025. A tributação mínima alcança pessoas físicas residentes cuja soma dos rendimentos no ano-calendário, observadas as exclusões previstas em lei, supere R$ 600 mil, com alíquota progressiva que chega a 10% quando a base de cálculo é igual ou superior a R$ 1,2 milhão. Segundo a Receita Federal, a minuta também trata do redutor para dividendos recebidos por residentes, da retenção do IRRF sobre lucros e dividendos pagos a residentes acima do limite mensal legal e da tributação de dividendos pagos ao exterior. As contribuições podem ser enviadas de 27 de novembro a 9 de dezembro de 2026.",
+  "why_it_matters": "Interpretação: sócios de clínicas e consultórios que recebem parte relevante da remuneração como lucros distribuídos e têm rendimentos anuais acima de R$ 600 mil podem passar a apurar o imposto mínimo, e a clínica que pagar lucros e dividendos a sócios residentes acima do limite mensal previsto em lei pode precisar reter e recolher IRRF (o critério exato de apuração deve ser conferido na lei e na minuta com o contador). A Lei nº 15.270/2025 já foi publicada e o que está em consulta é a sua regulamentação por IN; a data a partir da qual a tributação mínima e a retenção se aplicam não foi conferida nas evidências e deve ser verificada com o contador. Recomendação: avisar o contador, levantar as distribuições e retiradas de cada sócio nos últimos 12 meses e pedir uma simulação, sem reorganizar a estrutura societária ou de remuneração com base apenas na minuta. Quem tiver dúvidas práticas pode enviar contribuição até 9 de dezembro de 2026, diretamente ou por meio de contador ou entidade de classe, conferindo o canal na página oficial da Receita Federal.",
+  "summary": "A Receita Federal colocou em consulta pública, até 9 de dezembro de 2026, a minuta de IN que regulamenta a tributação mínima das altas rendas e a tributação de lucros e dividendos prevista na Lei nº 15.270/2025, tema que pode afetar sócios de clínicas que distribuem lucros.",
+  "caveats": [
+    "Não foi encontrada fonte jornalística independente sobre a consulta pública na busca realizada; a verificação se apoia na fonte primária oficial.",
+    "A página do Brasil Participativo e o texto da minuta da IN não foram consultados diretamente; as informações vêm da notícia oficial da Receita Federal.",
+    "A notícia não informa número oficial da consulta pública nem da futura Instrução Normativa; o texto da minuta não foi lido diretamente.",
+    "O limite mensal legal de dividendos para retenção na fonte não foi conferido no texto da Lei nº 15.270/2025.",
+    "O texto ainda é minuta em consulta pública: as regras finais e o funcionamento detalhado do redutor para dividendos e da tributação de dividendos pagos ao exterior (temas tratados pela minuta, segundo a Receita Federal) não foram informados nas evidências e podem mudar.",
+    "A Lei nº 15.270/2025 já foi publicada; o que está em consulta é a regulamentação por IN. A data a partir da qual a tributação mínima e a retenção na fonte se aplicam não foi conferida nas evidências e deve ser verificada com o contador.",
+    "Não foi verificado se há tratamento diferente conforme o regime tributário da clínica (Simples Nacional, lucro presumido ou lucro real).",
+    "Os canais de envio das contribuições (portal Brasil Participativo e formulário eletrônico da Receita Federal) foram apenas parcialmente confirmados; confira na página oficial."
+  ],
+  "claim_sources": [
+    {
+      "claim": "A Receita Federal abriu consulta pública sobre minuta de Instrução Normativa que regulamenta a tributação mínima do IRPF das altas rendas e a tributação de lucros e dividendos, com base na Lei nº 15.270, de 26 de novembro de 2025.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-publica-sobre-regulamentacao-da-tributacao-minima-das-altas-rendas-e-da-tributacao-dos-lucros-e-dividendos-distribuidos"
+    },
+    {
+      "claim": "A tributação mínima alcança pessoas físicas residentes cuja soma dos rendimentos no ano-calendário, observadas as exclusões previstas em lei, supere R$ 600 mil.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-publica-sobre-regulamentacao-da-tributacao-minima-das-altas-rendas-e-da-tributacao-dos-lucros-e-dividendos-distribuidos"
+    },
+    {
+      "claim": "A alíquota cresce progressivamente e chega a 10% quando a base de cálculo é igual ou superior a R$ 1,2 milhão.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-publica-sobre-regulamentacao-da-tributacao-minima-das-altas-rendas-e-da-tributacao-dos-lucros-e-dividendos-distribuidos"
+    },
+    {
+      "claim": "Segundo a Receita Federal, a minuta trata do redutor para dividendos recebidos por residentes, da retenção do IRRF sobre lucros e dividendos pagos a residentes acima do limite mensal legal e da tributação de dividendos pagos ao exterior.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-publica-sobre-regulamentacao-da-tributacao-minima-das-altas-rendas-e-da-tributacao-dos-lucros-e-dividendos-distribuidos"
+    },
+    {
+      "claim": "As contribuições podem ser enviadas de 27 de novembro a 9 de dezembro de 2026.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-publica-sobre-regulamentacao-da-tributacao-minima-das-altas-rendas-e-da-tributacao-dos-lucros-e-dividendos-distribuidos"
+    },
+    {
+      "claim": "Lei nº 15.270, de 26 de novembro de 2025.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-publica-sobre-regulamentacao-da-tributacao-minima-das-altas-rendas-e-da-tributacao-dos-lucros-e-dividendos-distribuidos"
+    }
+  ]
+}

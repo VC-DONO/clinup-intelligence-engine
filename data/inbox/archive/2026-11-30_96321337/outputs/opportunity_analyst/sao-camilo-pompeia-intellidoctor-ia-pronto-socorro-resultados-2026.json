@@ -1,0 +1,24 @@
+{
+  "no_material_opportunity": false,
+  "opportunities": [
+    {
+      "opportunity": "Avaliar ferramentas de IA de apoio à documentação clínica (prontuário/anamnese assistida) como forma de reduzir o tempo de registro por atendimento e melhorar a completude do prontuário, mantendo a decisão clínica com o profissional. Interpretação: o caso relatado é de pronto-socorro hospitalar; não há evidência de que os mesmos resultados se repitam em clínicas e consultórios ambulatoriais, cuja rotina e volume são diferentes.",
+      "evidence": "Fato (fonte secundária única, matéria da Saúde Digital News de 25/11/2026): a plataforma brasileira IntelliDoctor.ai opera desde fevereiro de 2026 em todas as salas e turnos do pronto-socorro do Hospital São Camilo; apoiou cerca de 2 mil atendimentos conduzidos por 30 médicos; a mediana da jornada clínica completa no sistema ficou abaixo de 7 minutos, contra referência institucional de 13 minutos; a decisão permanece com o médico, que revisa, ajusta ou descarta as sugestões. Todas as afirmações estão apenas parcialmente confirmadas, e os números são autodeclarados, sem metodologia publicada nem auditoria independente.",
+      "beneficiaries": [
+        "Clínicas e consultórios médicos com alto volume de atendimentos e carga de documentação",
+        "Profissionais de saúde que gastam tempo relevante com registro em prontuário"
+      ],
+      "capture_conditions": "Depende de a ferramenta escolhida se integrar ao prontuário eletrônico já usado pela clínica, de adequação à LGPD no tratamento de dados sensíveis de saúde (contrato, base legal, local de armazenamento), de revisão obrigatória pelo profissional de todo conteúdo gerado e de custo compatível com o volume da clínica. O ganho de tempo relatado não é garantido: é dado autodeclarado de um único hospital, em contexto de pronto-socorro.",
+      "first_step": "Medir hoje, por algumas semanas, o tempo médio gasto com documentação por atendimento na clínica e, com esse dado de referência, solicitar a fornecedores de IA de documentação clínica informações sobre integração com o prontuário atual, tratamento de dados (LGPD) e possibilidade de piloto com poucos profissionais.",
+      "metric": "Tempo médio de documentação por atendimento antes e depois de um piloto; percentual de registros revisados e ajustados pelo profissional; satisfação dos profissionais participantes.",
+      "horizon": "Curto prazo (semanas) para medir a linha de base e consultar fornecedores; médio prazo (alguns meses) para um piloto e avaliação de resultados."
+    }
+  ],
+  "cannot_conclude": [
+    "Não é possível afirmar que os resultados relatados (mediana abaixo de 7 minutos contra 13, mais de 40% de conteúdo adicional na História da Doença Atual, nota 4,3) se repitam em clínicas e consultórios ambulatoriais, pois o caso é de pronto-socorro hospitalar e os números são autodeclarados, sem metodologia publicada.",
+    "Não há informação verificada sobre preço, modelo de contratação ou disponibilidade da IntelliDoctor.ai para clínicas e consultórios de menor porte.",
+    "Não há informação verificada sobre integração da ferramenta com prontuários eletrônicos usados por clínicas, nem sobre o tratamento de dados pessoais de saúde (LGPD).",
+    "Não é possível estimar ganho financeiro ou aumento de capacidade de atendimento para clínicas a partir dos dados disponíveis.",
+    "Os fatos dependem de uma única matéria secundária, possivelmente baseada em release, sem comunicado do hospital, da Hexa ou da IntelliDoctor.ai."
+  ]
+}

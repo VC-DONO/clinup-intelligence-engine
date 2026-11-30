@@ -1,0 +1,75 @@
+{
+  "no_material_risk": false,
+  "risks": [
+    {
+      "risk": "Descumprimento do novo limite de jornada e dos dois dias de repouso semanal a partir de 16/12/2026, com passivo trabalhista (horas extras e repousos não concedidos) para clínicas que mantiverem escalas atuais.",
+      "supporting_fact": "Segundo a notícia oficial do MTE sobre a Portaria nº 2.041 (23/11/2026), a partir de 16/12/2026 todos os empregados terão dois dias de repouso semanal e a jornada normal fica limitada a 8 horas diárias e 42 horas semanais.",
+      "mechanism": "Escalas montadas para 44 horas semanais e seis dias de trabalho (ex.: recepção e equipe de apoio em clínicas que abrem aos sábados) passam a exceder o limite normal; as horas acima de 42 semanais e o trabalho em dia que deveria ser de repouso podem gerar pagamento de horas extras, reflexos e risco de autuação ou ação trabalhista.",
+      "conditions": "Clínica com empregados CLT cuja escala atual ultrapasse 42 horas semanais ou não garanta dois dias de repouso, e que não ajuste a escala até 16/12/2026. Prazo curto (cerca de três semanas após a publicação) aumenta a exposição.",
+      "exposed_profiles": [
+        "Clínicas e consultórios com empregados CLT em jornada de 44 horas",
+        "Clínicas que funcionam aos sábados com a mesma equipe da semana",
+        "Clínicas multiprofissionais com recepção e equipe de apoio em escala 6x1"
+      ],
+      "severity": "high",
+      "mitigation": "Mapear até 16/12/2026 a jornada e os dias de repouso de cada empregado; redesenhar escalas (revezamento, reforço pontual, ajuste de horário de atendimento) e revisar contratos e controle de ponto com contador ou advogado trabalhista. Consultar o texto integral da portaria no DOU antes de decidir."
+    },
+    {
+      "risk": "Aumento do custo de pessoal por hora trabalhada e necessidade de contratação ou de horas extras para manter o mesmo horário de atendimento.",
+      "supporting_fact": "Limite semanal de 42 horas a partir de 16/12/2026 e redução para 40 horas em 16/12/2027, conforme notícia oficial do MTE.",
+      "mechanism": "Com menos horas normais por empregado e salário mensal mantido, o custo por hora sobe; para preservar a grade de atendimento, a clínica pode precisar de mais pessoas ou de horas extras, pressionando a margem, sobretudo na segunda etapa (40 horas).",
+      "conditions": "Clínica que depende de equipe CLT para cobrir todo o horário de funcionamento e não consegue reorganizar a demanda ou o horário sem perda de atendimentos. O impacto varia conforme porte, folha e horário de funcionamento; não vale igualmente para todos.",
+      "exposed_profiles": [
+        "Clínicas com horário estendido ou atendimento em seis dias",
+        "Clínicas de pequeno porte com margem apertada e poucos empregados",
+        "Clínicas com equipe de enfermagem ou técnicos em turnos"
+      ],
+      "severity": "medium",
+      "mitigation": "Simular o custo da folha nos cenários de 42 e 40 horas, avaliar ajuste de horário de atendimento, agendamento por demanda e revisão de preços, e planejar com antecedência a etapa de 16/12/2027."
+    },
+    {
+      "risk": "Erro no cálculo da remuneração de empregados horistas, gerando diferenças salariais.",
+      "supporting_fact": "Segundo a notícia do MTE, para horistas a remuneração dos dois dias de repouso pode ser incorporada ao valor da hora com acréscimo de 16,667% sobre o salário-hora normal.",
+      "mechanism": "Se a clínica não aplicar o acréscimo ou não pagar os repousos de outra forma regular, acumula diferenças de remuneração e reflexos, com risco de cobrança posterior.",
+      "conditions": "Clínica que contrata empregados por hora (ex.: recepcionistas ou auxiliares em meio período pagos por hora) e não atualiza a folha a partir da vigência.",
+      "exposed_profiles": [
+        "Clínicas com empregados horistas",
+        "Consultórios com auxiliares em meio período remunerados por hora"
+      ],
+      "severity": "medium",
+      "mitigation": "Pedir ao contador a revisão da forma de pagamento dos horistas e da parametrização da folha antes da competência de dezembro de 2026."
+    },
+    {
+      "risk": "Inadequação das escalas 12x36 às novas regras de compensação ou pagamento de horas que excedam o limite semanal médio.",
+      "supporting_fact": "A notícia do MTE indica regra específica para empregados em escala 12x36; a afirmação de que envolve compensação ou pagamento de horas excedentes conforme negociação coletiva foi apenas parcialmente confirmada.",
+      "mechanism": "Na 12x36, a média semanal pode superar o novo limite; sem compensação ou pagamento previstos, podem surgir horas extras devidas.",
+      "conditions": "Clínica ou serviço que usa 12x36 (ex.: enfermagem em unidades com plantão) e depende de convenção ou acordo coletivo para ajustar a escala. Hipótese: o alcance exato depende do texto integral da portaria, não verificado.",
+      "exposed_profiles": [
+        "Clínicas com plantão ou funcionamento 24 horas",
+        "Serviços com equipe de enfermagem em escala 12x36"
+      ],
+      "severity": "medium",
+      "mitigation": "Ler a regra no texto integral da portaria no DOU e verificar a convenção coletiva da categoria e o sindicato competente antes de manter ou alterar a escala 12x36."
+    },
+    {
+      "risk": "Desatualização documental de saúde e segurança do trabalho (PGR da NR-01) e da prorrogação de jornada em atividades insalubres.",
+      "supporting_fact": "A notícia do MTE menciona a atualização do Programa de Gerenciamento de Riscos (PGR), nos termos da NR-01, e trata da prorrogação de jornada em atividades insalubres (art. 64 da Portaria MTP nº 671/2021).",
+      "mechanism": "Mudança de jornada e escala pode exigir revisão do PGR; em ambientes com agentes insalubres comuns em saúde (biológicos, radiação), a prorrogação de jornada segue regras próprias, e o descumprimento pode gerar autuação.",
+      "conditions": "Clínica que altera escalas e possui empregados expostos a riscos ocupacionais ou atividades insalubres, e que realiza ou pretende realizar prorrogação de jornada nesses setores. Os requisitos exatos não foram detalhados nos fatos verificados.",
+      "exposed_profiles": [
+        "Clínicas com radiologia ou exames de imagem",
+        "Clínicas odontológicas e serviços com exposição a agentes biológicos",
+        "Laboratórios e serviços de coleta"
+      ],
+      "severity": "low",
+      "mitigation": "Acionar o responsável por SST para revisar o PGR conforme as novas escalas e conferir no texto da portaria e no art. 64 da Portaria MTP nº 671/2021 os requisitos para prorrogação em atividades insalubres."
+    }
+  ],
+  "cannot_conclude": [
+    "O texto integral da Portaria MTE nº 2.041 no DOU não foi verificado; detalhes, exceções, regras de transição e penalidades não puderam ser confirmados.",
+    "A regra exata da escala 12x36 (compensação ou pagamento conforme negociação coletiva) foi apenas parcialmente confirmada.",
+    "Não é possível concluir sobre o efeito da manifestação da AGU ao STF ou do PL nº 5.830/2026 sobre a vigência ou o conteúdo das regras, pois essas informações não foram verificadas.",
+    "Não há dados para estimar o impacto financeiro por porte ou especialidade; o efeito depende da folha, do horário de funcionamento e da forma de contratação de cada clínica.",
+    "Os fatos verificados não indicam se há tratamento diferenciado para microempresas ou para profissionais de saúde com legislação própria de jornada."
+  ]
+}

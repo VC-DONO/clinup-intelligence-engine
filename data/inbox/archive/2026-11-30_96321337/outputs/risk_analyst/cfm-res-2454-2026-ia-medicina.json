@@ -1,0 +1,83 @@
+{
+  "no_material_risk": false,
+  "risks": [
+    {
+      "risk": "Exposição ético-disciplinar do médico que usa IA como apoio à decisão clínica sem registrar esse uso no prontuário.",
+      "supporting_fact": "Segundo o portal do CFM, a resolução exige que o médico registre no prontuário do paciente o uso de sistemas de IA como apoio à decisão médica; a norma está em vigor desde 26/08/2026.",
+      "mechanism": "Interpretação: a falta de registro passa a ser descumprimento de norma do conselho profissional, o que pode ser apontado em sindicância ou processo ético, especialmente quando houver questionamento sobre a conduta adotada.",
+      "conditions": "O médico usar ferramenta de IA como apoio relevante à decisão clínica (por exemplo, sugestão diagnóstica ou terapêutica) e o prontuário não refletir esse uso; o caso precisar chegar a apuração no CRM.",
+      "exposed_profiles": [
+        "médicos em consultório próprio",
+        "clínicas médicas que adotam ferramentas de IA no atendimento"
+      ],
+      "severity": "medium",
+      "mitigation": "Recomendação: mapear quais ferramentas usadas no atendimento têm função de apoio à decisão, criar campo ou modelo padrão no prontuário eletrônico para registrar o uso e orientar a equipe médica."
+    },
+    {
+      "risk": "Ferramentas de IA adotadas antes de 26/08/2026 ficarem fora de conformidade sem que a clínica perceba.",
+      "supporting_fact": "O texto oficial da Resolução CFM nº 2.454/2026 diz que as regras aplicam-se também aos modelos, sistemas e aplicações de IA em desenvolvimento ou em uso.",
+      "mechanism": "Interpretação: clínicas que tratam a norma como válida só para contratações novas podem manter sistemas legados sem registro, sem informação ao paciente e sem monitoramento, acumulando passivo desde a vigência.",
+      "conditions": "A clínica já usar sistemas de IA com função clínica antes da vigência e não ter revisado esses sistemas à luz da resolução.",
+      "exposed_profiles": [
+        "clínicas médicas com sistemas de IA já implantados",
+        "médicos que usam aplicativos de IA de forma individual"
+      ],
+      "severity": "medium",
+      "mitigation": "Recomendação: fazer inventário dos sistemas de IA em uso, inclusive os adotados antes de agosto de 2026, e revisar cada um quanto a registro em prontuário, informação ao paciente e monitoramento."
+    },
+    {
+      "risk": "Custo operacional e de gestão para manter auditoria e monitoramento contínuos de sistemas de IA.",
+      "supporting_fact": "O texto oficial determina que as instituições médicas deverão implementar mecanismos de auditoria especializada e monitoramento contínuos.",
+      "mechanism": "Interpretação: a exigência pede processo, responsável e documentação permanentes, o que pesa mais para estruturas pequenas sem equipe de tecnologia ou qualidade.",
+      "conditions": "A clínica se enquadrar como instituição médica para fins da resolução e usar IA com função clínica; o peso depende do porte e da quantidade de sistemas.",
+      "exposed_profiles": [
+        "clínicas médicas de pequeno e médio porte",
+        "clínicas multiprofissionais com corpo médico que usam IA"
+      ],
+      "severity": "medium",
+      "mitigation": "Recomendação: definir um responsável pelo monitoramento, registrar periodicamente desempenho e incidentes de cada sistema e verificar com assessoria jurídica se o porte da clínica a enquadra como instituição para esse fim."
+    },
+    {
+      "risk": "Dependência do fornecedor para obter informações de configuração e desempenho necessárias à auditoria.",
+      "supporting_fact": "O texto oficial menciona transparência sobre parâmetros, métricas de desempenho e informações de configuração (Anexo III); não foi encontrada obrigação dirigida nominalmente ao fornecedor nem menção expressa a informações de versão.",
+      "mechanism": "Hipótese: se o contrato não prevê entrega dessas informações, a clínica pode ficar sem meios de cumprir a parte de auditoria e transparência, e a responsabilidade perante o conselho tende a recair sobre o médico ou a instituição.",
+      "conditions": "Contratos com fornecedores de IA sem cláusulas de transparência técnica; fornecedor que não disponibiliza métricas ou parâmetros.",
+      "exposed_profiles": [
+        "clínicas médicas que contratam software com IA de terceiros"
+      ],
+      "severity": "low",
+      "mitigation": "Recomendação: na contratação ou renovação, pedir por escrito documentação de parâmetros, métricas de desempenho e configuração do sistema, e prever essa entrega em contrato."
+    },
+    {
+      "risk": "Implementação inadequada do dever de informar o paciente, por incerteza sobre o alcance do direito de recusa.",
+      "supporting_fact": "O portal do CFM afirma que o paciente deverá ser informado, de forma clara e acessível, quando a IA for utilizada como apoio relevante; há divergência entre fontes sobre o alcance do direito de recusa (o artigo descreve recusa ampla; o CFM e o texto oficial descrevem recusa de forma mais restrita ou como recusa informada).",
+      "mechanism": "Interpretação: a clínica pode deixar de informar o paciente (descumprimento) ou adotar termos e fluxos baseados na leitura mais ampla do artigo, gerando atrito no atendimento e documentos inconsistentes com a norma.",
+      "conditions": "Uso de IA como apoio relevante ao cuidado; ausência de rotina de comunicação ao paciente ou rotina baseada em fonte secundária.",
+      "exposed_profiles": [
+        "médicos em consultório próprio",
+        "clínicas médicas"
+      ],
+      "severity": "low",
+      "mitigation": "Recomendação: basear termos de informação e consentimento no texto oficial da resolução (Art. 5º, §3º) e não em artigos de opinião; validar o texto com assessoria jurídica."
+    },
+    {
+      "risk": "Decisões de compra induzidas por leitura ampliada da norma em conteúdo de fornecedor do setor.",
+      "supporting_fact": "O artigo que motivou a pauta é texto de opinião de executivo de empresa fornecedora do setor e descreve algumas obrigações (recusa do paciente, obrigações de fornecedores) de forma mais ampla do que as fontes do CFM.",
+      "mechanism": "Hipótese: gestores podem contratar soluções ou serviços de conformidade dimensionados para obrigações que a norma não estabelece da forma descrita.",
+      "conditions": "Gestor usar o artigo como principal referência para decisões de compra sem consultar o texto oficial.",
+      "exposed_profiles": [
+        "gestores de clínicas médicas avaliando ferramentas de IA ou de conformidade"
+      ],
+      "severity": "low",
+      "mitigation": "Recomendação: conferir cada obrigação alegada no texto oficial da Resolução CFM nº 2.454/2026 antes de contratar soluções de adequação."
+    }
+  ],
+  "cannot_conclude": [
+    "Se consultórios individuais e clínicas pequenas se enquadram como 'instituições médicas' sujeitas à exigência de auditoria especializada e monitoramento contínuos.",
+    "O alcance exato do direito de recusa do paciente: as fontes divergem entre recusa ampla do uso de IA e recusa de sistemas sem validação científica adequada ou recusa informada.",
+    "Se a resolução impõe obrigação direta a fornecedores ou exige informações de versão dos sistemas; a leitura do texto oficial não encontrou essa menção.",
+    "Quais sanções específicas se aplicam ao descumprimento e como os CRMs vão fiscalizar; não há evidência sobre isso no dossiê.",
+    "Quais critérios definem 'apoio relevante' ao cuidado, o que determina quando informar o paciente e registrar no prontuário.",
+    "Aplicação a dentistas, psicólogos, nutricionistas e outras profissões: a resolução é do CFM e o dossiê não traz evidência sobre normas equivalentes de outros conselhos."
+  ]
+}

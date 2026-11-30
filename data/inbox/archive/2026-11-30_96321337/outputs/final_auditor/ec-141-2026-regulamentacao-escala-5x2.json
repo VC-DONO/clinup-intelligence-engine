@@ -1,0 +1,14 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [
+    "O número da norma (Portaria nº 2.041) e a menção à Emenda Constitucional nº 141/2026 não aparecem em nenhum trecho literal dos registros de evidência; constam apenas nas afirmações verificadas (status supported, com a página do MTE como evidência). Menor: a URL da fonte é a mesma e o verificador confirmou, mas não há trecho literal que sustente esses identificadores.",
+    "A associação do acréscimo de 16,667% especificamente a horistas não está no trecho literal (que diz apenas 'mediante acréscimo de 16,667% sobre o salário-hora normal'); está sustentada pela afirmação verificada, e o próprio texto atribui à notícia ('a notícia menciona'). Menor."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [
+    "Opcional: rotular como 'Interpretação' ou 'Hipótese' o exemplo de clínicas que mantêm recepção e equipe de apoio aos sábados com a mesma equipe da semana, pois não há evidência de que essas escalas fiquem acima do novo limite; hoje ele aparece antes do primeiro rótulo 'Interpretação'."
+  ],
+  "justification": "Datas e números do texto final conferem com os trechos de evidência: publicação em 23/11/2026 (data da página do MTE) em edição especial do DOU, complementar ao Decreto nº 13.173/2026; limite de oito horas diárias e 42 horas semanais a partir de 16/12/2026; redução para 40 horas em 16/12/2027; acréscimo de 16,667% sobre o salário-hora normal; menção à escala 12x36 e à atualização do PGR nos termos da NR-01; o Jornal do Comércio (19/11/2026) sustenta apenas o anúncio prévio das portarias e a redução de 44 para 42 horas, e o texto deixa isso claro nas ressalvas. O prazo de 'cerca de duas semanas' até 16/12/2026 é coerente com a data atual. As ressalvas materiais obrigatórias estão presentes: texto integral da portaria no DOU não aberto, fonte única para o número da portaria, regra da 12x36 apenas parcialmente confirmada (o texto final só diz que a portaria 'trata da escala 12x36', sem afirmar a regra), e informações não verificadas sobre AGU/STF, PL nº 5.830/2026 e análise do escritório Vernalha Pereira. As ressalvas omitidas (boletim CBIC não usado e atualização da página em 27/11/2026 sem indício de mudança substantiva) não são materiais. O texto separa fato de interpretação, atribui os fatos ao MTE e não usa linguagem sensacionalista. Os avisos são menores: o número da portaria e a EC nº 141/2026 não têm trecho literal nos registros, embora a afirmação tenha sido verificada na mesma página oficial, e um exemplo hipotético sobre escalas de sábado não está rotulado como interpretação. Nada disso muda a decisão do leitor."
+}

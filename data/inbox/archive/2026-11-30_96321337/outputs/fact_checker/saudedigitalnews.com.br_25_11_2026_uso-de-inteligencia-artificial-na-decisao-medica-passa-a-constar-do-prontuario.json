@@ -1,0 +1,132 @@
+{
+  "status": "verified",
+  "published_at_confirmed": "2026-11-25",
+  "date_basis": "A página do Saúde Digital News exibe a data \"25 de novembro de 2026\" (metadado 2026-11-25T14:20:33+00:00), dentro da janela de 2026-11-23 a 2026-11-30. A norma comentada, porém, não é nova: a Resolução CFM nº 2.454/2026 entrou em vigor em 26/08/2026, conforme notícia do CFM publicada em 26/08/2026.",
+  "updated_at_claimed": null,
+  "substantive_update": null,
+  "event_title": "Artigo de opinião detalha obrigações práticas da Resolução CFM nº 2.454/2026 sobre IA na medicina, em vigor desde 26 de agosto",
+  "canonical_event_key": "cfm-res-2454-2026-ia-medicina",
+  "official_document_id": "Resolução CFM nº 2.454/2026",
+  "regulatory_stage": "em vigor",
+  "is_regulatory": true,
+  "central_claims": [
+    {
+      "text": "O médico que usa IA como apoio à decisão clínica deve registrar esse uso no prontuário do paciente.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://saudedigitalnews.com.br/25/11/2026/uso-de-inteligencia-artificial-na-decisao-medica-passa-a-constar-do-prontuario/",
+        "https://portal.cfm.org.br/noticias/regras-sobre-uso-da-ia-na-medicina-entram-em-vigor-no-dia-26-de-agosto",
+        "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2454_2026.pdf"
+      ]
+    },
+    {
+      "text": "A resolução do CFM que regula IA na medicina está em vigor desde 26 de agosto (de 2026).",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://portal.cfm.org.br/noticias/regras-sobre-uso-da-ia-na-medicina-entram-em-vigor-no-dia-26-de-agosto"
+      ]
+    },
+    {
+      "text": "A norma vale também para sistemas de IA já usados antes da vigência.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://saudedigitalnews.com.br/25/11/2026/uso-de-inteligencia-artificial-na-decisao-medica-passa-a-constar-do-prontuario/",
+        "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2454_2026.pdf"
+      ]
+    },
+    {
+      "text": "As instituições devem manter auditoria e monitoramento contínuos dos sistemas de IA.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2454_2026.pdf"
+      ]
+    },
+    {
+      "text": "O paciente deve ser informado quando a IA for apoio relevante ao cuidado e pode recusar esse uso.",
+      "materiality": "medium",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://portal.cfm.org.br/noticias/regras-sobre-uso-da-ia-na-medicina-entram-em-vigor-no-dia-26-de-agosto",
+        "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2454_2026.pdf"
+      ]
+    },
+    {
+      "text": "Fornecedores devem entregar informações de versão, configuração e desempenho exigidas pela auditoria.",
+      "materiality": "low",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2454_2026.pdf"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://saudedigitalnews.com.br/25/11/2026/uso-de-inteligencia-artificial-na-decisao-medica-passa-a-constar-do-prontuario/",
+      "source_name": "Saúde Digital News",
+      "source_type": "secondary",
+      "published_at": "2026-11-25",
+      "excerpt": "A norma vale também para os sistemas que as instituições já usavam antes da vigência",
+      "locator": "corpo do artigo",
+      "supports_or_contradicts": "supports",
+      "independence_group": "saudedigitalnews-access"
+    },
+    {
+      "url": "https://portal.cfm.org.br/noticias/regras-sobre-uso-da-ia-na-medicina-entram-em-vigor-no-dia-26-de-agosto",
+      "source_name": "Conselho Federal de Medicina (portal CFM)",
+      "source_type": "primary",
+      "published_at": "2026-08-26T09:24:00-03:00",
+      "excerpt": "registre no prontuário do paciente o uso de sistemas de IA como apoio à decisão médica",
+      "locator": "corpo da notícia",
+      "supports_or_contradicts": "supports",
+      "independence_group": "cfm"
+    },
+    {
+      "url": "https://portal.cfm.org.br/noticias/regras-sobre-uso-da-ia-na-medicina-entram-em-vigor-no-dia-26-de-agosto",
+      "source_name": "Conselho Federal de Medicina (portal CFM)",
+      "source_type": "primary",
+      "published_at": "2026-08-26T09:24:00-03:00",
+      "excerpt": "O paciente deverá ser informado, de forma clara e acessível, quando a IA for utilizada como apoio relevante",
+      "locator": "corpo da notícia",
+      "supports_or_contradicts": "supports",
+      "independence_group": "cfm"
+    },
+    {
+      "url": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2454_2026.pdf",
+      "source_name": "Resolução CFM nº 2.454/2026 (texto oficial)",
+      "source_type": "primary",
+      "published_at": null,
+      "excerpt": "As instituições médicas deverão implementar mecanismos de auditoria especializada e monitoramento contínuos.",
+      "locator": "Art. 9, §2º",
+      "supports_or_contradicts": "supports",
+      "independence_group": "cfm"
+    },
+    {
+      "url": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2454_2026.pdf",
+      "source_name": "Resolução CFM nº 2.454/2026 (texto oficial)",
+      "source_type": "primary",
+      "published_at": null,
+      "excerpt": "aplicam-se também aos modelos, sistemas e aplicações de IA em desenvolvimento ou em uso",
+      "locator": "Art. 21",
+      "supports_or_contradicts": "supports",
+      "independence_group": "cfm"
+    }
+  ],
+  "unresolved_conflicts": [
+    "Direito de recusa: o artigo diz que o paciente pode recusar o uso de IA; a notícia do CFM menciona o direito de recusar sistemas de IA que não apresentem validação científica adequada, e o texto oficial fala em recusa informada (Art. 5, §3º). O alcance exato do direito de recusa é descrito de forma mais ampla no artigo do que na comunicação do CFM.",
+    "Fornecedores: o texto oficial menciona transparência sobre parâmetros, métricas de desempenho e informações de configuração (Anexo III), mas a leitura feita não encontrou menção expressa a informações de versão nem obrigação dirigida nominalmente ao fornecedor."
+  ],
+  "limitations": [
+    "O artigo é texto de opinião assinado por Romel Tolentino, vice-presidente comercial para a América Latina da Access, empresa fornecedora do setor; há potencial conflito de interesse.",
+    "O artigo não cita o número da resolução; a identificação como Resolução CFM nº 2.454/2026 foi feita pelas fontes do CFM.",
+    "O texto oficial foi lido em PDF por ferramenta de extração; a conferência automática de trechos em PDF pode falhar.",
+    "Não há fato normativo novo na semana: a norma está em vigor desde 26/08/2026."
+  ],
+  "relevant_to_audience": true,
+  "relevance_note": "Obrigações vigentes para médicos e clínicas que usam IA (registro em prontuário, informação ao paciente, auditoria e monitoramento, exigências a fornecedores de software). Utilidade prática alta, mas não é fato novo da semana: é leitura de norma em vigor desde agosto.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "A página foi aberta e a data de 25/11/2026 confirmada, dentro da janela. As afirmações centrais (registro em prontuário, vigência desde 26/08, aplicação a sistemas já em uso, auditoria e monitoramento contínuos) foram confirmadas na notícia oficial do CFM e no texto da Resolução nº 2.454/2026. Há nuances no direito de recusa e nas obrigações de fornecedores, descritas de forma algo ampliada no artigo. Trata-se de artigo de opinião de executivo de fornecedor, sem fato normativo novo."
+}

@@ -1,0 +1,46 @@
+{
+  "no_material_risk": false,
+  "risks": [
+    {
+      "risk": "Pressão de caixa na apuração de dezembro de 2026 para clínicas do Simples Nacional que usavam regime de caixa.",
+      "supporting_fact": "Empresas que usaram regime de caixa em 2026 devem incluir na apuração de dezembro de 2026 os valores não recebidos até 31/12/2026 relativos a operações até essa data; recebimentos posteriores não geram nova tributação.",
+      "mechanism": "Fato: o saldo a receber em 31/12/2026 passa a ser tributado de uma vez na apuração de dezembro. Interpretação: a clínica recolhe o Simples sobre valores que ainda não entraram no caixa, concentrando o desembolso no início de 2027 (vencimento do DAS de dezembro).",
+      "conditions": "Clínica ou consultório optante pelo Simples Nacional que adotou regime de caixa em 2026 e que tem volume relevante de recebíveis em 31/12/2026 (hipótese: por exemplo, faturamento a convênios/operadoras com prazo de pagamento longo ou vendas parceladas). Sem regime de caixa ou com recebíveis baixos, o efeito é pequeno.",
+      "exposed_profiles": [
+        "Clínicas e consultórios optantes pelo Simples Nacional em regime de caixa em 2026",
+        "Clínicas com grande parte da receita a receber de convênios ou pagamentos parcelados (hipótese, depende da carteira de cada clínica)"
+      ],
+      "severity": "medium",
+      "mitigation": "Recomendação: levantar com a contabilidade o saldo de recebíveis previsto para 31/12/2026, estimar o imposto adicional na apuração de dezembro e provisionar caixa para o DAS correspondente; conferir o texto da Resolução CGSN nº 196/2026 antes de decidir."
+    },
+    {
+      "risk": "Tributação antes do recebimento a partir de 2027, com reconhecimento da receita na emissão do documento fiscal.",
+      "supporting_fact": "Em regra, a receita passa a ser reconhecida no faturamento, representado pela emissão do documento fiscal.",
+      "mechanism": "Fato: a receita é reconhecida quando a nota fiscal é emitida. Interpretação: quando a nota é emitida antes do pagamento, o Simples incide antes de o dinheiro entrar, ampliando a necessidade de capital de giro e o efeito de atrasos ou inadimplência.",
+      "conditions": "Clínicas do Simples que emitem nota fiscal antes de receber (hipótese: faturamento a convênios, pacotes de tratamento ou parcelamentos). Clínicas que recebem à vista no ato do atendimento são pouco afetadas.",
+      "exposed_profiles": [
+        "Clínicas e consultórios do Simples Nacional que faturam antes de receber",
+        "Clínicas com prazos longos de recebimento de convênios ou operadoras (hipótese)"
+      ],
+      "severity": "medium",
+      "mitigation": "Recomendação: revisar com a contabilidade o momento de emissão das notas e o fluxo de caixa para 2027; acompanhar prazos de recebimento e inadimplência; verificar no texto da Resolução como ficam cancelamentos e glosas."
+    },
+    {
+      "risk": "Erro em obrigação acessória para clínicas que prestam serviços a órgãos públicos.",
+      "supporting_fact": "ME e EPP que vendem ou prestam serviços a órgãos públicos devem identificar essas receitas de forma específica nas declarações.",
+      "mechanism": "Fato: passa a ser exigida identificação específica dessas receitas nas declarações. Interpretação: se a clínica não segregar corretamente, a declaração pode ficar inconsistente e exigir retificação.",
+      "conditions": "Clínica ME ou EPP do Simples com contratos ou credenciamentos com órgãos públicos (por exemplo, prefeituras ou estados) e controles de faturamento que não separem essa receita.",
+      "exposed_profiles": [
+        "ME e EPP de saúde do Simples Nacional com receita de órgãos públicos"
+      ],
+      "severity": "low",
+      "mitigation": "Recomendação: separar no cadastro e no faturamento as receitas de órgãos públicos e alinhar com a contabilidade o preenchimento das declarações."
+    }
+  ],
+  "cannot_conclude": [
+    "Não foi possível concluir se há efeitos específicos para serviços de saúde, Fator R ou Anexos III/V: a fonte verificada não detalha esses pontos.",
+    "Não foi possível concluir como o IBS e a CBS alteram a carga tributária efetiva das clínicas do Simples na transição de 2027 a 2033.",
+    "Não foi possível concluir como glosas, cancelamentos e devoluções serão tratados no reconhecimento da receita pela emissão do documento fiscal.",
+    "O texto integral da Resolução CGSN nº 196/2026 no DOU não foi lido, e houve apenas uma fonte (notícia oficial da Receita Federal); detalhes e exceções à regra geral podem existir."
+  ]
+}

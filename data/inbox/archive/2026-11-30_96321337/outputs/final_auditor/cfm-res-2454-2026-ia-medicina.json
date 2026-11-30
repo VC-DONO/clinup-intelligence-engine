@@ -1,0 +1,15 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [
+    "A frase 'inclusive os adotados antes da vigência' é atribuída ao texto oficial (em what_happened e em claim_sources com a URL do PDF), mas o trecho literal do PDF diz apenas 'aplicam-se também aos modelos, sistemas e aplicações de IA em desenvolvimento ou em uso'; a menção expressa a sistemas usados antes da vigência vem do artigo de opinião do Saúde Digital News. O sentido é compatível, mas a atribuição deveria ser ajustada.",
+    "A afirmação de que dentistas, psicólogos e nutricionistas não são alcançados pela norma não tem registro de evidência próprio; é inferência a partir de a norma ser do CFM e deveria ser marcada como interpretação."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [
+    "Em what_happened e na claim_source do PDF, atribuir ao texto oficial apenas 'em desenvolvimento ou em uso' e indicar que a menção a sistemas adotados antes da vigência vem do artigo do Saúde Digital News (ou apresentá-la como interpretação).",
+    "Em why_it_matters, sinalizar como interpretação a frase sobre dentistas, psicólogos e nutricionistas não serem alcançados pela norma."
+  ],
+  "justification": "Datas conferem com as evidências (artigo de 2026-11-25; vigência desde 26/08/2026 conforme a notícia do portal do CFM). As obrigações centrais (registro em prontuário, informação clara e acessível ao paciente, auditoria e monitoramento contínuos) têm trechos literais nos registros de evidência. Todas as ressalvas obrigatórias foram incluídas, inclusive conflito de interesse do autor, ausência de fato normativo novo, risco na conferência do PDF, alcance do direito de recusa e limites sobre fornecedores; os pontos parcialmente confirmados não são afirmados como fato no corpo do texto. Linguagem sóbria, sem sensacionalismo. Restam dois problemas menores de atribuição e de marcação de interpretação que não mudam a decisão do leitor, por isso pass_with_warnings."
+}

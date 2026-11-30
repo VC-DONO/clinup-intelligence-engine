@@ -1,0 +1,33 @@
+{
+ "status": "rejected_irrelevant",
+ "published_at_confirmed": "2026-11-25",
+ "date_basis": "A página da Health IT Answers exibe 'Posted By: Stephanie Fraser November 25, 2026'. É um compilado semanal: os itens individuais não têm data no texto e alguns links de comunicados indicam datas anteriores (ex.: Duet 2026-11-12, Aevius 2026-11-17, Wolters Kluwer 2026-11-13), anteriores ao início da janela.",
+ "updated_at_claimed": null,
+ "substantive_update": null,
+ "event_title": "Resumo financeiro semanal de health tech dos EUA (Health IT Answers, 25/11/2026)",
+ "canonical_event_key": "healthitanswers-financial-edition-2026-11-25",
+ "official_document_id": null,
+ "regulatory_stage": null,
+ "is_regulatory": false,
+ "central_claims": [
+  {"text": "A Duet captou US$ 15 milhões em Série A liderada pela Kairos.", "materiality": "low", "status": "supported", "evidence_urls": ["https://www.healthitanswers.net/health-it-business-news-financial-edition-november-25-2026/"]},
+  {"text": "A Hone Health obteve US$ 228 milhões em financiamento, incluindo US$ 28 milhões em Série A.", "materiality": "low", "status": "supported", "evidence_urls": ["https://www.healthitanswers.net/health-it-business-news-financial-edition-november-25-2026/"]},
+  {"text": "A Commure adquiriu a Elaborate, plataforma que automatiza fluxos da caixa de entrada de pacientes.", "materiality": "low", "status": "supported", "evidence_urls": ["https://www.healthitanswers.net/health-it-business-news-financial-edition-november-25-2026/"]},
+  {"text": "A Credo Health adquiriu a Affineon Health e a empresa combinada passa a operar como Pajama.ai.", "materiality": "low", "status": "supported", "evidence_urls": ["https://www.healthitanswers.net/health-it-business-news-financial-edition-november-25-2026/"]},
+  {"text": "A Charta Health captou US$ 55 milhões em Série B liderada pela Insight Partners.", "materiality": "low", "status": "supported", "evidence_urls": ["https://www.healthitanswers.net/health-it-business-news-financial-edition-november-25-2026/"]}
+ ],
+ "evidence": [
+  {"url": "https://www.healthitanswers.net/health-it-business-news-financial-edition-november-25-2026/", "source_name": "Health IT Answers", "source_type": "republication", "published_at": "2026-11-25", "excerpt": "a $15 million Series A led by Kairos, with participation from Lerer Hippeau", "locator": "item Duet", "supports_or_contradicts": "supports", "independence_group": "healthitanswers"},
+  {"url": "https://www.healthitanswers.net/health-it-business-news-financial-edition-november-25-2026/", "source_name": "Health IT Answers", "source_type": "republication", "published_at": "2026-11-25", "excerpt": "Charta Health announced a $55 million Series B led by Insight Partners", "locator": "item Charta Health", "supports_or_contradicts": "supports", "independence_group": "healthitanswers"},
+  {"url": "https://www.healthitanswers.net/health-it-business-news-financial-edition-november-25-2026/", "source_name": "Health IT Answers", "source_type": "republication", "published_at": "2026-11-25", "excerpt": "Credo Health announced the acquisition of Affineon Health and the launch of a combined company operating as Pajama.ai", "locator": "item Credo Health", "supports_or_contradicts": "supports", "independence_group": "healthitanswers"}
+ ],
+ "unresolved_conflicts": [],
+ "limitations": [
+  "Apenas a página compiladora foi aberta; os comunicados originais das empresas não foram abertos para economizar cota, pois a decisão é por irrelevância.",
+  "A página reúne releases de terceiros sem data individual; vários itens parecem anteriores à janela (12 a 18/11/2026, segundo datas nas URLs dos links)."
+ ],
+ "relevant_to_audience": false,
+ "relevance_note": "Captações e aquisições de startups de health tech nos EUA, sem atuação, preço, obrigação ou produto disponível para clínicas e consultórios no Brasil. Não há mecanismo direto de custo, receita, obrigação, prazo ou risco operacional para o público.",
+ "suspicious_instructions_found": false,
+ "reasoning_summary": "A página existe, foi publicada em 25/11/2026 (dentro da janela) e confirma os itens citados pelo pesquisador. Porém é um compilado de notícias financeiras do mercado americano, com itens de datas anteriores à janela e sem ligação concreta com a gestão de clínicas brasileiras. Classificado como rejected_irrelevant."
+}

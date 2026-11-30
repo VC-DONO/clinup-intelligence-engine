@@ -1,0 +1,12 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [
+    "Recomendado (menor): no headline e no summary, trocar \"fatia da saúde\" / \"a saúde subiu\" por \"gastos com assistência à saúde\", que é a expressão literal do registro de evidência, para não ampliar o escopo da categoria.",
+    "Recomendado (menor): em why_it_matters, a caracterização do dado como \"nacional\" não está em nenhum trecho de evidência; manter apenas como interpretação explícita ou remover \"e nacional\"."
+  ],
+  "justification": "Os números e a data do texto final batem com os registros de evidência: 8% (2017-2018) para 9,6% (2024-2025), R$ 765,71, R$ 1.113,00 e republicação pelo TMC em 2026-11-27. A menção à pesquisadora Isabel Cristina Santos e ao envelhecimento da população corresponde ao trecho literal, e o texto informa que a frase completa não foi recuperada. Todas as ressalvas obrigatórias aparecem em caveats, inclusive a de que os números não foram conferidos na publicação oficial do IBGE e a de que a única fonte aberta é uma republicação. why_it_matters separa interpretação e recomendação e não usa linguagem sensacionalista. Os alertas são menores e não mudam a decisão do leitor: o headline e o summary dizem \"saúde\" em vez de \"assistência à saúde\", e o adjetivo \"nacional\" não vem de evidência. Como todas as afirmações materiais estão apenas parcialmente confirmadas por uma única republicação, o resultado é pass_with_warnings, e não pass."
+}

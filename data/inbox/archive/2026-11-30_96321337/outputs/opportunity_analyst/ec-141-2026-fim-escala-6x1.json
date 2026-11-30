@@ -1,0 +1,36 @@
+{
+  "no_material_opportunity": false,
+  "opportunities": [
+    {
+      "opportunity": "Usar a revisão obrigatória das escalas, que precisa estar pronta antes de 16/12/2026, para redesenhar a grade de trabalho da equipe CLT de acordo com a demanda real da agenda (horários e dias de pico e de baixa ocupação). Interpretação: como a clínica terá de mexer nas escalas de qualquer forma, o custo extra de alinhá-las ao fluxo de pacientes é menor agora do que em outro momento. Isso pode reduzir horas ociosas e horas extras, mas não há garantia de ganho: depende do perfil de cada clínica.",
+      "evidence": "Fato: a EC 141/2026, promulgada em 16/10/2026, extingue a escala 6x1, reduz a jornada (inicialmente para 42 horas) e fixa dois descansos semanais remunerados, com aplicação em até 60 dias (Fenacon, 19/10/2026); segundo o Sindhosp (26/11/2026), os dois descansos devem ser observados a partir de 16 de dezembro de 2026, e o GT Jurídico orienta revisar escalas 'sem aguardar o desfecho das ações judiciais em curso'. A ligação entre a revisão e a eficiência de agenda é interpretação deste analista, não afirmação das fontes.",
+      "beneficiaries": [
+        "Clínicas e consultórios com recepção, enfermagem ou equipe técnica contratada pela CLT em escala 6x1",
+        "Clínicas multiprofissionais com agenda de horário estendido ou aos sábados"
+      ],
+      "capture_conditions": "A clínica precisa ter dados mínimos de ocupação da agenda (atendimentos por dia e por faixa de horário) e fazer a revisão com apoio do contador ou advogado trabalhista, respeitando a convenção coletiva aplicável à sua categoria e região. Se a clínica tiver equipe muito pequena ou já operar sem 6x1, o benefício tende a ser pequeno ou inexistente.",
+      "first_step": "Levantar, ainda nesta semana, quais funcionários estão hoje em 6x1, 12x36 ou banco de horas e cruzar com o volume de atendimentos por dia da semana e turno dos últimos meses, levando esse mapa à assessoria contábil/trabalhista antes de fechar as novas escalas.",
+      "metric": "Horas extras pagas por mês e taxa de ocupação da agenda por turno, comparadas antes e depois da nova escala (por exemplo, primeiro trimestre de 2027 contra o último trimestre de 2026).",
+      "horizon": "Curto prazo: adaptação até 16/12/2026; efeito mensurável em 1 a 3 meses após a implantação."
+    },
+    {
+      "opportunity": "Aproveitar a revisão de bancos de horas e do regime 12x36 para reduzir o passivo trabalhista latente ligado a horas extras e dobras de plantão. Interpretação: regularizar agora o que o próprio Sindhosp aponta como risco pode evitar condenações futuras; trata-se de prevenção de perda, não de ganho de receita, e o valor evitado não pode ser estimado com os dados disponíveis.",
+      "evidence": "Fato: o Sindhosp (26/11/2026) afirma que 'os bancos de horas também devem ser avaliados, respeitando-se os limites legais' e alerta para 'os riscos das horas extras e das dobras de plantão, que podem comprometer a validade desse regime' (12x36). O efeito sobre o passivo de cada clínica é interpretação deste analista.",
+      "beneficiaries": [
+        "Clínicas com equipe em regime 12x36 (por exemplo, enfermagem em serviços com atendimento estendido, day clinics, clínicas de imagem)",
+        "Clínicas que usam banco de horas com seus funcionários"
+      ],
+      "capture_conditions": "Só se aplica a quem tem funcionários CLT em 12x36 ou banco de horas. A orientação do Sindhosp é dirigida à sua base (estabelecimentos de saúde do estado de São Paulo); fora de SP, a clínica deve conferir a convenção coletiva do seu sindicato. A revisão deve ser feita com advogado ou contador trabalhista.",
+      "first_step": "Pedir à contabilidade um relatório dos últimos 6 meses com horas extras, dobras de plantão e saldo de banco de horas por funcionário, para identificar casos fora dos limites legais antes de 16/12/2026.",
+      "metric": "Número de funcionários com dobras de plantão ou saldo de banco de horas fora dos limites legais, e valor de horas extras pagas por mês após a adaptação.",
+      "horizon": "Curto prazo (até 16/12/2026) para a revisão; benefício de redução de risco se manifesta ao longo de 2027 e nos anos seguintes."
+    }
+  ],
+  "cannot_conclude": [
+    "Não é possível concluir o impacto financeiro líquido da mudança para clínicas: a redução da jornada pode exigir contratações ou aumentar custos, e os dados disponíveis não permitem estimar se algum ganho de eficiência compensaria isso.",
+    "Não é possível concluir como fica o cálculo de horas com a mudança do divisor de 220 para 210 na jornada de 42 horas, pois a informação de que o tema ainda estaria em análise jurídica não foi confirmada literalmente.",
+    "Não é possível concluir se as ações judiciais em curso mencionadas pelo Sindhosp podem suspender ou alterar a aplicação da emenda, pois elas não foram identificadas nem verificadas.",
+    "Não é possível concluir quais aditamentos às convenções coletivas serão firmados nem se valerão para clínicas fora do estado de São Paulo.",
+    "O texto oficial da EC 141/2026 não foi aberto; detalhes como prazo para a etapa de 40 horas e regras de transição dependem dessa leitura."
+  ]
+}

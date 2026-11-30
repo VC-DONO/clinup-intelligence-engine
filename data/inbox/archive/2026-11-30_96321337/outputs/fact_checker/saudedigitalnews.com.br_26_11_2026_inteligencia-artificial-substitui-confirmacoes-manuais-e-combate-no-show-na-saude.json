@@ -1,0 +1,58 @@
+{
+ "status": "partially_verified",
+ "published_at_confirmed": "2026-11-26",
+ "date_basis": "A página da matéria exibe a data \"26 de novembro de 2026\", coerente com a URL (/26/11/2026/). Data dentro da janela de 2026-11-23 a 2026-11-30.",
+ "updated_at_claimed": null,
+ "substantive_update": null,
+ "event_title": "Healthtech Wellon divulga o Wellon Pulse, modelo preditivo de faltas (no-show) integrado ao WhatsApp",
+ "canonical_event_key": "wellon-pulse-previsao-no-show",
+ "official_document_id": null,
+ "regulatory_stage": null,
+ "is_regulatory": false,
+ "central_claims": [
+  {
+   "text": "A Wellon, healthtech brasileira, oferece o Wellon Pulse, que analisa o histórico de agendamentos para identificar com antecedência horários e perfis com maior risco de falta.",
+   "materiality": "high",
+   "status": "partially_supported",
+   "evidence_urls": ["https://saudedigitalnews.com.br/26/11/2026/inteligencia-artificial-substitui-confirmacoes-manuais-e-combate-no-show-na-saude/"]
+  },
+  {
+   "text": "O modelo preditivo do Pulse se integra ao WhatsApp via Atende e a assistente virtual Letícia, com pré-cadastro digital e escuta do paciente pelo módulo Opine.",
+   "materiality": "medium",
+   "status": "partially_supported",
+   "evidence_urls": ["https://saudedigitalnews.com.br/26/11/2026/inteligencia-artificial-substitui-confirmacoes-manuais-e-combate-no-show-na-saude/"]
+  }
+ ],
+ "evidence": [
+  {
+   "url": "https://saudedigitalnews.com.br/26/11/2026/inteligencia-artificial-substitui-confirmacoes-manuais-e-combate-no-show-na-saude/",
+   "source_name": "Saúde Digital News",
+   "source_type": "secondary",
+   "published_at": "2026-11-26",
+   "excerpt": "analisa o histórico de agendamentos para identificar, com antecedência, quais horários e perfis",
+   "locator": null,
+   "supports_or_contradicts": "supports",
+   "independence_group": "saudedigitalnews-wellon"
+  },
+  {
+   "url": "https://saudedigitalnews.com.br/26/11/2026/inteligencia-artificial-substitui-confirmacoes-manuais-e-combate-no-show-na-saude/",
+   "source_name": "Saúde Digital News",
+   "source_type": "secondary",
+   "published_at": "2026-11-26",
+   "excerpt": "integrar o modelo preditivo do Pulse a canais como o WhatsApp, via Atende e a assistente Letícia",
+   "locator": null,
+   "supports_or_contradicts": "supports",
+   "independence_group": "saudedigitalnews-wellon"
+  }
+ ],
+ "unresolved_conflicts": [],
+ "limitations": [
+  "Não foi encontrada fonte primária da empresa (comunicado ou página do produto) nem cobertura independente; a busca por 'Wellon Pulse' não retornou resultados pertinentes.",
+  "A matéria tem caráter de divulgação da empresa e não apresenta números de redução de faltas nem casos verificáveis; as capacidades descritas são alegações da própria empresa.",
+  "A página indica 'Redação' como assinatura, enquanto os metadados citam outro autor."
+ ],
+ "relevant_to_audience": true,
+ "relevance_note": "No-show afeta diretamente receita e ocupação de agenda de clínicas e consultórios; a matéria descreve ferramenta específica de saúde para confirmação e previsão de faltas. Utilidade limitada: é divulgação de fornecedor sem dados de resultado.",
+ "suspicious_instructions_found": false,
+ "reasoning_summary": "A página original foi acessada e a data (26/11/2026) está na janela. O conteúdo confirma que a matéria descreve o Wellon Pulse e sua integração ao WhatsApp, mas as afirmações são da própria empresa, sem fonte primária ou independente localizada e sem números de eficácia. Por isso, parcialmente verificada."
+}

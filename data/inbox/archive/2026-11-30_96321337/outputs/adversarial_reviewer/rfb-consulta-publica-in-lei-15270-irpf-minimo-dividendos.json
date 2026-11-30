@@ -1,0 +1,27 @@
+{
+  "decision": "correct",
+  "problems": [
+    "Em why_it_matters, a expressão 'a clínica que distribuir lucros mensais acima do limite legal a um mesmo sócio' acrescenta um critério de apuração (por beneficiário e por fonte pagadora) que não consta das evidências; o trecho verificado fala apenas em retenção do IRRF sobre lucros e dividendos pagos a residentes acima do limite mensal legal.",
+    "O texto pode sugerir que a retenção de IRRF e o imposto mínimo são obrigações apenas futuras ('podem passar a apurar', 'pode precisar reter'), sem distinguir que a Lei nº 15.270/2025 já foi publicada em 26/11/2025 e que o que está em consulta é a minuta da IN regulamentadora. A data de vigência das obrigações legais não foi conferida no dossiê, nem para afirmar que já valem, nem para afirmar que ainda não valem.",
+    "O texto não menciona que o efeito pode variar conforme o regime tributário da clínica (Simples Nacional, lucro presumido, lucro real), ponto listado como dado necessário e não verificado; a recomendação é aplicada de forma geral a 'sócios de clínicas e consultórios'.",
+    "Um dos caveats expõe detalhe interno do processo ('a cota de leitura de páginas da sessão se esgotou'), que não é informação útil ao leitor e deveria ser reescrito como limitação de verificação.",
+    "A afirmação sobre o redutor para dividendos e a tributação de dividendos pagos ao exterior está marcada como supported, mas nenhum trecho literal das evidências cobre esses dois pontos; a cobertura textual é apenas da retenção do IRRF.",
+    "Evidência de fonte única (a própria Receita Federal, fonte primária oficial). Não há conflito de interesse comercial, mas não há confirmação independente; isso já está declarado nos caveats."
+  ],
+  "contrary_evidence": [],
+  "fragile_assumptions": [
+    "Que a retenção na fonte é apurada por sócio e por mês em cada clínica pagadora ('a um mesmo sócio'): não verificado no texto da lei nem da minuta.",
+    "Que parte relevante dos sócios de clínicas ultrapassa R$ 600 mil de rendimentos anuais: hipótese da estratégia, sem dado de suporte; o texto publicado corretamente usa condicional, mas o público-alvo amplo (inclui clínicas pequenas e consultórios) pode superestimar a relevância.",
+    "Que as regras se aplicam igualmente a clínicas de qualquer regime tributário: não verificado.",
+    "Que a IN final manterá a estrutura da minuta: hipótese declarada, adequadamente tratada como incerta.",
+    "Que os canais de participação são o portal Brasil Participativo e o formulário eletrônico da Receita Federal: apenas parcialmente confirmado; o texto já remete à página oficial."
+  ],
+  "required_corrections": [
+    "Em why_it_matters, trocar 'a clínica que distribuir lucros mensais acima do limite legal a um mesmo sócio pode precisar reter e recolher IRRF' por 'a clínica que pagar lucros e dividendos a sócios residentes acima do limite mensal previsto em lei pode precisar reter e recolher IRRF (o critério exato de apuração deve ser conferido na lei e na minuta com o contador)'.",
+    "Acrescentar em why_it_matters ou nos caveats que a Lei nº 15.270/2025 já foi publicada e que o que está em consulta é a regulamentação por IN; a data a partir da qual a tributação mínima e a retenção se aplicam não foi conferida nas evidências e deve ser verificada com o contador. Não afirmar vigência nem ausência de vigência.",
+    "Acrescentar caveat: 'Não foi verificado se há tratamento diferente conforme o regime tributário da clínica (Simples Nacional, lucro presumido ou lucro real).'",
+    "Reescrever o caveat sobre a cota como: 'A página do Brasil Participativo e o texto da minuta da IN não foram consultados diretamente; as informações vêm da notícia oficial da Receita Federal.'",
+    "Manter a menção ao redutor e aos dividendos pagos ao exterior apenas como 'temas tratados pela minuta, segundo a Receita Federal', sem detalhar seu funcionamento, como já está."
+  ],
+  "violated_rule": null
+}

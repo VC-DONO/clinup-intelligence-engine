@@ -1,0 +1,90 @@
+{
+ "status": "partially_verified",
+ "published_at_confirmed": "2026-11-24",
+ "date_basis": "A página exibe \"24 de novembro de 2026\" e o metadado de publicação indica 2026-11-24T19:14:51+00:00, dentro da janela. Cobertura anterior da mesma empresa (Startupi, 30/09/2026) trazia números diferentes (R$ 63 milhões) e não mencionava rodada de investimento, então a abertura da rodada e os novos números aparecem pela primeira vez nesta matéria.",
+ "updated_at_claimed": null,
+ "substantive_update": null,
+ "event_title": "Healthtech Skedia, de IA para evitar glosas em clínicas, abre primeira rodada de investimento externo",
+ "canonical_event_key": "skedia-primeira-rodada-investimento-2026",
+ "official_document_id": null,
+ "regulatory_stage": null,
+ "is_regulatory": false,
+ "central_claims": [
+  {
+   "text": "A Skedia abriu sua primeira rodada de investimento externo; até então a operação era financiada pelos fundadores (valor não informado).",
+   "materiality": "high",
+   "status": "partially_supported",
+   "evidence_urls": ["https://saudedigitalnews.com.br/24/11/2026/healthtech-usa-ia-para-evitar-glosas-em-clinicas-medicas-e-abre-primeira-rodada-de-investimentos/"]
+  },
+  {
+   "text": "Segundo a empresa, a plataforma acompanhou R$ 130 milhões em consultas, exames e procedimentos desde fevereiro de 2026.",
+   "materiality": "medium",
+   "status": "partially_supported",
+   "evidence_urls": ["https://saudedigitalnews.com.br/24/11/2026/healthtech-usa-ia-para-evitar-glosas-em-clinicas-medicas-e-abre-primeira-rodada-de-investimentos/"]
+  },
+  {
+   "text": "A empresa está presente em cerca de 20 unidades de saúde.",
+   "materiality": "low",
+   "status": "supported",
+   "evidence_urls": ["https://saudedigitalnews.com.br/24/11/2026/healthtech-usa-ia-para-evitar-glosas-em-clinicas-medicas-e-abre-primeira-rodada-de-investimentos/", "https://startupi.com.br/skedia-healthtech-ia-faturamento-saude/"]
+  },
+  {
+   "text": "Segundo a empresa, a ferramenta identificou mais de R$ 70 mil em risco de glosa com clientes.",
+   "materiality": "medium",
+   "status": "partially_supported",
+   "evidence_urls": ["https://saudedigitalnews.com.br/24/11/2026/healthtech-usa-ia-para-evitar-glosas-em-clinicas-medicas-e-abre-primeira-rodada-de-investimentos/"]
+  }
+ ],
+ "evidence": [
+  {
+   "url": "https://saudedigitalnews.com.br/24/11/2026/healthtech-usa-ia-para-evitar-glosas-em-clinicas-medicas-e-abre-primeira-rodada-de-investimentos/",
+   "source_name": "Saúde Digital News",
+   "source_type": "secondary",
+   "published_at": "2026-11-24",
+   "excerpt": "A Skedia está abrindo sua primeira rodada de investimento externo",
+   "locator": null,
+   "supports_or_contradicts": "supports",
+   "independence_group": "skedia-comunicado-nov-2026"
+  },
+  {
+   "url": "https://saudedigitalnews.com.br/24/11/2026/healthtech-usa-ia-para-evitar-glosas-em-clinicas-medicas-e-abre-primeira-rodada-de-investimentos/",
+   "source_name": "Saúde Digital News",
+   "source_type": "secondary",
+   "published_at": "2026-11-24",
+   "excerpt": "acompanhar R$ 130 milhões em consultas, exames e procedimentos realizados pelas clínicas atendidas.",
+   "locator": null,
+   "supports_or_contradicts": "supports",
+   "independence_group": "skedia-comunicado-nov-2026"
+  },
+  {
+   "url": "https://saudedigitalnews.com.br/24/11/2026/healthtech-usa-ia-para-evitar-glosas-em-clinicas-medicas-e-abre-primeira-rodada-de-investimentos/",
+   "source_name": "Saúde Digital News",
+   "source_type": "secondary",
+   "published_at": "2026-11-24",
+   "excerpt": "identificou mais de R$ 70 mil em risco de glosa",
+   "locator": null,
+   "supports_or_contradicts": "supports",
+   "independence_group": "skedia-comunicado-nov-2026"
+  },
+  {
+   "url": "https://startupi.com.br/skedia-healthtech-ia-faturamento-saude/",
+   "source_name": "Startupi",
+   "source_type": "secondary",
+   "published_at": "2026-09-30",
+   "excerpt": "cerca de R$ 63 milhões em produção clínica sob gestão, distribuídos por aproximadamente 20 unidades",
+   "locator": null,
+   "supports_or_contradicts": "context",
+   "independence_group": "skedia-comunicado-set-2026"
+  }
+ ],
+ "unresolved_conflicts": [],
+ "limitations": [
+  "Todos os números (R$ 130 milhões, cerca de 20 unidades, R$ 70 mil em risco de glosa) são declarações da própria empresa, sem auditoria ou fonte independente.",
+  "Não foi localizada fonte primária (comunicado oficial da Skedia) nem cobertura independente confirmando a abertura da rodada; o valor da rodada não foi divulgado.",
+  "A matéria da Startupi (30/09/2026) é anterior e também se baseia em informações da empresa; serve apenas como contexto da evolução dos números (R$ 63 milhões em setembro)."
+ ],
+ "relevant_to_audience": false,
+ "relevance_note": "Notícia de captação de uma startup pequena, baseada em números autodeclarados. O tema (glosas no faturamento de convênios) interessa a clínicas, mas a abertura da rodada não cria obrigação, custo, prazo nem mudança operacional para gestores; tem caráter promocional de fornecedor.",
+ "suspicious_instructions_found": false,
+ "reasoning_summary": "A página original foi acessada e confirma a data de 24/11/2026 (dentro da janela) e o conteúdo descrito: a Skedia abre sua primeira rodada de investimento externo e declara R$ 130 milhões acompanhados, presença em cerca de 20 unidades e mais de R$ 70 mil em risco de glosa identificados. Não há fonte primária nem confirmação independente da rodada; os números são da própria empresa. Uma matéria anterior (Startupi, 30/09/2026) mostra números menores e não cita rodada, o que é coerente com crescimento, não contradição. Status partially_verified. Relevância baixa para gestores de clínicas: captação de fornecedor sem mecanismo direto."
+}

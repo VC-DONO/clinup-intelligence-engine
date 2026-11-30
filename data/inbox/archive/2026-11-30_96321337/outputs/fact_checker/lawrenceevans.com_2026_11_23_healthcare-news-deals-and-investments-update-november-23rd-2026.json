@@ -1,0 +1,98 @@
+{
+  "status": "rejected_irrelevant",
+  "published_at_confirmed": "2026-11-23T13:59:50-03:00",
+  "date_basis": "A página exibe a data \"November 23, 2026\" e o metadado de publicação 2026-11-23T16:59:50+00:00 (13:59:50 em America/Sao_Paulo), dentro da janela. É um boletim agregador: os itens individuais não têm data própria na página, e as fontes originais de cada operação não foram abertas.",
+  "updated_at_claimed": null,
+  "substantive_update": null,
+  "event_title": "Boletim semanal de fusões e aquisições em saúde nos EUA (Lawrence, Evans & Co., 23/11/2026)",
+  "canonical_event_key": "lawrence-evans-boletim-ma-saude-eua-2026-11-23",
+  "official_document_id": null,
+  "regulatory_stage": null,
+  "is_regulatory": false,
+  "central_claims": [
+    {
+      "text": "A Vy Aesthetic Partners comprou uma clínica de cirurgia plástica e um centro cirúrgico em Maryland e passa a ter dez unidades em seis estados.",
+      "materiality": "low",
+      "status": "supported",
+      "evidence_urls": ["https://lawrenceevans.com/2026/11/23/healthcare-news-deals-and-investments-update-november-23rd-2026"]
+    },
+    {
+      "text": "A Straine fechou parceria com a Washington Street Dentistry (Indianápolis), sua primeira afiliação em Indiana, chegando a 58 consultórios em 18 estados.",
+      "materiality": "low",
+      "status": "supported",
+      "evidence_urls": ["https://lawrenceevans.com/2026/11/23/healthcare-news-deals-and-investments-update-november-23rd-2026"]
+    },
+    {
+      "text": "A Pearl Street Dental Partners incorporou quatro clínicas odontológicas na região de Houston, chegando a oito unidades na região (cerca de 50 no total, segundo o resumo da página).",
+      "materiality": "low",
+      "status": "supported",
+      "evidence_urls": ["https://lawrenceevans.com/2026/11/23/healthcare-news-deals-and-investments-update-november-23rd-2026"]
+    },
+    {
+      "text": "A Vivo Care e a Onpoint se uniram e, juntas, atendem mais de 2.000 profissionais e 120.000 pacientes.",
+      "materiality": "low",
+      "status": "supported",
+      "evidence_urls": ["https://lawrenceevans.com/2026/11/23/healthcare-news-deals-and-investments-update-november-23rd-2026"]
+    },
+    {
+      "text": "A JAG Physical Therapy incorporou seis clínicas da Island Sports Physical Therapy em Long Island, e a Resolve Pain Solutions adquiriu a Cahaba Pain and Spine Care.",
+      "materiality": "low",
+      "status": "partially_supported",
+      "evidence_urls": ["https://lawrenceevans.com/2026/11/23/healthcare-news-deals-and-investments-update-november-23rd-2026"]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://lawrenceevans.com/2026/11/23/healthcare-news-deals-and-investments-update-november-23rd-2026",
+      "source_name": "Lawrence, Evans & Co. LLC",
+      "source_type": "secondary",
+      "published_at": "2026-11-23T13:59:50-03:00",
+      "excerpt": "The deal gives Vy ten locations in six states.",
+      "locator": "Item sobre Vy Aesthetic Partners",
+      "supports_or_contradicts": "supports",
+      "independence_group": "lawrenceevans"
+    },
+    {
+      "url": "https://lawrenceevans.com/2026/11/23/healthcare-news-deals-and-investments-update-november-23rd-2026",
+      "source_name": "Lawrence, Evans & Co. LLC",
+      "source_type": "secondary",
+      "published_at": "2026-11-23T13:59:50-03:00",
+      "excerpt": "The practice brings Straine to 58 practices in 18 states.",
+      "locator": "Item sobre Straine / Washington Street Dentistry",
+      "supports_or_contradicts": "supports",
+      "independence_group": "lawrenceevans"
+    },
+    {
+      "url": "https://lawrenceevans.com/2026/11/23/healthcare-news-deals-and-investments-update-november-23rd-2026",
+      "source_name": "Lawrence, Evans & Co. LLC",
+      "source_type": "secondary",
+      "published_at": "2026-11-23T13:59:50-03:00",
+      "excerpt": "The additions give Pearl Street eight locations in the Houston area.",
+      "locator": "Item sobre Pearl Street Dental Partners",
+      "supports_or_contradicts": "supports",
+      "independence_group": "lawrenceevans"
+    },
+    {
+      "url": "https://lawrenceevans.com/2026/11/23/healthcare-news-deals-and-investments-update-november-23rd-2026",
+      "source_name": "Lawrence, Evans & Co. LLC",
+      "source_type": "secondary",
+      "published_at": "2026-11-23T13:59:50-03:00",
+      "excerpt": "Together they support more than 2,000 providers and 120,000 patients.",
+      "locator": "Item sobre Vivo Care / Onpoint",
+      "supports_or_contradicts": "supports",
+      "independence_group": "lawrenceevans"
+    }
+  ],
+  "unresolved_conflicts": [
+    "O resumo do pesquisador diz que a Pearl Street 'chega a 50 unidades'; o trecho literal obtido fala em oito unidades na região de Houston. A leitura da página indica cerca de 50 no total, mas esse número não foi obtido como citação literal."
+  ],
+  "limitations": [
+    "Página agregadora: as fontes originais de cada operação (releases e veículos) não foram abertas, e não há confirmação independente.",
+    "Os itens não têm data individual na página; não é possível confirmar que cada operação foi anunciada dentro da janela.",
+    "Para JAG/Island Sports e Resolve/Cahaba não foi obtido trecho literal que sustente diretamente o fato central."
+  ],
+  "relevant_to_audience": false,
+  "relevance_note": "Transações de consolidação de clínicas e softwares nos EUA (e outros países), sem menção ao Brasil. Não há mecanismo direto de custo, receita, obrigação, prazo ou risco operacional para gestores de clínicas e consultórios brasileiros. Serve no máximo como contexto genérico de tendência de consolidação.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "A página foi aberta e confirmada como boletim de 23/11/2026 (dentro da janela) de um banco de investimento dos EUA. As operações citadas (Vy, Straine, Pearl Street, Vivo Care/Onpoint, JAG, Resolve) aparecem no texto, mas só como fonte secundária agregadora e sem data por item. Como o conteúdo trata de fusões e aquisições no mercado americano, sem efeito concreto sobre clínicas brasileiras, a classificação é rejected_irrelevant."
+}

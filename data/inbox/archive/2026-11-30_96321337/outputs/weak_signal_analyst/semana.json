@@ -1,0 +1,42 @@
+{
+  "material_signal_found": true,
+  "hypotheses": [
+    {
+      "hypothesis": "Hipótese (não tendência comprovada): mudanças trabalhistas, tributárias e de custo de benefícios, de origens distintas, passam a valer ou a ser definidas na mesma janela (16/12/2026 a início de 2027). Isso pode concentrar pressão sobre custos, margem e rotinas de gestão de clínicas e consultórios com equipe CLT, optantes pelo Simples Nacional e/ou que oferecem plano de saúde corporativo. A coincidência de calendário não indica causa comum entre os eventos. Também não permite estimar o impacto em clínicas específicas.",
+      "component_event_ids": [
+        "ec-141-2026-regulamentacao-escala-5x2",
+        "ec-141-2026-fim-escala-6x1",
+        "cgsn-resolucao-196-2026-simples-nacional-ibs-cbs",
+        "aon-global-medical-trend-rates-2027-brasil",
+        "rfb-consulta-publica-in-lei-15270-irpf-minimo-dividendos"
+      ],
+      "contrary_evidence": [
+        "Os dois eventos sobre a escala 5x2 (portaria do MTE e orientação do Sindhosp) derivam da mesma Emenda Constitucional nº 141/2026 e não são acontecimentos independentes entre si.",
+        "A projeção da Aon é uma tendência de custo médico de planos corporativos e, segundo a própria notícia, não significa reajuste automático de 11,1% em todos os contratos; o relatório também foi divulgado antes desta semana.",
+        "A tributação mínima de altas rendas e de dividendos ainda está em consulta pública (minuta de Instrução Normativa) e só alcança pessoas físicas com rendimentos acima de R$ 600 mil no ano, o que exclui parte relevante dos donos de clínicas pequenas.",
+        "A Resolução CGSN nº 196/2026 trata principalmente de regras de apuração e de transição gradual (2027 a 2033); as notícias não informam aumento de carga para optantes do Simples.",
+        "O Sindhosp menciona ações judiciais em curso sobre a EC nº 141/2026, o que pode alterar prazos ou alcance das mudanças trabalhistas."
+      ],
+      "alternative_explanations": [
+        "Coincidência de calendário: normas com prazos de fim de ano e início de exercício fiscal tendem a se acumular em novembro e dezembro, sem relação entre si.",
+        "Os efeitos podem ser sobretudo operacionais e administrativos (revisão de escalas, ajustes de apuração e de declarações) e não de custo relevante, dependendo do porte e do regime de cada clínica.",
+        "A maior cobertura da semana pode refletir atenção da imprensa e de entidades a temas de fim de ano, e não um aumento real de pressão sobre o setor."
+      ],
+      "confidence": "low",
+      "indicators_to_monitor": [
+        "Decisões judiciais sobre a EC nº 141/2026 e eventuais aditamentos a convenções coletivas do setor de saúde antes de 16/12/2026.",
+        "Orientações de outras entidades do setor (além do Sindhosp) sobre escalas 12x36, banco de horas e contratação de pessoal.",
+        "Texto final da Instrução Normativa sobre tributação mínima e dividendos após o fim da consulta pública em 09/12/2026.",
+        "Orientações complementares da Receita Federal e do CGSN sobre a apuração de dezembro de 2026 e a emissão de documentos fiscais com IBS/CBS em 2027.",
+        "Reajustes efetivamente anunciados em contratos de planos de saúde corporativos em 2027 e dados oficiais da ANS.",
+        "Relatos verificáveis de clínicas sobre revisão de quadro de pessoal, preços ou benefícios no início de 2027."
+      ],
+      "invalidating_conditions": [
+        "Suspensão ou adiamento judicial ou legislativo da aplicação da EC nº 141/2026 a partir de 16/12/2026.",
+        "Instrução Normativa final que não altere de forma relevante a situação de sócios de clínicas, ou arquivamento da minuta.",
+        "Reajustes de planos corporativos em 2027 em linha com os de 2026 ou abaixo deles.",
+        "Ausência, nos primeiros meses de 2027, de sinais verificáveis de impacto em custos ou rotinas de gestão de clínicas."
+      ]
+    }
+  ]
+}

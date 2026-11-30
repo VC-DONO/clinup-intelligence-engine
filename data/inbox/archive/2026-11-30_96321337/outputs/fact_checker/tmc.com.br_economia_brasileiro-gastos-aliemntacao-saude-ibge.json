@@ -1,0 +1,91 @@
+{
+  "status": "partially_verified",
+  "published_at_confirmed": "2026-11-27T13:06:00-03:00",
+  "date_basis": "A própria página do TMC mostra a linha 'Por Agência Brasil 27/11/26 às 13h06 | Atualizado em: 27/11/26 às 13h07' e os metadados indicam publicação em 2026-11-27T16:06:58+00:00 (13h06 de Brasília). O texto diz que a POF 2024-2025 foi 'divulgada nesta sexta-feira (27/11)', e 27/11/2026 é uma sexta-feira. A data fica dentro da janela (23/11 a 30/11/2026). A atualização de 1 minuto depois é cosmética.",
+  "updated_at_claimed": "2026-11-27T13:07:00-03:00",
+  "substantive_update": null,
+  "event_title": "IBGE divulga POF 2024-2025: participação da assistência à saúde nas despesas das famílias sobe de 8% para 9,6%",
+  "canonical_event_key": "ibge-pof-2024-2025-despesas-familias",
+  "official_document_id": "IBGE - Pesquisa de Orçamentos Familiares (POF) 2024-2025",
+  "regulatory_stage": null,
+  "is_regulatory": false,
+  "central_claims": [
+    {
+      "text": "Os gastos com assistência à saúde passaram de 8% do total das despesas familiares em 2017-2018 para 9,6% em 2024-2025, segundo a POF do IBGE.",
+      "materiality": "high",
+      "status": "partially_supported",
+      "evidence_urls": ["https://tmc.com.br/economia/brasileiro-gastos-aliemntacao-saude-ibge/"]
+    },
+    {
+      "text": "A despesa mensal média das famílias com saúde ficou em R$ 765,71 na POF 2024-2025.",
+      "materiality": "high",
+      "status": "partially_supported",
+      "evidence_urls": ["https://tmc.com.br/economia/brasileiro-gastos-aliemntacao-saude-ibge/"]
+    },
+    {
+      "text": "A pesquisadora do IBGE Isabel Cristina Santos associa parte do aumento dos gastos com saúde ao envelhecimento da população.",
+      "materiality": "medium",
+      "status": "partially_supported",
+      "evidence_urls": ["https://tmc.com.br/economia/brasileiro-gastos-aliemntacao-saude-ibge/"]
+    },
+    {
+      "text": "Os gastos médios com alimentação chegaram a R$ 1.113,00 em 2024-2025.",
+      "materiality": "low",
+      "status": "partially_supported",
+      "evidence_urls": ["https://tmc.com.br/economia/brasileiro-gastos-aliemntacao-saude-ibge/"]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://tmc.com.br/economia/brasileiro-gastos-aliemntacao-saude-ibge/",
+      "source_name": "TMC (republicação de conteúdo da Agência Brasil)",
+      "source_type": "republication",
+      "published_at": "2026-11-27T13:06:00-03:00",
+      "excerpt": "Já os gastos com assistência à saúde passaram de 8% do total das despesas familiares em 2017-2018 para 9,6% em 2024-2025.",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "agencia-brasil-pof-2024-2025"
+    },
+    {
+      "url": "https://tmc.com.br/economia/brasileiro-gastos-aliemntacao-saude-ibge/",
+      "source_name": "TMC (republicação de conteúdo da Agência Brasil)",
+      "source_type": "republication",
+      "published_at": "2026-11-27T13:06:00-03:00",
+      "excerpt": "De acordo com a POF 2024-2025, as despesas mensais com saúde ficaram, em média, em R$ 765,71.",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "agencia-brasil-pof-2024-2025"
+    },
+    {
+      "url": "https://tmc.com.br/economia/brasileiro-gastos-aliemntacao-saude-ibge/",
+      "source_name": "TMC (republicação de conteúdo da Agência Brasil)",
+      "source_type": "republication",
+      "published_at": "2026-11-27T13:06:00-03:00",
+      "excerpt": "De acordo com a pesquisadora do IBGE Isabel Cristina Santos, o envelhecimento da população",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "agencia-brasil-pof-2024-2025"
+    },
+    {
+      "url": "https://tmc.com.br/economia/brasileiro-gastos-aliemntacao-saude-ibge/",
+      "source_name": "TMC (republicação de conteúdo da Agência Brasil)",
+      "source_type": "republication",
+      "published_at": "2026-11-27T13:06:00-03:00",
+      "excerpt": "Os gastos médios com alimentação chegaram a R$ 1.113,00, em 2024-2025.",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "agencia-brasil-pof-2024-2025"
+    }
+  ],
+  "unresolved_conflicts": [],
+  "limitations": [
+    "Só foi possível abrir a página do TMC, que é republicação de conteúdo da Agência Brasil; não há confirmação independente aberta nesta verificação.",
+    "A matéria original da Agência Brasil (agenciabrasil.ebc.com.br/economia/noticia/2026-11/brasileiros-estao-gastando-mais-com-alimentacao-e-saude-aponta-ibge) foi localizada na busca, mas a leitura falhou por limite de acesso do site e depois por cota de leitura esgotada.",
+    "A fonte primária do IBGE (Agência de Notícias IBGE / divulgação da POF 2024-2025) não foi aberta: uma página do IBGE falhou no próprio site e a cota de leitura se esgotou em seguida. Os números (8% para 9,6%, R$ 765,71, R$ 1.113,00) não foram conferidos na publicação oficial.",
+    "A frase completa da pesquisadora Isabel Cristina Santos sobre o envelhecimento não foi recuperada; o trecho de evidência é o início literal da frase."
+  ],
+  "relevant_to_audience": true,
+  "relevance_note": "Dado oficial do IBGE sobre o peso crescente da saúde no orçamento das famílias (9,6% das despesas, média de R$ 765,71 por mês), ligado ao envelhecimento da população. É útil para gestores de clínicas e consultórios estimarem a demanda e a disposição de pagamento dos pacientes por serviços de saúde particulares. O mecanismo é indireto (demanda e receita), não é obrigação regulatória.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "A página candidata foi aberta: ela credita a Agência Brasil, traz data de 27/11/2026 às 13h06 (dentro da janela) e contém literalmente os números citados pelo pesquisador. A busca mostrou a matéria original na Agência Brasil e várias republicações com o mesmo título, mas resultado de busca não é evidência. Nem a matéria original nem a divulgação primária do IBGE puderam ser lidas (limite do site e cota esgotada). Por isso os fatos centrais têm apoio só da republicação, e o status é partially_verified, não verified."
+}

@@ -1,0 +1,28 @@
+{
+  "decision": "correct",
+  "problems": [
+    "Novidade do fato: o relatório da Aon foi divulgado antes da janela (Risk & Insurance em 2026-10-19; comunicado Aon/FSB republicado no Legismap em 2026-11-04). A matéria da NC News de 29/11/2026 apenas reproduz a projeção, sem fato novo material. O texto admite isso no fim de what_happened, mas a manchete em tempo presente ('Aon projeta') e o resumo sugerem um lançamento desta semana.",
+    "Em why_it_matters, a frase 'já que a tendência de custo médico é um dos insumos que as operadoras usam nos reajustes' aparece como fato, mas o dossiê não tem evidência que a sustente. Na estratégia, ela consta como premissa (assumptions), não como fato verificado.",
+    "O texto diz '9,7% registrado em 2026', copiando o comunicado, mas não está claro no dossiê se 9,7% é custo observado ou a projeção anterior para 2026. A Risk & Insurance fala em alta 'projetada' de 1,35 ponto percentual para o Brasil, enquanto 11,1% menos 9,7% dá 1,4 ponto, o que indica arredondamento ou base diferente.",
+    "Dois caveats tratam de números (38,9 milhões de beneficiários da ANS e valores da Lockton de R$ 206 e R$ 403) que não aparecem em what_happened, why_it_matters nem summary. Eles confundem o leitor sobre o que foi ou não afirmado.",
+    "A fonte primária (o relatório da Aon) não foi aberta. A Aon é consultoria e corretora de benefícios e tem interesse comercial em projeções de alta de custo, mas o texto não menciona esse possível conflito de interesse."
+  ],
+  "contrary_evidence": [
+    "Risk & Insurance (2026-10-19): 'as a 1.35-percentage-point increase projected in Brazil is mostly offset'. A variação de 1,35 ponto não bate exatamente com 11,1% contra 9,7% (1,4 ponto) e mostra que os números de 2026 podem ser projeção, não valor 'registrado'.",
+    "As datas da Risk & Insurance (2026-10-19) e do Legismap (2026-11-04) mostram que a projeção já era pública semanas antes da matéria da NC News, ou seja, não é publicação nova do fato central."
+  ],
+  "fragile_assumptions": [
+    "Supõe-se que a projeção agregada da Aon, em geral baseada em grandes contratos corporativos, vale na mesma intensidade para contratos pequenos como os de clínicas. Contratos pequenos podem seguir regras de reajuste próprias, mas isso não foi verificado no dossiê.",
+    "Supõe-se que a tendência de custo médico se traduz em pressão de reajuste na renovação dos contratos da clínica. O dossiê não traz evidência dessa ligação.",
+    "Supõe-se que a clínica oferece plano coletivo empresarial à equipe. Se não oferecer, o risco principal não se aplica.",
+    "As hipóteses de endurecimento das operadoras com a rede credenciada e de demanda de empresas por programas preventivos não têm nenhuma evidência no dossiê."
+  ],
+  "required_corrections": [
+    "Deixar claro na manchete ou no resumo que o relatório foi divulgado em outubro e início de novembro de 2026 e voltou a ser noticiado agora. Exemplo de manchete: 'Relatório da Aon divulgado em outubro projeta alta de 11,1% nos custos médicos de planos corporativos no Brasil em 2027'.",
+    "Em why_it_matters, reescrever 'já que a tendência de custo médico é um dos insumos que as operadoras usam nos reajustes' como hipótese explícita, por exemplo: 'Hipótese: a tendência de custo médico pode pesar na negociação de reajuste; o percentual efetivo depende de cada contrato'.",
+    "Atribuir o '9,7% registrado em 2026' ao comunicado da Aon sem afirmar que é valor observado, ou acrescentar um caveat dizendo que o dossiê não esclarece se 9,7% é custo observado ou projeção.",
+    "Retirar dos caveats as menções à ANS (38,9 milhões de beneficiários) e à Lockton (R$ 206 e R$ 403), porque esses números não aparecem no texto publicado.",
+    "Acrescentar um caveat de que a Aon atua como consultoria e corretora de benefícios e de que a projeção é dela, sem confirmação independente pelo relatório original."
+  ],
+  "violated_rule": null
+}

@@ -1,0 +1,48 @@
+{
+  "headline": "MTE publica portaria com regras complementares para a escala 5x2; jornada normal passa a 42 horas semanais em 16/12/2026, segundo o ministério",
+  "what_happened": "Segundo notícia oficial do Ministério do Trabalho e Emprego, a Portaria nº 2.041 foi publicada em 23/11/2026, em edição especial do Diário Oficial da União, com regras complementares ao Decreto nº 13.173/2026 para aplicar a escala 5x2 prevista na Emenda Constitucional nº 141/2026. De acordo com o MTE, a duração normal do trabalho será limitada a oito horas diárias e 42 horas semanais a partir de 16 de dezembro de 2026, e o limite semanal será reduzido para 40 horas em 16 de dezembro de 2027. Para horistas, a notícia menciona acréscimo de 16,667% sobre o salário-hora normal; o texto também trata da escala 12x36 e da atualização do Programa de Gerenciamento de Riscos (PGR), nos termos da NR-01.",
+  "why_it_matters": "Clínicas e consultórios com empregados CLT em jornada de 44 horas semanais precisam revisar escalas antes de 16/12/2026, prazo de cerca de duas semanas; por exemplo, clínicas que mantêm recepção e equipe de apoio aos sábados com a mesma equipe da semana podem ter escalas acima do novo limite. Interpretação: horas acima do limite podem gerar horas extras, passivo trabalhista e aumento do custo de pessoal, especialmente na etapa de 40 horas em 2027, e a folha de horistas e o PGR também devem ser revistos com contador e responsável por saúde e segurança do trabalho. Interpretação: em princípio, profissionais sem empregados CLT não são afetados diretamente. Antes de decidir, recomenda-se conferir o texto integral da portaria no DOU e a convenção coletiva aplicável.",
+  "summary": "Segundo o MTE, a Portaria nº 2.041 complementa a regulamentação da escala 5x2 e limita a jornada normal a 42 horas semanais a partir de 16/12/2026, com redução para 40 horas em 16/12/2027.",
+  "caveats": [
+    "Os fatos sobre a Portaria nº 2.041 vêm de uma única fonte, a notícia oficial do MTE (fonte primária do órgão emissor); o Jornal do Comércio (19/11/2026) confirma apenas o anúncio prévio do ministro de que portarias complementares seriam publicadas e a redução da jornada de 44 para 42 horas semanais, não a portaria em si.",
+    "O texto integral da Portaria MTE nº 2.041 no Diário Oficial da União não foi aberto; detalhes, exceções, regras de transição e penalidades não puderam ser confirmados.",
+    "A regra exata da escala 12x36 (compensação ou pagamento das horas excedentes conforme convenção ou acordo coletivo) foi apenas parcialmente confirmada: o trecho completo não foi copiado literalmente, apenas o início da regra.",
+    "Categorias da saúde com jornada própria em lei ou em convenção coletiva, e a escala 12x36, podem ter regras específicas, que precisam ser conferidas no texto da portaria e na convenção aplicável.",
+    "Não foram verificadas as informações sobre eventual contestação judicial e legislativa (manifestação da AGU ao STF, segundo o JOTA em 23/11/2026, e o PL nº 5.830/2026), nem a análise do escritório Vernalha Pereira (26/11/2026); não se sabe se há risco de alteração ou suspensão das regras.",
+    "O impacto financeiro varia conforme porte, folha e horário de funcionamento de cada clínica; não há dados para estimá-lo."
+  ],
+  "claim_sources": [
+    {
+      "claim": "A Portaria nº 2.041 foi publicada em edição especial do DOU com regras complementares ao Decreto nº 13.173/2026.",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2"
+    },
+    {
+      "claim": "A duração normal do trabalho será limitada a oito horas diárias e 42 horas semanais a partir de 16/12/2026.",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2"
+    },
+    {
+      "claim": "O limite semanal será reduzido para 40 horas em 16/12/2027.",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2"
+    },
+    {
+      "claim": "Para horistas, há acréscimo de 16,667% sobre o salário-hora normal.",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2"
+    },
+    {
+      "claim": "O texto trata da escala 12x36.",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2"
+    },
+    {
+      "claim": "O texto trata da atualização do PGR, nos termos da NR-01.",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2"
+    },
+    {
+      "claim": "O ministro anunciou que portarias complementares ao decreto de regulamentação da escala 5x2 seriam publicadas.",
+      "url": "https://www.jornaldocomercio.com/politica/2026/11/1271148-serao-publicadas-portarias-para-complementar-decreto-de-regulamentacao-da-5x2-diz-ministro.html"
+    },
+    {
+      "claim": "A jornada de trabalho cai de 44 para 42 horas semanais.",
+      "url": "https://www.jornaldocomercio.com/politica/2026/11/1271148-serao-publicadas-portarias-para-complementar-decreto-de-regulamentacao-da-5x2-diz-ministro.html"
+    }
+  ]
+}

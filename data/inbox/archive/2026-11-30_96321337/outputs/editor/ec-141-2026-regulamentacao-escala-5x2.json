@@ -1,0 +1,45 @@
+{
+  "headline": "MTE publica portaria com regras complementares para aplicar a escala 5x2; limite de 42 horas semanais começa em 16/12/2026",
+  "what_happened": "O Ministério do Trabalho e Emprego (MTE) publicou em 23/11/2026, em edição especial do Diário Oficial da União, a Portaria nº 2.041, com regras complementares ao Decreto nº 13.173/2026 para aplicar as mudanças da Emenda Constitucional nº 141/2026. Segundo a notícia oficial do MTE, a partir de 16/12/2026 todos os empregados terão dois dias de repouso semanal e a jornada normal fica limitada a 8 horas diárias e 42 horas semanais; em 16/12/2027, o limite semanal cai para 40 horas. Para horistas, a remuneração dos dois dias de repouso pode ser incorporada ao valor da hora com acréscimo de 16,667% sobre o salário-hora normal. A notícia também trata da escala 12x36, da atualização do Programa de Gerenciamento de Riscos (PGR), nos termos da NR-01, e da prorrogação de jornada em atividades insalubres (art. 64 da Portaria MTP nº 671/2021).",
+  "why_it_matters": "Clínicas e consultórios com empregados CLT em jornada de 44 horas ou em escala de seis dias, como recepção e equipe de apoio que trabalham aos sábados, têm cerca de duas semanas para ajustar escalas e evitar passivo com horas extras e repousos não concedidos. Com menos horas normais por empregado, manter o mesmo horário de atendimento tende a exigir reorganização de turnos, horas extras ou contratação, o que pode elevar o custo da folha, sobretudo na etapa de 40 horas. A recomendação é mapear jornadas e dias de repouso de cada empregado, revisar com o contador a folha de horistas e acionar o responsável por saúde e segurança do trabalho para revisar o PGR antes de 16/12/2026, conferindo o texto integral da portaria no DOU e a convenção coletiva aplicável. Profissionais autônomos sem empregados não são afetados diretamente.",
+  "summary": "Segundo o MTE, a Portaria nº 2.041 detalha a aplicação da escala 5x2: a partir de 16/12/2026, dois dias de repouso semanal e jornada normal de até 42 horas, caindo para 40 horas em 16/12/2027, o que pede revisão de escalas, folha e PGR nas clínicas com empregados CLT.",
+  "caveats": [
+    "O texto integral da Portaria MTE nº 2.041 no Diário Oficial da União não foi aberto; a verificação do conteúdo se baseia na notícia oficial do MTE (fonte primária do órgão emissor).",
+    "Não foi encontrada fonte independente que cite especificamente o número da Portaria nº 2.041; o Jornal do Comércio (19/11/2026) apenas registra o anúncio do ministro de que portarias complementares seriam publicadas na semana seguinte.",
+    "A regra exata da escala 12x36 (compensação ou pagamento das horas excedentes conforme convenção ou acordo coletivo) não teve o trecho completo copiado literalmente; apenas o início da regra foi confirmado.",
+    "Não foram verificadas as informações de contexto do resumo do pesquisador sobre a manifestação da AGU ao STF (JOTA, 23/11/2026), a análise do escritório Vernalha Pereira (26/11/2026) e o PL nº 5.830/2026.",
+    "Um boletim CBIC (Radar Trabalhista nº 484, 09/11 a 13/11/2026) foi aberto e não menciona a portaria (é anterior a ela); não foi usado como evidência.",
+    "A página registra atualização em 27/11/2026, mas não foi possível identificar o que mudou; não há indício de alteração substantiva.",
+    "Parcialmente confirmado: A portaria traz regra específica para a escala 12x36 (compensação ou pagamento de horas que excedam o limite semanal médio, conforme negociação coletiva)."
+  ],
+  "claim_sources": [
+    {
+      "claim": "O MTE publicou em 23/11/2026, em edição especial do DOU, a Portaria nº 2.041, com regras complementares ao Decreto nº 13.173/2026 para aplicar a EC nº 141/2026.",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2"
+    },
+    {
+      "claim": "A partir de 16/12/2026 todos os empregados terão dois dias de repouso semanal e a jornada normal fica limitada a 8 horas diárias e 42 horas semanais.",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2"
+    },
+    {
+      "claim": "Em 16/12/2027 o limite semanal cai para 40 horas.",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2"
+    },
+    {
+      "claim": "Para horistas, a remuneração dos dois dias de repouso pode ser incorporada ao valor da hora com acréscimo de 16,667% sobre o salário-hora normal.",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2"
+    },
+    {
+      "claim": "A notícia do MTE trata da escala 12x36.",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2"
+    },
+    {
+      "claim": "A notícia do MTE trata da atualização do PGR, nos termos da NR-01, e da prorrogação de jornada em atividades insalubres (art. 64 da Portaria MTP nº 671/2021).",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2"
+    },
+    {
+      "claim": "A jornada de trabalho cai de 44 horas para 42 horas semanais.",
+      "url": "https://www.jornaldocomercio.com/politica/2026/11/1271148-serao-publicadas-portarias-para-complementar-decreto-de-regulamentacao-da-5x2-diz-ministro.html"
+    }
+  ]
+}

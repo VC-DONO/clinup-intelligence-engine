@@ -1,4 +1,12 @@
 {
-  "state": "pending_first_run",
-  "note": "O primeiro REFRESH ainda não foi executado. latest.json aparece após a primeira execução bem-sucedida."
+  "run_id": "96321337-ebe2-4126-8792-51b3706b596c",
+  "state": "completed_with_warnings",
+  "finished_at": "2026-11-30T14:53:41.619Z",
+  "published": 7,
+  "warnings": [
+    "Agente competitive_intelligence_analyst falhou em \"semana\": Entrada de outputs/competitive_intelligence_analyst/semana.json mudou após a checagem de fontes; resposta descartada",
+    "Agente weak_signal_analyst falhou em \"semana\": Entrada de outputs/weak_signal_analyst/semana.json mudou após a checagem de fontes; resposta descartada",
+    "Agente summary falhou em \"resumo\": Entrada de outputs/summary/resumo.json mudou após a checagem de fontes; resposta descartada"
+  ],
+  "note": "Relatório publicado."
 }

@@ -1,0 +1,28 @@
+{
+  "decision": "correct",
+  "problems": [
+    "O dossiê registra 2 confirmações independentes, mas a única fonte secundária (Jornal do Comércio, 19/11/2026) é anterior à portaria e só noticia o anúncio do ministro; ela não confirma a Portaria nº 2.041 nem seu conteúdo. Na prática, os fatos sobre a portaria dependem de uma única fonte, a notícia do próprio MTE.",
+    "Em claim_sources, a afirmação 'A jornada de trabalho cai de 44 horas para 42 horas semanais' aponta para o Jornal do Comércio, que trata do anúncio anterior à portaria. Ela não deve ser lida como confirmação independente da Portaria nº 2.041.",
+    "As afirmações 'todos os empregados terão dois dias de repouso semanal' e 'prorrogação de jornada em atividades insalubres (art. 64 da Portaria MTP nº 671/2021)' estão marcadas como supported, mas nenhum trecho literal das evidências cobre o repouso de dois dias nem o art. 64. O trecho sobre o PGR também não menciona atividades insalubres.",
+    "O texto diz que a regra vale para 'todos os empregados' sem ressalva. O dossiê não verificou o tratamento de categorias da saúde com jornada própria em lei ou em convenção coletiva, nem o da escala 12x36, que é comum em clínicas com enfermagem. Isso é uma generalização para o público-alvo.",
+    "A frase 'Profissionais autônomos sem empregados não são afetados diretamente' é interpretação sem evidência no dossiê e aparece no texto como se fosse fato.",
+    "O exemplo de 'recepção e equipe de apoio que trabalham aos sábados' é uma ilustração plausível, mas não tem fonte. Deve ficar como exemplo hipotético, não como constatação.",
+    "Os caveats repetem notas internas do processo de verificação (boletim CBIC não usado, atualização da página em 27/11 sem alteração identificada) que não servem ao leitor e diluem as ressalvas relevantes."
+  ],
+  "contrary_evidence": [],
+  "fragile_assumptions": [
+    "A notícia do MTE reflete fielmente o texto da portaria; o texto do DOU não foi lido.",
+    "As datas de vigência (16/12/2026 e 16/12/2027) não serão alteradas por decisão judicial ou nova norma; a manifestação da AGU ao STF e o PL nº 5.830/2026 foram citados, mas não verificados.",
+    "As regras valem da mesma forma para todas as categorias empregadas em clínicas, inclusive as que têm jornada especial em lei ou em convenção coletiva.",
+    "O prazo de 'cerca de duas semanas' parte da data de hoje (30/11/2026) até 16/12/2026; no momento da leitura, o prazo será menor."
+  ],
+  "required_corrections": [
+    "Em why_it_matters, marcar como interpretação a frase sobre profissionais autônomos (por exemplo, 'em princípio, profissionais sem empregados CLT não são afetados diretamente').",
+    "Apresentar o exemplo de recepção e equipe de apoio aos sábados como exemplo ('por exemplo'), sem sugerir que seja um dado verificado.",
+    "Acrescentar uma ressalva: categorias da saúde com jornada própria em lei ou convenção coletiva, e a escala 12x36, podem ter regras específicas, que precisam ser conferidas no texto da portaria e na convenção aplicável.",
+    "Deixar claro nos caveats que os fatos sobre a Portaria nº 2.041 vêm de uma única fonte (a notícia oficial do MTE) e que o Jornal do Comércio só confirma o anúncio prévio e a redução de 44 para 42 horas, não a portaria.",
+    "Retirar de what_happened a menção à prorrogação de jornada em atividades insalubres (art. 64 da Portaria MTP nº 671/2021) e o trecho dos dois dias de repouso, ou incluir trechos literais da fonte que os sustentem. Hoje nenhuma evidência citada traz texto literal sobre esses pontos.",
+    "Enxugar os caveats: remover as notas internas sobre o boletim CBIC e sobre a atualização da página em 27/11/2026, e manter a ressalva sobre a contestação judicial e legislativa não verificada (AGU/STF, PL nº 5.830/2026)."
+  ],
+  "violated_rule": null
+}

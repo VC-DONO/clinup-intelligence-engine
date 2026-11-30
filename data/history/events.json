@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-11-30T14:53:41.604Z",
+  "events": {
+    "ec-141-2026-regulamentacao-escala-5x2": {
+      "event_id": "ec-141-2026-regulamentacao-escala-5x2",
+      "canonical_event_key": "ec-141-2026-regulamentacao-escala-5x2",
+      "event_title": "MTE publica portaria com regras complementares para a escala 5x2; jornada normal passa a 42 horas semanais em 16/12/2026, segundo o ministério",
+      "first_known_date": "2026-11-23T17:30:00-03:00",
+      "latest_development_date": "2026-11-23T17:30:00-03:00",
+      "status": "reported",
+      "reported_in_runs": [
+        "96321337-ebe2-4126-8792-51b3706b596c"
+      ]
+    },
+    "ec-141-2026-fim-escala-6x1": {
+      "event_id": "ec-141-2026-fim-escala-6x1",
+      "canonical_event_key": "ec-141-2026-fim-escala-6x1",
+      "event_title": "Sindhosp (SP) orienta hospitais, clínicas e laboratórios a revisar escalas antes de 16/12/2026 com o fim da escala 6x1",
+      "first_known_date": "2026-11-26",
+      "latest_development_date": "2026-11-26",
+      "status": "reported",
+      "reported_in_runs": [
+        "96321337-ebe2-4126-8792-51b3706b596c"
+      ]
+    },
+    "cgsn-resolucao-196-2026-simples-nacional-ibs-cbs": {
+      "event_id": "cgsn-resolucao-196-2026-simples-nacional-ibs-cbs",
+      "canonical_event_key": "cgsn-resolucao-196-2026-simples-nacional-ibs-cbs",
+      "event_title": "Resolução CGSN nº 196/2026 adequa o Simples Nacional ao IBS e à CBS; receita passa, em regra, a ser reconhecida na emissão da nota",
+      "first_known_date": "2026-11-24T08:36:00-03:00",
+      "latest_development_date": "2026-11-24T08:36:00-03:00",
+      "status": "reported",
+      "reported_in_runs": [
+        "96321337-ebe2-4126-8792-51b3706b596c"
+      ]
+    },
+    "cfm-res-2454-2026-ia-medicina": {
+      "event_id": "cfm-res-2454-2026-ia-medicina",
+      "canonical_event_key": "cfm-res-2454-2026-ia-medicina",
+      "event_title": "Artigo de opinião retoma obrigações da Resolução CFM nº 2.454/2026 sobre IA na medicina, em vigor desde 26 de agosto",
+      "first_known_date": "2026-11-25",
+      "latest_development_date": "2026-11-25",
+      "status": "reported",
+      "reported_in_runs": [
+        "96321337-ebe2-4126-8792-51b3706b596c"
+      ]
+    },
+    "rfb-consulta-publica-in-lei-15270-irpf-minimo-dividendos": {
+      "event_id": "rfb-consulta-publica-in-lei-15270-irpf-minimo-dividendos",
+      "canonical_event_key": "rfb-consulta-publica-in-lei-15270-irpf-minimo-dividendos",
+      "event_title": "Receita Federal abre consulta pública sobre minuta de IN da tributação mínima das altas rendas e de lucros e dividendos",
+      "first_known_date": "2026-11-27T20:18:00-03:00",
+      "latest_development_date": "2026-11-27T20:18:00-03:00",
+      "status": "reported",
+      "reported_in_runs": [
+        "96321337-ebe2-4126-8792-51b3706b596c"
+      ]
+    },
+    "aon-global-medical-trend-rates-2027-brasil": {
+      "event_id": "aon-global-medical-trend-rates-2027-brasil",
+      "canonical_event_key": "aon-global-medical-trend-rates-2027-brasil",
+      "event_title": "Relatório da Aon divulgado em outubro projeta alta de 11,1% nos custos médicos de planos corporativos no Brasil em 2027",
+      "first_known_date": "2026-11-29T18:48:13-03:00",
+      "latest_development_date": "2026-11-29T18:48:13-03:00",
+      "status": "reported",
+      "reported_in_runs": [
+        "96321337-ebe2-4126-8792-51b3706b596c"
+      ]
+    },
+    "orthodontic-black-friday-2026-renegociacao-dividas-pacientes": {
+      "event_id": "orthodontic-black-friday-2026-renegociacao-dividas-pacientes",
+      "canonical_event_key": "orthodontic-black-friday-2026-renegociacao-dividas-pacientes",
+      "event_title": "OrthoDontic oferece descontos de até 80% na Black Friday para pacientes renegociarem dívidas, segundo a Exame",
+      "first_known_date": "2026-11-27T11:23:00-03:00",
+      "latest_development_date": "2026-11-27T11:23:00-03:00",
+      "status": "reported",
+      "reported_in_runs": [
+        "96321337-ebe2-4126-8792-51b3706b596c"
+      ]
+    }
+  }
+}

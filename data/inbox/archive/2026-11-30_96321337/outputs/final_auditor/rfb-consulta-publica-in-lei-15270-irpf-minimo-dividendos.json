@@ -1,0 +1,18 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [
+    "\"a minuta também trata do redutor para dividendos recebidos por residentes\": nenhum trecho dos registros de evidência menciona o redutor; o único trecho sobre o tema cita apenas \"a retenção do Imposto sobre a Renda na Fonte (IRRF) sobre lucros e dividendos\".",
+    "\"da tributação de dividendos pagos ao exterior\": não há trecho nos registros de evidência que sustente essa afirmação.",
+    "\"acima do limite mensal legal\" (retenção de IRRF sobre dividendos pagos a residentes): o qualificador do limite mensal não aparece em nenhum trecho dos registros; a própria ressalva obrigatória informa que o limite não foi conferido na lei.",
+    "\"minuta de Instrução Normativa\" e \"consulta pública\": os trechos citados não trazem literalmente essas expressões; o fato aparece apenas no título/endereço da notícia oficial da Receita Federal usada como fonte.",
+    "\"pessoas físicas residentes\" e \"IRPF\": os trechos dos registros falam em soma dos rendimentos acima de R$ 600 mil, sem mencionar literalmente pessoas físicas residentes ou IRPF."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [
+    "Antes da publicação, acrescentar aos registros de evidência trecho literal da página da Receita Federal que mencione o redutor, a tributação de dividendos pagos ao exterior e o limite mensal da retenção; se não for possível, retirar essas três menções de what_happened, why_it_matters e claim_sources, ou mantê-las apenas com atribuição explícita e indicação de que não foram conferidas literalmente.",
+    "Preferencialmente, incluir nos registros trecho literal que mencione a consulta pública sobre minuta de Instrução Normativa e a tributação mínima de pessoas físicas residentes."
+  ],
+  "justification": "As datas (27 de novembro a 9 de dezembro de 2026; Lei nº 15.270, de 26 de novembro de 2025) e os números (R$ 600 mil; 10% a partir de R$ 1,2 milhão) do texto final batem com os trechos dos registros de evidência. As quatro ressalvas obrigatórias estão presentes nos caveats (a segunda reescrita sem perder a substância), assim como a ressalva sobre os canais de participação, apenas parcialmente confirmados. O texto separa fato, interpretação e recomendação e não usa linguagem sensacionalista. Os problemas são afirmações secundárias sobre o conteúdo da minuta (redutor, dividendos pagos ao exterior, limite mensal da retenção) sem trecho literal nos registros. Elas vêm atribuídas à Receita Federal, têm ressalvas que avisam que os detalhes não foram conferidos e não mudam a decisão prática do leitor (avisar o contador e pedir uma simulação). Os fatos centrais têm evidência, por isso o resultado é pass_with_warnings e não fail."
+}

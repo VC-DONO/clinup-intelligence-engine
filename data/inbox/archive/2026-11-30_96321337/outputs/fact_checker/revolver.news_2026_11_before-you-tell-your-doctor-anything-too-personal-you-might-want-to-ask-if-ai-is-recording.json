@@ -1,0 +1,98 @@
+{
+  "status": "partially_verified",
+  "published_at_confirmed": "2026-11-24T14:30:04+00:00",
+  "date_basis": "A página da Revolver News exibe 'November 24, 2026' e os metadados trazem publicação em 2026-11-24T14:30:04+00:00 e atualização em 2026-11-25T16:31:30+00:00; a data da matéria está dentro da janela. Porém o fato central (relatório da Tebra) é anterior: a página da Tebra mostra 'Last updated: November 4, 2026', fora da janela, e a ação judicial citada foi ajuizada em 8 de abril de 2026. A matéria é texto de opinião que repercute dados antigos, sem fato novo.",
+  "updated_at_claimed": "2026-11-25T16:31:30+00:00",
+  "substantive_update": null,
+  "event_title": "Pesquisa da Tebra: 64% dos pacientes querem ser consultados a cada consulta sobre o uso de escriba de IA, mas só 26% dos prestadores pedem",
+  "canonical_event_key": "tebra-ambient-ai-report-2026-consentimento-pacientes",
+  "official_document_id": null,
+  "regulatory_stage": null,
+  "is_regulatory": false,
+  "central_claims": [
+    {
+      "text": "Segundo pesquisa da Tebra, 64% dos pacientes querem ser consultados a cada consulta sobre o uso de IA ambiente, mas só 26% dos prestadores que usam a tecnologia fazem isso.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.tebra.com/theintake/healthcare-reports/the-ambient-ai-report",
+        "https://revolver.news/2026/11/before-you-tell-your-doctor-anything-too-personal-you-might-want-to-ask-if-ai-is-recording"
+      ]
+    },
+    {
+      "text": "A Tebra ouviu 501 pacientes e 223 prestadores de consultórios privados nos EUA, em setembro de 2026.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.tebra.com/theintake/healthcare-reports/the-ambient-ai-report"
+      ]
+    },
+    {
+      "text": "Pacientes na Califórnia entraram com ação judicial em abril de 2026 sobre consentimento para gravação de consultas por IA.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.techtarget.com/healthtechsecurity/news/366641717/Sutter-Health-MemorialCare-face-class-action-lawsuit-over-AI-scribe-use"
+      ]
+    },
+    {
+      "text": "Escribas de IA podem registrar no prontuário informações sensíveis que o paciente pediu para não constar.",
+      "materiality": "medium",
+      "status": "unsupported",
+      "evidence_urls": []
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://revolver.news/2026/11/before-you-tell-your-doctor-anything-too-personal-you-might-want-to-ask-if-ai-is-recording",
+      "source_name": "Revolver News",
+      "source_type": "secondary",
+      "published_at": "2026-11-24T14:30:04+00:00",
+      "excerpt": "Patients in California are already taking legal action over the use of AI inside exam rooms.",
+      "locator": null,
+      "supports_or_contradicts": "context",
+      "independence_group": "revolver-news"
+    },
+    {
+      "url": "https://www.tebra.com/theintake/healthcare-reports/the-ambient-ai-report",
+      "source_name": "Tebra — The Ambient AI Report",
+      "source_type": "primary",
+      "published_at": "2026-11-04",
+      "excerpt": "Most patients (64%) want to be asked every visit, but only 26% of providers who use ambient AI do so.",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "tebra"
+    },
+    {
+      "url": "https://www.tebra.com/theintake/healthcare-reports/the-ambient-ai-report",
+      "source_name": "Tebra — The Ambient AI Report",
+      "source_type": "primary",
+      "published_at": "2026-11-04",
+      "excerpt": "Both surveys were fielded through Prolific in September 2026.",
+      "locator": "Metodologia",
+      "supports_or_contradicts": "supports",
+      "independence_group": "tebra"
+    },
+    {
+      "url": "https://www.techtarget.com/healthtechsecurity/news/366641717/Sutter-Health-MemorialCare-face-class-action-lawsuit-over-AI-scribe-use",
+      "source_name": "TechTarget Healthtech Security",
+      "source_type": "secondary",
+      "published_at": "2026-04-14",
+      "excerpt": "California-based Sutter Health and MemorialCare are facing a proposed class action lawsuit filed by patients",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "techtarget"
+    }
+  ],
+  "unresolved_conflicts": [],
+  "limitations": [
+    "O fato central (relatório da Tebra, atualizado em 2026-11-04) e a ação judicial (abril de 2026) são anteriores à janela; a matéria da Revolver News só repercute esses dados em texto de opinião.",
+    "A afirmação de que escribas de IA registram no prontuário informações que o paciente pediu para omitir não foi confirmada na página da Tebra, que não traz frase sobre isso.",
+    "Dados referem-se aos EUA (pacientes e consultórios americanos); não há evidência sobre o Brasil.",
+    "Um dos links da matéria atribuído à American Bar Association aponta para página genérica de manutenção."
+  ],
+  "relevant_to_audience": true,
+  "relevance_note": "Relevância moderada e indireta: clínicas brasileiras já adotam escribas de IA, e o dado sobre expectativa de consentimento a cada consulta e o litígio na Califórnia indicam risco operacional e de relacionamento com o paciente (consentimento, LGPD). Não há obrigação nova; os dados são dos EUA e anteriores à janela.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "A matéria da Revolver News (24/11/2026) foi aberta e cita literalmente o dado da Tebra (64% vs. 26%), confirmado na fonte primária, cuja página indica atualização em 04/11/2026 e coleta em setembro de 2026. A ação judicial na Califórnia (Sutter Health e MemorialCare, ajuizada em 08/04/2026) foi confirmada por fonte independente. A alegação de registro no prontuário de informações que o paciente pediu para omitir não foi confirmada. Como o fato de fundo é anterior à janela e a peça é de opinião, o status é partially_verified."
+}

@@ -1,0 +1,16 @@
+{
+  "result": "fail",
+  "unsupported_claims": [
+    "\"com inscrição prévia até 17h de 6/12/2026\" (what_happened e claim_sources): nenhum registro de evidência traz prazo ou horário de inscrição; o trecho do Atlas Público só sustenta \"7 de dezembro de 2026, das 14h às 18h, pela plataforma Microsoft Teams\". A afirmação foi marcada como partially_supported e é material, pois o why_it_matters orienta o leitor a decidir \"antes do prazo informado\"."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [
+    "Ressalva \"Parcialmente confirmado: A audiência será em 7/12/2026, das 14h às 18h, pelo Microsoft Teams, com inscrição prévia até 17h de 6/12/2026\" não aparece como tal: o texto apresenta o prazo de inscrição sem indicar que essa parte não foi confirmada por trecho da fonte."
+  ],
+  "sensational_language": [],
+  "required_corrections": [
+    "Remover \"com inscrição prévia até 17h de 6/12/2026\" do what_happened e do claim_sources, ou substituí-lo por uma ressalva explícita de que o prazo de inscrição não foi confirmado e deve ser conferido no aviso oficial no DOU ou no site da ANS.",
+    "No why_it_matters, trocar \"antes do prazo informado\" por algo como \"antes do prazo de inscrição que constar no aviso oficial\", para não apoiar a recomendação num prazo não verificado."
+  ],
+  "justification": "Data (7/12/2026), horário (14h às 18h), plataforma (Microsoft Teams), número do aviso (nº 72) e data de publicação (27/11/2026) batem com os trechos literais do Atlas Público; a aprovação na 646ª Reunião Ordinária em 24/11/2026 é sustentada pelo registro da pauta oficial da Dicol (fonte e data do registro). As ressalvas sobre DOU não conferido, trechos possivelmente não integrais, limites da pauta, ausência de fonte independente e Consulta Pública nº 170 foram incluídas, e o texto atribui ao Atlas Público o que vem só dele. Não há linguagem sensacionalista. Observação menor: o tema \"contratualização entre operadoras e prestadores\" não aparece literalmente em nenhum trecho registrado (o da pauta para em \"visando colher subsídios\"); ele se apoia na ressalva de que a pauta confirma o tema. Porém o prazo de inscrição (até 17h de 6/12/2026) não tem nenhum trecho de evidência, é um dado material para a decisão do leitor e aparece sem a ressalva de confirmação parcial, o que pelas regras exige fail até ser corrigido."
+}

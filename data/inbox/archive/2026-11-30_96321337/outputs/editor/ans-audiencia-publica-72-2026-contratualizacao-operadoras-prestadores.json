@@ -1,0 +1,29 @@
+{
+  "headline": "ANS abre audiência pública sobre proposta de nova norma de contratualização entre operadoras e prestadores",
+  "what_happened": "A ANS publicou em 27/11/2026 o Aviso de Audiência Pública nº 72, sobre uma proposta de nova resolução normativa de contratualização entre operadoras e prestadores. A abertura da audiência foi aprovada pela Diretoria Colegiada na 646ª Reunião Ordinária, em 24/11/2026, conforme a pauta oficial. Segundo o site Atlas Público, única fonte consultada para esses detalhes, a audiência está marcada para 7/12/2026, das 14h às 18h, pelo Microsoft Teams, com inscrição prévia até 17h de 6/12/2026. A proposta ainda não foi aprovada nem está em vigor.",
+  "why_it_matters": "Para clínicas e consultórios que atendem por convênio, regras de contratualização afetam a relação com as operadoras, mas o conteúdo da minuta não foi verificado e não é possível dizer se as mudanças favorecem ou prejudicam os prestadores. Recomendação: conferir o aviso oficial no DOU ou no site da ANS e decidir, antes do prazo informado, se vale participar diretamente ou por meio de conselho, sindicato ou associação da especialidade. Também é prudente mapear agora os contratos vigentes com operadoras (reajuste, prazo de pagamento, glosas, descredenciamento) para comparar com o texto final, se ele for aprovado.",
+  "summary": "A ANS abriu a Audiência Pública nº 72 sobre uma proposta, ainda não aprovada, de nova norma de contratualização entre operadoras e prestadores, com sessão informada para 7/12/2026.",
+  "caveats": [
+    "O PDF do DOU de 27/11/2026 (seção 3, p. 1077) com o texto do Aviso nº 72 não pôde ser aberto: a cota de leitura de páginas esgotou. Data, horário, plataforma, prazo de inscrição e signatário dependem só da página do Atlas Público.",
+    "Acesso direto ao site do Atlas Público foi bloqueado pelo proxy; a leitura foi feita pela ferramenta de busca de páginas, que limita citações longas, por isso os trechos podem não ser integrais.",
+    "A pauta da Dicol confirma a aprovação da abertura de audiência pública sobre contratualização, mas não traz número do aviso, data ou horário da audiência.",
+    "A ligação com a Consulta Pública nº 170, citada no resumo do pesquisador, não aparece na página e não foi verificada.",
+    "Não foi encontrada fonte jornalística independente sobre a Audiência Pública nº 72.",
+    "Parcialmente confirmado: A audiência será em 7/12/2026, das 14h às 18h, pelo Microsoft Teams, com inscrição prévia até 17h de 6/12/2026.",
+    "O conteúdo da proposta de resolução normativa não foi lido; não é possível avaliar seu efeito sobre prestadores, nem se ou quando será aprovada."
+  ],
+  "claim_sources": [
+    {
+      "claim": "A ANS publicou em 27/11/2026 o Aviso de Audiência Pública nº 72 sobre proposta de nova resolução normativa de contratualização entre operadoras e prestadores.",
+      "url": "https://atlaspublico.com.br/noticias/ans-marca-audiencia-publica-para-7-de-dezembro-sobre-105639"
+    },
+    {
+      "claim": "A abertura da audiência foi aprovada pela Diretoria Colegiada na 646ª Reunião Ordinária, em 24/11/2026.",
+      "url": "https://www.gov.br/ans/pt-br/arquivos/assuntos/noticias/Pauta_Dicol_646ANS24.11.2026.pdf"
+    },
+    {
+      "claim": "Segundo o Atlas Público, a audiência está marcada para 7/12/2026, das 14h às 18h, pelo Microsoft Teams, com inscrição prévia até 17h de 6/12/2026.",
+      "url": "https://atlaspublico.com.br/noticias/ans-marca-audiencia-publica-para-7-de-dezembro-sobre-105639"
+    }
+  ]
+}

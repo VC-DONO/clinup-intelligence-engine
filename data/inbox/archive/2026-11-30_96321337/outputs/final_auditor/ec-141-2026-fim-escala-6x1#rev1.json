@@ -1,0 +1,18 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [
+    "A transição 'inicialmente para 42 horas, depois 40' não aparece de forma literal em nenhum trecho de evidência: 42 horas só aparece no trecho do Sindhosp sobre o divisor e 40 horas só no título/URL da página da Fenacon, não em trecho registrado. A afirmação está atribuída às fontes consultadas e coberta pela ressalva de conferir o texto oficial.",
+    "'Estabelece dois dias de repouso remunerado por semana': o trecho do Sindhosp registrado ('que deverão ser observados a partir de 16 de dezembro de 2026') não traz o sujeito da frase; a referência a dois descansos semanais não consta literalmente dos trechos de evidência.",
+    "'Acompanha possíveis aditamentos às convenções coletivas': nenhum trecho de evidência registrado cobre essa parte; os trechos cobrem apenas bancos de horas e o risco de horas extras e dobras de plantão.",
+    "A menção explícita a '12x36' não consta do trecho registrado, que fala em 'desse regime'; a associação vem do contexto da página e não do trecho literal.",
+    "'Entidade que representa hospitais, clínicas e laboratórios do estado de São Paulo' vem das ressalvas obrigatórias, não de um trecho de evidência; é informação de contexto, de baixa materialidade."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [
+    "Recomendado (não bloqueante): suavizar a descrição do conteúdo da emenda para refletir só o que os trechos sustentam (extinção da escala 6x1 e redução de jornada) ou manter a atribuição explícita ao Sindhosp para '42 horas' e 'dois descansos semanais remunerados', sem afirmar a sequência 42 depois 40 como fato.",
+    "Recomendado (não bloqueante): atribuir ao Sindhosp, como orientação da entidade, a menção a aditamentos às convenções coletivas e ao regime 12x36, já que os trechos registrados não os citam literalmente."
+  ],
+  "justification": "Datas e números conferem com os registros de evidência: promulgação na sexta-feira (16) com publicação da Fenacon em 2026-10-19 (16/10/2026 foi sexta-feira), aplicação em até 60 dias, descansos observados a partir de 16/12/2026 e divisor de 220 para 210 na jornada de 42 horas. A data de 16/12/2026 é compatível com o prazo de até 60 dias. As cinco ressalvas obrigatórias estão no texto final, inclusive a incerteza sobre o divisor e a falta de consulta ao texto oficial. Não há linguagem sensacionalista; interpretação e recomendação estão rotuladas. Os problemas encontrados são de lastro literal parcial em detalhes do conteúdo da emenda (transição 42/40, dois descansos, aditamentos, 12x36), atribuídos às fontes e cobertos pela ressalva de confirmar no texto oficial; não mudam a decisão do leitor de revisar escalas com assessoria, por isso o resultado é pass_with_warnings."
+}

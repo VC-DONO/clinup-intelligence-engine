@@ -1,0 +1,35 @@
+{
+  "no_material_risk": false,
+  "risks": [
+    {
+      "risk": "Aumento do custo do plano de saúde oferecido como benefício aos funcionários da própria clínica na renovação de 2027.",
+      "supporting_fact": "Segundo o relatório Global Medical Trend Rates 2027, da Aon, os custos dos planos de saúde corporativos no Brasil devem subir 11,1% em 2027 (fato verificado). A projeção não significa reajuste automático de 11,1% em todos os contratos (fato verificado).",
+      "mechanism": "Interpretação: a tendência de custo médico é um dos insumos que operadoras usam para negociar o reajuste de contratos coletivos empresariais; se o custo do contrato da clínica acompanhar essa pressão, a despesa com benefícios sobe e comprime a margem ou obriga a rever coparticipação, plano ou rateio com funcionários.",
+      "conditions": "A clínica oferece plano de saúde coletivo empresarial à equipe; o contrato tem renovação ou reajuste em 2027; a sinistralidade do contrato e a negociação com a operadora levam a reajuste próximo ou acima da projeção. O percentual efetivo depende de cada contrato e não pode ser deduzido da projeção.",
+      "exposed_profiles": [
+        "Clínicas e consultórios com funcionários CLT que recebem plano de saúde coletivo empresarial",
+        "Clínicas de pequeno porte com contratos pequenos, em que o reajuste costuma pesar mais na folha"
+      ],
+      "severity": "medium",
+      "mitigation": "Levantar a data de aniversário e o histórico de reajustes do contrato, reservar margem no orçamento de 2027, pedir à operadora ou corretora a memória de cálculo do reajuste e comparar alternativas (coparticipação, outra rede, outro produto) antes da renovação."
+    },
+    {
+      "risk": "Pressão de operadoras sobre prestadores credenciados (valores de procedimentos, glosas e autorizações) em um cenário de custos médicos em alta.",
+      "supporting_fact": "A Aon projeta alta de 11,1% nos custos dos planos de saúde corporativos no Brasil em 2027, enquanto a média global deve recuar de 9,8% em 2026 para 9% em 2027 (fatos verificados).",
+      "mechanism": "Hipótese: com custo médico projetado em alta e empresas contratantes pressionando por reajustes menores, operadoras podem buscar conter despesas assistenciais endurecendo negociação de tabelas, auditoria de contas e regras de autorização junto à rede credenciada. O dossiê não traz evidência de que isso esteja ocorrendo.",
+      "conditions": "A clínica depende de forma relevante de receita de convênios; as operadoras com que trabalha adotam medidas de contenção de custo; os contratos de credenciamento estão em renegociação.",
+      "exposed_profiles": [
+        "Clínicas e consultórios com alta dependência de convênios",
+        "Clínicas que realizam exames e procedimentos de maior custo faturados a operadoras"
+      ],
+      "severity": "low",
+      "mitigation": "Acompanhar indicadores de glosa e prazos de pagamento por operadora, diversificar fontes de receita (particular, mais de uma operadora) e documentar bem as solicitações e contas para reduzir glosas."
+    }
+  ],
+  "cannot_conclude": [
+    "Qual será o reajuste efetivo de cada contrato coletivo empresarial em 2027: a projeção da Aon é tendência de custo médico, não índice de reajuste.",
+    "Se a projeção se aplica a contratos de pequenas e médias empresas (como clínicas) na mesma intensidade que a contratos de grandes empresas: o dossiê não detalha o recorte da amostra.",
+    "Se operadoras vão repassar a pressão de custo para a rede credenciada: não há fato verificado no dossiê sobre isso.",
+    "Os números da ANS e da Lockton citados na cobertura não foram conferidos em fonte primária e não foram usados nesta análise."
+  ]
+}

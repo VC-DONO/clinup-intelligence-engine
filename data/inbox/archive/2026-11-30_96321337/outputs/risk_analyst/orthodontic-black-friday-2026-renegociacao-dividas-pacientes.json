@@ -1,0 +1,60 @@
+{
+  "no_material_risk": false,
+  "risks": [
+    {
+      "risk": "Pressão competitiva e expectativa de desconto sobre clínicas independentes de ortodontia e odontologia que também carregam carteira de inadimplentes.",
+      "supporting_fact": "Segundo a Exame, a OrthoDontic, rede com mais de 350 unidades, oferece na Black Friday descontos de até 80% para pacientes regularizarem dívidas, com acordos que podem chegar a R$ 99,90.",
+      "mechanism": "Interpretação: a divulgação de descontos agressivos por uma rede grande pode levar pacientes inadimplentes de outras clínicas a esperar condições semelhantes, adiando pagamentos à espera de campanhas e reduzindo o poder de negociação de clínicas menores.",
+      "conditions": "Depende de a campanha ganhar visibilidade entre pacientes da mesma região e de a clínica ter volume relevante de contratos de tratamento parcelado em atraso. Hipótese, sem dado sobre efeito em outras clínicas.",
+      "exposed_profiles": [
+        "Clínicas e consultórios odontológicos independentes com tratamentos ortodônticos parcelados",
+        "Clínicas que concorrem localmente com unidades de redes de franquias"
+      ],
+      "severity": "low",
+      "mitigation": "Recomendação: revisar a política de renegociação com limites de desconto definidos com antecedência, priorizar acordos ligados à retomada do tratamento e não replicar percentuais de terceiros sem calcular o impacto no caixa."
+    },
+    {
+      "risk": "Planejamento financeiro baseado em taxa de recuperação que ainda é apenas projeção.",
+      "supporting_fact": "A empresa espera recuperar cerca de 30% do valor das dívidas em aberto; a matéria não traz resultados divulgados (afirmação parcialmente confirmada).",
+      "mechanism": "Interpretação: gestores que usem esse número como referência podem superestimar o retorno de uma campanha de descontos e comprometer receita ao conceder abatimentos altos sem recuperação proporcional.",
+      "conditions": "Ocorre se a clínica adotar descontos elevados tomando a projeção de 30% como resultado comprovado, sem considerar diferenças de perfil de carteira, porte e região.",
+      "exposed_profiles": [
+        "Gestores de clínicas que avaliam campanhas de recuperação de crédito",
+        "Clínicas com margem apertada e alta inadimplência"
+      ],
+      "severity": "medium",
+      "mitigation": "Recomendação: tratar os 30% como meta declarada da empresa, não como benchmark; testar a campanha em parte da carteira e medir a recuperação real antes de ampliar."
+    },
+    {
+      "risk": "Exposição regulatória e reputacional ao replicar comunicação automatizada e segmentada de cobrança com pacientes.",
+      "supporting_fact": "Segundo a Exame, mais de 200 clínicas da rede utilizam uma ferramenta que permite segmentar pacientes e automatizar comunicações, e os pacientes que regularizarem pendências são convidados a retomar o tratamento.",
+      "mechanism": "Interpretação: o uso de dados de pacientes (que incluem informação de saúde) para segmentar e disparar mensagens de cobrança e reativação envolve tratamento de dados pessoais sensíveis e cobrança de consumidor; mensagens mal calibradas podem gerar reclamações, constrangimento ou questionamentos sobre base legal e finalidade.",
+      "conditions": "Aplica-se a clínicas que adotem ferramentas semelhantes sem revisar base legal, consentimento, finalidade, frequência e tom das mensagens. O dossiê não informa como a OrthoDontic trata esses pontos; não há indicação de problema na campanha descrita.",
+      "exposed_profiles": [
+        "Clínicas que usam CRM ou disparo automatizado de mensagens para cobrança",
+        "Redes e franquias de saúde com base centralizada de pacientes"
+      ],
+      "severity": "medium",
+      "mitigation": "Recomendação: antes de automatizar cobrança e reativação, validar com assessoria jurídica a base legal do uso dos dados, limitar o conteúdo ao mínimo necessário, oferecer canal de descadastro e evitar mensagens que exponham a dívida a terceiros."
+    },
+    {
+      "risk": "Possível conflito com regras ético-publicitárias da odontologia ao divulgar descontos e condições de pagamento.",
+      "supporting_fact": "A campanha é divulgada publicamente na Black Friday com percentual de desconto (até 80%) e valor de acordo (a partir de R$ 99,90).",
+      "mechanism": "Hipótese: conselhos profissionais de saúde costumam restringir a publicidade de preços, descontos e formas de pagamento; clínicas que copiem o formato em anúncios abertos podem ficar sujeitas a questionamento ético.",
+      "conditions": "Depende do conselho profissional aplicável, da redação vigente das normas de publicidade e de a oferta ser comunicada publicamente ou apenas em negociação individual com o paciente devedor. Não verificado no dossiê.",
+      "exposed_profiles": [
+        "Cirurgiões-dentistas e clínicas odontológicas que anunciam em redes sociais",
+        "Profissionais de outras especialidades sujeitos a regras de publicidade de seus conselhos"
+      ],
+      "severity": "low",
+      "mitigation": "Recomendação: conduzir renegociações por canal individual com o paciente e consultar as normas de publicidade do respectivo conselho antes de divulgar descontos publicamente."
+    }
+  ],
+  "cannot_conclude": [
+    "Não foi possível concluir se a campanha da OrthoDontic atende às normas de publicidade do conselho de odontologia, pois o dossiê não traz a peça publicitária nem análise normativa.",
+    "Não foi possível avaliar o efeito real da campanha sobre a recuperação de crédito, já que os 30% são projeção sem resultados divulgados.",
+    "Não há informação sobre como a ferramenta de segmentação trata dados de pacientes (base legal, consentimento, conteúdo das mensagens).",
+    "A única fonte é uma matéria da Exame baseada em informações da própria empresa; não há confirmação independente.",
+    "Não se pode presumir que o modelo de rede de franquias se aplica a consultórios individuais ou a outras especialidades."
+  ]
+}

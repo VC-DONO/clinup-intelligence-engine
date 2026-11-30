@@ -1,0 +1,48 @@
+{
+  "category": "Tecnologia e IA",
+  "management_areas": ["Agenda e no-show", "Recepção e atendimento", "Proteção de dados (LGPD)", "Avaliação de fornecedores de tecnologia"],
+  "audience_profiles": ["Consultório pequeno", "Clínica com equipe", "Clínica em expansão", "Clínica multiprofissional", "Clínica odontológica", "Clínica médica"],
+  "specialties": ["Medicina", "Odontologia", "Psicologia", "Nutrição", "Fisioterapia"],
+  "regions": ["Brasil"],
+  "decision": "evaluate_opportunity",
+  "justification": "Fato: segundo matéria única da Saúde Digital News (2026-11-26), de caráter de divulgação, a healthtech Wellon oferece o Wellon Pulse, que analisa o histórico de agendamentos para identificar horários e perfis com maior risco de falta e se integra ao WhatsApp via Atende e a assistente Letícia. As afirmações estão apenas parcialmente confirmadas, sem fonte primária, sem cobertura independente e sem números de redução de faltas. Interpretação: não há prazo, obrigação nem resultado comprovado que justifique agir agora ou contratar o produto; porém a lógica de antecipar faltas pelo histórico pode ser aplicada pela própria clínica com seus dados, e a oferta sinaliza que soluções de previsão de no-show e confirmação automática por WhatsApp chegam ao mercado brasileiro. Recomendação: tratar como oportunidade a avaliar, começando pela análise do próprio histórico e por comparação de fornecedores, com atenção à LGPD (dados de saúde são sensíveis) e ao risco de tratar pacientes de forma desigual com base em perfis.",
+  "actions": [
+    "Imediato: levantar a taxa de faltas atual (faltas dividido por consultas agendadas) dos últimos 6 a 12 meses no sistema de agenda e registrar como linha de base.",
+    "7 dias: segmentar as faltas por dia da semana, faixa de horário, profissional e tipo de consulta (primeira consulta ou retorno) e escolher 1 ou 2 segmentos críticos para confirmação ativa, lista de espera ou encaixe controlado.",
+    "7 dias: medir quantas horas por semana a recepção gasta com confirmações manuais.",
+    "30 dias: solicitar a dois ou três fornecedores, incluindo o software de gestão já usado, demonstração, preço, requisitos de integração, descrição dos dados de pacientes tratados, local de armazenamento, cláusulas de proteção de dados e casos de clientes com resultados documentados.",
+    "30 dias: se houver interesse em contratar, negociar período piloto com medição antes e depois e manter a confirmação manual até haver evidência no próprio consultório.",
+    "Regra de uso: empregar a previsão de falta apenas para priorizar lembretes e contatos, nunca para negar ou deslocar horários automaticamente; revisar o aviso de privacidade e envolver o responsável por proteção de dados antes de ativar integrações com WhatsApp.",
+    "Cálculo de referência (fórmula, sem dado real): custo mensal das faltas = consultas agendadas no mês x taxa de faltas x valor médio da consulta. Exemplo hipotético: 400 x 10% x R$ 200 = R$ 8.000; comparar com o custo da ferramenta e o tempo de recepção liberado."
+  ],
+  "indicators": [
+    "Taxa de no-show geral e por segmento (dia, horário, profissional, tipo de consulta), antes e depois das ações.",
+    "Número de horários liberados reocupados por encaixe ou lista de espera.",
+    "Horas semanais da recepção dedicadas a confirmações.",
+    "Percentual de consultas confirmadas automaticamente.",
+    "Reclamações de pacientes relacionadas a agendamento, confirmação ou uso de dados."
+  ],
+  "data_needed": [
+    "Histórico de agendamentos com status de comparecimento e falta (6 a 12 meses).",
+    "Valor médio da consulta por especialidade ou profissional.",
+    "Preço, modelo de contratação e requisitos de integração do Wellon Pulse e de alternativas.",
+    "Evidência de desempenho em clientes reais (redução de faltas documentada), que a matéria não apresenta.",
+    "Quais dados e variáveis o modelo utiliza e como o fornecedor trata a proteção desses dados.",
+    "Fonte primária da Wellon (comunicado ou página do produto) confirmando as funcionalidades."
+  ],
+  "assumptions": [
+    "A clínica registra no sistema o comparecimento e a falta de cada consulta em volume suficiente para revelar padrões.",
+    "A taxa de faltas da clínica é relevante a ponto de justificar ações direcionadas; isso não foi verificado.",
+    "As funcionalidades descritas na matéria correspondem ao produto efetivamente disponível; são alegações da própria empresa, sem confirmação independente.",
+    "Existe base legal adequada sob a LGPD para usar o histórico de pacientes na previsão de faltas e para a comunicação por WhatsApp."
+  ],
+  "uncertainty": "high",
+  "scores": {
+    "management_impact": 3,
+    "urgency": 1,
+    "audience_relevance": 3,
+    "evidence_strength": 1,
+    "practical_utility": 3,
+    "strategic_novelty": 2
+  }
+}

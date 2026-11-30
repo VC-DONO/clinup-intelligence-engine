@@ -1,0 +1,16 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [
+    "Números \"DUT 149\" e \"DUT 65\" (headline/summary/what_happened/why_it_matters) e o nome \"Terapia Imunobiológica Endovenosa, Intramuscular ou Subcutânea\": nenhum trecho registrado traz esses números ou esse nome; os trechos só dizem \"para incluir a cirurgia antiglaucomatosa via angular...\" e \"Rituximabe, imunobiológico injetável para tratar pênfigo vulgar\". A ressalva sobre detalhes não copiados literalmente não menciona os números das DUTs.",
+    "\"realizada durante facectomia com facoemulsificação, para pacientes com catarata e glaucoma primário de ângulo aberto controlado com colírios\" e \"moderado a grave em adultos\": critérios de elegibilidade sem trecho literal; estão cobertos pela ressalva de confirmação não literal (exceto \"facectomia com facoemulsificação\", que a ressalva não cita).",
+    "\"aprovou o relatório da Consulta Pública 165\" e \"proibição de novas carências e de cobertura parcial temporária\": o único trecho sobre transferência de carteira sustenta apenas \"prazo de até 120 dias para análise dos pedidos pela ANS\"; o número da CP e a vedação de carências/CPT não têm trecho e não constam da ressalva de confirmação não literal."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [
+    "Ampliar a ressalva sobre detalhes confirmados sem cópia literal para incluir também os números das DUTs 149 e 65, o nome da DUT 65, 'facectomia com facoemulsificação', o número da Consulta Pública 165 e a proibição de novas carências e de cobertura parcial temporária.",
+    "Opcional: no why_it_matters, condicionar o acompanhamento das 'DUTs 149 e 65' à confirmação na redação publicada (por exemplo, 'das DUTs indicadas pela ANS (149 e 65)'), já que esses números não estão em trecho literal."
+  ],
+  "justification": "Os fatos centrais batem com os trechos literais da fonte primária oficial (ANS, publicada em 27/11/2026 13h22): reunião da 646ª Reunião Ordinária da DICOL na terça-feira, 24/11 (24/11/2026 foi de fato terça-feira, coerente com a data de publicação), inclusão da cirurgia antiglaucomatosa via angular com goniotomia excisional ou trabeculotomia transluminal, rituximabe para pênfigo vulgar e prazo de até 120 dias para análise dos pedidos de transferência de carteira. Não há data ou número divergente. As quatro ressalvas obrigatórias aparecem integralmente em caveats, e o texto já trata a vigência como não informada e a RN de transferência de carteira como apenas apreciada, recomendando só monitorá-la. Não há linguagem sensacionalista; interpretação e recomendação estão rotuladas. Os detalhes sem trecho literal (números das DUTs, critérios de elegibilidade, CP 165, vedação de carências/CPT) vêm da mesma página oficial, foram marcados como sustentados pelo verificador e parte deles já está sob ressalva explícita; como a recomendação ao leitor (não prometer cobertura imediata, conferir contratos, aguardar a publicação da norma, apenas monitorar a transferência de carteira) não muda com esses detalhes e o texto já adverte que os critérios só se confirmam no texto normativo publicado, trata-se de problema menor: pass_with_warnings, com a correção de estender a ressalva aos itens não cobertos."
+}

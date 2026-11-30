@@ -1,0 +1,30 @@
+{
+  "headline": "Ferramenta de previsão de faltas da healthtech Wellon é apresentada em matéria; resultados não foram informados",
+  "what_happened": "Segundo matéria da Saúde Digital News publicada em 26/11/2026, a healthtech brasileira Wellon oferece o Wellon Pulse, que analisa o histórico de agendamentos para identificar, com antecedência, quais horários e perfis têm maior risco de falta (no-show). De acordo com a mesma matéria, é possível integrar o modelo preditivo do Pulse a canais como o WhatsApp, via Atende e a assistente Letícia. A matéria não informa a data de lançamento do produto. As informações vêm de uma única matéria de caráter de divulgação, sem fonte primária da empresa, foram apenas parcialmente confirmadas e não incluem números de redução de faltas nem casos verificáveis; as capacidades descritas são alegações da própria empresa.",
+  "why_it_matters": "Faltas geram horários ociosos e trabalho de confirmação para a recepção; a lógica de antecipar faltas pelo histórico pode ser aplicada pela própria clínica com seus dados, mesmo sem contratar um produto específico. Recomendação: levantar a taxa de faltas dos últimos 6 a 12 meses, segmentá-la por dia, horário, profissional e tipo de consulta e, se houver interesse em ferramentas do tipo, pedir a dois ou três fornecedores preço, integração, descrição dos dados tratados e resultados documentados, negociando um piloto com medição antes e depois. Como dados de saúde são sensíveis sob a LGPD, é prudente revisar o contrato de tratamento de dados e o aviso de privacidade antes de ativar integrações com WhatsApp, e usar a previsão apenas para priorizar lembretes, nunca para negar ou deslocar horários automaticamente.",
+  "summary": "Matéria de divulgação descreve o Wellon Pulse, ferramenta da healthtech Wellon que, segundo a empresa, prevê faltas a partir do histórico de agendamentos e se integra ao WhatsApp, mas a informação vem de fonte única, sem fonte primária e sem resultados comprovados.",
+  "caveats": [
+    "Não foi encontrada fonte primária da empresa (comunicado ou página do produto) nem cobertura independente; a busca por 'Wellon Pulse' não retornou resultados pertinentes.",
+    "A matéria tem caráter de divulgação da empresa e não apresenta números de redução de faltas nem casos verificáveis; as capacidades descritas são alegações da própria empresa.",
+    "A página indica 'Redação' como assinatura, enquanto os metadados citam outro autor.",
+    "Parcialmente confirmado: A Wellon, healthtech brasileira, oferece o Wellon Pulse, que analisa o histórico de agendamentos para identificar com antecedência horários e perfis com maior risco de falta.",
+    "Parcialmente confirmado: O modelo preditivo do Pulse se integra ao WhatsApp via Atende e a assistente virtual Letícia, com pré-cadastro digital e escuta do paciente pelo módulo Opine.",
+    "A menção a pré-cadastro digital e escuta do paciente pelo módulo Opine não foi confirmada pelos trechos verificados da fonte.",
+    "A matéria não informa a data de lançamento do produto.",
+    "A fonte não informa preço, modelo de contratação, requisitos de integração, quais dados e variáveis o modelo utiliza nem como os dados de pacientes são protegidos."
+  ],
+  "claim_sources": [
+    {
+      "claim": "Segundo a Saúde Digital News (26/11/2026), a healthtech brasileira Wellon oferece o Wellon Pulse, que analisa o histórico de agendamentos para identificar, com antecedência, quais horários e perfis têm maior risco de falta.",
+      "url": "https://saudedigitalnews.com.br/26/11/2026/inteligencia-artificial-substitui-confirmacoes-manuais-e-combate-no-show-na-saude/"
+    },
+    {
+      "claim": "Segundo a mesma matéria, é possível integrar o modelo preditivo do Pulse a canais como o WhatsApp, via Atende e a assistente Letícia.",
+      "url": "https://saudedigitalnews.com.br/26/11/2026/inteligencia-artificial-substitui-confirmacoes-manuais-e-combate-no-show-na-saude/"
+    },
+    {
+      "claim": "A matéria não apresenta números de redução de faltas nem casos verificáveis.",
+      "url": "https://saudedigitalnews.com.br/26/11/2026/inteligencia-artificial-substitui-confirmacoes-manuais-e-combate-no-show-na-saude/"
+    }
+  ]
+}

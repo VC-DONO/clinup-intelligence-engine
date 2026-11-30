@@ -1,0 +1,22 @@
+{
+  "decision": "correct",
+  "problems": [
+    "O número do aviso (nº 72) e a data de publicação (27/11/2026) aparecem em what_happened e no summary como fato direto da ANS, mas só têm suporte na página do Atlas Público (fonte secundária). A pauta oficial da 646ª Reunião da Dicol confirma apenas a aprovação da abertura de audiência pública sobre contratualização, sem número, data de publicação ou data da sessão.",
+    "As caveats expõem detalhes internos do processo de apuração ('a cota de leitura de páginas esgotou', 'bloqueado pelo proxy', 'ferramenta de busca de páginas', 'resumo do pesquisador'), que não informam o leitor e podem confundir. A limitação real é: o texto oficial do aviso no DOU não foi conferido.",
+    "Há redundância nas caveats: a ressalva 'Parcialmente confirmado: A audiência será em 7/12/2026...' repete a primeira caveat, que já diz que data, horário, plataforma e prazo dependem só do Atlas Público.",
+    "A caveat sobre a Consulta Pública nº 170 menciona uma ligação que não aparece no texto publicado; para o leitor, a referência fica sem contexto."
+  ],
+  "contrary_evidence": [],
+  "fragile_assumptions": [
+    "Que a data da sessão (7/12/2026) e o prazo de inscrição (17h de 6/12/2026) estejam corretos: dependem de uma única fonte secundária, sem conferência no DOU, e a recomendação de decidir 'antes do prazo informado' se apoia nesse dado.",
+    "Que o aviso publicado em 27/11/2026 seja de fato o nº 72 e corresponda à audiência aprovada na 646ª Reunião: a ligação entre a pauta oficial e o aviso vem só da fonte secundária.",
+    "Que a futura norma atinja contratos vigentes e exija revisão: o conteúdo da minuta não foi lido (o texto já reconhece isso, o que é adequado)."
+  ],
+  "required_corrections": [
+    "Em what_happened, atribuir também o número do aviso e a data de publicação ao Atlas Público, por exemplo: 'Segundo o site Atlas Público, a ANS publicou em 27/11/2026 o Aviso de Audiência Pública nº 72...'. Manter como fato confirmado pela pauta oficial apenas a aprovação da abertura da audiência pela Diretoria Colegiada em 24/11/2026.",
+    "No summary, deixar claro que número e data da sessão vêm de fonte secundária ainda não conferida no DOU (por exemplo, 'com sessão informada pelo Atlas Público para 7/12/2026').",
+    "Reescrever as caveats para o leitor, sem jargão interno: 'O texto oficial do Aviso nº 72 no DOU de 27/11/2026 não foi conferido; número do aviso, data, horário, plataforma e prazo de inscrição vêm apenas do site Atlas Público.' Remover menções a cota, proxy, ferramenta de leitura e 'resumo do pesquisador'.",
+    "Remover a caveat duplicada 'Parcialmente confirmado: A audiência será em 7/12/2026...' e a menção à Consulta Pública nº 170, ou explicá-la em linguagem acessível como relação não verificada."
+  ],
+  "violated_rule": null
+}

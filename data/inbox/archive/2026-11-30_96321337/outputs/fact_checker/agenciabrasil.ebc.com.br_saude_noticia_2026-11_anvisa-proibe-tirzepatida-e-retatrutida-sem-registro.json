@@ -1,0 +1,131 @@
+{
+  "status": "verified",
+  "published_at_confirmed": "2026-11-26",
+  "date_basis": "A página da Agência Brasil exibe 'Publicado em 26/11/2026 - 12:13' (o metadado da página indicaria outro horário, por isso foi registrada só a data). A fonte primária (texto da Resolução-RE nº 4.622 no Anvisalegis) traz 'PUB D.O.U., 26/11/2026 - Seção 1'; a resolução é datada de 24/11/2026. Ambas dentro da janela.",
+  "updated_at_claimed": null,
+  "substantive_update": null,
+  "event_title": "Anvisa determina apreensão e proíbe tirzepatida (TZ Gold), Retatrutide e GHK-Cu sem registro e lote falsificado de Durateston (RE nº 4.622/2026)",
+  "canonical_event_key": "anvisa-re-4622-2026-apreensao-tirzepatida-retatrutida-durateston",
+  "official_document_id": "Resolução-RE nº 4.622, de 24 de novembro de 2026 (Anvisa/GGFIS), publicada no DOU de 26/11/2026, Seção 1",
+  "regulatory_stage": "publicada e em vigor (medida de fiscalização)",
+  "is_regulatory": true,
+  "central_claims": [
+    {
+      "text": "A Anvisa publicou no DOU de 26/11/2026 a Resolução-RE nº 4.622, de 24/11/2026.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=RES&numeroAto=00004622&seqAto=000&valorAno=2026&orgao=RE/GGFIS/ANVISA/MS&codTipo=&desItem=&desItemFim=&cod_menu=1696&cod_modulo=134&pesquisa=true",
+        "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/anvisa-proibe-tirzepatida-e-retatrutida-sem-registro"
+      ]
+    },
+    {
+      "text": "A resolução determina a apreensão e proíbe comercialização, distribuição, importação, propaganda e uso de TZ Gold (tirzepatida), Retatrutide e GHK-Cu (Ayus Genetics), produtos sem registro de empresa não identificada.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=RES&numeroAto=00004622&seqAto=000&valorAno=2026&orgao=RE/GGFIS/ANVISA/MS&codTipo=&desItem=&desItemFim=&cod_menu=1696&cod_modulo=134&pesquisa=true",
+        "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/anvisa-proibe-tirzepatida-e-retatrutida-sem-registro"
+      ]
+    },
+    {
+      "text": "A retatrutida é medicamento experimental, em fase de pesquisa, sem venda autorizada em nenhum lugar do mundo.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/anvisa-proibe-tirzepatida-e-retatrutida-sem-registro"
+      ]
+    },
+    {
+      "text": "A resolução também determina apreensão e proíbe comercialização, distribuição e uso do lote 999511 de Durateston (testosterona), após a detentora do registro (Aspen Pharma) informar unidades falsificadas no mercado.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=RES&numeroAto=00004622&seqAto=000&valorAno=2026&orgao=RE/GGFIS/ANVISA/MS&codTipo=&desItem=&desItemFim=&cod_menu=1696&cod_modulo=134&pesquisa=true",
+        "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/anvisa-proibe-tirzepatida-e-retatrutida-sem-registro"
+      ]
+    },
+    {
+      "text": "As ações de fiscalização se aplicam a quaisquer pessoas físicas ou jurídicas, inclusive veículos de comunicação.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=RES&numeroAto=00004622&seqAto=000&valorAno=2026&orgao=RE/GGFIS/ANVISA/MS&codTipo=&desItem=&desItemFim=&cod_menu=1696&cod_modulo=134&pesquisa=true",
+        "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/anvisa-proibe-tirzepatida-e-retatrutida-sem-registro"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=RES&numeroAto=00004622&seqAto=000&valorAno=2026&orgao=RE/GGFIS/ANVISA/MS&codTipo=&desItem=&desItemFim=&cod_menu=1696&cod_modulo=134&pesquisa=true",
+      "source_name": "Anvisalegis (Anvisa) - texto da Resolução-RE nº 4.622/2026",
+      "source_type": "primary",
+      "published_at": "2026-11-26",
+      "excerpt": "RESOLUÇÃO-RE Nº 4.622, DE 24 DE NOVEMBRO DE 2026",
+      "locator": "cabeçalho do ato",
+      "supports_or_contradicts": "supports",
+      "independence_group": "anvisa"
+    },
+    {
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=RES&numeroAto=00004622&seqAto=000&valorAno=2026&orgao=RE/GGFIS/ANVISA/MS&codTipo=&desItem=&desItemFim=&cod_menu=1696&cod_modulo=134&pesquisa=true",
+      "source_name": "Anvisalegis (Anvisa) - texto da Resolução-RE nº 4.622/2026",
+      "source_type": "primary",
+      "published_at": "2026-11-26",
+      "excerpt": "Proibição - Comercialização, Distribuição, Importação, Propaganda, Uso",
+      "locator": "Anexo, item 2 (TZ Gold, Retatrutide, GHK-Cu)",
+      "supports_or_contradicts": "supports",
+      "independence_group": "anvisa"
+    },
+    {
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=RES&numeroAto=00004622&seqAto=000&valorAno=2026&orgao=RE/GGFIS/ANVISA/MS&codTipo=&desItem=&desItemFim=&cod_menu=1696&cod_modulo=134&pesquisa=true",
+      "source_name": "Anvisalegis (Anvisa) - texto da Resolução-RE nº 4.622/2026",
+      "source_type": "primary",
+      "published_at": "2026-11-26",
+      "excerpt": "As ações de fiscalização determinadas se aplicam a quaisquer pessoas físicas ou jurídicas",
+      "locator": "Anexo, item 2",
+      "supports_or_contradicts": "supports",
+      "independence_group": "anvisa"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/anvisa-proibe-tirzepatida-e-retatrutida-sem-registro",
+      "source_name": "Agência Brasil (EBC)",
+      "source_type": "secondary",
+      "published_at": "2026-11-26",
+      "excerpt": "A resolução foi publicada nesta quinta-feira (26) no Diário Oficial da União.",
+      "locator": "corpo da matéria",
+      "supports_or_contradicts": "supports",
+      "independence_group": "agencia-brasil"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/anvisa-proibe-tirzepatida-e-retatrutida-sem-registro",
+      "source_name": "Agência Brasil (EBC)",
+      "source_type": "secondary",
+      "published_at": "2026-11-26",
+      "excerpt": "Já a retatrutida é um medicamento experimental, em fase de pesquisa.",
+      "locator": "corpo da matéria",
+      "supports_or_contradicts": "supports",
+      "independence_group": "agencia-brasil"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/anvisa-proibe-tirzepatida-e-retatrutida-sem-registro",
+      "source_name": "Agência Brasil (EBC)",
+      "source_type": "secondary",
+      "published_at": "2026-11-26",
+      "excerpt": "A resolução também prevê a apreensão do Lote 999511 do medicamento Durateston, à base de testosterona.",
+      "locator": "corpo da matéria",
+      "supports_or_contradicts": "supports",
+      "independence_group": "agencia-brasil"
+    }
+  ],
+  "unresolved_conflicts": [],
+  "limitations": [
+    "O texto da resolução foi lido no Anvisalegis, que avisa que 'Este texto não substitui a Publicação Oficial'; a página do DOU (in.gov.br) não foi aberta.",
+    "Para o lote 999511 de Durateston, a resolução proíbe comercialização, distribuição e uso (não cita importação e propaganda, como no item 2); a matéria da Agência Brasil agrupa as proibições sem essa distinção.",
+    "Não foi possível abrir uma segunda reportagem independente (a página do BNews falhou ao carregar); a confirmação vem da fonte primária mais a Agência Brasil.",
+    "O horário de publicação da matéria diverge entre o texto visível (12:13) e o metadado da página; registrou-se apenas a data."
+  ],
+  "relevant_to_audience": true,
+  "relevance_note": "Risco operacional e sanitário direto para clínicas de obesidade, endocrinologia, nutrologia e estética que prescrevem ou aplicam análogos de GLP-1 e testosterona: os produtos não podem ser comprados, usados nem divulgados, e o lote 999511 de Durateston é falsificado, o que exige conferência de estoque.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "A matéria da Agência Brasil (26/11/2026) foi aberta e o link nela citado leva ao texto da Resolução-RE nº 4.622, de 24/11/2026, publicada no DOU de 26/11/2026, Seção 1. O ato confirma a apreensão e a proibição de TZ Gold (tirzepatida), Retatrutide e GHK-Cu (Ayus Genetics), sem registro e de empresa não identificada, e do lote 999511 de Durateston, tratado como falsificação, com ações aplicáveis a quaisquer pessoas físicas ou jurídicas. O número da resolução, que o pesquisador não havia conferido, foi confirmado no texto oficial. Data dentro da janela; fatos centrais confirmados na fonte primária."
+}

@@ -1,0 +1,74 @@
+{
+  "no_material_risk": false,
+  "risks": [
+    {
+      "risk": "Descumprimento dos dois descansos semanais remunerados a partir de 16/12/2026 em clínicas que mantêm escalas 6x1 para recepção, enfermagem, técnicos e apoio.",
+      "supporting_fact": "Segundo o Sindhosp, os dois descansos semanais remunerados deverão ser observados a partir de 16 de dezembro de 2026; a EC 141/2026, promulgada em 16/10/2026, extingue a escala 6x1 e prevê aplicação em até 60 dias (Fenacon).",
+      "mechanism": "Escalas montadas no modelo 6x1 passam a conflitar com a nova regra constitucional; manter o desenho atual após o prazo pode gerar passivo trabalhista (pedidos de horas extras, repousos em dobro) e autuações.",
+      "conditions": "Vale para estabelecimentos com empregados contratados pela CLT em escala 6x1 que não reorganizarem as escalas até o prazo. Não afeta da mesma forma consultórios sem empregados ou que trabalham só com profissionais autônomos ou sócios.",
+      "exposed_profiles": [
+        "Clínicas com equipe CLT em escala 6x1 (recepção, enfermagem, técnicos, limpeza)",
+        "Clínicas e consultórios com atendimento aos sábados",
+        "Laboratórios e clínicas de imagem com funcionamento estendido"
+      ],
+      "severity": "high",
+      "mitigation": "Mapear agora quais funções estão em 6x1, redesenhar escalas e horários de funcionamento antes de 16/12/2026 e validar o novo desenho com assessoria jurídica trabalhista e com a convenção coletiva aplicável."
+    },
+    {
+      "risk": "Aumento de custo de pessoal ou redução de capacidade de atendimento com a jornada menor (42 horas, depois 40) para manter o mesmo horário de funcionamento.",
+      "supporting_fact": "A EC 141/2026 reduz a jornada inicialmente para 42 horas, depois 40, e estabelece dois dias de repouso remunerado por semana.",
+      "mechanism": "Com menos horas por empregado, cobrir a mesma grade de horários exige contratar, pagar horas extras ou reduzir horário/agenda; qualquer das opções pressiona margem ou faturamento.",
+      "conditions": "Mais relevante onde a folha de pagamento é parte grande do custo e onde o horário de atendimento depende de cobertura contínua de equipe. Hipótese: o impacto numérico depende de cada operação e não foi quantificado pelas fontes.",
+      "exposed_profiles": [
+        "Clínicas multiprofissionais de médio porte com equipe de apoio CLT",
+        "Clínicas com horário estendido ou plantão",
+        "Pequenas clínicas com margem apertada"
+      ],
+      "severity": "medium",
+      "mitigation": "Simular a nova grade de horários com a jornada de 42 horas e com a futura de 40 horas, estimar o custo de cada alternativa (contratação, ajuste de agenda, revezamento) e rever preços ou horários com antecedência."
+    },
+    {
+      "risk": "Invalidação do regime 12x36 por horas extras e dobras de plantão.",
+      "supporting_fact": "O Sindhosp alerta para os riscos das horas extras e das dobras de plantão, que podem comprometer a validade desse regime (12x36).",
+      "mechanism": "Se o regime 12x36 for descaracterizado pela prática habitual de horas extras e dobras, o estabelecimento pode ser condenado a pagar como extras as horas acima da jornada comum.",
+      "conditions": "Somente para estabelecimentos que adotam 12x36 e que recorrem a dobras e horas extras para cobrir faltas ou a reorganização das escalas.",
+      "exposed_profiles": [
+        "Clínicas com plantão e equipe de enfermagem em 12x36",
+        "Hospitais-dia e clínicas de procedimentos com funcionamento prolongado"
+      ],
+      "severity": "medium",
+      "mitigation": "Controlar e limitar dobras e horas extras no 12x36, revisar a base de pessoal para cobrir ausências sem dobras e conferir com assessoria jurídica a validade do regime diante das novas regras."
+    },
+    {
+      "risk": "Erros de cálculo na folha e em bancos de horas após a mudança de jornada e do divisor de horas.",
+      "supporting_fact": "O Sindhosp informa que bancos de horas devem ser avaliados, respeitando-se os limites legais, e menciona a mudança do divisor na jornada semanal de 42 horas de 220 para 210.",
+      "mechanism": "Bancos de horas e regimes de compensação desenhados para a jornada antiga, e o cálculo de hora (salário-hora, horas extras) com divisor desatualizado, podem gerar pagamentos a menor e passivo trabalhista.",
+      "conditions": "Para empregadores com banco de horas, compensação de jornada ou empregados remunerados com base em salário mensal cujo valor-hora entra em horas extras e adicionais. A forma de aplicação do divisor não pôde ser confirmada como orientação definitiva.",
+      "exposed_profiles": [
+        "Clínicas com banco de horas ou acordos de compensação",
+        "Clínicas que terceirizam a folha para contabilidade sem revisão dos parâmetros"
+      ],
+      "severity": "medium",
+      "mitigation": "Pedir à contabilidade ou ao departamento pessoal que revise parâmetros de folha (divisor, jornada contratual), saldos e regras dos bancos de horas, e formalize ajustes contratuais e coletivos com orientação jurídica."
+    },
+    {
+      "risk": "Desalinhamento com a convenção coletiva por mudanças ainda em negociação (aditamentos).",
+      "supporting_fact": "O Sindhosp informa acompanhamento de possíveis aditamentos às convenções coletivas e orienta revisar instrumentos coletivos sem aguardar o desfecho das ações judiciais em curso.",
+      "mechanism": "Ajustes feitos sem considerar aditamentos posteriores da convenção podem exigir retrabalho ou ficar em desacordo com a norma coletiva; esperar a solução judicial pode deixar a clínica fora do prazo.",
+      "conditions": "Aplica-se diretamente à base representada pelo Sindhosp (estabelecimentos de saúde do estado de São Paulo); em outros estados depende das convenções e sindicatos locais, não verificados.",
+      "exposed_profiles": [
+        "Clínicas, consultórios com empregados e laboratórios no estado de São Paulo",
+        "Clínicas em outros estados sujeitas a convenções coletivas próprias"
+      ],
+      "severity": "low",
+      "mitigation": "Acompanhar comunicados do sindicato patronal e laboral da categoria, documentar as mudanças de escala adotadas e revisá-las quando houver aditamento à convenção."
+    }
+  ],
+  "cannot_conclude": [
+    "Não foi possível confirmar se a orientação sobre o divisor 220→210 é definitiva ou ainda está em análise jurídica.",
+    "As ações judiciais em curso citadas pelo Sindhosp não foram identificadas; não é possível avaliar se podem suspender ou alterar a aplicação da EC 141/2026.",
+    "O texto oficial da EC 141/2026 não foi consultado; prazos de transição para a jornada de 40 horas e eventuais exceções setoriais não foram verificados.",
+    "Não há dados para quantificar o impacto de custo para clínicas de diferentes portes e especialidades.",
+    "Não foi verificado como as convenções coletivas de outros estados tratarão a adaptação."
+  ]
+}

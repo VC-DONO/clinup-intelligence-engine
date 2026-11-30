@@ -1,0 +1,63 @@
+{
+  "category": "Tecnologia e IA",
+  "management_areas": [
+    "Tecnologia e prontuário eletrônico",
+    "Operações e produtividade do atendimento",
+    "Proteção de dados (LGPD) e contratos com fornecedores",
+    "Qualidade e segurança do registro clínico"
+  ],
+  "audience_profiles": [
+    "Clínica médica",
+    "Clínica com equipe",
+    "Clínica multiprofissional",
+    "Clínica em expansão",
+    "Rede/grupo"
+  ],
+  "specialties": [
+    "Medicina (atendimento médico em geral)",
+    "Pronto atendimento e urgência"
+  ],
+  "regions": [
+    "Brasil"
+  ],
+  "decision": "evaluate_opportunity",
+  "justification": "Fato (fonte secundária única, Saúde Digital News, 25/11/2026, com afirmações apenas parcialmente confirmadas): a plataforma brasileira IntelliDoctor.ai opera desde fevereiro de 2026 em todas as salas e turnos do pronto-socorro do Hospital São Camilo, teria apoiado cerca de 2 mil atendimentos conduzidos por 30 médicos, com mediana da jornada clínica abaixo de 7 minutos contra referência institucional de 13 minutos, e a decisão permanece com o médico, que revisa, ajusta ou descarta as sugestões. Interpretação: o caso reforça que IA de apoio à documentação clínica já está em uso real no Brasil e pode reduzir tempo de registro, mas os números são autodeclarados, sem metodologia publicada, e vêm de pronto-socorro hospitalar, contexto diferente do consultório e da clínica ambulatorial. Recomendação: não há prazo, obrigação nem risco imediato que justifique agir agora; o adequado é avaliar a oportunidade com linha de base própria e piloto controlado, tratando como pré-requisitos a revisão obrigatória do conteúdo gerado e a adequação à LGPD no contrato com fornecedores.",
+  "actions": [
+    "Imediato: registrar quanto tempo a equipe gasta com documentação por atendimento (amostra de alguns dias) e identificar os principais gargalos do prontuário atual.",
+    "Em 7 dias: levantar 2 ou 3 fornecedores de IA de documentação clínica e pedir, por escrito, a metodologia dos indicadores que divulgam, a integração com o prontuário usado pela clínica, o local de armazenamento dos dados, os subcontratados e se os dados são usados para treinar modelos.",
+    "Em 7 dias: estimar o valor potencial com fórmula, não com o número divulgado: horas liberadas por mês = (tempo atual de documentação por atendimento - tempo com IA medido no piloto) x atendimentos por mês / 60; exemplo explicitamente hipotético: (6 - 4 min) x 600 atendimentos / 60 = 20 horas por mês, a comparar com o custo mensal da ferramenta.",
+    "Em 30 dias: se houver fornecedor adequado, fazer piloto com poucos profissionais voluntários, com critérios de sucesso definidos antes (tempo de registro, completude do prontuário, satisfação) e protocolo de revisão obrigatória antes de assinar cada registro.",
+    "Em 30 dias: antes de qualquer contratação, formalizar contrato com cláusulas de proteção de dados (papéis no tratamento, retenção, vedação de uso secundário, incidentes), cláusula de saída e revisão da comunicação de privacidade aos pacientes.",
+    "Após o piloto: fazer auditoria amostral de prontuários gerados com apoio de IA para verificar imprecisões antes de ampliar o uso."
+  ],
+  "indicators": [
+    "Tempo médio de documentação por atendimento antes e durante o piloto",
+    "Percentual de registros sugeridos pela IA que foram ajustados ou descartados pelo profissional",
+    "Taxa de imprecisões encontradas na auditoria amostral de prontuários",
+    "Satisfação dos profissionais participantes do piloto",
+    "Custo mensal da ferramenta por atendimento comparado às horas liberadas"
+  ],
+  "data_needed": [
+    "Linha de base própria da clínica: tempo de documentação por atendimento e volume mensal de atendimentos",
+    "Metodologia e dados auditáveis dos indicadores divulgados (2 mil atendimentos, mediana abaixo de 7 minutos contra 13, mais de 40% de conteúdo adicional na História da Doença Atual, nota 4,3)",
+    "Preço, modelo de contratação e disponibilidade da IntelliDoctor.ai ou de soluções similares para clínicas e consultórios",
+    "Informações de integração com o prontuário eletrônico usado pela clínica",
+    "Política de tratamento de dados do fornecedor: armazenamento, subcontratados, retenção e uso para treinamento",
+    "Comunicado do Hospital São Camilo, da Hexa ou da IntelliDoctor.ai que confirme os resultados de forma independente"
+  ],
+  "assumptions": [
+    "A clínica tem volume de atendimentos e carga de documentação suficientes para que redução de tempo de registro gere valor; em consultórios de baixo volume o ganho pode não compensar o custo.",
+    "Ganhos relatados em pronto-socorro hospitalar não se transferem automaticamente para atendimento ambulatorial; isso é hipótese a testar no piloto.",
+    "Existe no mercado ferramenta compatível com o prontuário da clínica; não há informação verificada sobre isso no dossiê.",
+    "Os números da matéria são autodeclarados e podem ter origem em release institucional; foram tratados como indício, não como resultado esperado."
+  ],
+  "uncertainty": "high",
+  "scores": {
+    "management_impact": 3,
+    "urgency": 1,
+    "audience_relevance": 3,
+    "evidence_strength": 2,
+    "practical_utility": 3,
+    "strategic_novelty": 2
+  }
+}
