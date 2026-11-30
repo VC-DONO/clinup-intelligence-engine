@@ -1,0 +1,14 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [],
+  "mismatched_dates_or_numbers": [
+    "Detalhe menor nas evidências, sem efeito no texto final: a Risk & Insurance fala em alta de 1,35 ponto percentual no Brasil, enquanto 11,1% contra 9,7% (Legismap) dá 1,4 ponto; provável arredondamento. O texto final não cita a variação em pontos.",
+    "O período de divulgação do relatório ('outubro' no título; 'entre outubro e o início de novembro de 2026' no corpo) é inferido das datas das coberturas (Risk & Insurance em 2026-10-19 e Legismap em 2026-11-04), e não de um trecho que traga a data de lançamento. É compatível com as evidências."
+  ],
+  "omitted_caveats": [
+    "A ressalva obrigatória sobre os números da ANS (38,9 milhões de beneficiários) e da Lockton (R$ 206 para R$ 403) não aparece nas ressalvas, mas essas afirmações sem evidência foram retiradas do texto final; a omissão não é material."
+  ],
+  "sensational_language": [],
+  "required_corrections": [],
+  "justification": "As afirmações factuais do texto final batem com os registros de evidência: 11,1% para o Brasil em 2027 (NC News e Legismap), comparação com 9,7% em 2026 (Legismap), recuo da média global de 9,8% para 9% (Legismap e Risk & Insurance) e a ressalva de que a projeção não é reajuste automático (NC News). As afirmações sem evidência sobre a ANS e a Lockton foram retiradas. As ressalvas materiais estão presentes: o relatório original não foi aberto, a divulgação foi anterior à janela, a divergência na data do Legismap e o fato de a projeção ser tendência de custo, não índice de reajuste. A seção why_it_matters separa interpretação, hipótese e recomendação, e o tom é sóbrio. Os pontos restantes são menores e não mudam a decisão do leitor."
+}

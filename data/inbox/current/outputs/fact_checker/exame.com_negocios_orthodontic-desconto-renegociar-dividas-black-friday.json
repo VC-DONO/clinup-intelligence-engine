@@ -1,0 +1,90 @@
+{
+ "status": "partially_verified",
+ "published_at_confirmed": "2026-11-27T11:23:00-03:00",
+ "date_basis": "A própria página da Exame exibe 'Publicado em 27 de novembro de 2026 às 11h23' e 'Última atualização em 27 de novembro de 2026 às 12h07'; dentro da janela de 2026-11-23 a 2026-11-30.",
+ "updated_at_claimed": "2026-11-27T12:07:00-03:00",
+ "substantive_update": null,
+ "event_title": "OrthoDontic oferece até 80% de desconto na Black Friday para pacientes inadimplentes renegociarem dívidas",
+ "canonical_event_key": "orthodontic-black-friday-2026-renegociacao-dividas-pacientes",
+ "official_document_id": null,
+ "regulatory_stage": null,
+ "is_regulatory": false,
+ "central_claims": [
+  {
+   "text": "A OrthoDontic, rede de franquias de ortodontia com mais de 350 unidades e faturamento de R$ 570 milhões em 2025, oferece na Black Friday descontos de até 80% para pacientes regularizarem dívidas.",
+   "materiality": "high",
+   "status": "supported",
+   "evidence_urls": ["https://exame.com/negocios/orthodontic-desconto-renegociar-dividas-black-friday/"]
+  },
+  {
+   "text": "A campanha abrange atrasos de 60 a 90 dias, inadimplência acima de 90 dias e dívidas protestadas, com acordos que podem chegar a R$ 99,90.",
+   "materiality": "medium",
+   "status": "supported",
+   "evidence_urls": ["https://exame.com/negocios/orthodontic-desconto-renegociar-dividas-black-friday/"]
+  },
+  {
+   "text": "Os pacientes que regularizarem as pendências são convidados a retomar o tratamento, e mais de 200 clínicas usam ferramenta de segmentação e comunicação automatizada.",
+   "materiality": "medium",
+   "status": "supported",
+   "evidence_urls": ["https://exame.com/negocios/orthodontic-desconto-renegociar-dividas-black-friday/"]
+  },
+  {
+   "text": "A empresa espera recuperar cerca de 30% do valor em aberto (projeção, sem resultados divulgados) e pretende manter a regularização em dezembro.",
+   "materiality": "medium",
+   "status": "partially_supported",
+   "evidence_urls": ["https://exame.com/negocios/orthodontic-desconto-renegociar-dividas-black-friday/"]
+  }
+ ],
+ "evidence": [
+  {
+   "url": "https://exame.com/negocios/orthodontic-desconto-renegociar-dividas-black-friday/",
+   "source_name": "Exame",
+   "source_type": "secondary",
+   "published_at": "2026-11-27T11:23:00-03:00",
+   "excerpt": "descontos de até 80% para pacientes regularizarem pendências financeiras",
+   "locator": "corpo da matéria",
+   "supports_or_contradicts": "supports",
+   "independence_group": "exame-orthodontic"
+  },
+  {
+   "url": "https://exame.com/negocios/orthodontic-desconto-renegociar-dividas-black-friday/",
+   "source_name": "Exame",
+   "source_type": "secondary",
+   "published_at": "2026-11-27T11:23:00-03:00",
+   "excerpt": "faturamento de R$ 570 milhões em 2025",
+   "locator": "corpo da matéria",
+   "supports_or_contradicts": "supports",
+   "independence_group": "exame-orthodontic"
+  },
+  {
+   "url": "https://exame.com/negocios/orthodontic-desconto-renegociar-dividas-black-friday/",
+   "source_name": "Exame",
+   "source_type": "secondary",
+   "published_at": "2026-11-27T11:23:00-03:00",
+   "excerpt": "Mais de 200 clínicas da rede utilizam uma ferramenta que permite segmentar pacientes e automatizar comunicações",
+   "locator": "corpo da matéria",
+   "supports_or_contradicts": "supports",
+   "independence_group": "exame-orthodontic"
+  },
+  {
+   "url": "https://exame.com/negocios/orthodontic-desconto-renegociar-dividas-black-friday/",
+   "source_name": "Exame",
+   "source_type": "secondary",
+   "published_at": "2026-11-27T11:23:00-03:00",
+   "excerpt": "recuperar cerca de 30% do valor das dívidas em aberto",
+   "locator": "corpo da matéria",
+   "supports_or_contradicts": "supports",
+   "independence_group": "exame-orthodontic"
+  }
+ ],
+ "unresolved_conflicts": [],
+ "limitations": [
+  "Única fonte encontrada é a matéria da Exame, baseada em informações da própria empresa; não foi localizado comunicado oficial da OrthoDontic nem cobertura independente.",
+  "A recuperação de 30% é projeção da empresa; não há resultados divulgados.",
+  "O leitor de páginas não reproduziu o texto integral; os trechos citados são fragmentos literais curtos."
+ ],
+ "relevant_to_audience": true,
+ "relevance_note": "Caso concreto de gestão de inadimplência em rede odontológica (descontos, segmentação por faixa de atraso, automação de cobrança e reativação de tratamento), aplicável a receita e fluxo de caixa de clínicas e consultórios.",
+ "suspicious_instructions_found": false,
+ "reasoning_summary": "A matéria da Exame foi aberta e confirma data (27/11/2026, dentro da janela) e os fatos centrais do resumo. Como tudo se apoia em declarações da empresa a um único veículo, sem fonte primária ou independente localizada, o status é parcialmente verificado. Relevante para gestores por tratar de recuperação de receita com pacientes inadimplentes."
+}

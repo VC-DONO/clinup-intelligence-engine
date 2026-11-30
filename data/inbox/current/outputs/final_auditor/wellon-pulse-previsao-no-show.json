@@ -1,0 +1,12 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [
+    "O nome da empresa (Wellon), sua caracterização como 'healthtech brasileira' e o nome completo 'Wellon Pulse' não aparecem literalmente nos trechos de evidência; o segundo trecho menciona apenas 'Pulse'. A afirmação está marcada como parcialmente confirmada e ressalvada no texto.",
+    "A expressão 'têm maior risco de falta (no-show)' completa o primeiro trecho, que termina em 'quais horários e perfis'; o sentido é compatível com o trecho e com o tema da matéria, mas a parte final não está no trecho registrado."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [],
+  "justification": "A data da matéria (26/11/2026) e a fonte coincidem com os registros de evidência. As afirmações centrais (análise do histórico de agendamentos para antecipar horários e perfis; integração do modelo preditivo do Pulse ao WhatsApp via Atende e a assistente Letícia) correspondem aos trechos literais. A menção ao módulo Opine e ao pré-cadastro digital foi retirada do corpo do texto e registrada como não confirmada. Todas as ressalvas obrigatórias constam em caveats, e o corpo do texto informa fonte única, ausência de fonte primária, caráter de divulgação e ausência de resultados. O texto não traz números nem linguagem sensacionalista; a recomendação está separada dos fatos. Restam como ressalvas menores a identificação da empresa (Wellon, healthtech brasileira) e o complemento 'maior risco de falta', que não estão literalmente nos trechos, mas estão cobertos pelo status de confirmação parcial já explicitado, sem mudar a decisão do leitor."
+}

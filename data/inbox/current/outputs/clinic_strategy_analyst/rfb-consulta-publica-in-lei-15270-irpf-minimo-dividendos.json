@@ -1,0 +1,69 @@
+{
+  "category": "Tributos",
+  "management_areas": [
+    "Planejamento tributário dos sócios",
+    "Política de distribuição de lucros e pró-labore",
+    "Rotinas contábeis e fiscais da clínica (retenção na fonte)",
+    "Fluxo de caixa dos sócios",
+    "Governança societária"
+  ],
+  "audience_profiles": [
+    "Clínica com equipe",
+    "Clínica em expansão",
+    "Rede/grupo",
+    "Clínica médica",
+    "Clínica odontológica",
+    "Clínica multiprofissional"
+  ],
+  "specialties": [
+    "Medicina",
+    "Odontologia",
+    "Multiprofissional"
+  ],
+  "regions": [
+    "Brasil"
+  ],
+  "decision": "prepare",
+  "justification": "Fato: a Receita Federal abriu consulta pública sobre minuta de Instrução Normativa que regulamenta a tributação mínima do IRPF das altas rendas (rendimentos anuais acima de R$ 600 mil, alíquota progressiva até 10% a partir de base de R$ 1,2 milhão) e a tributação de lucros e dividendos, inclusive a retenção de IRRF sobre dividendos pagos a residentes acima do limite mensal legal, com base na Lei nº 15.270/2025; contribuições vão de 27/11 a 09/12/2026. Interpretação: o tema afeta diretamente sócios de clínicas que recebem a maior parte da remuneração como lucros distribuídos e cria uma rotina de retenção para a clínica como fonte pagadora. Recomendação: preparar, e não agir de forma estrutural agora, porque o texto ainda é minuta, a vigência não foi informada nas evidências e pontos centrais (limite mensal de retenção, funcionamento do redutor, tratamento por regime tributário) não puderam ser conferidos. O único prazo concreto é o da consulta pública, que é opcional e vale principalmente para quem quiser contribuir via contador ou entidade de classe.",
+  "actions": [
+    "Imediato: avisar o contador da clínica sobre a consulta pública e pedir leitura da minuta da IN e do texto da Lei nº 15.270/2025, com atenção ao limite mensal de retenção na fonte, ao redutor para dividendos e à data de vigência.",
+    "Imediato (até 09/12/2026, opcional): se houver dúvida prática relevante, consolidar perguntas da clínica e enviá-las pelo canal oficial indicado na página da Receita Federal, diretamente ou por meio de entidade de classe ou contador; conferir o canal na página oficial, pois ele foi apenas parcialmente confirmado.",
+    "7 dias: levantar, por sócio, os lucros distribuídos e as retiradas (pró-labore) dos últimos 12 meses, com a periodicidade mensal das distribuições.",
+    "7 dias: identificar quais sócios têm soma de rendimentos anuais próxima ou acima de R$ 600 mil e quais recebem distribuições mensais que podem superar o limite legal de retenção, depois que o contador conferir esse limite na lei.",
+    "30 dias: pedir ao contador uma simulação por sócio. Fórmula de referência a ser validada pelo contador: imposto mínimo adicional estimado = max(0, alíquota mínima aplicável sobre a base de cálculo − IRPF já devido − redutor para dividendos). Exemplo explicitamente hipotético: um sócio com base de cálculo de R$ X e IRPF já devido de R$ Y terá adicional = alíquota(X) × X − Y − redutor, se positivo; os valores reais dependem da lei e da IN final.",
+    "30 dias: desenhar com a contabilidade a rotina de controle mensal das distribuições por sócio e de retenção e recolhimento do IRRF, para ser ativada conforme a IN definitiva.",
+    "Até a publicação da IN final: não fazer reorganização societária nem mudar a forma de remuneração com base apenas na minuta; acompanhar a publicação da IN e revisar a simulação quando sair o texto definitivo."
+  ],
+  "indicators": [
+    "Publicação da Instrução Normativa definitiva e sua data de vigência",
+    "Diferenças entre a minuta e a IN final nos pontos de redutor, retenção na fonte e exclusões",
+    "Número de sócios da clínica com soma de rendimentos anuais acima de R$ 600 mil",
+    "Valor mensal distribuído por sócio em relação ao limite legal de retenção",
+    "Imposto adicional estimado por sócio na simulação versus o apurado na declaração seguinte",
+    "Contribuição à consulta pública enviada dentro do prazo (sim/não), se a clínica decidir participar"
+  ],
+  "data_needed": [
+    "Valor do limite mensal de lucros e dividendos para retenção na fonte, conforme o texto da Lei nº 15.270/2025",
+    "Texto integral da minuta da IN, especialmente as regras do redutor para dividendos e as exclusões da base de cálculo",
+    "Data de vigência e ano-calendário de aplicação das regras",
+    "Se há tratamento diferente conforme o regime tributário da clínica (Simples Nacional, lucro presumido, lucro real)",
+    "Histórico de distribuições de lucros e pró-labore por sócio nos últimos 12 meses",
+    "Demais rendimentos de cada sócio como pessoa física, para estimar a soma anual",
+    "Canal oficial e número da consulta pública, conferidos na página da Receita Federal"
+  ],
+  "assumptions": [
+    "Hipótese: parte relevante dos sócios de clínicas médicas e odontológicas de maior porte recebe a remuneração principalmente como lucros distribuídos e pode ultrapassar R$ 600 mil de rendimentos anuais.",
+    "Hipótese: clínicas pequenas e profissionais com renda abaixo de R$ 600 mil anuais tendem a ser pouco afetados pela tributação mínima, mas podem ser alcançados pela retenção na fonte se distribuírem valores mensais acima do limite legal.",
+    "Hipótese: a IN final manterá a estrutura geral da minuta (tributação mínima, redutor, retenção na fonte), ainda que com ajustes de detalhe.",
+    "Interpretação: a retenção de IRRF sobre dividendos exige controle mensal por sócio, o que aumenta a carga operacional da contabilidade da clínica."
+  ],
+  "uncertainty": "medium",
+  "scores": {
+    "management_impact": 4,
+    "urgency": 2,
+    "audience_relevance": 3,
+    "evidence_strength": 3,
+    "practical_utility": 4,
+    "strategic_novelty": 2
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "no_material_risk": false,
+  "risks": [
+    {
+      "risk": "Aumento da carga de IRPF para sócios de clínicas e consultórios com renda anual elevada, sujeitos à tributação mínima das altas rendas.",
+      "supporting_fact": "Fato: a minuta de IN regulamenta a tributação mínima do IRPF prevista na Lei nº 15.270/2025, que alcança pessoas físicas residentes cuja soma dos rendimentos no ano-calendário, observadas as exclusões previstas em lei, supere R$ 600 mil, com alíquota progressiva que chega a 10% quando a base de cálculo é igual ou superior a R$ 1,2 milhão.",
+      "mechanism": "Interpretação: profissionais de saúde que recebem parte relevante da remuneração como lucros e dividendos da própria clínica podem ter rendimentos somados acima do limite legal; nesse caso, passam a apurar o imposto mínimo, o que tende a reduzir a vantagem da distribuição de lucros frente a outras formas de remuneração.",
+      "conditions": "Só se aplica a quem, como pessoa física residente, tiver soma de rendimentos no ano-calendário acima de R$ 600 mil após as exclusões legais; o efeito efetivo depende do redutor para dividendos e das regras finais da IN, ainda em consulta pública. Não alcança, em regra, profissionais e sócios com renda abaixo desse patamar.",
+      "exposed_profiles": [
+        "Médicos, dentistas e outros profissionais sócios de clínicas de maior faturamento que distribuem lucros relevantes",
+        "Sócios de clínicas multiprofissionais e grupos com várias unidades"
+      ],
+      "severity": "medium",
+      "mitigation": "Recomendação: revisar com contador a projeção de rendimentos anuais dos sócios e a política de distribuição de lucros e pró-labore; acompanhar a versão final da IN antes de mudar a estrutura de remuneração."
+    },
+    {
+      "risk": "Nova obrigação de retenção de IRRF sobre lucros e dividendos pagos a sócios residentes, com efeito no caixa dos sócios e risco de erro operacional da clínica como fonte pagadora.",
+      "supporting_fact": "Fato: a minuta trata da retenção do Imposto sobre a Renda na Fonte (IRRF) sobre lucros e dividendos pagos a residentes acima do limite mensal legal.",
+      "mechanism": "Interpretação: a clínica que distribuir lucros acima do limite mensal a um mesmo sócio precisaria reter e recolher o imposto, o que exige controle mensal das distribuições, ajuste de rotinas contábeis e pode reduzir o valor líquido recebido pelo sócio no mês. Falhas de controle podem gerar pendências fiscais para a pessoa jurídica.",
+      "conditions": "Depende de a clínica distribuir lucros mensais a um mesmo sócio acima do limite legal (valor não conferido no texto da lei nesta verificação) e do formato final da IN. Clínicas com distribuições baixas ou esporádicas tendem a ser menos afetadas.",
+      "exposed_profiles": [
+        "Clínicas e consultórios constituídos como pessoa jurídica que distribuem lucros mensalmente aos sócios",
+        "Gestores administrativos e financeiros responsáveis pelos pagamentos aos sócios"
+      ],
+      "severity": "medium",
+      "mitigation": "Recomendação: mapear com a contabilidade a periodicidade e os valores das distribuições por sócio, conferir o limite mensal no texto da Lei nº 15.270/2025 e preparar a rotina de retenção conforme a IN definitiva."
+    },
+    {
+      "risk": "Decisões tomadas com base na minuta podem ficar desatualizadas, pois o texto ainda está em consulta pública.",
+      "supporting_fact": "Fato: a Receita Federal abriu consulta pública sobre a minuta, com contribuições de 27 de novembro a 9 de dezembro de 2026; a IN ainda não foi publicada.",
+      "mechanism": "Interpretação: ajustes societários ou de remuneração feitos agora podem não corresponder às regras finais, gerando retrabalho ou custo; ao mesmo tempo, o prazo curto de contribuição limita a participação do setor.",
+      "conditions": "Ocorre se a versão final da IN diferir da minuta em pontos relevantes (redutor, retenção, exclusões).",
+      "exposed_profiles": [
+        "Clínicas e sócios que planejam reorganização societária ou mudança na forma de remuneração no curto prazo"
+      ],
+      "severity": "low",
+      "mitigation": "Recomendação: tratar a minuta como sinalização, não como regra definitiva; se houver interesse, enviar contribuições por meio de entidade de classe ou contador dentro do prazo e aguardar a publicação da IN para decisões estruturais."
+    }
+  ],
+  "cannot_conclude": [
+    "Valor do limite mensal de lucros e dividendos para retenção na fonte: não foi conferido no texto da Lei nº 15.270/2025.",
+    "Funcionamento detalhado do redutor para dividendos e quanto ele atenua a tributação mínima para sócios de clínicas: o texto da minuta não foi lido diretamente.",
+    "Se há tratamento diferente conforme o regime tributário da clínica (Simples Nacional, lucro presumido, lucro real): não consta nas evidências.",
+    "Data de vigência e ano-calendário de aplicação das regras da IN: não informados nas evidências.",
+    "Impacto da tributação de dividendos pagos ao exterior: as evidências não permitem avaliar se é relevante para clínicas; parece restrito a sócios não residentes."
+  ]
+}

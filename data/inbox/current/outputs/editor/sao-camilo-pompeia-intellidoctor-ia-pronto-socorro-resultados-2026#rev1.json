@@ -1,0 +1,43 @@
+{
+  "headline": "Matéria relata resultados de IA de apoio à documentação no pronto-socorro do Hospital São Camilo, com números não auditados",
+  "what_happened": "Segundo matéria da Saúde Digital News publicada em 25/11/2026, a plataforma brasileira IntelliDoctor.ai opera desde fevereiro de 2026 em todas as salas e turnos do pronto-socorro do Hospital São Camilo, tendo apoiado cerca de 2 mil atendimentos conduzidos por 30 médicos; a fonte não deixa claro o período exato a que se referem os números. A mesma matéria informa que a mediana da jornada clínica completa dentro do sistema ficou abaixo de 7 minutos e que a decisão permanece com o médico, que revisa, ajusta ou descarta as sugestões. A matéria também cita avaliação média de 4,3 em 5, mais de 40% de conteúdo adicional na História da Doença Atual e uma referência institucional de 13 minutos, dados que não foram conferidos em trecho literal da fonte. Os números são autodeclarados, sem metodologia publicada nem auditoria independente, e vêm de uma única fonte.",
+  "why_it_matters": "Interpretação: o caso indica que IA de apoio à documentação clínica já está em uso real no Brasil, mas os resultados se referem a um pronto-socorro hospitalar e não podem ser tomados como esperados para clínicas e consultórios. Recomendação: quem avalia ferramentas desse tipo deve medir antes o tempo de documentação por atendimento da própria clínica, pedir ao fornecedor a metodologia dos indicadores e fazer um piloto com critérios definidos. Também é prudente exigir revisão obrigatória do texto gerado antes de assinar o registro e cláusulas de proteção de dados (LGPD) no contrato, já que a ferramenta trata dados sensíveis de saúde.",
+  "summary": "Matéria da Saúde Digital News relata que a IA IntelliDoctor.ai apoiou cerca de 2 mil atendimentos no pronto-socorro do Hospital São Camilo, com indicadores autodeclarados e ainda não confirmados de forma independente.",
+  "caveats": [
+    "Só a matéria da Saúde Digital News foi aberta; uma busca não encontrou comunicado do Hospital São Camilo, da Hexa ou da IntelliDoctor.ai nem outra cobertura independente.",
+    "Os números (2 mil atendimentos, 30 médicos, nota 4,3, +40% de HDA, mediana abaixo de 7 minutos contra 13) são dados autodeclarados pelas empresas e pelo hospital, sem metodologia publicada nem auditoria independente.",
+    "A matéria tem tom de divulgação institucional (publicada pela 'Redação'), possivelmente baseada em release.",
+    "Parcialmente confirmado: A plataforma brasileira IntelliDoctor.ai, levada ao hospital pela Hexa (provedora de TI), opera desde fevereiro de 2026 em todas as salas e turnos do pronto-socorro do Hospital São Camilo.",
+    "Parcialmente confirmado: A ferramenta apoiou cerca de 2 mil atendimentos conduzidos por 30 médicos, com avaliação média de 4,3 em 5.",
+    "Parcialmente confirmado: A História da Doença Atual passou a ter mais de 40% de conteúdo adicional e a mediana da jornada clínica ficou abaixo de 7 minutos, contra referência institucional de 13 minutos.",
+    "Parcialmente confirmado: A decisão clínica permanece com o médico, que revisa, ajusta ou descarta as sugestões da IA.",
+    "A operação começou em fevereiro de 2026, mas a fonte não deixa claro o período exato a que se referem os números divulgados.",
+    "A avaliação média de 4,3, o acréscimo de mais de 40% na História da Doença Atual e a referência de 13 minutos são citados pela matéria, mas não foram conferidos em trecho literal da fonte.",
+    "A fonte não informa se a referência institucional de 13 minutos e a mediana abaixo de 7 minutos medem o mesmo escopo; não é possível concluir redução de tempo atribuível à IA.",
+    "Maior volume de texto na História da Doença Atual não comprova melhora de qualidade ou precisão do registro.",
+    "O caso é de pronto-socorro hospitalar; não é possível concluir se os ganhos relatados se repetem em clínicas e consultórios ambulatoriais.",
+    "A matéria não traz dados sobre erros ou sugestões descartadas pela IA, impacto em desfechos clínicos, custo, modelo de contratação ou forma de tratamento e armazenamento dos dados."
+  ],
+  "claim_sources": [
+    {
+      "claim": "Desde fevereiro de 2026, a plataforma IntelliDoctor.ai opera em todas as salas e turnos do pronto-socorro do Hospital São Camilo.",
+      "url": "https://saudedigitalnews.com.br/25/11/2026/em-seis-meses-ia-do-hospital-sao-camilo-acompanhou-2-mil-atendimentos-e-transformou-prontuarios-em-inteligencia-de-gestao/"
+    },
+    {
+      "claim": "A ferramenta apoiou cerca de 2 mil atendimentos conduzidos por 30 médicos.",
+      "url": "https://saudedigitalnews.com.br/25/11/2026/em-seis-meses-ia-do-hospital-sao-camilo-acompanhou-2-mil-atendimentos-e-transformou-prontuarios-em-inteligencia-de-gestao/"
+    },
+    {
+      "claim": "A mediana da jornada clínica completa dentro do sistema ficou abaixo de 7 minutos.",
+      "url": "https://saudedigitalnews.com.br/25/11/2026/em-seis-meses-ia-do-hospital-sao-camilo-acompanhou-2-mil-atendimentos-e-transformou-prontuarios-em-inteligencia-de-gestao/"
+    },
+    {
+      "claim": "A decisão permanece com o médico, que revisa, ajusta ou descarta as sugestões.",
+      "url": "https://saudedigitalnews.com.br/25/11/2026/em-seis-meses-ia-do-hospital-sao-camilo-acompanhou-2-mil-atendimentos-e-transformou-prontuarios-em-inteligencia-de-gestao/"
+    },
+    {
+      "claim": "A matéria cita avaliação média de 4,3 em 5, mais de 40% de conteúdo adicional na História da Doença Atual e referência institucional de 13 minutos (não conferidos em trecho literal).",
+      "url": "https://saudedigitalnews.com.br/25/11/2026/em-seis-meses-ia-do-hospital-sao-camilo-acompanhou-2-mil-atendimentos-e-transformou-prontuarios-em-inteligencia-de-gestao/"
+    }
+  ]
+}

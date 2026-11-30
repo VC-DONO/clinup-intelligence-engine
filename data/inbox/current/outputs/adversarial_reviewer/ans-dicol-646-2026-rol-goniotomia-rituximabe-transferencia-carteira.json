@@ -1,0 +1,17 @@
+{
+  "decision": "keep",
+  "problems": [
+    "Detalhes de elegibilidade ('catarata', 'glaucoma primário de ângulo aberto controlado com colírios', 'moderado a grave em adultos') aparecem no texto como fato, mas não têm trecho literal nas evidências; o dossiê os marca como supported e confirmados na leitura da página, e a ressalva correspondente já está nos caveats, por isso não exigem correção.",
+    "A afirmação sobre a proposta de RN de transferência de carteira (proibição de novas carências e de cobertura parcial temporária) só tem trecho literal para o prazo de 120 dias; o restante depende da leitura registrada no dossiê.",
+    "O último item de claim_sources é uma afirmação de ausência ('a página não informa vigência nem número da RN'), que não pode ser comprovada por trecho; já está coberta nos caveats e não altera a conclusão.",
+    "O título usa 'ANS aprova inclusão no Rol', o que pode ser lido como cobertura já vigente; o próprio título e o texto ressalvam que a vigência não foi informada, o que mitiga o risco."
+  ],
+  "contrary_evidence": [],
+  "fragile_assumptions": [
+    "Base em fonte única (página oficial da ANS), sem confirmação independente; adequado por ser fonte primária, mas a redação final das DUTs 149 e 65 pode diferir do resumo da notícia.",
+    "A interpretação de que pedidos antes da vigência ou fora dos critérios tendem a ser negados ou glosados é hipótese razoável, já rotulada como interpretação, sem dado de operadoras que a confirme.",
+    "A relevância para o público da CLIN-UP depende de a clínica ser credenciada a operadoras e ter capacidade técnica para goniotomia/trabeculotomia ou infusão de imunobiológicos; o texto restringe corretamente a esses perfis."
+  ],
+  "required_corrections": [],
+  "violated_rule": null
+}

@@ -1,0 +1,24 @@
+{
+  "no_material_opportunity": false,
+  "opportunities": [
+    {
+      "opportunity": "Usar o fechamento obrigatório de 2026 para sanear o contas a receber e alinhar emissão de nota fiscal e cobrança (hipótese de ganho de gestão, não de economia tributária). Como a receita passa, em regra, a ser reconhecida na emissão do documento fiscal, e quem usou regime de caixa em 2026 terá de incluir em dezembro de 2026 os valores ainda não recebidos, a clínica optante pelo Simples tem um motivo concreto para levantar, antes de 31/12/2026, tudo o que foi faturado e não recebido (pacientes particulares, parcelamentos, convênios, glosas pendentes). Isso pode melhorar a previsibilidade de caixa e reduzir pendências antigas; o benefício depende da situação de cada clínica e não é garantido.",
+      "evidence": "Fatos verificados no dossiê (fonte primária: notícia da Receita Federal de 24/11/2026): a Resolução CGSN nº 196/2026 atualiza o Simples Nacional para CBS e IBS, com transição entre 2027 e 2033; em regra, a receita passa a ser reconhecida no faturamento, 'representado pela emissão do documento fiscal correspondente'; empresas no regime de caixa em 2026 devem incluir na apuração de dezembro de 2026 'os valores ainda não recebidos até 31 de dezembro de 2026' relativos a operações até essa data, e recebimentos posteriores não geram nova tributação. A ligação com saneamento de recebíveis e emissão de notas é interpretação, não afirmação da fonte.",
+      "beneficiaries": [
+        "Clínicas e consultórios optantes pelo Simples Nacional que usaram regime de caixa em 2026",
+        "Clínicas com volume relevante de recebíveis de convênios ou de pacientes parcelados",
+        "Gestores financeiros e contadores que atendem clínicas no Simples"
+      ],
+      "capture_conditions": "Só se aplica a optantes pelo Simples Nacional; o ganho é maior para quem usou regime de caixa em 2026 e tem recebíveis em aberto. Exige levantamento antes de 31/12/2026 e confirmação do contador sobre o tratamento correto, pois a notícia não detalha efeitos para serviços de saúde, Fator R ou Anexos III/V, e o texto integral da resolução não foi lido.",
+      "first_step": "Pedir ao contador, ainda em dezembro de 2026, a confirmação de qual regime (caixa ou competência) a clínica usou em 2026 e gerar a lista de notas emitidas e não recebidas até 31/12/2026, por pagador (convênio, particular, órgão público).",
+      "metric": "Valor total de recebíveis em aberto em 31/12/2026 identificado e conciliado com as notas emitidas; percentual de recebíveis com mais de 90 dias reduzido em relação ao levantamento inicial.",
+      "horizon": "Curto prazo: até 31/12/2026 para o levantamento; efeitos de processo a partir de 1º/01/2027."
+    }
+  ],
+  "cannot_conclude": [
+    "Não é possível concluir se a transição para IBS/CBS trará redução ou aumento de carga para clínicas do Simples: o dossiê não traz alíquotas nem efeitos específicos para serviços de saúde, Fator R ou Anexos III/V.",
+    "Não é possível concluir se há vantagem em alguma opção de recolhimento de IBS/CBS fora do Simples: o tema não consta dos fatos verificados.",
+    "A exigência de identificar receitas com órgãos públicos é obrigação acessória; não foi identificada oportunidade material para clínicas que atendem ao setor público (por exemplo, contratos com o SUS) a partir dos fatos disponíveis.",
+    "O texto integral da Resolução CGSN nº 196/2026 no DOU não foi lido; a análise se apoia apenas na notícia oficial da Receita Federal."
+  ]
+}

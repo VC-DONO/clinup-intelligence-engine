@@ -1,0 +1,39 @@
+{
+  "headline": "POF 2024-2025 do IBGE: fatia da saúde nas despesas das famílias passa de 8% para 9,6%, segundo republicação da Agência Brasil",
+  "what_happened": "Segundo conteúdo da Agência Brasil republicado pelo TMC em 27 de novembro de 2026, a Pesquisa de Orçamentos Familiares (POF) 2024-2025 do IBGE indica que os gastos com assistência à saúde passaram de 8% do total das despesas familiares em 2017-2018 para 9,6% em 2024-2025. A mesma matéria informa que as despesas mensais com saúde ficaram, em média, em R$ 765,71, e que os gastos médios com alimentação chegaram a R$ 1.113,00. A pesquisadora do IBGE Isabel Cristina Santos mencionou o envelhecimento da população ao comentar os dados, mas a frase completa não foi recuperada. Os números não foram conferidos na publicação oficial do IBGE.",
+  "why_it_matters": "Interpretação: o dado é contexto de mercado, agregado e nacional, e não informa quanto do aumento vai para consultas e procedimentos em clínicas, em comparação com planos de saúde ou medicamentos, nem se reflete mais consumo ou apenas alta de preços. Por isso, não justifica sozinho reajuste de preços ou expansão; o risco é tratar a média nacional como sinal de demanda pelo próprio serviço. Recomendação: monitorar, conferir os números e a composição da despesa na divulgação oficial do IBGE e cruzá-los com os indicadores da clínica (atendimentos particulares, ticket médio, ocupação da agenda, inadimplência e perfil etário) antes de usá-los no planejamento de 2027.",
+  "summary": "Republicação da Agência Brasil aponta que, pela POF 2024-2025 do IBGE, a saúde subiu de 8% para 9,6% das despesas das famílias, dado ainda não conferido na fonte oficial e que serve como contexto, não como sinal direto de demanda para clínicas.",
+  "caveats": [
+    "Só foi possível abrir a página do TMC, que é republicação de conteúdo da Agência Brasil; não há confirmação independente aberta nesta verificação.",
+    "A matéria original da Agência Brasil (agenciabrasil.ebc.com.br/economia/noticia/2026-11/brasileiros-estao-gastando-mais-com-alimentacao-e-saude-aponta-ibge) foi localizada na busca, mas a leitura falhou por limite de acesso do site e depois por cota de leitura esgotada.",
+    "A fonte primária do IBGE (Agência de Notícias IBGE / divulgação da POF 2024-2025) não foi aberta: uma página do IBGE falhou no próprio site e a cota de leitura se esgotou em seguida. Os números (8% para 9,6%, R$ 765,71, R$ 1.113,00) não foram conferidos na publicação oficial.",
+    "A frase completa da pesquisadora Isabel Cristina Santos sobre o envelhecimento não foi recuperada; o trecho de evidência é o início literal da frase.",
+    "Parcialmente confirmado: Os gastos com assistência à saúde passaram de 8% do total das despesas familiares em 2017-2018 para 9,6% em 2024-2025, segundo a POF do IBGE.",
+    "Parcialmente confirmado: A despesa mensal média das famílias com saúde ficou em R$ 765,71 na POF 2024-2025.",
+    "Parcialmente confirmado: A pesquisadora do IBGE Isabel Cristina Santos associa parte do aumento dos gastos com saúde ao envelhecimento da população.",
+    "Parcialmente confirmado: Os gastos médios com alimentação chegaram a R$ 1.113,00 em 2024-2025.",
+    "Não há nos dados verificados a decomposição da despesa com saúde (planos, medicamentos, consultas, exames) nem recortes por região ou faixa de renda."
+  ],
+  "claim_sources": [
+    {
+      "claim": "Os gastos com assistência à saúde passaram de 8% do total das despesas familiares em 2017-2018 para 9,6% em 2024-2025, segundo a POF do IBGE.",
+      "url": "https://tmc.com.br/economia/brasileiro-gastos-aliemntacao-saude-ibge/"
+    },
+    {
+      "claim": "As despesas mensais com saúde ficaram, em média, em R$ 765,71 na POF 2024-2025.",
+      "url": "https://tmc.com.br/economia/brasileiro-gastos-aliemntacao-saude-ibge/"
+    },
+    {
+      "claim": "Os gastos médios com alimentação chegaram a R$ 1.113,00 em 2024-2025.",
+      "url": "https://tmc.com.br/economia/brasileiro-gastos-aliemntacao-saude-ibge/"
+    },
+    {
+      "claim": "A pesquisadora do IBGE Isabel Cristina Santos mencionou o envelhecimento da população ao comentar os dados.",
+      "url": "https://tmc.com.br/economia/brasileiro-gastos-aliemntacao-saude-ibge/"
+    },
+    {
+      "claim": "O conteúdo da Agência Brasil foi republicado pelo TMC em 27 de novembro de 2026.",
+      "url": "https://tmc.com.br/economia/brasileiro-gastos-aliemntacao-saude-ibge/"
+    }
+  ]
+}

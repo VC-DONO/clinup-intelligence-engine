@@ -1,0 +1,23 @@
+{
+  "result": "fail",
+  "unsupported_claims": [
+    "Os nomes dos produtos 'TZ Gold (tirzepatida)', 'Retatrutide' e 'GHK-Cu (identificado como Ayus Genetics)' não aparecem em nenhum trecho dos registros de evidência; os trechos da resolução trazem apenas o número/data e a linha 'Proibição - Comercialização, Distribuição, Importação, Propaganda, Uso', sem indicar a que produtos se aplica.",
+    "A 'apreensão' de TZ Gold, Retatrutide e GHK-Cu (no headline, what_happened e summary) não consta dos trechos: a única menção a apreensão nos registros é a do lote 999511 de Durateston (Agência Brasil).",
+    "'Unidades falsificadas informadas pela detentora do registro (Aspen Pharma)' (headline, what_happened e summary) não tem trecho de evidência: nenhum registro menciona falsificação nem a Aspen Pharma.",
+    "'Proíbe comercialização, distribuição e uso do lote 999511 de Durateston' não está nos trechos: o registro da Agência Brasil fala apenas em apreensão do lote; a linha de proibição da resolução não está ligada ao Durateston nos registros.",
+    "'Inclusive veículos de comunicação' não está no trecho, que termina em 'se aplicam a quaisquer pessoas físicas ou jurídicas'.",
+    "'Segundo o dossiê, a medida se refere ao produto TZ Gold, sem registro, e não à tirzepatida registrada na Anvisa' não tem evidência nos registros e atribui a informação a uma fonte ('o dossiê') que não é um registro citável."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [
+    "Incluir trechos literais da resolução (Anvisalegis ou DOU) que nomeiem TZ Gold, Retatrutide, GHK-Cu/Ayus Genetics e a medida de apreensão aplicada a eles, ou retirar os nomes e a apreensão do headline, do what_happened e do summary.",
+    "Incluir trecho literal que sustente a falsificação do lote 999511 e a comunicação pela Aspen Pharma, ou remover essa informação do headline, do what_happened e do summary.",
+    "Incluir trecho literal com as proibições aplicadas ao lote 999511 de Durateston, ou limitar o texto à apreensão do lote, que é o que a evidência sustenta.",
+    "Remover 'inclusive veículos de comunicação' ou incluir o trecho literal que o contenha.",
+    "Remover a frase 'Segundo o dossiê...' sobre a tirzepatida registrada, ou sustentá-la com trecho literal de fonte verificável e atribuí-la a essa fonte.",
+    "Ajustar o claim_sources para que cada afirmação aponte para um registro cujo trecho de fato a sustente."
+  ],
+  "justification": "Data de publicação no DOU (26/11/2026, quinta-feira), número e data da Resolução-RE nº 4.622 (24/11/2026), o lote 999511 de Durateston e o caráter experimental da retatrutida batem com os trechos. As quatro ressalvas obrigatórias estão no texto e não há linguagem sensacionalista. Porém, comparando o texto final com os registros de evidência (e não com as afirmações já marcadas como verificadas), várias afirmações factuais materiais não têm trecho que as sustente: os nomes dos produtos sem registro e a apreensão deles, a falsificação do lote informada pela Aspen Pharma, as proibições específicas do lote de Durateston, a menção a veículos de comunicação e a distinção em relação à tirzepatida registrada. São justamente os pontos que o leitor usaria para conferir o estoque, então o resultado é fail até que esses trechos sejam incluídos ou as afirmações removidas."
+}

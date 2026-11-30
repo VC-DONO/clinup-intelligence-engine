@@ -1,0 +1,67 @@
+{
+  "category": "Finanças",
+  "management_areas": [
+    "Recuperação de crédito e inadimplência",
+    "Política de renegociação e descontos",
+    "Comunicação com pacientes e CRM",
+    "Conformidade (LGPD, CDC e ética publicitária)"
+  ],
+  "audience_profiles": [
+    "Clínica odontológica",
+    "Consultório pequeno",
+    "Clínica com equipe",
+    "Clínica multiprofissional",
+    "Rede/grupo"
+  ],
+  "specialties": [
+    "Ortodontia",
+    "Odontologia",
+    "Estética",
+    "Fisioterapia"
+  ],
+  "regions": [
+    "Brasil"
+  ],
+  "decision": "evaluate_opportunity",
+  "justification": "Fato: segundo a Exame (27/11/2026), a OrthoDontic, rede de ortodontia com mais de 350 unidades, oferece na Black Friday descontos de até 80% para pacientes regularizarem dívidas (atrasos de 60 a 90 dias, acima de 90 dias e protestadas), com acordos que podem chegar a R$ 99,90, convite para retomar o tratamento e uso, em mais de 200 clínicas, de ferramenta de segmentação e comunicação automatizada. Interpretação: o caso oferece um formato replicável de campanha de recuperação de crédito e reativação para clínicas com tratamentos parcelados, mas não há prazo regulatório nem risco iminente que justifique ação imediata. A expectativa de recuperar cerca de 30% do valor em aberto é projeção da empresa, sem resultado divulgado, e a fonte é única, baseada em informações da própria rede. Recomendação: avaliar a oportunidade com piloto próprio, calculando o desconto viável com dados da clínica e revisando LGPD, CDC e regras de publicidade do conselho antes de qualquer divulgação pública de descontos.",
+  "actions": [
+    "Imediato: não replicar os percentuais da OrthoDontic (até 80%) nem usar a projeção de 30% como referência; tratar o caso como formato a avaliar, não como benchmark.",
+    "7 dias: extrair do sistema financeiro a lista de pacientes em atraso por faixa (até 90 dias, acima de 90 dias, protestados), com valor em aberto e status do tratamento.",
+    "7 dias: definir com o contador o desconto máximo por faixa usando a fórmula: resultado da campanha = (valor em aberto da faixa x taxa de adesão esperada x (1 - desconto)) - custos da campanha; exemplo hipotético: R$ 50.000 em aberto x 20% de adesão x (1 - 40%) = R$ 6.000 recuperados, menos custos de comunicação.",
+    "7 dias: validar com assessoria jurídica a base legal (LGPD) para usar dados de contato na cobrança, o tom das mensagens (CDC, sem constrangimento nem exposição a terceiros) e as normas de publicidade do conselho profissional sobre descontos.",
+    "30 dias: executar piloto em parte da carteira por canal individual (contato direto com o paciente, sem anúncio público de descontos), com condições pré-definidas por faixa e convite para retomar o tratamento.",
+    "30 dias: verificar se o software de gestão já oferece lembretes automáticos de parcela a vencer e vencida e ativá-los para um grupo piloto, com opção de descadastro.",
+    "Após o piloto: comparar recuperação real com a meta e decidir se amplia para o restante da carteira."
+  ],
+  "indicators": [
+    "Percentual do valor em aberto recuperado no piloto, por faixa de atraso",
+    "Número de acordos fechados por faixa de atraso",
+    "Desconto médio concedido por acordo",
+    "Número de pacientes que retomaram o tratamento após o acordo",
+    "Taxa de inadimplência (parcelas com mais de 30 dias de atraso) antes e depois da automação de lembretes",
+    "Número de reclamações ou pedidos de descadastro gerados pelas mensagens"
+  ],
+  "data_needed": [
+    "Valor total em aberto da clínica por faixa de atraso e número de pacientes em cada faixa",
+    "Margem e custo dos tratamentos parcelados, para definir o desconto máximo viável",
+    "Taxa histórica de recuperação da clínica sem campanha",
+    "Normas vigentes de publicidade do conselho profissional aplicável sobre divulgação de descontos e condições de pagamento",
+    "Base legal e consentimentos registrados para contato com pacientes (LGPD)",
+    "Resultados efetivos da campanha da OrthoDontic, caso venham a ser divulgados"
+  ],
+  "assumptions": [
+    "Hipótese: a clínica possui tratamentos parcelados e carteira de inadimplência relevante o suficiente para justificar uma campanha.",
+    "Hipótese: a retomada do tratamento pode gerar receita adicional além do valor recuperado; a fonte não demonstra isso.",
+    "Hipótese: o formato de uma rede de franquias pode ser adaptado a clínicas menores, com descontos e escala diferentes.",
+    "Os números da OrthoDontic vêm de uma única matéria da Exame baseada em informações da própria empresa, sem confirmação independente."
+  ],
+  "uncertainty": "medium",
+  "scores": {
+    "management_impact": 3,
+    "urgency": 2,
+    "audience_relevance": 3,
+    "evidence_strength": 2,
+    "practical_utility": 4,
+    "strategic_novelty": 2
+  }
+}

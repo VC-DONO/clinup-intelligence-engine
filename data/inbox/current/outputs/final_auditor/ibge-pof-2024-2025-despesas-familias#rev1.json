@@ -1,0 +1,14 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [
+    "A afirmação de que a pesquisadora Isabel Cristina Santos \"associa parte do aumento ao envelhecimento da população\" vai além do trecho de evidência, que traz só o início literal da frase (\"De acordo com a pesquisadora do IBGE Isabel Cristina Santos, o envelhecimento da população\"). O texto final avisa que a declaração completa não foi recuperada, e a afirmação é de materialidade média."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [
+    "Recomendado (não bloqueante): no título e no resumo, trocar \"saúde\" por \"assistência à saúde\", que é a categoria nomeada na evidência (\"gastos com assistência à saúde passaram de 8% do total das despesas familiares\").",
+    "Recomendado (não bloqueante): em what_happened, deixar mais clara a atribuição ao texto republicado. Por exemplo: \"o texto cita a pesquisadora do IBGE Isabel Cristina Santos mencionando o envelhecimento da população, mas a declaração completa não foi recuperada\", em vez de afirmar que ela \"associa parte do aumento\"."
+  ],
+  "justification": "Os números do texto final (8% em 2017-2018 para 9,6% em 2024-2025; R$ 765,71 de despesa mensal média com saúde; R$ 1.113,00 com alimentação) e o período da POF batem com os trechos literais dos registros de evidência. Todas as ressalvas obrigatórias aparecem em caveats, e o texto diz, no título, em what_happened e no resumo, que a fonte é uma republicação de conteúdo da Agência Brasil e que os números não foram conferidos na publicação oficial do IBGE. why_it_matters separa interpretação, hipótese e recomendação e não tem linguagem sensacionalista. Ficam dois problemas menores. A atribuição à pesquisadora sobre o envelhecimento é uma inferência a partir de uma frase incompleta, já sinalizada no texto. E o título e o resumo encurtam \"assistência à saúde\" para \"saúde\". Nenhum dos dois muda a decisão do leitor."
+}

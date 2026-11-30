@@ -1,0 +1,41 @@
+{
+  "headline": "Anvisa publica Resolução-RE nº 4.622/2026, com proibições a produtos e apreensão do lote 999511 de Durateston",
+  "what_happened": "A Anvisa editou a Resolução-RE nº 4.622, de 24/11/2026, publicada no Diário Oficial da União em 26/11/2026. O texto da resolução registra medidas de proibição de comercialização, distribuição, importação, propaganda e uso para produtos nela relacionados, e a norma prevê a apreensão do lote 999511 do medicamento Durateston, à base de testosterona. Segundo a resolução, as ações de fiscalização determinadas se aplicam a quaisquer pessoas físicas ou jurídicas. Ao noticiar a medida, a Agência Brasil descreve a retatrutida como medicamento experimental, em fase de pesquisa.",
+  "why_it_matters": "Como as ações de fiscalização alcançam quaisquer pessoas físicas ou jurídicas, clínicas e consultórios que tenham em estoque, apliquem ou divulguem os produtos alcançados pela resolução podem ficar expostos à atuação da vigilância sanitária; o efeito direto tende a recair sobre quem trabalha com injetáveis para obesidade, estética ou testosterona (interpretação). Recomendação: ler a íntegra da resolução para identificar exatamente os produtos e as medidas, conferir estoque, notas fiscais e registros de aplicação, verificar o lote de todo Durateston e segregar unidades do lote 999511. Também convém revisar publicações e anúncios que citem produtos alcançados pela norma e pedir ao responsável técnico ou à assessoria a conferência do texto oficial no DOU e orientação sobre destinação de unidades e acompanhamento de pacientes.",
+  "summary": "A Resolução-RE nº 4.622/2026 da Anvisa, publicada no DOU em 26/11/2026, estabelece proibições a produtos nela relacionados e prevê a apreensão do lote 999511 de Durateston, à base de testosterona.",
+  "caveats": [
+    "O texto da resolução foi lido no Anvisalegis, que avisa que 'Este texto não substitui a Publicação Oficial'; a página do DOU (in.gov.br) não foi aberta.",
+    "Para o lote 999511 de Durateston, a resolução proíbe comercialização, distribuição e uso (não cita importação e propaganda, como no item 2); a matéria da Agência Brasil agrupa as proibições sem essa distinção.",
+    "Não foi possível abrir uma segunda reportagem independente (a página do BNews falhou ao carregar); a confirmação vem da fonte primária mais a Agência Brasil.",
+    "O horário de publicação da matéria diverge entre o texto visível (12:13) e o metadado da página; registrou-se apenas a data.",
+    "Os trechos literais disponíveis não nomeiam os produtos alvo das proibições nem o motivo da apreensão do lote de Durateston; consulte a íntegra da resolução antes de agir.",
+    "A descrição da retatrutida como medicamento experimental vem de matéria jornalística, não do texto da resolução.",
+    "As sanções aplicáveis a clínicas que descumprirem a resolução não foram verificadas."
+  ],
+  "claim_sources": [
+    {
+      "claim": "A Anvisa editou a Resolução-RE nº 4.622, de 24/11/2026.",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=RES&numeroAto=00004622&seqAto=000&valorAno=2026&orgao=RE/GGFIS/ANVISA/MS&codTipo=&desItem=&desItemFim=&cod_menu=1696&cod_modulo=134&pesquisa=true"
+    },
+    {
+      "claim": "A resolução foi publicada no Diário Oficial da União em 26/11/2026.",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/anvisa-proibe-tirzepatida-e-retatrutida-sem-registro"
+    },
+    {
+      "claim": "O texto da resolução registra medidas de proibição de comercialização, distribuição, importação, propaganda e uso.",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=RES&numeroAto=00004622&seqAto=000&valorAno=2026&orgao=RE/GGFIS/ANVISA/MS&codTipo=&desItem=&desItemFim=&cod_menu=1696&cod_modulo=134&pesquisa=true"
+    },
+    {
+      "claim": "A resolução prevê a apreensão do lote 999511 do medicamento Durateston, à base de testosterona.",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/anvisa-proibe-tirzepatida-e-retatrutida-sem-registro"
+    },
+    {
+      "claim": "As ações de fiscalização determinadas se aplicam a quaisquer pessoas físicas ou jurídicas.",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=RES&numeroAto=00004622&seqAto=000&valorAno=2026&orgao=RE/GGFIS/ANVISA/MS&codTipo=&desItem=&desItemFim=&cod_menu=1696&cod_modulo=134&pesquisa=true"
+    },
+    {
+      "claim": "Segundo a Agência Brasil, a retatrutida é um medicamento experimental, em fase de pesquisa.",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/anvisa-proibe-tirzepatida-e-retatrutida-sem-registro"
+    }
+  ]
+}

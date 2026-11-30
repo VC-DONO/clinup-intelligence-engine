@@ -1,0 +1,34 @@
+{
+  "no_material_opportunity": false,
+  "opportunities": [
+    {
+      "opportunity": "Usar os dados da POF 2024-2025 como insumo de planejamento: se confirmados na publicação oficial do IBGE, a maior participação da assistência à saúde no orçamento das famílias (de 8% para 9,6%) é um dado de contexto para clínicas revisarem dimensionamento de demanda particular, mix de serviços e política de preços. Isto é interpretação de um dado agregado nacional, não indicação de aumento de demanda para uma clínica específica.",
+      "evidence": "Fato (parcialmente confirmado, via republicação da Agência Brasil no TMC): \"Já os gastos com assistência à saúde passaram de 8% do total das despesas familiares em 2017-2018 para 9,6% em 2024-2025.\" e \"as despesas mensais com saúde ficaram, em média, em R$ 765,71.\" Os números não foram conferidos na publicação oficial do IBGE.",
+      "beneficiaries": [
+        "Donos e gestores de clínicas e consultórios com atendimento particular",
+        "Clínicas multiprofissionais que planejam oferta de serviços e preços"
+      ],
+      "capture_conditions": "Só faz sentido após conferir os números e o detalhamento (componentes da despesa com saúde, recortes por renda e região) diretamente na divulgação oficial da POF 2024-2025 pelo IBGE. O dado é média nacional e não distingue entre planos de saúde, medicamentos, consultas ou tratamentos; a relevância para cada clínica depende do seu público, região e especialidade.",
+      "first_step": "Consultar a divulgação oficial da POF 2024-2025 no IBGE e verificar a composição da despesa com assistência à saúde e os recortes regionais e por faixa de renda aplicáveis ao público da clínica.",
+      "metric": "Comparação entre o recorte da POF aplicável ao público-alvo da clínica e o ticket médio e volume de atendimentos particulares da própria clínica.",
+      "horizon": "Médio prazo (planejamento anual de 2027)"
+    },
+    {
+      "opportunity": "Hipótese: a associação, feita por pesquisadora do IBGE, entre envelhecimento da população e aumento dos gastos com saúde pode reforçar o interesse de clínicas em serviços voltados ao público mais velho. É hipótese de planejamento, não resultado esperado.",
+      "evidence": "Fato (parcialmente confirmado, trecho incompleto): \"De acordo com a pesquisadora do IBGE Isabel Cristina Santos, o envelhecimento da população\". A frase completa não foi recuperada, então o alcance da afirmação não foi verificado.",
+      "beneficiaries": [
+        "Clínicas e consultórios cujas especialidades atendem predominantemente adultos mais velhos e idosos"
+      ],
+      "capture_conditions": "Depende de confirmar a declaração completa na fonte original e de haver, na base de pacientes ou na região da clínica, perfil etário compatível. O dado não mede demanda por especialidade nem capacidade de pagamento desse público.",
+      "first_step": "Ler a declaração completa na matéria original ou na divulgação do IBGE e cruzar com o perfil etário da base de pacientes da clínica.",
+      "metric": "Participação de pacientes acima de 60 anos no total de atendimentos e na receita da clínica, acompanhada ao longo do tempo.",
+      "horizon": "Médio a longo prazo"
+    }
+  ],
+  "cannot_conclude": [
+    "Não foi possível conferir os números (8% para 9,6%, R$ 765,71, R$ 1.113,00) na publicação oficial do IBGE; a única fonte aberta é uma republicação da Agência Brasil.",
+    "Não se sabe como a despesa com assistência à saúde se divide entre planos de saúde, medicamentos, consultas e tratamentos, o que impede concluir se o aumento beneficia diretamente clínicas e consultórios.",
+    "Não há dados regionais ou por faixa de renda no dossiê, o que impede avaliar o reflexo para clínicas de uma localidade ou público específico.",
+    "A frase completa da pesquisadora sobre envelhecimento não foi recuperada; não é possível concluir quanto do aumento ela atribui a esse fator."
+  ]
+}

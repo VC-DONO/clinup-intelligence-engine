@@ -1,0 +1,36 @@
+{
+  "no_material_opportunity": false,
+  "opportunities": [
+    {
+      "opportunity": "Enviar contribuição à consulta pública da minuta de IN, individualmente ou por meio de entidade de classe ou contador, para apontar dúvidas práticas de clínicas e consultórios organizados como pessoa jurídica (por exemplo, como o redutor e a retenção na fonte se aplicam a lucros distribuídos a sócios profissionais de saúde). Interpretação: a influência de uma contribuição sobre o texto final não é garantida.",
+      "evidence": "Fato: a Receita Federal abriu consulta pública sobre minuta de Instrução Normativa que regulamenta a tributação mínima do IRPF das altas rendas e a tributação de lucros e dividendos (Lei nº 15.270, de 26 de novembro de 2025), com contribuições de 27 de novembro a 9 de dezembro de 2026, pelo portal Brasil Participativo e por formulário eletrônico da Receita (este último ponto apenas parcialmente confirmado).",
+      "beneficiaries": [
+        "Sócios de clínicas e consultórios constituídos como pessoa jurídica que distribuem lucros",
+        "Entidades de classe e associações de clínicas",
+        "Contadores que atendem o setor de saúde"
+      ],
+      "capture_conditions": "Enviar a contribuição dentro do prazo (até 9 de dezembro de 2026) e com argumentos técnicos objetivos; depende de a Receita acolher a sugestão no texto final. O canal exato de envio deve ser conferido na página oficial, pois não foi verificado diretamente.",
+      "first_step": "Pedir ao contador ou à entidade de classe que leia a minuta e consolide, ainda nesta semana, as dúvidas específicas da clínica para envio pelo canal oficial indicado pela Receita Federal.",
+      "metric": "Contribuição enviada dentro do prazo (sim/não) e número de pontos da clínica ou da entidade contemplados ou esclarecidos na IN final.",
+      "horizon": "Até 2026-12-09 (prazo da consulta); efeito apenas após publicação da IN final, em data não informada."
+    },
+    {
+      "opportunity": "Usar a minuta como base para revisar, com o contador, a política de distribuição de lucros e de retiradas dos sócios da clínica e simular o impacto da tributação mínima e da retenção na fonte sobre a renda anual de cada sócio, reduzindo o risco de surpresa e permitindo planejamento lícito do fluxo de caixa. Hipótese: sócios com renda anual acima de R$ 600 mil, comuns em clínicas médicas e odontológicas de maior porte, são os mais afetados.",
+      "evidence": "Fato: a tributação mínima alcança pessoas físicas residentes com rendimentos anuais acima de R$ 600 mil, com alíquota progressiva que chega a 10% a partir de base de cálculo de R$ 1,2 milhão; a minuta trata do redutor para dividendos recebidos por residentes e da retenção de IRRF sobre lucros e dividendos pagos acima do limite mensal legal.",
+      "beneficiaries": [
+        "Médicos, dentistas e demais profissionais de saúde sócios de clínicas com renda anual acima de R$ 600 mil",
+        "Gestores financeiros de clínicas multiprofissionais com vários sócios"
+      ],
+      "capture_conditions": "Depende do texto final da IN, que ainda é minuta; das regras da Lei nº 15.270/2025 (o limite mensal legal para retenção não foi conferido no texto da lei); e da situação individual de cada sócio. Não há garantia de economia tributária: o ganho esperado é previsibilidade e redução de erro, não redução de imposto.",
+      "first_step": "Levantar os lucros distribuídos e as retiradas de cada sócio nos últimos 12 meses e pedir ao contador uma simulação com base na Lei nº 15.270/2025 e na minuta em consulta.",
+      "metric": "Simulação concluída por sócio e diferença entre o imposto estimado e o efetivamente apurado na declaração seguinte.",
+      "horizon": "Curto prazo (semanas) para a simulação; ajuste definitivo após publicação da IN final."
+    }
+  ],
+  "cannot_conclude": [
+    "Não é possível afirmar o valor do limite mensal legal de dividendos para retenção na fonte, pois não foi conferido no texto da Lei nº 15.270/2025.",
+    "Não é possível avaliar o conteúdo detalhado da minuta (regras do redutor, exclusões, tratamento de sociedades de profissionais), pois o texto da minuta não foi lido diretamente.",
+    "Não é possível estimar quantas clínicas ou profissionais de saúde serão alcançados, nem o impacto financeiro médio.",
+    "Não há data informada para a publicação da IN final."
+  ]
+}

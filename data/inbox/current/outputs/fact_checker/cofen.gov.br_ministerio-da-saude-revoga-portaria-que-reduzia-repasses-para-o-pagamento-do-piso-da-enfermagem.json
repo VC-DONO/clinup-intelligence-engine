@@ -1,0 +1,97 @@
+{
+  "status": "partially_verified",
+  "published_at_confirmed": "2026-11-28T08:59:47-03:00",
+  "date_basis": "A página do Cofen exibe a data 28.11.2026 no texto visível e, nos metadados, 2026-11-28T08:59:47-03:00. A data está dentro da janela (23/11 a 30/11/2026).",
+  "updated_at_claimed": null,
+  "substantive_update": null,
+  "event_title": "Ministério da Saúde revoga portaria que reduzia em 30% a assistência financeira complementar da União para o piso da enfermagem",
+  "canonical_event_key": "ms-portaria-12566-2026-reducao-afc-piso-enfermagem-revogada",
+  "official_document_id": "Portaria GM/MS nº 12.611/2026 (revoga a Portaria GM/MS nº 12.566/2026)",
+  "regulatory_stage": "publicada",
+  "is_regulatory": true,
+  "central_claims": [
+    {
+      "text": "A Portaria GM/MS nº 12.611/2026, publicada em edição extra do DOU em 27/11/2026, derruba integralmente a Portaria GM/MS nº 12.566/2026.",
+      "materiality": "high",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://www.cofen.gov.br/ministerio-da-saude-revoga-portaria-que-reduzia-repasses-para-o-pagamento-do-piso-da-enfermagem/"
+      ]
+    },
+    {
+      "text": "A portaria revogada previa redução de 30% da Assistência Financeira Complementar (AFC) da União já na competência de novembro de 2026, com cortes progressivos até a extinção dos repasses em 2033.",
+      "materiality": "high",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://www.cofen.gov.br/ministerio-da-saude-revoga-portaria-que-reduzia-repasses-para-o-pagamento-do-piso-da-enfermagem/"
+      ]
+    },
+    {
+      "text": "A portaria revogada transferia aos empregadores a responsabilidade integral pelo custeio do piso.",
+      "materiality": "medium",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://www.cofen.gov.br/ministerio-da-saude-revoga-portaria-que-reduzia-repasses-para-o-pagamento-do-piso-da-enfermagem/"
+      ]
+    },
+    {
+      "text": "A Portaria GM/MS nº 12.566/2026 era de 25/11/2026 e o cronograma previa cortes de 40% em 2027 a 90% em 2032 e 100% em 2033 (segundo o resumo do pesquisador).",
+      "materiality": "low",
+      "status": "unsupported",
+      "evidence_urls": []
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://www.cofen.gov.br/ministerio-da-saude-revoga-portaria-que-reduzia-repasses-para-o-pagamento-do-piso-da-enfermagem/",
+      "source_name": "Conselho Federal de Enfermagem (Cofen)",
+      "source_type": "secondary",
+      "published_at": "2026-11-28T08:59:47-03:00",
+      "excerpt": "A medida derruba integralmente as disposições da Portaria GM/MS nº 12.566/2026",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "cofen"
+    },
+    {
+      "url": "https://www.cofen.gov.br/ministerio-da-saude-revoga-portaria-que-reduzia-repasses-para-o-pagamento-do-piso-da-enfermagem/",
+      "source_name": "Conselho Federal de Enfermagem (Cofen)",
+      "source_type": "secondary",
+      "published_at": "2026-11-28T08:59:47-03:00",
+      "excerpt": "publicada em edição extra do Diário Oficial da União (DOU), nesta sexta-feira (27/11)",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "cofen"
+    },
+    {
+      "url": "https://www.cofen.gov.br/ministerio-da-saude-revoga-portaria-que-reduzia-repasses-para-o-pagamento-do-piso-da-enfermagem/",
+      "source_name": "Conselho Federal de Enfermagem (Cofen)",
+      "source_type": "secondary",
+      "published_at": "2026-11-28T08:59:47-03:00",
+      "excerpt": "a redução de 30% da Assistência Financeira Complementar (AFC) da União já na competência de novembro deste ano",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "cofen"
+    },
+    {
+      "url": "https://www.cofen.gov.br/ministerio-da-saude-revoga-portaria-que-reduzia-repasses-para-o-pagamento-do-piso-da-enfermagem/",
+      "source_name": "Conselho Federal de Enfermagem (Cofen)",
+      "source_type": "secondary",
+      "published_at": "2026-11-28T08:59:47-03:00",
+      "excerpt": "transferindo aos empregadores a responsabilidade integral pelo custeio do piso",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "cofen"
+    }
+  ],
+  "unresolved_conflicts": [],
+  "limitations": [
+    "Não foi possível abrir o texto das Portarias GM/MS nº 12.566/2026 e nº 12.611/2026 no DOU; as buscas não retornaram a fonte primária.",
+    "Não foi encontrada fonte independente (imprensa, Ministério da Saúde, Conasems ou Conass) sobre a revogação; as páginas do Cofen (?p=194810) e do Atlas Público (74954) abertas tratavam da Portaria GM/MS nº 12.028/2026, de julho/agosto, e não deste fato.",
+    "A data da Portaria 12.566/2026 (25/11/2026) e o cronograma ano a ano (40% em 2027 a 90% em 2032) citados pelo pesquisador não foram confirmados.",
+    "A página do Cofen não informa quais categorias de prestadores recebem a AFC; menciona apenas estados e municípios."
+  ],
+  "relevant_to_audience": true,
+  "relevance_note": "Relevância restrita: interessa a clínicas e serviços que empregam profissionais de enfermagem e recebem a AFC do piso (prestadores vinculados ao SUS). A revogação mantém o repasse federal e evita que o custeio integral do piso passe ao empregador. Para consultórios privados sem vínculo com o SUS, o efeito é indireto.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "A notícia do Cofen foi acessada e a data de 28/11/2026 confirmada, dentro da janela. Os fatos centrais (revogação da Portaria GM/MS 12.566/2026 pela 12.611/2026, publicada em edição extra do DOU de 27/11, que previa corte de 30% da AFC em novembro e extinção dos repasses até 2033) aparecem literalmente na página. Porém não se obteve a fonte primária no DOU nem fonte independente, por isso o status é parcialmente verificado. Trata-se de ato publicado (revogação), não de proposta."
+}

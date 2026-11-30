@@ -1,0 +1,24 @@
+{
+  "no_material_risk": false,
+  "risks": [
+    {
+      "risk": "Decisões de investimento ou de preço baseadas em leitura apressada do dado como sinal de demanda crescente e de maior disposição a pagar por atendimento particular.",
+      "supporting_fact": "Segundo republicação de conteúdo da Agência Brasil (TMC, 2026-11-27), a participação da assistência à saúde nas despesas das famílias passou de 8% (POF 2017-2018) para 9,6% (POF 2024-2025), com despesa mensal média de R$ 765,71; os números não foram conferidos na publicação oficial do IBGE.",
+      "mechanism": "Interpretação: uma fatia maior do orçamento familiar destinada à saúde pode refletir alta de preços (medicamentos, planos de saúde) ou envelhecimento da população, e não necessariamente mais consultas ou procedimentos em clínicas. Se o gestor tratar o indicador como aumento de demanda pelo seu serviço, pode reajustar preços, contratar ou expandir sem base local, comprometendo caixa ou ocupação.",
+      "conditions": "Só se materializa se a clínica usar o dado agregado nacional como justificativa direta para expansão ou reajuste, sem cruzar com sua própria demanda, região e perfil de pacientes; a POF mede médias nacionais de despesa familiar e não informa a composição por tipo de serviço nos fatos verificados.",
+      "exposed_profiles": [
+        "Clínicas e consultórios particulares em fase de planejamento de expansão",
+        "Gestores que revisam tabela de preços de atendimento particular"
+      ],
+      "severity": "low",
+      "mitigation": "Recomendação: consultar a divulgação oficial da POF 2024-2025 no IBGE antes de usar os números, verificar a decomposição dos gastos com saúde (planos, medicamentos, consultas) e confrontar com indicadores próprios (agenda, ticket médio, inadimplência) e da região antes de decidir."
+    }
+  ],
+  "cannot_conclude": [
+    "Não foi possível concluir quais componentes (planos de saúde, medicamentos, consultas, exames) explicam o aumento da participação da saúde nas despesas, pois essa decomposição não consta dos fatos verificados.",
+    "Não foi possível concluir se o aumento reflete maior consumo de serviços ou apenas alta de preços, nem o efeito sobre a demanda de especialidades ou portes específicos de clínicas.",
+    "Os números (8% para 9,6%, R$ 765,71, R$ 1.113,00) vêm de uma única republicação e não foram conferidos na publicação oficial do IBGE; qualquer risco derivado deles permanece condicionado a essa confirmação.",
+    "A frase completa da pesquisadora do IBGE sobre o envelhecimento da população não foi recuperada, então não é possível avaliar o alcance da explicação atribuída a ela.",
+    "Não há dados verificados sobre diferenças regionais ou por faixa de renda que permitam apontar perfis de clínicas mais expostos."
+  ]
+}

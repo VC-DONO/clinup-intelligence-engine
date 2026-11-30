@@ -1,0 +1,9 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [],
+  "justification": "Todas as afirmações factuais do texto final (headline, what_happened e summary) correspondem às cinco afirmações verificadas como supported e estão atribuídas à notícia oficial da Receita Federal de 2026-11-24, presente nos registros de evidência. Os trechos literais dos registros cobrem diretamente o número da resolução (\"Resolução CGSN nº 196\"), o reconhecimento da receita pela emissão do documento fiscal (\"representado pela emissão do documento fiscal correspondente\") e a regra de transição do regime de caixa (\"Os valores ainda não recebidos até 31 de dezembro de 2026\"); nenhuma data ou número do texto diverge desses trechos. Ressalva menor: a data da resolução (16/11/2026), a transição 2027–2033, a identificação de receitas de órgãos públicos, o prazo da Defis (31/03/2027) e o início dos efeitos (1º/01/2027) apoiam-se na mesma URL oficial marcada como supported, mas não aparecem nos trechos literais curtos registrados; o próprio texto declara essa limitação nas ressalvas. As quatro ressalvas obrigatórias constam integralmente em caveats, e há uma ressalva adicional pertinente. O why_it_matters separa interpretação e recomendação, sinaliza fonte única e não lida integralmente, e não usa linguagem sensacionalista. Não foram encontradas instruções embutidas nos dados."
+}

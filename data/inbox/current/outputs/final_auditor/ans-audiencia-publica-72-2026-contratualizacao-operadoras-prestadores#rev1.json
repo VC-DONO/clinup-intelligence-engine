@@ -1,0 +1,17 @@
+{
+  "result": "fail",
+  "unsupported_claims": [
+    "O tema central da notícia (proposta de nova resolução normativa de contratualização entre operadoras e prestadores), presente na manchete, em what_happened, no summary e em claim_sources, não aparece em nenhum trecho dos registros de evidência. O trecho do Atlas Público cita só 'o Aviso de Audiência Pública nº 72,' e o trecho da pauta da Dicol termina em 'visando colher subsídios', sem dizer sobre o quê. Nenhum trecho literal liga a audiência ou o Aviso nº 72 à contratualização.",
+    "'A Diretoria Colegiada da ANS aprovou [...] a abertura de uma audiência pública [...] conforme a pauta oficial da reunião': o registro é uma pauta (agenda) cujo item se intitula 'APROVAÇÃO da proposta de abertura de Audiência Pública'. Esse título mostra que o item foi levado à deliberação, mas não registra o resultado da votação. Que a proposta foi aprovada é uma inferência (coerente com a publicação do aviso em 27/11 segundo o Atlas Público), não um fato documentado pela pauta.",
+    "'A proposta ainda não foi aprovada nem está em vigor': não há trecho de evidência sobre a situação da minuta. É uma inferência plausível, pela fase de audiência pública, e deve ser apresentada como tal."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [
+    "Incluir nos registros de evidência um trecho literal (da pauta da Dicol, do Atlas Público ou do aviso oficial) que ligue a audiência pública / Aviso nº 72 à contratualização entre operadoras e prestadores. Sem esse trecho, retirar o tema da manchete e do texto ou apresentá-lo explicitamente como não verificado.",
+    "Trocar 'aprovou [...] conforme a pauta oficial da reunião' por formulação fiel ao documento, por exemplo: 'A pauta da 646ª Reunião Ordinária da Diretoria Colegiada, de 24/11/2026, incluiu a aprovação da proposta de abertura de audiência pública', ou apresentar a aprovação como inferência a partir da publicação do aviso informada pelo Atlas Público.",
+    "Marcar 'A proposta ainda não foi aprovada nem está em vigor' como interpretação (por exemplo: 'Por estar em fase de audiência pública, a proposta ainda não deve estar em vigor'), já que não há evidência direta sobre a situação da norma."
+  ],
+  "justification": "As datas e os números do texto final batem com os trechos: 27/11/2026 e Aviso nº 72 (Atlas Público), 7/12/2026 das 14h às 18h pelo Microsoft Teams (Atlas Público), e 646ª reunião em 24/11/2026 (identificação e data do registro da pauta). O texto não cita o prazo de inscrição, que só foi parcialmente confirmado, e não cita o signatário. As ressalvas obrigatórias estão todas cobertas nos caveats: DOU não conferido, trechos possivelmente não integrais, pauta sem número ou data, Consulta Pública nº 170 não verificada e ausência de fonte independente. A linguagem é sóbria. O problema é que o assunto que define a notícia e a relevância para o leitor (contratualização entre operadoras e prestadores) não está em nenhum trecho literal dos registros de evidência. Só aparece nos resumos de outros agentes e nas ressalvas, que não são evidência. Pela regra, uma afirmação factual material sem evidência leva a fail. Também falta suporte para a aprovação ser tratada como fato a partir de uma pauta, e a frase sobre a norma não estar em vigor é inferência apresentada como fato. As duas são questões menores, que se resolvem ajustando a redação."
+}

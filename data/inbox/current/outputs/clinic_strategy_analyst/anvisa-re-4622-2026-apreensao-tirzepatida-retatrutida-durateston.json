@@ -1,0 +1,73 @@
+{
+  "category": "Regulação",
+  "management_areas": [
+    "Conformidade sanitária",
+    "Compras e gestão de estoque de medicamentos",
+    "Segurança do paciente e rastreabilidade de lotes",
+    "Marketing e publicidade em saúde",
+    "Protocolos assistenciais e prontuário"
+  ],
+  "audience_profiles": [
+    "Clínica médica",
+    "Clínica multiprofissional",
+    "Clínica com equipe",
+    "Consultório pequeno",
+    "Profissional autônomo",
+    "Consultório de nutrição",
+    "Rede/grupo"
+  ],
+  "specialties": [
+    "Endocrinologia",
+    "Nutrologia",
+    "Tratamento de obesidade",
+    "Urologia",
+    "Medicina esportiva",
+    "Reposição hormonal",
+    "Estética e medicina integrativa",
+    "Nutrição"
+  ],
+  "regions": [
+    "Brasil"
+  ],
+  "decision": "act_now",
+  "justification": "Fato: a Resolução-RE nº 4.622, de 24/11/2026, publicada no DOU de 26/11/2026 e já em vigor, determina a apreensão e proíbe comercialização, distribuição, importação, propaganda e uso de TZ Gold (tirzepatida), Retatrutide e GHK-Cu (Ayus Genetics), produtos sem registro, e proíbe comercialização, distribuição e uso do lote 999511 de Durateston (testosterona), após a Aspen Pharma informar unidades falsificadas; as ações de fiscalização se aplicam a quaisquer pessoas físicas ou jurídicas. Interpretação: há risco concreto e imediato para clínicas que tenham esses produtos ou esse lote em estoque, que os apliquem ou que os divulguem, o que justifica agir agora com conferência de estoque, suspensão de uso e revisão de publicações. Recomendação: a ação é de verificação e prevenção, de baixo custo, e não deve ser tratada como oportunidade de receita. A medida não atinge, segundo o dossiê, a tirzepatida com registro na Anvisa; refere-se apenas ao produto TZ Gold, sem registro. Clínicas que não trabalham com injetáveis para obesidade nem com testosterona não são afetadas diretamente. O texto foi lido no Anvisalegis, que não substitui a publicação oficial; convém conferir no DOU.",
+  "actions": [
+    "Imediato: conferir estoque, notas fiscais e registros de compra em busca de TZ Gold (tirzepatida), Retatrutide e GHK-Cu (Ayus Genetics) e suspender qualquer uso; segregar e identificar eventuais unidades encontradas.",
+    "Imediato: verificar o número de lote de todo Durateston em estoque e nos registros de aplicação; segregar e não usar unidades do lote 999511.",
+    "Imediato: revisar e retirar publicações, anúncios e materiais (redes sociais, site, WhatsApp) que citem ou ofereçam os produtos proibidos, e orientar quem cuida do marketing a não divulgar produtos sem registro na Anvisa.",
+    "Em 7 dias: pedir ao responsável técnico ou ao assessor jurídico/sanitário a conferência do texto da resolução no DOU e orientação sobre a destinação das unidades segregadas e sobre a comunicação à vigilância sanitária, se houver produto encontrado.",
+    "Em 7 dias: se houver aplicação registrada do lote 999511 de Durateston, avaliar com o médico responsável a necessidade de contato e acompanhamento dos pacientes que o receberam, registrando a conduta em prontuário.",
+    "Em 7 dias: incluir na anamnese de pacientes em tratamento de obesidade uma pergunta sobre uso de canetas ou injetáveis adquiridos fora de farmácias regulares, registrar a orientação em prontuário e não aplicar produtos trazidos pelo paciente sem registro e procedência comprovados.",
+    "Em 30 dias: formalizar uma regra de compras que exija registro na Anvisa, fornecedor regularizado, nota fiscal e registro de lote para todo medicamento adquirido, e preparar uma orientação educativa curta para pacientes com referência à resolução, sem promessa de resultado e respeitando as normas de publicidade dos conselhos profissionais."
+  ],
+  "indicators": [
+    "Estoque de injetáveis para obesidade e de testosterona conferido por produto, lote e procedência (sim/não, com data)",
+    "Número de unidades segregadas dos produtos proibidos e do lote 999511 de Durateston",
+    "Número de publicações ou anúncios revisados e removidos",
+    "Percentual de medicamentos em estoque com registro na Anvisa, nota fiscal de fornecedor regular e lote registrado",
+    "Número de pacientes com relato de uso de produtos sem registro identificado na anamnese e registrado em prontuário"
+  ],
+  "data_needed": [
+    "Texto oficial da Resolução-RE nº 4.622/2026 no DOU (o texto foi lido apenas no Anvisalegis)",
+    "Sanções aplicáveis a clínicas e profissionais que descumprirem a resolução (não constam do dossiê)",
+    "Inventário de medicamentos injetáveis da clínica, com fornecedor, nota fiscal e lote",
+    "Registros de aplicação de Durateston com número de lote",
+    "Extensão da circulação de unidades falsificadas do lote 999511 e canais de distribuição afetados (não verificados)",
+    "Orientação da vigilância sanitária local sobre destinação de produtos apreendidos ou segregados"
+  ],
+  "assumptions": [
+    "O texto lido no Anvisalegis corresponde à publicação oficial no DOU.",
+    "A resolução alcança apenas os produtos e o lote citados; a tirzepatida com registro na Anvisa não é objeto da medida, segundo o dossiê.",
+    "A clínica trabalha com tratamento de obesidade, injetáveis estéticos ou testosterona; sem isso, o impacto direto é baixo.",
+    "A informação de que a retatrutida não tem venda autorizada em nenhum lugar do mundo vem de matéria jornalística, não do texto da resolução."
+  ],
+  "uncertainty": "low",
+  "scores": {
+    "management_impact": 3,
+    "urgency": 4,
+    "audience_relevance": 3,
+    "evidence_strength": 4,
+    "practical_utility": 4,
+    "strategic_novelty": 2
+  }
+}

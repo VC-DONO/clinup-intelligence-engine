@@ -1,0 +1,17 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [
+    "Em what_happened: 'A matéria também cita avaliação média de 4,3 em 5, mais de 40% de conteúdo adicional na História da Doença Atual e uma referência institucional de 13 minutos' não tem trecho literal nos registros de evidência. O próprio texto declara que esses dados não foram conferidos, por isso não é afirmação oculta, mas segue sem evidência.",
+    "Nas ressalvas, a menção à Hexa como provedora de TI que levou a plataforma ao hospital, a nota 4,3 e o acréscimo de 40% repetem afirmações sem trecho literal nos registros de evidência.",
+    "Headline e why_it_matters descrevem a ferramenta como 'IA de apoio à documentação'. Nenhum trecho de evidência fala literalmente em documentação, embora isso seja compatível com o título da matéria ('transformou prontuários')."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [
+    "Retirar de what_happened a nota 4,3, os 40% de conteúdo adicional e a referência de 13 minutos, ou obter trecho literal da matéria que os sustente. Se continuarem, devem ficar só nas ressalvas, como dados não conferidos.",
+    "Ajustar a ressalva sobre o período: a URL e o título da matéria indicam 'em seis meses'. O texto pode dizer que a matéria fala em seis meses, mas não informa as datas exatas de início e fim da medição, em vez de afirmar que a fonte não deixa o período claro.",
+    "Nas ressalvas 'Parcialmente confirmado', separar a parte confirmada (fevereiro de 2026, todas as salas e turnos, cerca de 2 mil atendimentos, 30 médicos) da parte sem trecho literal (Hexa, nota 4,3, 40%)."
+  ],
+  "justification": "Conferi o texto final com os quatro registros de evidência, todos da mesma matéria da Saúde Digital News de 2026-11-25. As afirmações factuais centrais têm trecho literal e batem com os números e datas: operação desde fevereiro de 2026 em todas as salas e turnos, cerca de 2 mil atendimentos por 30 médicos, mediana abaixo de 7 minutos e decisão final do médico. Não há número ou data divergente nem linguagem sensacionalista. As ressalvas materiais estão presentes: fonte única, dados autodeclarados sem auditoria, tom de release, escopo de pronto-socorro hospitalar e falta de comparabilidade entre 7 e 13 minutos. Os dados sem trecho literal (4,3, 40% e 13 minutos) aparecem no texto, mas estão marcados de forma explícita como não conferidos e não sustentam a conclusão, que se apoia apenas nos dados verificados. Por isso não mudam a decisão do leitor. Os problemas são menores e de precisão, e justificam pass_with_warnings em vez de fail."
+}

@@ -1,0 +1,37 @@
+{
+  "no_material_opportunity": false,
+  "opportunities": [
+    {
+      "opportunity": "Usar a adequação obrigatória à Resolução CFM nº 2.454/2026 para organizar um inventário das ferramentas de IA já em uso na clínica (transcrição de consulta, apoio diagnóstico, triagem, laudos, chatbots) e padronizar o registro no prontuário e a informação ao paciente. Interpretação: além de reduzir exposição ético-profissional, esse trabalho tende a dar à clínica clareza sobre quais ferramentas de fato agregam valor e quais podem ser descontinuadas. É ganho de gestão e de segurança, não resultado garantido nem receita nova.",
+      "evidence": "Fatos verificados no dossiê (fontes primárias do CFM): a resolução está em vigor desde 26/08/2026; o CFM pede que o médico 'registre no prontuário do paciente o uso de sistemas de IA como apoio à decisão médica'; o texto oficial diz que as regras 'aplicam-se também aos modelos, sistemas e aplicações de IA em desenvolvimento ou em uso'; e o CFM informa que 'O paciente deverá ser informado, de forma clara e acessível, quando a IA for utilizada como apoio relevante'. A ligação com inventário e racionalização de ferramentas é interpretação, não afirmação das fontes.",
+      "beneficiaries": [
+        "Clínicas e consultórios médicos que já usam ferramentas de IA no atendimento",
+        "Diretores técnicos e responsáveis pelo prontuário eletrônico",
+        "Clínicas multiprofissionais com corpo médico que adota IA de forma descentralizada"
+      ],
+      "capture_conditions": "Aplica-se diretamente a atos médicos; para dentistas, psicólogos e nutricionistas a resolução do CFM não se aplica, e a extensão a essas profissões depende de normas dos respectivos conselhos (não verificado). O ganho depende de a clínica efetivamente usar IA hoje e de o prontuário eletrônico permitir registrar o uso de forma padronizada. O alcance exato do direito de recusa do paciente é descrito de forma divergente entre as fontes (recusa informada no Art. 5, §3º do texto oficial), por isso o termo de informação ao paciente deve ser revisado por assessoria jurídica antes de adotado.",
+      "first_step": "Levantar, com o diretor técnico, a lista de todas as ferramentas de IA usadas por médicos da clínica (inclusive as contratadas individualmente) e verificar se o prontuário eletrônico tem campo ou modelo para registrar o uso de IA como apoio à decisão.",
+      "metric": "Percentual das ferramentas de IA em uso inventariadas e percentual de atendimentos com uso de IA que têm o registro correspondente no prontuário, medido por amostragem mensal.",
+      "horizon": "Curto prazo (próximos 1 a 3 meses), já que a norma está em vigor desde 26/08/2026 e alcança sistemas que já estavam em uso."
+    },
+    {
+      "opportunity": "Usar a exigência de auditoria e monitoramento contínuos como argumento de negociação com fornecedores de IA e de prontuário: pedir, em contrato ou aditivo, documentação técnica sobre parâmetros, métricas de desempenho e configuração do sistema, e apoio à auditoria. Hipótese: clínicas que formalizarem essas exigências terão mais poder de comparação entre fornecedores e menos dependência de soluções opacas.",
+      "evidence": "Fato verificado (texto oficial): 'As instituições médicas deverão implementar mecanismos de auditoria especializada e monitoramento contínuos.' O dossiê registra que o texto oficial menciona transparência sobre parâmetros, métricas de desempenho e informações de configuração (Anexo III), mas a leitura feita não encontrou menção expressa a informações de versão nem obrigação dirigida nominalmente ao fornecedor. A afirmação do artigo de opinião sobre obrigações de fornecedores está apenas parcialmente confirmada, e seu autor é executivo de empresa fornecedora do setor (potencial conflito de interesse).",
+      "beneficiaries": [
+        "Clínicas médicas que contratam sistemas de IA ou prontuários com recursos de IA",
+        "Gestores de compras e de TI de clínicas de médio e grande porte"
+      ],
+      "capture_conditions": "O poder de negociação é maior para clínicas com contratos em renovação ou em fase de escolha de fornecedor e para redes com volume. Como a resolução não impõe obrigação nominal ao fornecedor (segundo a leitura registrada), a exigência depende de cláusula contratual. Clínicas pequenas podem ter pouca margem para alterar contratos-padrão. O nível de auditoria exigível de um consultório pequeno não foi esclarecido nas fontes.",
+      "first_step": "Revisar os contratos vigentes com fornecedores de IA e de prontuário e enviar a cada um uma solicitação formal da documentação de parâmetros, métricas de desempenho e configuração mencionada no Anexo III da resolução, registrando quem responde e em que prazo.",
+      "metric": "Número de fornecedores de IA em uso que entregaram documentação técnica suficiente para a auditoria interna, sobre o total de fornecedores contratados.",
+      "horizon": "Curto a médio prazo (1 a 6 meses), concentrado nas próximas renovações contratuais."
+    }
+  ],
+  "cannot_conclude": [
+    "Não foi possível concluir se houve fato normativo novo na semana: a norma está em vigor desde 26/08/2026 e a publicação de 25/11/2026 é artigo de opinião.",
+    "Não foi possível concluir o alcance exato do direito de recusa do paciente, pois as fontes descrevem esse direito de forma divergente.",
+    "Não foi possível concluir que fornecedores tenham obrigação direta de entregar informações de versão; o texto oficial lido não traz essa menção expressa.",
+    "Não foi possível concluir se há regras equivalentes para odontologia, psicologia ou nutrição; o dossiê trata apenas da norma do CFM.",
+    "Não há evidência no dossiê de ganho financeiro, redução de custo ou aumento de demanda decorrente da adequação; os benefícios apontados são de gestão e segurança e são hipóteses."
+  ]
+}

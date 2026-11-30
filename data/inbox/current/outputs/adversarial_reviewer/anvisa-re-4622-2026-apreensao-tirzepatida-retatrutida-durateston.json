@@ -1,0 +1,24 @@
+{
+  "decision": "correct",
+  "problems": [
+    "A headline 'Anvisa determina apreensão de tirzepatida (TZ Gold), Retatrutide e GHK-Cu sem registro' põe a substância antes do produto e pode ser lida como proibição da tirzepatida em geral; o dossiê só sustenta a medida contra o produto TZ Gold, sem registro, e o próprio texto afirma que a tirzepatida registrada não é objeto da resolução.",
+    "A headline ('lote falsificado de Durateston') e o summary ('lote 999511 de Durateston, apontado como falsificado') tratam o lote inteiro como falsificado; o dossiê registra que a Aspen Pharma informou unidades falsificadas no mercado, não que todo o lote seja falsificado.",
+    "Em claim_sources, a afirmação sobre o lote 999511 (proibição de comercialização, distribuição e uso, após informe da Aspen Pharma sobre unidades falsificadas) cita apenas a Agência Brasil, cujo trecho no dossiê diz só que a resolução 'prevê a apreensão do Lote 999511' e que, segundo as limitações, agrupa as proibições sem distinguir os itens; o detalhamento das proibições e o informe da Aspen dependem do texto da resolução (fonte primária).",
+    "Em what_happened, o recorte das proibições do lote 999511 (sem importação e propaganda) está correto, mas a frase 'produtos sem registro de empresa não identificada' convive com a menção à Ayus Genetics para o GHK-Cu, o que pode confundir o leitor sobre quem é o fabricante; o dossiê não esclarece se Ayus Genetics é marca ou empresa."
+  ],
+  "contrary_evidence": [],
+  "fragile_assumptions": [
+    "O texto da resolução foi lido no Anvisalegis, que não substitui a publicação oficial; a data de publicação no DOU é confirmada pela Agência Brasil, mas a página do DOU não foi aberta.",
+    "A afirmação de que a exposição das clínicas à vigilância sanitária decorre da proibição de uso é interpretação; as sanções aplicáveis a clínicas e profissionais não constam do dossiê.",
+    "A natureza experimental da retatrutida vem de matéria jornalística (Agência Brasil), não do texto da resolução; o texto atribui corretamente a fonte.",
+    "A extensão da circulação das unidades falsificadas do lote 999511 e os canais afetados não foram verificados; a recomendação de acompanhar pacientes pressupõe que unidades falsificadas chegaram a clínicas.",
+    "Há só uma confirmação jornalística independente (Agência Brasil) além da fonte primária."
+  ],
+  "required_corrections": [
+    "Reescrever a headline para deixar claro que a medida atinge produtos específicos sem registro, por exemplo: 'Anvisa determina apreensão de TZ Gold (tirzepatida), Retatrutide e GHK-Cu, sem registro, e de lote de Durateston com unidades falsificadas'.",
+    "No summary e na headline, trocar 'lote falsificado' / 'apontado como falsificado' por 'lote com unidades falsificadas informadas pela detentora do registro (Aspen Pharma)'.",
+    "Em claim_sources, vincular a afirmação sobre as proibições do lote 999511 e o informe da Aspen Pharma à URL da resolução no Anvisalegis (fonte primária), mantendo a Agência Brasil apenas para a apreensão do lote.",
+    "Em what_happened, esclarecer a menção à Ayus Genetics (por exemplo, 'GHK-Cu, identificado como Ayus Genetics') ou remover 'de empresa não identificada' se não for possível conciliar com o texto da resolução, sem acrescentar fatos não verificados."
+  ],
+  "violated_rule": null
+}

@@ -1,0 +1,15 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [
+    "Em what_happened e na claim_source com a URL do PDF oficial, a expressão 'inclusive os adotados antes da vigência' continua atribuída ao texto oficial, mas o trecho literal registrado do PDF diz apenas 'aplicam-se também aos modelos, sistemas e aplicações de IA em desenvolvimento ou em uso'; a menção expressa a sistemas usados antes da vigência está no registro do Saúde Digital News ('A norma vale também para os sistemas que as instituições já usavam antes da vigência'). O sentido é compatível, mas a atribuição segue imprecisa (problema já apontado na revisão anterior e não corrigido).",
+    "A frase de why_it_matters de que dentistas, psicólogos e nutricionistas não são alcançados pela norma continua sem registro de evidência próprio e sem marcação como interpretação; decorre de a norma ser do CFM, mas é inferência (problema já apontado na revisão anterior e não corrigido)."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [
+    "Em what_happened e na claim_source do PDF, atribuir ao texto oficial apenas 'em desenvolvimento ou em uso' e indicar que a menção a sistemas adotados antes da vigência vem do artigo do Saúde Digital News, ou usar a URL do Saúde Digital News para essa parte da claim_source.",
+    "Em why_it_matters, marcar como interpretação a frase sobre dentistas, psicólogos e nutricionistas não serem alcançados pela norma (por exemplo: 'Interpretação: por ser norma do CFM, ela não se dirige a dentistas, psicólogos e nutricionistas')."
+  ],
+  "justification": "Datas conferem com os registros de evidência: artigo do Saúde Digital News de 2026-11-25 (descrito como 'novembro de 2026') e vigência desde 26/08/2026 conforme a notícia do portal do CFM. As obrigações centrais (registro no prontuário do uso de IA como apoio à decisão médica, informação clara e acessível ao paciente, auditoria especializada e monitoramento contínuos, aplicação a sistemas em uso) têm trechos literais nos registros. Todas as ressalvas obrigatórias aparecem em caveats, inclusive conflito de interesse do autor, ausência de fato normativo novo, risco na conferência do PDF (agora com a consequência explicitada), alcance do direito de recusa e limites sobre fornecedores; os pontos parcialmente confirmados não são afirmados como fato no corpo. Interpretação e recomendação estão sinalizadas em why_it_matters e a linguagem é sóbria. Permanecem os dois problemas menores de atribuição e de marcação de interpretação apontados na revisão anterior; não mudam a decisão do leitor, por isso pass_with_warnings."
+}

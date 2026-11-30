@@ -1,0 +1,48 @@
+{
+  "no_material_opportunity": false,
+  "opportunities": [
+    {
+      "opportunity": "Usar o prazo até 16/12/2026 para redesenhar as escalas da equipe (recepção, técnicos, auxiliares e demais empregados CLT) em turnos que respeitem dois dias de repouso semanal e o limite de 42 horas, aproveitando a revisão para alinhar a cobertura de pessoal aos horários de maior demanda da agenda. Interpretação: a mudança é obrigatória e traz custo de adequação; o ganho possível é organizacional (escala planejada, menos horas extras não previstas e menor exposição a passivo trabalhista), não financeiro. Hipótese: em algumas clínicas a reorganização em turnos pode permitir manter ou ampliar o horário de atendimento sem horas extras habituais, o que depende do porte da equipe e da demanda.",
+      "evidence": "Fato: o MTE publicou a Portaria nº 2.041 em 23/11/2026, em edição especial do DOU, com regras complementares ao Decreto nº 13.173/2026 para aplicar a EC nº 141/2026. Fato: a partir de 16/12/2026 todos os empregados terão dois dias de repouso semanal e a jornada normal fica limitada a 8 horas diárias e 42 horas semanais; em 16/12/2027 o limite semanal cai para 40 horas.",
+      "beneficiaries": [
+        "Clínicas e consultórios com empregados contratados pela CLT",
+        "Gestores responsáveis por escalas de recepção, enfermagem, técnicos e auxiliares"
+      ],
+      "capture_conditions": "Ter levantamento atualizado das jornadas atuais e da demanda por horário; contar com apoio de contador ou advogado trabalhista para conferir o texto integral da portaria no DOU (não lido diretamente) e eventuais convenções coletivas da categoria. Planejar desde já a segunda etapa (40 horas em 16/12/2027) evita refazer a escala duas vezes. Nenhum ganho é garantido: clínicas pequenas podem precisar contratar ou reduzir horário, com aumento de custo.",
+      "first_step": "Listar cada empregado CLT com jornada diária, jornada semanal e dias de repouso atuais, identificar quem ultrapassa 42 horas ou tem apenas um dia de repouso, e montar com o contador uma escala de teste para vigorar a partir de 16/12/2026.",
+      "metric": "Percentual de empregados com escala adequada (até 42 horas e dois dias de repouso) em 16/12/2026; horas extras mensais antes e depois da nova escala; horas de atendimento ao paciente mantidas por semana.",
+      "horizon": "Até 2026-12-16 para a primeira etapa; até 2027-12-16 para o ajuste ao limite de 40 horas."
+    },
+    {
+      "opportunity": "Para empregados horistas, adotar a regra objetiva de incorporar a remuneração dos dois dias de repouso ao valor da hora (acréscimo de 16,667% sobre o salário-hora normal), o que dá previsibilidade ao cálculo da folha e facilita orçar o custo da mudança. Interpretação: o benefício é de clareza e planejamento de custo; o acréscimo em si representa aumento de despesa, não economia.",
+      "evidence": "Fato: segundo a notícia oficial do MTE sobre a Portaria nº 2.041, para horistas a remuneração dos dois dias de repouso pode ser incorporada ao valor da hora mediante acréscimo de 16,667% sobre o salário-hora normal.",
+      "beneficiaries": [
+        "Clínicas e consultórios com empregados horistas",
+        "Contadores e responsáveis pela folha de pagamento das clínicas"
+      ],
+      "capture_conditions": "Confirmar no texto integral da portaria (não lido diretamente) as condições de aplicação da regra e eventual exigência de previsão contratual ou coletiva; ajustar contratos e sistema de folha antes de 16/12/2026.",
+      "first_step": "Pedir ao contador uma simulação do custo mensal da folha de horistas com o acréscimo de 16,667% e conferir se os contratos precisam de aditivo.",
+      "metric": "Simulação de custo concluída antes de 16/12/2026 (sim/não); diferença entre custo orçado e custo efetivo da folha de horistas no primeiro mês de vigência.",
+      "horizon": "Até 2026-12-16."
+    },
+    {
+      "opportunity": "Aproveitar a atualização do Programa de Gerenciamento de Riscos (PGR) prevista na regulamentação para revisar, na mesma rodada, os riscos ligados a jornada e organização do trabalho da equipe, consolidando a documentação de saúde e segurança do trabalho da clínica. Interpretação: é uma obrigação; o ganho é reduzir retrabalho ao fazer as duas adequações (escala e PGR) juntas.",
+      "evidence": "Fato: a página oficial do MTE trata de atualização do PGR, nos termos da NR-01, e da prorrogação de jornada em atividades insalubres (art. 64 da Portaria MTP nº 671/2021).",
+      "beneficiaries": [
+        "Clínicas e consultórios com empregados, especialmente com atividades insalubres (por exemplo, exposição a agentes biológicos)",
+        "Responsáveis técnicos de segurança e saúde do trabalho que atendem clínicas"
+      ],
+      "capture_conditions": "Depende do que exatamente a portaria exige na atualização do PGR, o que não foi lido no texto integral. Clínicas com atividades insalubres devem conferir com o responsável técnico as regras de prorrogação de jornada antes de montar escalas com horas além do limite.",
+      "first_step": "Encaminhar ao responsável pelo PGR da clínica a notícia oficial do MTE e a nova escala proposta, pedindo avaliação da necessidade de atualizar o PGR e das regras para atividades insalubres.",
+      "metric": "PGR revisado e datado após a nova escala (sim/não); número de pendências de SST identificadas e resolvidas.",
+      "horizon": "Até 2026-12-16, junto com a adequação das escalas."
+    }
+  ],
+  "cannot_conclude": [
+    "Não é possível detalhar a regra da escala 12x36 (compensação ou pagamento das horas que excedam o limite semanal médio): a afirmação está apenas parcialmente confirmada e depende de negociação coletiva; por isso não foi apresentada como oportunidade.",
+    "O texto integral da Portaria MTE nº 2.041 no DOU não foi lido; condições, exceções e prazos específicos podem diferir do resumo da notícia oficial.",
+    "Não é possível estimar o impacto financeiro médio para clínicas, nem quantas precisarão contratar, reduzir horário ou pagar horas extras.",
+    "Não foram verificados os desdobramentos citados como contexto (manifestação da AGU ao STF, análises de escritórios e o PL nº 5.830/2026); não se sabe se há risco de alteração ou suspensão das regras.",
+    "Não se sabe como as convenções coletivas das categorias da saúde serão ajustadas à nova jornada."
+  ]
+}

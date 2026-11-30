@@ -1,0 +1,68 @@
+{
+  "candidates": [
+    {
+      "title": "Governo Federal publica portaria com regras complementares para aplicação da escala 5x2",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2",
+      "publisher": "Ministério do Trabalho e Emprego",
+      "publisher_type": "official",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-23T17:30:00-03:00",
+      "updated_at_claimed": "2026-11-27T12:01:00-03:00",
+      "summary": "Fato: o MTE publicou, em edição especial do DOU, a Portaria MTE nº 2.041, que complementa o Decreto nº 13.173/2026 e regulamenta a Emenda Constitucional nº 141/2026 (fim da escala 6x1). Segundo a página, a partir de 16 de dezembro de 2026 todos os empregados terão dois dias de repouso semanal de 24 horas consecutivas, preferencialmente um deles aos domingos; a jornada normal passa a 42 horas semanais (limite de 8 horas diárias) e cai para 40 horas em 16 de dezembro de 2027. Para horistas, a remuneração dos dois repousos pode ser incorporada ao salário-hora com acréscimo de 16,667%. Na escala 12x36, quando a média mensal superar o limite semanal, as horas excedentes devem ser compensadas ou pagas, conforme convenção ou acordo coletivo. Há seção sobre revisão do PGR (NR-01) e atividades insalubres. Contexto: no mesmo dia a AGU informou ao STF que o decreto tornaria desnecessária a liminar do ministro Flávio Dino nas ADIs sobre o tema (JOTA, 23/11/2026); análise do escritório Vernalha Pereira (26/11/2026) aponta que o limite médio é aferido no mês-calendário, inclusive em escalas especiais, e cita o PL nº 5.830/2026 sobre regime especial para serviços de saúde, ainda em tramitação.",
+      "topic_categories": ["pessoas", "CLT", "jornada de trabalho", "escalas", "custo de pessoal"],
+      "relevance_rationale": "Clínicas e consultórios com empregados CLT (recepção, técnicos de enfermagem, auxiliares de saúde bucal, administrativo) precisam rever escalas, banco de horas, folha de horistas e 12x36 antes de 16/12/2026; a mudança afeta custo de pessoal, cobertura de agenda (inclusive sábados) e risco trabalhista.",
+      "republication_of_url": null
+    },
+    {
+      "title": "GT Jurídico orienta setor sobre o fim da 6x1",
+      "url": "https://sindhosp.org.br/gt-juridico-orienta-setor-sobre-o-fim-da-6x1/",
+      "publisher": "Sindhosp",
+      "publisher_type": "association",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-26",
+      "updated_at_claimed": null,
+      "summary": "Fato: o grupo de trabalho jurídico do Sindhosp (sindicato patronal de hospitais, clínicas e laboratórios de SP) orienta os estabelecimentos a revisar escalas e regimes de compensação sem aguardar o desfecho das ações judiciais, avaliar bancos de horas, acompanhar negociações de aditamentos às convenções coletivas e observar os dois descansos semanais remunerados a partir de 16/12/2026. Alerta para riscos de horas extras e dobras de plantão na 12x36, que podem afetar a validade do regime. Segundo a matéria, o novo divisor de horas (de 220 para 210) ainda está em análise jurídica, sem orientação definitiva.",
+      "topic_categories": ["pessoas", "CLT", "jornada de trabalho", "escalas", "convenção coletiva"],
+      "relevance_rationale": "Orientação setorial específica para prestadores privados de saúde, incluindo clínicas e laboratórios, com checklist prático para adequação à nova jornada e alerta sobre plantões 12x36 e negociação coletiva.",
+      "republication_of_url": null
+    },
+    {
+      "title": "Ministério da Saúde revoga portaria que reduzia repasses para o pagamento do piso da Enfermagem",
+      "url": "https://www.cofen.gov.br/ministerio-da-saude-revoga-portaria-que-reduzia-repasses-para-o-pagamento-do-piso-da-enfermagem/",
+      "publisher": "Conselho Federal de Enfermagem (Cofen)",
+      "publisher_type": "official",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-28",
+      "updated_at_claimed": null,
+      "summary": "Fato: a Portaria GM/MS nº 12.611/2026, publicada em edição extra do DOU em 27/11/2026, tornou sem efeito a Portaria GM/MS nº 12.566/2026 (de 25/11/2026), que reduzia em 30% a Assistência Financeira Complementar (AFC) da União para o piso nacional da enfermagem já na competência de novembro de 2026, com cortes progressivos até a extinção dos repasses em 2033 (Atlas Público detalha a escala de 40% em 2027 a 90% em 2032 e 100% em 2033). Segundo o Cofen, a portaria revogada transferia aos empregadores o custeio do piso de profissionais cadastrados a partir de novembro de 2026. Fato não verificado nas páginas: quais categorias de prestadores recebem a AFC.",
+      "topic_categories": ["pessoas", "piso salarial", "enfermagem", "custo de pessoal", "regulação"],
+      "relevance_rationale": "Clínicas que empregam enfermeiros e técnicos de enfermagem, sobretudo as conveniadas ao SUS ou filantrópicas que dependem da complementação federal, ficam sem o corte anunciado por ora; o episódio sinaliza risco de transferência futura do custo do piso ao empregador e merece acompanhamento no planejamento de folha de 2027.",
+      "republication_of_url": null
+    },
+    {
+      "title": "Black Friday das dívidas: rede de ortodontia de R$ 570 mi dá até 80% de desconto para inadimplentes",
+      "url": "https://exame.com/negocios/orthodontic-desconto-renegociar-dividas-black-friday/",
+      "publisher": "Exame",
+      "publisher_type": "news_outlet",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-27T11:23:00-03:00",
+      "updated_at_claimed": "2026-11-27T12:07:00-03:00",
+      "summary": "Fato: a OrthoDontic, rede de franquias de ortodontia com mais de 350 unidades e R$ 570 milhões de receita em 2025, oferece na Black Friday descontos de até 80% para pacientes com dívidas em atraso (60 a 90 dias, mais de 90 dias e títulos protestados ou em protesto), com acordos que podem chegar a R$ 99,90. As unidades devem convidar quem quitar a retomar o tratamento, preferencialmente na mesma semana, após avaliação clínica; mais de 200 clínicas usam ferramenta de segmentação e mensagens automatizadas em sequência padronizada. A empresa espera recuperar 30% dos valores em aberto, mas ainda não divulgou resultados consolidados, e planeja estender a regularização até dezembro.",
+      "topic_categories": ["comercial", "retenção de pacientes", "inadimplência", "odontologia", "processos"],
+      "relevance_rationale": "Caso concreto de recuperação de inadimplência combinada com reativação de pacientes em tratamento longo (ortodontia), replicável em consultórios odontológicos e clínicas com planos de tratamento parcelados; os resultados ainda são expectativa da empresa, não dado verificado.",
+      "republication_of_url": null
+    }
+  ],
+  "coverage_gaps": [
+    "Agendamento e no-show: não encontrei estudo ou dado novo publicado dentro da janela; o levantamento BoaConsulta/Pixeon sobre tempo de resposta e perda de agendamentos (Medicina S/A) é de 19/11/2026, fora da janela.",
+    "Marketing e publicidade em saúde: nenhuma norma nova do CFM, CFO ou CFP sobre publicidade encontrada na janela.",
+    "Pejotização/TST: nenhuma decisão nova do TST ou do STF (Tema 1.389) envolvendo médicos ou clínicas confirmada na janela.",
+    "Experiência do paciente, produtividade e liderança: sem publicação relevante e datada na janela em Medicina S/A, Saúde Business ou MIT Sloan Review Brasil.",
+    "Estados Unidos, União Europeia e Reino Unido: os itens de MGMA, AMGA e Medical Economics sobre equipes, vagas administrativas e no-show encontrados são de agosto a 12/11/2026, fora da janela.",
+    "Regulamentação específica da escala 5x2 para o setor de saúde (PL nº 5.830/2026) não foi verificada em fonte primária."
+  ]
+}

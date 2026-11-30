@@ -1,0 +1,36 @@
+{
+  "no_material_opportunity": false,
+  "opportunities": [
+    {
+      "opportunity": "Participar da Audiência Pública nº 72 da ANS, diretamente ou por meio de entidade de classe, conselho profissional ou associação de prestadores, para apresentar problemas práticos de clínicas e consultórios credenciados na relação contratual com operadoras (por exemplo, critérios de reajuste, prazos de pagamento e regras de glosa previstos em contrato). Interpretação: a manifestação é consultiva e não vinculante, então não há garantia de que o texto final incorpore a contribuição.",
+      "evidence": "Fato: a ANS publicou em 27/11/2026 o Aviso de Audiência Pública nº 72 sobre proposta de nova resolução normativa de contratualização entre operadoras e prestadores; a abertura foi aprovada pela Diretoria Colegiada na 646ª Reunião Ordinária, em 24/11/2026. Parcialmente confirmado (fonte secundária única): a audiência será em 7/12/2026, das 14h às 18h, pelo Microsoft Teams, com inscrição prévia até 17h de 6/12/2026; as manifestações são consultivas e não vinculantes.",
+      "beneficiaries": [
+        "Clínicas e consultórios credenciados a operadoras de planos de saúde",
+        "Entidades de classe, conselhos profissionais e associações de prestadores de saúde"
+      ],
+      "capture_conditions": "Inscrever-se dentro do prazo e levar argumentos objetivos, de preferência consolidados por entidade representativa. Data, horário, plataforma e prazo de inscrição vêm de uma única fonte secundária e devem ser conferidos no aviso oficial publicado no DOU ou no site da ANS antes de qualquer ação. O efeito depende de a ANS acolher as sugestões e de a resolução ser efetivamente aprovada.",
+      "first_step": "Conferir o Aviso nº 72 no DOU ou no site da ANS e, se confirmados os prazos, contatar a entidade de classe ou associação de prestadores para saber se ela participará e encaminhar os principais problemas contratuais da clínica com operadoras.",
+      "metric": "Inscrição ou contribuição enviada dentro do prazo (sim/não), diretamente ou via entidade, e número de pontos levantados pela clínica ou pela entidade contemplados na resolução final.",
+      "horizon": "Até 2026-12-07 (data informada da audiência, a confirmar); efeito apenas se e quando a resolução normativa for aprovada e entrar em vigor, em data não informada."
+    },
+    {
+      "opportunity": "Usar o processo regulatório como gatilho para revisar, desde já, os contratos vigentes da clínica com operadoras (cláusulas de reajuste, prazos de pagamento, glosas, descredenciamento) e mapear pontos fracos, preparando a clínica para uma eventual renegociação quando a nova norma for publicada. Hipótese: uma nova regra de contratualização pode exigir adequação dos contratos e abrir espaço para renegociação, mas o conteúdo da proposta não foi verificado.",
+      "evidence": "Fato: a proposta em audiência pública trata de nova resolução normativa de contratualização entre operadoras e prestadores; ela ainda não foi aprovada nem está vigente.",
+      "beneficiaries": [
+        "Gestores de clínicas e consultórios com contratos de credenciamento junto a operadoras",
+        "Profissionais de saúde que atendem por convênio"
+      ],
+      "capture_conditions": "Depende do conteúdo efetivo da proposta (não lido diretamente), de sua aprovação pela ANS e do texto final. Nenhum ganho financeiro é garantido: o benefício esperado é previsibilidade e preparação, não melhora automática de condições contratuais.",
+      "first_step": "Levantar os contratos ativos com operadoras e listar, em uma planilha, prazo de pagamento, índice de reajuste, regras de glosa e de rescisão de cada um.",
+      "metric": "Percentual de contratos com operadoras revisados e mapeados; após a norma final, número de contratos ajustados ou renegociados.",
+      "horizon": "Curto prazo (semanas) para o mapeamento; ajuste contratual só após publicação da resolução final, em data não informada."
+    }
+  ],
+  "cannot_conclude": [
+    "Não é possível descrever o conteúdo da proposta de resolução normativa (quais regras de contratualização mudam), pois o texto do aviso e da minuta não foi lido diretamente.",
+    "Não é possível confirmar data, horário, plataforma e prazo de inscrição da audiência em fonte primária: o DOU de 27/11/2026 não pôde ser aberto e esses dados dependem só do Atlas Público.",
+    "Não foi verificada a relação desta audiência com a Consulta Pública nº 170.",
+    "Não é possível estimar quantas clínicas serão afetadas nem o impacto financeiro de uma eventual nova norma.",
+    "Não há data informada para aprovação ou vigência da resolução final."
+  ]
+}

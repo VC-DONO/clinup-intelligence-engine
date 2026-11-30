@@ -1,0 +1,42 @@
+{
+  "headline": "Artigo de opinião retoma obrigações da Resolução CFM nº 2.454/2026 sobre IA na medicina, em vigor desde 26 de agosto",
+  "what_happened": "Em novembro de 2026, o Saúde Digital News publicou artigo de opinião de Romel Tolentino, vice-presidente comercial para a América Latina da Access, empresa fornecedora do setor, sobre as obrigações práticas da regra do CFM para uso de inteligência artificial na medicina; não há novidade normativa na semana. A Resolução CFM nº 2.454/2026 está em vigor desde 26 de agosto de 2026 e, segundo o portal do CFM, pede que o médico registre no prontuário do paciente o uso de sistemas de IA como apoio à decisão médica e que o paciente seja informado, de forma clara e acessível, quando a IA for utilizada como apoio relevante. O texto oficial determina que as instituições médicas implementem mecanismos de auditoria especializada e monitoramento contínuos e diz que as regras se aplicam também a modelos, sistemas e aplicações de IA em desenvolvimento ou em uso, inclusive os adotados antes da vigência. O alcance do direito de recusa do paciente e as obrigações de fornecedores aparecem no artigo de forma mais ampla do que nas fontes do CFM.",
+  "why_it_matters": "Para clínicas e consultórios médicos que já usam ferramentas de IA no atendimento, a obrigação de registro em prontuário e de informação ao paciente já está valendo, inclusive para sistemas implantados antes de agosto. Interpretação: se consultórios e clínicas pequenas forem enquadrados como instituições médicas, a exigência de auditoria e monitoramento contínuos pesará mais para estruturas pequenas; esse enquadramento não foi esclarecido pelas fontes. Recomendação: fazer inventário das ferramentas de IA em uso, padronizar o registro no prontuário e basear termos de informação ao paciente e pedidos a fornecedores no texto oficial da resolução, não em artigos de opinião ou material de fornecedores. A norma é do CFM; dentistas, psicólogos e nutricionistas não são alcançados por ela, e não há evidência sobre regras equivalentes de seus conselhos.",
+  "summary": "Sem novidade normativa na semana, artigo de opinião de executivo de empresa fornecedora retoma a Resolução CFM nº 2.454/2026, em vigor desde 26 de agosto de 2026, que pede registro em prontuário do uso de IA como apoio à decisão médica e alcança sistemas já em uso.",
+  "caveats": [
+    "O artigo é texto de opinião assinado por Romel Tolentino, vice-presidente comercial para a América Latina da Access, empresa fornecedora do setor; há potencial conflito de interesse.",
+    "O artigo não cita o número da resolução; a identificação como Resolução CFM nº 2.454/2026 foi feita pelas fontes do CFM.",
+    "O texto oficial foi lido em PDF por ferramenta de extração; a conferência automática de trechos em PDF pode falhar. Se esses trechos não forem confirmados, as afirmações sobre auditoria e monitoramento contínuos e sobre aplicação a sistemas já em uso devem ser tratadas como não confirmadas.",
+    "Não há fato normativo novo na semana: a norma está em vigor desde 26/08/2026.",
+    "Parcialmente confirmado: O paciente deve ser informado quando a IA for apoio relevante ao cuidado e pode recusar esse uso.",
+    "Direito de recusa: o artigo diz que o paciente pode recusar o uso de IA; a notícia do CFM menciona o direito de recusar sistemas de IA que não apresentem validação científica adequada, e o texto oficial fala em recusa informada (Art. 5, §3º). O alcance exato do direito de recusa é descrito de forma mais ampla no artigo do que na comunicação do CFM.",
+    "Fornecedores: o texto oficial menciona transparência sobre parâmetros, métricas de desempenho e informações de configuração (Anexo III), mas a leitura feita não encontrou menção expressa a informações de versão nem obrigação dirigida nominalmente ao fornecedor.",
+    "Não foi possível concluir se consultórios individuais e clínicas pequenas se enquadram como instituições médicas para a exigência de auditoria e monitoramento, nem quais sanções se aplicam ao descumprimento."
+  ],
+  "claim_sources": [
+    {
+      "claim": "Em novembro de 2026, o Saúde Digital News publicou artigo de opinião sobre as obrigações práticas da regra do CFM para uso de IA na medicina.",
+      "url": "https://saudedigitalnews.com.br/25/11/2026/uso-de-inteligencia-artificial-na-decisao-medica-passa-a-constar-do-prontuario/"
+    },
+    {
+      "claim": "A Resolução CFM nº 2.454/2026 está em vigor desde 26 de agosto de 2026.",
+      "url": "https://portal.cfm.org.br/noticias/regras-sobre-uso-da-ia-na-medicina-entram-em-vigor-no-dia-26-de-agosto"
+    },
+    {
+      "claim": "O médico deve registrar no prontuário do paciente o uso de sistemas de IA como apoio à decisão médica.",
+      "url": "https://portal.cfm.org.br/noticias/regras-sobre-uso-da-ia-na-medicina-entram-em-vigor-no-dia-26-de-agosto"
+    },
+    {
+      "claim": "O paciente deverá ser informado, de forma clara e acessível, quando a IA for utilizada como apoio relevante.",
+      "url": "https://portal.cfm.org.br/noticias/regras-sobre-uso-da-ia-na-medicina-entram-em-vigor-no-dia-26-de-agosto"
+    },
+    {
+      "claim": "As instituições médicas deverão implementar mecanismos de auditoria especializada e monitoramento contínuos.",
+      "url": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2454_2026.pdf"
+    },
+    {
+      "claim": "As regras aplicam-se também aos modelos, sistemas e aplicações de IA em desenvolvimento ou em uso, inclusive os adotados antes da vigência.",
+      "url": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2454_2026.pdf"
+    }
+  ]
+}

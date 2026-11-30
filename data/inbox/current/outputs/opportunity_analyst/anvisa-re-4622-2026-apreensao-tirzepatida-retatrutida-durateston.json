@@ -1,0 +1,34 @@
+{
+  "no_material_opportunity": false,
+  "opportunities": [
+    {
+      "opportunity": "Proteção operacional: clínicas e consultórios que prescrevem, armazenam ou aplicam testosterona podem usar a medida para conferir estoque e procedência e retirar de uso eventuais unidades do lote 999511 de Durateston, reduzindo o risco de aplicar produto falsificado e de responder por uso de lote proibido. É um benefício de prevenção de risco, não de receita.",
+      "evidence": "Fato (fonte primária e Agência Brasil): a Resolução-RE nº 4.622/2026, publicada no DOU de 26/11/2026, determina a apreensão e proíbe comercialização, distribuição e uso do lote 999511 de Durateston (testosterona), após a detentora do registro (Aspen Pharma) informar unidades falsificadas no mercado. Trecho da Agência Brasil: \"A resolução também prevê a apreensão do Lote 999511 do medicamento Durateston, à base de testosterona.\" Fato: \"As ações de fiscalização determinadas se aplicam a quaisquer pessoas físicas ou jurídicas\".",
+      "beneficiaries": [
+        "Clínicas e consultórios que aplicam ou mantêm estoque de testosterona injetável (endocrinologia, urologia, medicina esportiva, clínicas multiprofissionais)",
+        "Pacientes atendidos por essas clínicas"
+      ],
+      "capture_conditions": "Só gera benefício para quem tem o medicamento em estoque ou orienta pacientes que o adquirem por conta própria. O texto foi lido no Anvisalegis, que não substitui a publicação oficial; convém conferir no DOU. Para o lote de Durateston, a proibição alcança comercialização, distribuição e uso (não cita importação e propaganda).",
+      "first_step": "Verificar no estoque e nos registros de aplicação se há unidades do lote 999511 de Durateston e conferir a procedência (nota fiscal de distribuidor regular) dos produtos à base de testosterona em uso.",
+      "metric": "Estoque de testosterona injetável conferido por lote e procedência, com registro da conferência e das unidades segregadas, se houver.",
+      "horizon": "Imediato (próximos dias)"
+    },
+    {
+      "opportunity": "Hipótese: clínicas que acompanham pacientes em tratamento de obesidade ou com interesse em agonistas de GLP-1 podem usar a resolução como base factual para orientar pacientes sobre os riscos de produtos sem registro (como \"TZ Gold\" de tirzepatida e retatrutida, que é experimental) e reforçar o acompanhamento clínico com medicamentos regularizados. Pode fortalecer a confiança do paciente e a adesão ao acompanhamento; não é resultado garantido de aumento de demanda.",
+      "evidence": "Fato (fonte primária e Agência Brasil): a resolução determina a apreensão e proíbe comercialização, distribuição, importação, propaganda e uso de TZ Gold (tirzepatida), Retatrutide e GHK-Cu (Ayus Genetics), produtos sem registro de empresa não identificada. Trecho da Agência Brasil: \"Já a retatrutida é um medicamento experimental, em fase de pesquisa.\" A conexão com confiança e adesão de pacientes é interpretação, não fato verificado.",
+      "beneficiaries": [
+        "Médicos e clínicas de endocrinologia, nutrologia e tratamento de obesidade",
+        "Nutricionistas e clínicas multiprofissionais que acompanham pacientes em perda de peso"
+      ],
+      "capture_conditions": "A comunicação deve ser educativa, citar a fonte oficial e respeitar as normas de publicidade dos conselhos profissionais (sem promessa de resultado, sem promoção de medicamento e sem sensacionalismo). Não se aplica a clínicas que não atendem esse público. A informação de que a retatrutida não tem venda autorizada vem de matéria jornalística, não do texto da resolução.",
+      "first_step": "Preparar uma orientação curta para a equipe e para pacientes, com referência à Resolução-RE nº 4.622/2026, sobre como identificar produtos sem registro e por que não utilizá-los.",
+      "metric": "Número de pacientes orientados e de relatos de uso de produtos sem registro identificados no atendimento (registrados em prontuário), acompanhados ao longo dos meses.",
+      "horizon": "Curto prazo (próximas semanas)"
+    }
+  ],
+  "cannot_conclude": [
+    "Não é possível concluir se a medida altera a demanda por tratamentos com medicamentos regularizados nas clínicas; não há dado verificado sobre isso.",
+    "Não é possível concluir quantas unidades do lote 999511 de Durateston circularam nem em quais regiões; os fatos verificados não trazem essa informação.",
+    "O texto da resolução foi conferido no Anvisalegis, e não na página do DOU; detalhes devem ser confirmados na publicação oficial."
+  ]
+}

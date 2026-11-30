@@ -1,0 +1,40 @@
+{
+  "headline": "Anvisa determina apreensão de tirzepatida (TZ Gold), Retatrutide e GHK-Cu sem registro e de lote falsificado de Durateston",
+  "what_happened": "A Anvisa publicou no Diário Oficial da União de 26/11/2026 a Resolução-RE nº 4.622, de 24/11/2026. A norma determina a apreensão e proíbe comercialização, distribuição, importação, propaganda e uso de TZ Gold (tirzepatida), Retatrutide e GHK-Cu (Ayus Genetics), produtos sem registro de empresa não identificada; segundo a Agência Brasil, a retatrutida é um medicamento experimental, em fase de pesquisa. A resolução também determina a apreensão e proíbe comercialização, distribuição e uso do lote 999511 de Durateston (testosterona), após a detentora do registro (Aspen Pharma) informar unidades falsificadas no mercado. As ações de fiscalização se aplicam a quaisquer pessoas físicas ou jurídicas, inclusive veículos de comunicação.",
+  "why_it_matters": "Como o uso também está proibido e a fiscalização alcança qualquer pessoa jurídica, clínicas que tenham esses produtos ou esse lote em estoque, que os apliquem ou que os divulguem ficam expostas à atuação da vigilância sanitária; o efeito direto recai sobre quem trabalha com injetáveis para obesidade, estética ou testosterona. Recomendação: conferir já estoque, notas fiscais e registros de aplicação em busca dos produtos citados e do lote 999511 de Durateston, segregar e não usar o que for encontrado, e retirar publicações que mencionem os produtos proibidos. Em seguida, vale pedir ao responsável técnico ou à assessoria a conferência do texto oficial no DOU e orientação sobre a destinação das unidades e o acompanhamento de pacientes que receberam o lote. Segundo o dossiê, a medida se refere ao produto TZ Gold, sem registro, e não à tirzepatida registrada na Anvisa.",
+  "summary": "A Resolução-RE nº 4.622/2026 da Anvisa, publicada no DOU de 26/11/2026, determina a apreensão de TZ Gold (tirzepatida), Retatrutide e GHK-Cu sem registro e do lote 999511 de Durateston, apontado como falsificado.",
+  "caveats": [
+    "O texto da resolução foi lido no Anvisalegis, que avisa que 'Este texto não substitui a Publicação Oficial'; a página do DOU (in.gov.br) não foi aberta.",
+    "Para o lote 999511 de Durateston, a resolução proíbe comercialização, distribuição e uso (não cita importação e propaganda, como no item 2); a matéria da Agência Brasil agrupa as proibições sem essa distinção.",
+    "Não foi possível abrir uma segunda reportagem independente (a página do BNews falhou ao carregar); a confirmação vem da fonte primária mais a Agência Brasil.",
+    "O horário de publicação da matéria diverge entre o texto visível (12:13) e o metadado da página; registrou-se apenas a data.",
+    "A informação de que a retatrutida é experimental e sem venda autorizada vem de matéria jornalística, não do texto da resolução.",
+    "As sanções aplicáveis a clínicas que descumprirem a resolução e a extensão da circulação das unidades falsificadas do lote 999511 não foram verificadas."
+  ],
+  "claim_sources": [
+    {
+      "claim": "A Anvisa publicou no DOU de 26/11/2026 a Resolução-RE nº 4.622, de 24/11/2026.",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=RES&numeroAto=00004622&seqAto=000&valorAno=2026&orgao=RE/GGFIS/ANVISA/MS&codTipo=&desItem=&desItemFim=&cod_menu=1696&cod_modulo=134&pesquisa=true"
+    },
+    {
+      "claim": "A resolução foi publicada no Diário Oficial da União em 26/11/2026.",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/anvisa-proibe-tirzepatida-e-retatrutida-sem-registro"
+    },
+    {
+      "claim": "A resolução determina a apreensão e proíbe comercialização, distribuição, importação, propaganda e uso de TZ Gold (tirzepatida), Retatrutide e GHK-Cu (Ayus Genetics), produtos sem registro.",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=RES&numeroAto=00004622&seqAto=000&valorAno=2026&orgao=RE/GGFIS/ANVISA/MS&codTipo=&desItem=&desItemFim=&cod_menu=1696&cod_modulo=134&pesquisa=true"
+    },
+    {
+      "claim": "Segundo a Agência Brasil, a retatrutida é um medicamento experimental, em fase de pesquisa.",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/anvisa-proibe-tirzepatida-e-retatrutida-sem-registro"
+    },
+    {
+      "claim": "A resolução determina a apreensão e proíbe comercialização, distribuição e uso do lote 999511 de Durateston (testosterona), após a Aspen Pharma informar unidades falsificadas.",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/anvisa-proibe-tirzepatida-e-retatrutida-sem-registro"
+    },
+    {
+      "claim": "As ações de fiscalização se aplicam a quaisquer pessoas físicas ou jurídicas, inclusive veículos de comunicação.",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=RES&numeroAto=00004622&seqAto=000&valorAno=2026&orgao=RE/GGFIS/ANVISA/MS&codTipo=&desItem=&desItemFim=&cod_menu=1696&cod_modulo=134&pesquisa=true"
+    }
+  ]
+}

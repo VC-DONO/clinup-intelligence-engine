@@ -1,0 +1,24 @@
+{
+  "decision": "correct",
+  "problems": [
+    "Fonte única com conflito de interesse: todos os números (350 unidades, R$ 570 milhões, até 80%, 200 clínicas, 30%) vêm de uma única matéria da Exame baseada em informações da própria OrthoDontic, sem comunicado oficial nem cobertura independente; o texto atribui à Exame, mas o why_it_matters não deixa explícito que os dados são autodeclarados pela empresa.",
+    "Várias afirmações marcadas como 'supported' não têm trecho literal correspondente nas evidências: mais de 350 unidades, faixas de atraso (60 a 90 dias, acima de 90 dias, protestadas), acordos de R$ 99,90 e convite para retomar o tratamento. Os trechos disponíveis cobrem apenas o desconto de até 80%, o faturamento, as 200 clínicas e a meta de 30%.",
+    "A frase 'acordos que podem chegar a R$ 99,90' é ambígua (pode significar valor mínimo de acordo, valor de entrada ou de parcela) e não há trecho literal que esclareça o sentido; publicada assim, pode induzir leitura errada.",
+    "Os caveats repetem limitações internas do processo ('O leitor de páginas não reproduziu o texto integral...') e reproduzem a afirmação parcialmente confirmada sobre dezembro, que não aparece no texto; isso é ruído para o leitor final.",
+    "O recorte de público na estratégia inclui Fisioterapia e Estética, mas o caso é de rede de ortodontia com tratamento parcelado; a extensão a outras especialidades é interpretação, não fato da fonte."
+  ],
+  "contrary_evidence": [],
+  "fragile_assumptions": [
+    "Que o formato de uma rede de franquias com escala nacional e ferramenta própria de automação seja replicável por consultórios pequenos com carteira e margem muito diferentes.",
+    "Que a retomada do tratamento gere receita adicional; a fonte não traz nenhum dado sobre isso.",
+    "Que a meta de recuperar cerca de 30% tenha alguma validade como referência; é projeção da empresa, sem resultado.",
+    "Que divulgar descontos de renegociação seja compatível com as normas de publicidade do conselho profissional; o texto acerta ao pedir verificação, mas não deve sugerir que a prática é permitida."
+  ],
+  "required_corrections": [
+    "Reescrever o trecho sobre R$ 99,90 de forma fiel e não ambígua, atribuindo à Exame (por exemplo, 'segundo a Exame, há acordos a partir de R$ 99,90', somente se a fonte disser isso); se não for possível confirmar o sentido, remover o valor do texto.",
+    "Explicitar no what_happened ou no why_it_matters que os números foram informados pela própria empresa à Exame e não foram confirmados de forma independente.",
+    "Remover dos caveats a limitação interna sobre o leitor de páginas e a linha 'Parcialmente confirmado' sobre dezembro, mantendo apenas: fonte única baseada em informações da empresa; meta de 30% é projeção sem resultados.",
+    "Na estratégia, restringir audience_profiles e specialties ao que o caso sustenta (clínicas com tratamentos parcelados, especialmente Ortodontia e Odontologia) ou marcar a extensão a outras especialidades como hipótese."
+  ],
+  "violated_rule": null
+}

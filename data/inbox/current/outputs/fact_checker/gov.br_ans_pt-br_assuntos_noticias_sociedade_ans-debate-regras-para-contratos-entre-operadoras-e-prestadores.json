@@ -1,0 +1,107 @@
+{
+  "status": "verified",
+  "published_at_confirmed": "2026-11-27T16:21:00-03:00",
+  "date_basis": "A própria página da ANS exibe 'Publicado em 27/11/2026 16h21' e 'Atualizado em 27/11/2026 16h22'. A data está dentro da janela (23/11 a 30/11/2026). A atualização de 1 minuto depois é cosmética.",
+  "updated_at_claimed": "2026-11-27T16:22:00-03:00",
+  "substantive_update": null,
+  "event_title": "ANS abre Audiência Pública 72 sobre nova norma de contratualização entre operadoras e prestadores",
+  "canonical_event_key": "ans-audiencia-publica-72-2026-contratualizacao-operadoras-prestadores",
+  "official_document_id": "Audiência Pública nº 72 (complementar à Consulta Pública nº 170); Processo nº 33910.000171/2025-91",
+  "regulatory_stage": "proposta (minuta de nova resolução normativa) em audiência pública; não é norma vigente",
+  "is_regulatory": true,
+  "central_claims": [
+    {
+      "text": "A ANS realizará a Audiência Pública 72 em 7/12/2026, das 14h às 18h, de forma virtual pelo Microsoft Teams, com transmissão ao vivo.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": ["https://www.gov.br/ans/pt-br/assuntos/noticias/sociedade/ans-debate-regras-para-contratos-entre-operadoras-e-prestadores"]
+    },
+    {
+      "text": "A audiência trata da proposta de atualização das regras para contratos entre operadoras e prestadores: informações obrigatórias nos contratos, formas de pagamento pelos serviços prestados e critérios de reajuste em condições específicas.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": ["https://www.gov.br/ans/pt-br/assuntos/noticias/sociedade/ans-debate-regras-para-contratos-entre-operadoras-e-prestadores"]
+    },
+    {
+      "text": "A audiência complementa a Consulta Pública nº 170, que já recebeu contribuições sobre a proposta.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": ["https://www.gov.br/ans/pt-br/assuntos/noticias/sociedade/ans-debate-regras-para-contratos-entre-operadoras-e-prestadores"]
+    },
+    {
+      "text": "Para contribuição oral, é preciso se inscrever pelo formulário até as 17h de 6/12/2026.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": ["https://www.gov.br/ans/pt-br/assuntos/noticias/sociedade/ans-debate-regras-para-contratos-entre-operadoras-e-prestadores"]
+    },
+    {
+      "text": "A abertura da audiência foi aprovada na 646ª Reunião da Diretoria Colegiada, em 24/11/2026.",
+      "materiality": "low",
+      "status": "partially_supported",
+      "evidence_urls": ["https://www.gov.br/ans/pt-br/arquivos/assuntos/noticias/Pauta_Dicol_646ANS24.11.2026.pdf"]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://www.gov.br/ans/pt-br/assuntos/noticias/sociedade/ans-debate-regras-para-contratos-entre-operadoras-e-prestadores",
+      "source_name": "Agência Nacional de Saúde Suplementar (ANS)",
+      "source_type": "primary",
+      "published_at": "2026-11-27T16:21:00-03:00",
+      "excerpt": "vai realizar, em 7/12, das 14h às 18h, a Audiência Pública 72",
+      "locator": "corpo da notícia, 1º parágrafo",
+      "supports_or_contradicts": "supports",
+      "independence_group": "ans"
+    },
+    {
+      "url": "https://www.gov.br/ans/pt-br/assuntos/noticias/sociedade/ans-debate-regras-para-contratos-entre-operadoras-e-prestadores",
+      "source_name": "Agência Nacional de Saúde Suplementar (ANS)",
+      "source_type": "primary",
+      "published_at": "2026-11-27T16:21:00-03:00",
+      "excerpt": "complementando a Consulta Pública nº 170, por meio da qual a proposta já recebeu contribuições da sociedade.",
+      "locator": "corpo da notícia",
+      "supports_or_contradicts": "supports",
+      "independence_group": "ans"
+    },
+    {
+      "url": "https://www.gov.br/ans/pt-br/assuntos/noticias/sociedade/ans-debate-regras-para-contratos-entre-operadoras-e-prestadores",
+      "source_name": "Agência Nacional de Saúde Suplementar (ANS)",
+      "source_type": "primary",
+      "published_at": "2026-11-27T16:21:00-03:00",
+      "excerpt": "é necessário preencher o formulário de inscrição até as 17h do dia 6/12",
+      "locator": "corpo da notícia, trecho sobre contribuição oral",
+      "supports_or_contradicts": "supports",
+      "independence_group": "ans"
+    },
+    {
+      "url": "https://www.gov.br/ans/pt-br/assuntos/noticias/sociedade/ans-debate-regras-para-contratos-entre-operadoras-e-prestadores",
+      "source_name": "Agência Nacional de Saúde Suplementar (ANS)",
+      "source_type": "primary",
+      "published_at": "2026-11-27T16:21:00-03:00",
+      "excerpt": "os critérios de reajuste em condições específicas",
+      "locator": "corpo da notícia, trecho sobre os temas da proposta",
+      "supports_or_contradicts": "supports",
+      "independence_group": "ans"
+    },
+    {
+      "url": "https://www.gov.br/ans/pt-br/arquivos/assuntos/noticias/Pauta_Dicol_646ANS24.11.2026.pdf",
+      "source_name": "ANS – Pauta da 646ª Reunião Ordinária de Diretoria Colegiada",
+      "source_type": "primary",
+      "published_at": "2026-11-24",
+      "excerpt": "ITEM EXTRAPAUTA DIDES – APROVAÇÃO da proposta de abertura de Audiência Pública visando colher subsídios",
+      "locator": "pauta, item extrapauta DIDES; processo nº 33910.000171/2025-91",
+      "supports_or_contradicts": "supports",
+      "independence_group": "ans"
+    }
+  ],
+  "unresolved_conflicts": [],
+  "limitations": [
+    "Todas as fontes abertas são da própria ANS; não foi encontrada nem aberta fonte jornalística independente.",
+    "A pauta da 646ª reunião mostra o item a ser deliberado, não o resultado da votação; a nota 'Deliberações da 646ª Reunião' e o aviso no DOU de 27/11/2026 citados pelo pesquisador não foram abertos nesta verificação.",
+    "A pauta não menciona o número 72 da audiência nem a Consulta Pública nº 170; a ligação vem da notícia da ANS.",
+    "A leitura direta da página por download foi bloqueada pelo proxy; o conteúdo foi conferido via WebFetch, e os trechos são fragmentos copiados literalmente."
+  ],
+  "relevant_to_audience": true,
+  "relevance_note": "Clínicas, consultórios e profissionais credenciados a planos de saúde são prestadores: a futura norma trata do que deve constar nos contratos com operadoras, das formas de pagamento e dos critérios de reajuste. A audiência de 7/12 (inscrição para fala até 6/12, 17h) é a oportunidade de participar. Trata-se de proposta, ainda sem obrigação vigente.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "A notícia oficial da ANS foi aberta e confirma data de publicação (27/11/2026 16h21), data, horário, formato e número da audiência, temas, vínculo com a CP 170 e prazo de inscrição. A pauta da 646ª Reunião da Diretoria Colegiada (24/11/2026) traz o item de aprovação da abertura de audiência pública sobre a nova RN de contratualização (processo 33910.000171/2025-91), o que corrobora a origem do ato. É uma etapa de consulta, não uma norma em vigor. Os fatos centrais estão confirmados na fonte primária, então o status é verified."
+}

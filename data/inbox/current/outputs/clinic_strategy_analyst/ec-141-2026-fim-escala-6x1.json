@@ -1,0 +1,66 @@
+{
+  "category": "Pessoas",
+  "management_areas": [
+    "Gestão de pessoas e escalas de trabalho",
+    "Folha de pagamento e departamento pessoal",
+    "Conformidade trabalhista",
+    "Capacidade de atendimento e agenda",
+    "Custos de pessoal"
+  ],
+  "audience_profiles": [
+    "Clínica com equipe",
+    "Clínica em expansão",
+    "Rede/grupo",
+    "Clínica odontológica",
+    "Clínica médica",
+    "Clínica multiprofissional"
+  ],
+  "specialties": [],
+  "regions": [
+    "Brasil",
+    "São Paulo (orientações do Sindhosp e convenções coletivas)"
+  ],
+  "decision": "act_now",
+  "justification": "Fato: a Emenda Constitucional nº 141/2026, promulgada em 16/10/2026, extingue a escala 6x1, reduz a jornada (inicialmente para 42 horas, depois 40) e fixa dois dias de repouso remunerado por semana, com aplicação em até 60 dias (Fenacon). Segundo o GT Jurídico do Sindhosp (26/11/2026), os dois descansos semanais devem ser observados a partir de 16 de dezembro de 2026, e os estabelecimentos devem revisar escalas, bancos de horas e instrumentos coletivos sem aguardar o desfecho das ações judiciais em curso; o Sindhosp também alerta que horas extras e dobras de plantão podem comprometer a validade do regime 12x36. Interpretação: há prazo concreto e próximo (cerca de duas semanas) e risco concreto de passivo trabalhista para clínicas com empregados CLT em 6x1, 12x36 ou banco de horas. Recomendação: agir agora na revisão de escalas e parâmetros de folha, com apoio contábil e jurídico trabalhista. A decisão não se aplica da mesma forma a consultórios sem empregados ou que trabalham só com autônomos ou sócios. Pontos em aberto: o texto oficial da emenda não foi consultado, a aplicação do divisor 220→210 não foi confirmada como orientação definitiva e as ações judiciais citadas não foram identificadas.",
+  "actions": [
+    "Imediato: listar todos os empregados CLT e o regime de cada um (6x1, 5x2, 12x36, banco de horas, compensação), identificando quem está em 6x1 e precisará de dois descansos semanais a partir de 16/12/2026.",
+    "Imediato: acionar o contador ou o departamento pessoal e a assessoria jurídica trabalhista para validar o novo desenho de escalas e conferir a convenção coletiva aplicável à categoria e à região da clínica.",
+    "Até 7 dias: redesenhar escalas e, se necessário, o horário de funcionamento (especialmente sábados e horário estendido) cruzando a nova grade com o volume de atendimentos por dia da semana e turno.",
+    "Até 7 dias: no regime 12x36, levantar horas extras e dobras de plantão dos últimos meses e definir como cobrir ausências sem dobras habituais.",
+    "Até 7 dias: pedir à contabilidade a revisão dos parâmetros de folha (jornada contratual, divisor de horas, cálculo de horas extras) e dos saldos e regras dos bancos de horas, registrando que a aplicação do divisor 220→210 ainda precisa de confirmação jurídica.",
+    "Antes de 16/12/2026: comunicar formalmente as novas escalas à equipe e documentar as alterações contratuais ou acordos necessários.",
+    "Até 30 dias: estimar o impacto de custo com a fórmula: custo adicional mensal = horas de cobertura que deixam de ser feitas pela equipe atual × custo por hora da alternativa escolhida (contratação, horas extras ou redução de agenda). Exemplo hipotético: se faltarem 40 horas por mês de cobertura e o custo por hora da alternativa for R$ X, o custo adicional é 40 × R$ X; refazer a conta para a futura jornada de 40 horas.",
+    "Contínuo: acompanhar comunicados do sindicato patronal e laboral sobre aditamentos às convenções coletivas e o andamento das ações judiciais, revisando as escalas se houver mudança."
+  ],
+  "indicators": [
+    "Percentual de empregados CLT com escala já adequada aos dois descansos semanais em 16/12/2026",
+    "Horas extras pagas por mês, antes e depois da nova escala",
+    "Número de dobras de plantão por mês na equipe em 12x36",
+    "Número de empregados com saldo de banco de horas fora dos limites legais",
+    "Taxa de ocupação da agenda por turno e número de horários de atendimento ofertados por semana",
+    "Custo total de pessoal como percentual do faturamento, comparando o último trimestre de 2026 com o primeiro trimestre de 2027"
+  ],
+  "data_needed": [
+    "Texto oficial da EC 141/2026, incluindo prazo e regras de transição para a jornada de 40 horas e eventuais exceções",
+    "Orientação jurídica definitiva sobre o divisor de horas (220→210) na jornada de 42 horas",
+    "Identificação e andamento das ações judiciais em curso citadas pelo Sindhosp",
+    "Convenção coletiva aplicável à clínica e eventuais aditamentos, especialmente fora do estado de São Paulo",
+    "Dados internos: lista de empregados por regime de trabalho, horas extras, dobras e saldos de banco de horas dos últimos 6 meses",
+    "Dados internos: volume de atendimentos por dia da semana e por turno"
+  ],
+  "assumptions": [
+    "Hipótese: a clínica possui empregados contratados pela CLT; para consultórios só com autônomos ou sócios o impacto direto é pequeno ou inexistente.",
+    "Hipótese: as orientações do Sindhosp, dirigidas a estabelecimentos de saúde de São Paulo, servem como referência para clínicas de outros estados, sujeitas à convenção coletiva local.",
+    "Hipótese: as ações judiciais em curso não suspenderão a aplicação da emenda até 16/12/2026; isso não foi verificado.",
+    "Hipótese: o impacto de custo varia conforme porte, horário de funcionamento e composição da equipe, e não foi quantificado pelas fontes."
+  ],
+  "uncertainty": "medium",
+  "scores": {
+    "management_impact": 4,
+    "urgency": 5,
+    "audience_relevance": 4,
+    "evidence_strength": 3,
+    "practical_utility": 4,
+    "strategic_novelty": 3
+  }
+}

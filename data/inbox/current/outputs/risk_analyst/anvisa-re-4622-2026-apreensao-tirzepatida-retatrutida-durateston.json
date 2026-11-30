@@ -1,0 +1,59 @@
+{
+  "no_material_risk": false,
+  "risks": [
+    {
+      "risk": "Clínicas que adquirem, mantêm em estoque ou aplicam TZ Gold (tirzepatida), Retatrutide ou GHK-Cu (Ayus Genetics) passam a estar diretamente sujeitas às medidas de fiscalização da Resolução-RE nº 4.622/2026, com possível apreensão dos produtos.",
+      "supporting_fact": "A Resolução-RE nº 4.622, de 24/11/2026, publicada no DOU de 26/11/2026, determina a apreensão e proíbe comercialização, distribuição, importação, propaganda e uso desses produtos sem registro, e as ações de fiscalização se aplicam a quaisquer pessoas físicas ou jurídicas.",
+      "mechanism": "Como o uso também está proibido e a medida alcança qualquer pessoa jurídica, uma clínica que tenha esses produtos ou os utilize em pacientes fica em desconformidade com a resolução e exposta à atuação da vigilância sanitária.",
+      "conditions": "Só se aplica a clínicas que efetivamente comprem, armazenem, apliquem ou indiquem esses produtos específicos. O dossiê não traz informação sobre quantas clínicas os utilizam nem sobre as sanções aplicáveis em cada caso.",
+      "exposed_profiles": [
+        "clínicas de emagrecimento e endocrinologia",
+        "clínicas de estética e medicina integrativa ou do esporte",
+        "consultórios que administram injetáveis adquiridos fora de canais regulares"
+      ],
+      "severity": "high",
+      "mitigation": "Conferir estoque e registros de compra em busca dos produtos citados; suspender imediatamente qualquer uso; adquirir medicamentos apenas com registro na Anvisa e de fornecedores regularizados, com nota fiscal e rastreabilidade de lote."
+    },
+    {
+      "risk": "Clínicas que tenham em estoque ou tenham aplicado unidades do lote 999511 de Durateston (testosterona) podem ter usado produto falsificado e devem retirá-lo de uso.",
+      "supporting_fact": "A resolução determina a apreensão e proíbe comercialização, distribuição e uso do lote 999511 de Durateston, após a detentora do registro (Aspen Pharma) informar unidades falsificadas no mercado.",
+      "mechanism": "Unidades desse lote em circulação podem ser falsificadas; seu uso fica proibido e, se já aplicadas, há possibilidade de questionamento por pacientes e necessidade de acompanhamento clínico.",
+      "conditions": "Depende de a clínica ter adquirido ou aplicado unidades desse lote específico. O dossiê não informa a extensão da falsificação nem os canais pelos quais as unidades circularam. Para esse lote, a resolução não cita importação e propaganda.",
+      "exposed_profiles": [
+        "clínicas e consultórios que prescrevem ou aplicam testosterona (urologia, endocrinologia, medicina do esporte, reposição hormonal)"
+      ],
+      "severity": "medium",
+      "mitigation": "Verificar o número de lote de todo Durateston em estoque e em prontuários de aplicação; segregar e não usar unidades do lote 999511; avaliar a necessidade de contato e acompanhamento de pacientes que receberam esse lote."
+    },
+    {
+      "risk": "Divulgação, por clínicas ou profissionais, de tratamentos com os produtos proibidos (por exemplo, em redes sociais) pode caracterizar propaganda vedada.",
+      "supporting_fact": "A resolução proíbe a propaganda de TZ Gold (tirzepatida), Retatrutide e GHK-Cu, e as ações de fiscalização se aplicam a quaisquer pessoas físicas ou jurídicas, inclusive veículos de comunicação.",
+      "mechanism": "Material publicitário que mencione ou ofereça esses produtos passa a contrariar a proibição de propaganda prevista na resolução.",
+      "conditions": "Só se aplica a quem divulgue esses produtos específicos. O dossiê não detalha como a fiscalização tratará conteúdos publicados antes da resolução.",
+      "exposed_profiles": [
+        "clínicas de emagrecimento e estética com presença ativa em redes sociais",
+        "profissionais que produzem conteúdo sobre tratamentos para obesidade"
+      ],
+      "severity": "medium",
+      "mitigation": "Revisar e remover publicações, anúncios e materiais que citem os produtos proibidos; orientar a equipe de marketing a não divulgar produtos sem registro na Anvisa."
+    },
+    {
+      "risk": "Pacientes podem chegar à clínica já usando retatrutida ou tirzepatida de origem irregular, ou pedir esses produtos, criando risco assistencial e de responsabilização caso o profissional participe da aplicação.",
+      "supporting_fact": "A retatrutida é medicamento experimental, em fase de pesquisa, sem venda autorizada em nenhum lugar do mundo, e a resolução proíbe o uso dos produtos citados.",
+      "mechanism": "Produtos sem registro e experimentais não têm qualidade, procedência nem segurança garantidas; a participação do profissional na aplicação ou no acompanhamento desse uso pode expô-lo clínica e juridicamente. Trata-se de interpretação a partir dos fatos, não de afirmação da resolução.",
+      "conditions": "Depende de o paciente ter obtido esses produtos por canais irregulares e de a clínica se envolver na aplicação ou no fornecimento.",
+      "exposed_profiles": [
+        "médicos e nutricionistas que atendem pacientes em tratamento para obesidade",
+        "clínicas multiprofissionais de emagrecimento"
+      ],
+      "severity": "medium",
+      "mitigation": "Perguntar ativamente na anamnese sobre o uso de canetas ou injetáveis adquiridos fora de farmácias regulares; registrar a orientação em prontuário; não aplicar produtos trazidos pelo paciente sem registro e procedência comprovados."
+    }
+  ],
+  "cannot_conclude": [
+    "Quais sanções específicas se aplicam a clínicas que descumprirem a resolução: o dossiê não traz essa informação.",
+    "A extensão da circulação de unidades falsificadas do lote 999511 de Durateston e os canais de distribuição afetados.",
+    "Se a resolução atinge tirzepatida com registro na Anvisa: o dossiê se refere apenas ao produto TZ Gold, sem registro, de empresa não identificada.",
+    "O texto foi lido no Anvisalegis, que avisa não substituir a publicação oficial; a página do DOU não foi aberta."
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "candidates": [
+    {
+      "title": "Salux e Telepatia levam inteligência artificial clínica ao prontuário do INITIA",
+      "url": "https://saudedigitalnews.com.br/23/11/2026/salux-e-telepatia-levam-inteligencia-artificial-clinica-ao-prontuario-do-initia/",
+      "publisher": "Saúde Digital News",
+      "publisher_type": "trade_press",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-23",
+      "updated_at_claimed": null,
+      "summary": "A Salux (integradora de tecnologias para gestão em saúde, Grupo Bringel) firmou parceria com a Telepatia, desenvolvedora de IA clínica, para incorporar a IA ao INITIA, plataforma web de gestão em saúde da Salux. Durante a consulta, o sistema apresenta orientações ao médico considerando o histórico do paciente e os protocolos da instituição; o médico continua responsável pelas decisões e pela assinatura dos registros. A integração oferece auditoria de prontuários e painéis de adesão a protocolos, recomendações aceitas ou rejeitadas e lacunas de registro. É o primeiro acordo do Programa de Parceiros do Ecossistema Salux. A matéria não traz métricas de resultado.",
+      "topic_categories": ["software de gestão", "prontuário eletrônico", "IA clínica", "documentação médica"],
+      "relevance_rationale": "Mostra a IA de documentação e apoio à decisão chegando embutida em software de gestão já usado por estabelecimentos de saúde, com recursos de auditoria de prontuário. Útil para gestores que avaliam fornecedores e precisam registrar o uso de IA e manter a responsabilidade médica conforme a Resolução CFM 2.454/2026.",
+      "republication_of_url": null
+    },
+    {
+      "title": "Healthtech usa IA para evitar glosas em clínicas médicas e abre primeira rodada de investimentos",
+      "url": "https://saudedigitalnews.com.br/24/11/2026/healthtech-usa-ia-para-evitar-glosas-em-clinicas-medicas-e-abre-primeira-rodada-de-investimentos/",
+      "publisher": "Saúde Digital News",
+      "publisher_type": "trade_press",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-24",
+      "updated_at_claimed": null,
+      "summary": "A healthtech Skedia, que se posiciona como sistema operacional financeiro para prestadores, usa IA para ler e validar guias de faturamento, apontar inconsistências, conciliar dados com a agenda e priorizar exceções para revisão da equipe. Segundo a empresa, processou R$ 130 milhões em consultas, exames e procedimentos desde fevereiro de 2026, atende cerca de 20 unidades e identificou mais de R$ 70 mil em risco de glosa em três meses com clientes. A empresa abriu sua primeira rodada de investimento externo. Os números são declarações da própria empresa.",
+      "topic_categories": ["automação", "faturamento e glosas", "IA aplicada a clínicas", "software de gestão"],
+      "relevance_rationale": "Glosa de convênio é perda direta de receita para clínicas que atendem planos; a matéria descreve um mecanismo concreto (validação automatizada de guias antes do envio) que gestores podem comparar com seu processo atual de faturamento. Números não auditados, declarados pelo fornecedor.",
+      "republication_of_url": null
+    },
+    {
+      "title": "Em seis meses, IA do Hospital São Camilo acompanhou 2 mil atendimentos e transformou prontuários em inteligência de gestão",
+      "url": "https://saudedigitalnews.com.br/25/11/2026/em-seis-meses-ia-do-hospital-sao-camilo-acompanhou-2-mil-atendimentos-e-transformou-prontuarios-em-inteligencia-de-gestao/",
+      "publisher": "Saúde Digital News",
+      "publisher_type": "trade_press",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-25",
+      "updated_at_claimed": null,
+      "summary": "No pronto-socorro do Hospital São Camilo Pompeia (São Paulo), a plataforma brasileira IntelliDoctor.ai, indicada pela Hexa, prepara resumo do histórico do paciente, transcreve a consulta, estrutura a anamnese e sugere hipótese diagnóstica, CID-10 e condutas com base em protocolos institucionais, além de gerar prescrições e pedidos de exames. Desde fevereiro de 2026, foram cerca de 2 mil atendimentos por 30 médicos, avaliação média de 4,3 de 5, mais de 40% de conteúdo adicional na HDA e mediana da jornada clínica abaixo de 7 minutos, contra referência institucional de 13 minutos. O texto afirma que a decisão permanece com o médico.",
+      "topic_categories": ["transcrição de consultas", "prontuário eletrônico", "IA clínica", "produtividade"],
+      "relevance_rationale": "Caso brasileiro com números de uso real de transcrição e estruturação de prontuário por IA, referência para clínicas que avaliam scribes de IA (tempo de consulta, qualidade do registro). É ambiente hospitalar e os dados vêm da instituição e do fornecedor, sem estudo independente.",
+      "republication_of_url": null
+    },
+    {
+      "title": "Uso de inteligência artificial na decisão médica passa a constar do prontuário",
+      "url": "https://saudedigitalnews.com.br/25/11/2026/uso-de-inteligencia-artificial-na-decisao-medica-passa-a-constar-do-prontuario/",
+      "publisher": "Saúde Digital News",
+      "publisher_type": "trade_press",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-25",
+      "updated_at_claimed": null,
+      "summary": "Artigo assinado por executivo da Access (fornecedora do setor) sobre obrigações da resolução do CFM que regula IA na medicina, em vigor desde 26 de agosto: o médico que usa IA como apoio à decisão clínica precisa registrar esse uso no prontuário; a norma vale também para sistemas já usados antes da vigência e exige auditoria e monitoramento contínuos; pacientes devem ser informados quando a IA for apoio relevante e podem recusar; fornecedores devem entregar informações de versão, configuração e desempenho. O texto não cita o número da resolução (a norma do CFM sobre IA é a Resolução 2.454/2026). Não traz fato normativo novo; é leitura prática da regra vigente.",
+      "topic_categories": ["regulação de IA em saúde", "CFM", "prontuário", "conformidade"],
+      "relevance_rationale": "Lista obrigações operacionais concretas (registro em prontuário, inventário de sistemas de IA, informação ao paciente, exigências contratuais a fornecedores) que se aplicam a consultórios e clínicas que já usam IA. Artigo de opinião de autor com vínculo comercial; conferir na resolução original.",
+      "republication_of_url": null
+    },
+    {
+      "title": "Inteligência artificial substitui confirmações manuais e combate no-show na saúde",
+      "url": "https://saudedigitalnews.com.br/26/11/2026/inteligencia-artificial-substitui-confirmacoes-manuais-e-combate-no-show-na-saude/",
+      "publisher": "Saúde Digital News",
+      "publisher_type": "trade_press",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-26",
+      "updated_at_claimed": null,
+      "summary": "A healthtech Wellon apresenta o Wellon Pulse, que analisa o histórico de agendamentos para prever horários e perfis de pacientes com maior chance de falta, permitindo reforçar a confirmação de forma direcionada e remanejar horários. A solução se integra ao WhatsApp (Atende e a assistente Letícia) para orientações de preparo, pré-cadastro digital e pesquisa pós-atendimento (Opine). A matéria não apresenta números de redução de faltas; tem caráter de divulgação da empresa.",
+      "topic_categories": ["agenda e no-show", "automação de atendimento", "WhatsApp", "IA aplicada a clínicas"],
+      "relevance_rationale": "Faltas em consultas e exames são perda de receita recorrente em clínicas; o texto descreve o mecanismo (predição de risco de falta + confirmação direcionada via WhatsApp) que gestores podem testar ou exigir de seus sistemas de agenda. Sem dados de eficácia publicados.",
+      "republication_of_url": null
+    },
+    {
+      "title": "Somente 18% dos estabelecimentos de saúde brasileiros utilizam IA",
+      "url": "https://saudedigitalnews.com.br/27/11/2026/somente-18-dos-estabelecimentos-de-saude-brasileiros-utilizam-ia/",
+      "publisher": "Saúde Digital News",
+      "publisher_type": "trade_press",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-27",
+      "updated_at_claimed": null,
+      "summary": "Texto cita a pesquisa TIC Saúde 2025 para afirmar que 18% dos estabelecimentos de saúde brasileiros já utilizavam IA, comparando com 71% dos hospitais dos EUA com IA preditiva integrada ao prontuário. Um especialista ouvido aponta a ausência de marco legal estrito sobre IA como obstáculo e defende que a proteção de dados não seja atribuição exclusiva da TI. A matéria não traz recorte para consultórios ou clínicas nem identifica a instituição responsável pela pesquisa.",
+      "topic_categories": ["adoção de IA", "dados de mercado", "proteção de dados"],
+      "relevance_rationale": "Dá referência de adoção de IA no setor brasileiro, útil para dimensionar a posição competitiva de uma clínica; o dado primário deve ser conferido na publicação TIC Saúde original.",
+      "republication_of_url": null
+    },
+    {
+      "title": "Before you tell your doctor anything too personal, you might want to ask if AI is recording...",
+      "url": "https://revolver.news/2026/11/before-you-tell-your-doctor-anything-too-personal-you-might-want-to-ask-if-ai-is-recording",
+      "publisher": "Revolver News",
+      "publisher_type": "other",
+      "language": "en",
+      "region": "United States",
+      "published_at_claimed": "2026-11-24",
+      "updated_at_claimed": "2026-11-25",
+      "summary": "Texto alerta pacientes de que escribas de IA (ambient AI) podem registrar no prontuário informações sensíveis que o paciente pediu para não constar. Cita levantamento da Tebra segundo o qual 64% dos pacientes querem ser consultados antes de cada consulta, mas só 26% dos prestadores que usam ambient AI fazem isso, e menciona ação judicial na Califórnia (abril de 2026) sobre consentimento para gravação. Veículo de opinião; os dados vêm de terceiros (relatório da Tebra).",
+      "topic_categories": ["transcrição de consultas", "consentimento", "privacidade"],
+      "relevance_rationale": "Indica um risco reputacional e jurídico concreto para clínicas que adotam transcrição por IA: consentimento por consulta e controle do que entra no prontuário. No Brasil, a Resolução CFM 2.454/2026 e a LGPD tornam a informação ao paciente relevante. Fonte de baixa confiabilidade editorial; preferir o relatório original da Tebra.",
+      "republication_of_url": null
+    }
+  ],
+  "coverage_gaps": [
+    "Atos novos da ANPD, CFM, ANS, Anvisa ou Ministério da Saúde sobre IA, dados ou telessaúde publicados dentro da janela: não encontrados (Portarias GM/MS 12.301 e 12.503 são de 27/10 e 13/11, fora da janela).",
+    "Incidentes de segurança ou vazamentos em saúde no Brasil dentro da janela: não encontrado caso novo verificável (matéria do Correio Braziliense sobre ransomware é de 09/11; caso Isac é de julho).",
+    "Incidentes nos EUA: os encontrados eram de fora da janela (Premise Health, 12/11) ou de fonte agregadora de baixa qualidade (Eskenazi Health, 30/11), não incluídos.",
+    "União Europeia e Reino Unido (AI Act em saúde, NHS): não cobertos.",
+    "América Latina fora do Brasil: não coberta.",
+    "Andamento do PL 2338/2023 (marco legal da IA) na semana: sem notícia verificada dentro da janela.",
+    "Futuro da Saúde, Saúde Business, Fierce Healthcare e Healthcare IT News: páginas iniciais retornaram conteúdo desatualizado em cache; sem itens confirmados na janela.",
+    "Telessaúde: só foram encontrados artigos de opinião (regra dos 180 dias da Resolução CFM 2.314/2022; texto do Em Tempo sobre IA na telessaúde), sem fato novo, não incluídos."
+  ]
+}

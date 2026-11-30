@@ -1,0 +1,35 @@
+{
+  "no_material_risk": false,
+  "risks": [
+    {
+      "risk": "Clínicas e consultórios credenciados a operadoras podem ficar sem voz na fase de discussão da proposta e só tomar conhecimento das novas regras de contratualização quando a resolução já estiver aprovada.",
+      "supporting_fact": "A ANS publicou em 27/11/2026 o Aviso de Audiência Pública nº 72 sobre proposta de nova resolução normativa de contratualização entre operadoras e prestadores; a abertura foi aprovada pela Diretoria Colegiada em 24/11/2026. Segundo fonte secundária (afirmação apenas parcialmente confirmada), a audiência será em 7/12/2026, com inscrição prévia até 17h de 6/12/2026.",
+      "mechanism": "Interpretação: o intervalo entre a publicação do aviso e o fim das inscrições é curto. Prestadores pequenos, que em geral não acompanham o Diário Oficial nem participam de entidades representativas, tendem a não se inscrever, e a discussão fica concentrada em operadoras e grandes prestadores.",
+      "conditions": "Vale para clínicas e consultórios que atendem por convênio e não estão representados por entidade de classe ou associação que participe da audiência. Depende de o prazo de inscrição ser de fato o informado pela fonte secundária, que não foi conferido no DOU.",
+      "exposed_profiles": [
+        "consultórios individuais credenciados a operadoras",
+        "clínicas pequenas e médias com receita relevante de convênios"
+      ],
+      "severity": "low",
+      "mitigation": "Recomendação: conferir data, horário e prazo de inscrição no aviso publicado no DOU ou no site da ANS; se houver interesse, inscrever-se ou procurar o conselho profissional, sindicato ou associação da especialidade para levar contribuições; acompanhar a publicação do texto final."
+    },
+    {
+      "risk": "Se a proposta for aprovada, contratos vigentes com operadoras podem precisar de revisão ou aditamento, com custo de análise e renegociação para a clínica.",
+      "supporting_fact": "A ANS colocou em audiência pública uma proposta de nova resolução normativa de contratualização entre operadoras e prestadores (etapa: proposta, ainda não aprovada nem vigente).",
+      "mechanism": "Hipótese: uma nova norma sobre contratualização costuma mudar requisitos mínimos dos contratos, o que leva operadoras a reenviar instrumentos para assinatura. Prestadores com pouco poder de negociação podem aceitar termos sem revisão cuidadosa. O conteúdo da proposta não consta do dossiê, então não se sabe se as mudanças favorecem ou prejudicam os prestadores.",
+      "conditions": "Só se materializa se a resolução for aprovada e exigir adequação dos contratos existentes; afeta apenas quem tem contrato com operadoras. Prazos de adequação e conteúdo são desconhecidos.",
+      "exposed_profiles": [
+        "clínicas e consultórios credenciados a operadoras de planos de saúde"
+      ],
+      "severity": "low",
+      "mitigation": "Recomendação: levantar os contratos vigentes com operadoras (prazos, reajuste, glosas, descredenciamento) para ter base de comparação quando o texto final sair; não assinar aditivos sem leitura atenta e, se necessário, orientação jurídica."
+    }
+  ],
+  "cannot_conclude": [
+    "O conteúdo da proposta de resolução (regras de reajuste, prazos, glosas, descredenciamento etc.) não consta do dossiê; não é possível avaliar se o efeito final será positivo ou negativo para prestadores.",
+    "Não há informação sobre se ou quando a resolução será aprovada, nem sobre prazos de vigência ou de adequação.",
+    "Data, horário, plataforma e prazo de inscrição da audiência dependem só de fonte secundária e não foram conferidos no texto do aviso no DOU.",
+    "A relação com a Consulta Pública nº 170 não foi verificada.",
+    "Não é possível afirmar que a norma alcance da mesma forma todas as especialidades e portes, nem prestadores que atendem só particulares."
+  ]
+}

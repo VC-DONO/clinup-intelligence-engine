@@ -1,0 +1,47 @@
+{
+  "no_material_risk": false,
+  "risks": [
+    {
+      "risk": "Decisão de compra de ferramenta de IA clínica baseada em indicadores autodeclarados e de contexto diferente do consultório.",
+      "supporting_fact": "Os números divulgados (cerca de 2 mil atendimentos, 30 médicos, nota média 4,3, mais de 40% de conteúdo adicional na História da Doença Atual, mediana abaixo de 7 minutos contra referência de 13) vêm de uma única matéria, sem metodologia publicada nem auditoria independente, e se referem ao pronto-socorro de um hospital.",
+      "mechanism": "Resultados de um caso de uso hospitalar podem ser usados como argumento comercial para clínicas e consultórios; se o gestor tomar esses ganhos como esperados para sua realidade, pode contratar sem piloto próprio e não obter o retorno esperado em tempo ou qualidade de registro.",
+      "conditions": "Ocorre se a clínica avaliar a ferramenta (esta ou similar) apenas pelos números divulgados, sem medir sua própria linha de base e sem período de teste com critérios definidos.",
+      "exposed_profiles": [
+        "Gestores de clínicas médicas avaliando IA de documentação clínica",
+        "Consultórios médicos de pequeno porte com orçamento limitado para tecnologia"
+      ],
+      "severity": "low",
+      "mitigation": "Exigir do fornecedor metodologia dos indicadores, fazer piloto com métrica de base da própria clínica (tempo de registro, completude do prontuário, satisfação dos profissionais) e prever cláusula de saída no contrato."
+    },
+    {
+      "risk": "Incorporação ao prontuário de conteúdo gerado por IA sem revisão adequada.",
+      "supporting_fact": "A matéria informa que a História da Doença Atual passou a ter mais de 40% de conteúdo adicional e que a decisão permanece com o médico, que revisa, ajusta ou descarta as sugestões; a jornada clínica mediana ficou abaixo de 7 minutos.",
+      "mechanism": "Texto mais longo produzido por IA aumenta o volume a revisar; com pressão de tempo, o profissional pode validar trechos imprecisos, que passam a constar no prontuário sob sua responsabilidade e podem afetar a continuidade do cuidado ou a defesa em eventual questionamento.",
+      "conditions": "Depende de a clínica adotar ferramenta semelhante sem rotina de revisão, sem treinamento dos profissionais e sem forma de identificar o que foi sugerido pela IA e o que foi editado pelo profissional.",
+      "exposed_profiles": [
+        "Médicos que adotam IA para documentação de consultas",
+        "Clínicas multiprofissionais com alto volume de atendimentos"
+      ],
+      "severity": "medium",
+      "mitigation": "Definir protocolo interno de revisão obrigatória antes de assinar o registro, treinar a equipe sobre limitações da ferramenta e fazer auditoria amostral periódica de prontuários gerados com apoio de IA."
+    },
+    {
+      "risk": "Exposição de dados de saúde de pacientes a fornecedores terceiros de IA sem garantias contratuais claras.",
+      "supporting_fact": "A plataforma IntelliDoctor.ai foi levada ao hospital por uma provedora de TI (Hexa), ou seja, o uso envolve ao menos dois fornecedores externos atuando sobre dados do atendimento; a matéria não informa como os dados são tratados.",
+      "mechanism": "Ferramentas de IA que processam o conteúdo da consulta tratam dados de saúde, considerados sensíveis pela LGPD; uma clínica que contrata solução semelhante sem avaliar armazenamento, compartilhamento e uso dos dados para treinamento pode responder por incidente ou uso indevido.",
+      "conditions": "Aplica-se se a clínica contratar ferramenta de IA clínica sem contrato que defina papéis no tratamento de dados, local de armazenamento, retenção e vedação de uso secundário, e sem informar os pacientes.",
+      "exposed_profiles": [
+        "Clínicas e consultórios que avaliam IA de documentação ou apoio à decisão",
+        "Gestores responsáveis por contratos de TI em saúde"
+      ],
+      "severity": "medium",
+      "mitigation": "Antes de contratar, solicitar ao fornecedor informações sobre tratamento de dados, segurança e subcontratados; formalizar contrato com cláusulas de proteção de dados e revisar a política de privacidade e a comunicação aos pacientes."
+    }
+  ],
+  "cannot_conclude": [
+    "Não é possível concluir se os ganhos relatados se repetem em consultórios, outras especialidades ou outros portes, pois o caso descrito é de pronto-socorro hospitalar.",
+    "A matéria não traz dados sobre erros, imprecisões ou sugestões descartadas pela IA, nem sobre impacto em desfechos clínicos.",
+    "Não há informação sobre custo, modelo de contratação ou forma de tratamento e armazenamento dos dados pela plataforma.",
+    "Os números são autodeclarados e vêm de uma única fonte secundária com tom de divulgação institucional; não foi possível confirmá-los de forma independente."
+  ]
+}

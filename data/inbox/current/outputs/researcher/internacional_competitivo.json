@@ -1,0 +1,55 @@
+{
+  "candidates": [
+    {
+      "title": "Healthcare News, Deals, and Investments Update November 23rd, 2026",
+      "url": "https://lawrenceevans.com/2026/11/23/healthcare-news-deals-and-investments-update-november-23rd-2026",
+      "publisher": "Lawrence, Evans & Co. LLC",
+      "publisher_type": "company",
+      "language": "en",
+      "region": "United States",
+      "published_at_claimed": "2026-11-23",
+      "updated_at_claimed": null,
+      "summary": "Boletim semanal de um banco de investimento especializado em saúde, com as transações de 16 a 23/11/2026 nos EUA. Entre as operações com clínicas e consultórios estão: Pearl Street Dental Partners incorpora quatro clínicas odontológicas em Houston e chega a 50 unidades; Straine fecha parceria com a Washington Street Dentistry (Indianápolis); JAG Physical Therapy incorpora seis clínicas de fisioterapia da Island Sports em Long Island, numa rede com mais de 190 unidades; Resolve Pain Solutions compra a clínica de dor Cahaba Pain and Spine Care; e a Vy Aesthetic Partners compra uma clínica de cirurgia plástica e um centro cirúrgico em Maryland, chegando a dez unidades. Há ainda fusões de fornecedores de software para consultórios (Credo Health/Affineon, que vira Pajama.ai; Vivo Care/Onpoint). O boletim é uma página agregadora: cada operação tem fonte própria (releases e veículos), e a página não informa a data de cada item.",
+      "topic_categories": [
+        "fusoes_aquisicoes",
+        "consolidacao_redes_clinicas",
+        "odontologia",
+        "fisioterapia",
+        "internacional"
+      ],
+      "relevance_rationale": "Fato: a consolidação de clínicas odontológicas (DSOs), de fisioterapia e de estética por grupos com capital de private equity continua nos EUA, com várias operações na mesma semana. Interpretação: é um sinal fraco do modelo de roll-up que já chega ao Brasil em odontologia e fisioterapia. Para donos de clínicas, isso indica possíveis compradores ou parceiros e serve de referência para precificar e preparar a clínica (gestão, indicadores, contratos) para uma venda ou associação. Hipótese: o reflexo no Brasil não é imediato e depende de capital local.",
+      "republication_of_url": null
+    },
+    {
+      "title": "Health IT Business News, Financial Edition - November 25, 2026",
+      "url": "https://www.healthitanswers.net/health-it-business-news-financial-edition-november-25-2026/",
+      "publisher": "Health IT Answers",
+      "publisher_type": "trade_press",
+      "language": "en",
+      "region": "United States",
+      "published_at_claimed": "2026-11-25",
+      "updated_at_claimed": null,
+      "summary": "Resumo financeiro semanal de health tech. Entre os itens: a Duet capta US$ 15 milhões (Série A) para apoiar mais de 130 clínicas de atenção primária de propriedade de enfermeiros de prática avançada (nurse practitioners) em 21 estados; a Hone Health capta US$ 228 milhões para cuidado de longevidade virtual liderado por médicos; a Commure compra a Elaborate e a Credo Health compra a Affineon (que vira Pajama.ai), ambas para automatizar a caixa de entrada e a preparação de prontuário de clínicos; a Charta Health capta US$ 55 milhões para revisão de prontuários e faturamento por IA. Os itens são de datas anteriores (alguns links indicam 12 a 18/11/2026); a página reúne releases de terceiros.",
+      "topic_categories": [
+        "healthtech",
+        "novos_modelos_de_negocio",
+        "atencao_primaria",
+        "investimentos",
+        "internacional"
+      ],
+      "relevance_rationale": "Fato: nos EUA, o capital tem ido para modelos de clínica de atenção primária com estrutura enxuta, operada por outros profissionais além do médico (Duet), e para automação administrativa de consultórios (caixa de entrada, prontuário, faturamento). Interpretação: são tendências a acompanhar por clínicas brasileiras que buscam reduzir custo administrativo e ampliar o acesso. Hipótese: no Brasil, o equivalente direto depende de regras de escopo profissional dos conselhos, que são diferentes. Importância como sinal fraco, não como fato com efeito imediato.",
+      "republication_of_url": null
+    }
+  ],
+  "coverage_gaps": [
+    "Brasil: não foi encontrada, com data verificada dentro da janela (23 a 30/11/2026), nenhuma aquisição, fusão ou parceria de rede de clínicas ou healthtech. Itens relevantes encontrados ficaram FORA da janela e foram descartados: Clínica SiM cria a holding FLUA (NeoFeed, 06/11/2026), Fleury e Bradesco Saúde criam a FleuryOnco (11/11/2026), Cartão de TODOS/AmorSaúde expande para cidades médias (Brasil Inovador, 13/11/2026), Hapvida busca comprador para oito hospitais e 21 clínicas (Business Moment, 19/11/2026, citando Exame e Broadcast) e Oncoclínicas foca em clínicas ambulatoriais na recuperação judicial (Rio Times, 21/11/2026).",
+    "Modelos de assinatura, cartão de desconto e clínica popular no Brasil: nenhuma publicação com data verificada dentro da janela.",
+    "Valor Econômico e Pipeline: não foi possível consultar as páginas (acesso restrito e cota de leitura); nenhum item verificado.",
+    "Futuro da Saúde: as páginas retornaram erro de acesso (inclusive a matéria sobre clínicas populares no programa Agora Tem Especialistas, cuja data não foi verificada).",
+    "Fierce Healthcare, Modern Healthcare e STAT News: as páginas iniciais lidas estavam desatualizadas (em cache) e não mostraram matérias da janela; a semana coincidiu com o feriado de Ação de Graças nos EUA, com menos notícias.",
+    "CMS.gov: a norma final da tabela de honorários médicos do Medicare de 2027 (Physician Fee Schedule) é de antes da janela (13/11/2026); não foi encontrado ato novo do CMS dentro da janela.",
+    "NHS England / Reino Unido, União Europeia e América Latina (exceto Brasil): nenhum item com data verificada dentro da janela.",
+    "Estudos clínicos que mudam demanda ou operação (ex.: GLP-1): nenhum estudo publicado na janela foi verificado; a matéria da eMarketer sobre a pressão da demanda por GLP-1 nos consultórios não tinha data na página.",
+    "A cota de leitura de páginas (web fetch) se esgotou durante a pesquisa, o que limitou a verificação de outros resultados (ex.: CVS fechando clínicas Oak Street; aquisições de consultórios na Becker's)."
+  ]
+}

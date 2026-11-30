@@ -1,0 +1,27 @@
+{
+  "decision": "correct",
+  "problems": [
+    "A manchete diz que o 'Hospital São Camilo relata' os resultados, mas a única fonte é uma matéria da Saúde Digital News assinada pela Redação; o dossiê registra que não foi encontrado comunicado do hospital, da Hexa ou da IntelliDoctor.ai. Atribuir a divulgação diretamente ao hospital é uma inferência sem evidência.",
+    "Inconsistência temporal não tratada: a manchete e o título do evento falam em 'seis meses', mas o próprio texto afirma operação desde fevereiro de 2026, o que, até 25/11/2026, corresponde a cerca de nove meses. O período a que se referem os números não está esclarecido.",
+    "Os números 'avaliação média de 4,3 em 5', 'mais de 40% de conteúdo adicional' na História da Doença Atual e a 'referência institucional de 13 minutos' não aparecem em nenhum trecho literal das evidências; os trechos registrados cobrem apenas o início em fevereiro, os 2 mil atendimentos por 30 médicos, a mediana abaixo de 7 minutos e a revisão pelo médico. Esses três números são apresentados no what_happened sem a mesma ressalva de verificação.",
+    "Os detalhes 'plataforma brasileira' e 'levada ao hospital pela provedora de TI Hexa' também não constam dos trechos literais das evidências.",
+    "O texto usa 'Hospital São Camilo' de forma genérica, enquanto o evento identifica a unidade Pompeia; nenhum trecho literal confirma a unidade, o que pode gerar confusão com outras unidades da rede.",
+    "A comparação 'abaixo de 7 minutos contra referência institucional de 13 minutos' sugere redução de tempo, mas a fonte não informa se as duas medidas são comparáveis (mesmo escopo de 'jornada clínica', mesmo período, mesma população); apresentar lado a lado induz leitura de ganho causal."
+  ],
+  "contrary_evidence": [],
+  "fragile_assumptions": [
+    "Que os números divulgados correspondem a 'seis meses' de uso, apesar de a operação ter começado em fevereiro de 2026.",
+    "Que a referência institucional de 13 minutos mede a mesma coisa que a 'jornada clínica completa dentro do sistema' com IA.",
+    "Que 'mais de 40% de conteúdo adicional' na História da Doença Atual signifique melhor qualidade do registro; mais texto não implica maior precisão ou utilidade clínica.",
+    "Que a fonte seja independente: a matéria tem tom de release institucional e possível conflito de interesse de fornecedor e provedora de TI na divulgação dos resultados."
+  ],
+  "required_corrections": [
+    "Trocar na manchete 'Hospital São Camilo relata' por formulação atribuída à fonte, por exemplo: 'Matéria relata resultados de IA de apoio à documentação no pronto-socorro do Hospital São Camilo, com números não auditados'.",
+    "Remover 'seis meses' ou explicitar a inconsistência: informar que a operação começou em fevereiro de 2026 e que a fonte não deixa claro o período exato a que se referem os números.",
+    "No what_happened, marcar a avaliação de 4,3, o acréscimo de mais de 40% na História da Doença Atual e a referência de 13 minutos como dados citados pela matéria e não conferidos em trecho literal, ou retirá-los se não houver trecho que os sustente.",
+    "Acrescentar ressalva de que a fonte não informa se a referência de 13 minutos e a mediana abaixo de 7 minutos medem o mesmo escopo, de modo que não é possível concluir redução de tempo atribuível à IA.",
+    "Acrescentar ressalva de que maior volume de texto na História da Doença Atual não comprova melhora de qualidade ou precisão do registro.",
+    "Manter 'Hospital São Camilo' sem especificar a unidade Pompeia, ou indicar a unidade apenas se houver trecho da fonte que a confirme."
+  ],
+  "violated_rule": null
+}

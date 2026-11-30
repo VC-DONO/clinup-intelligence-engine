@@ -1,0 +1,18 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [
+    "Em what_happened: 'A matéria também cita avaliação média de 4,3 em 5, mais de 40% de conteúdo adicional na História da Doença Atual e uma referência institucional de 13 minutos' não tem trecho literal nos registros de evidência. O texto declara explicitamente que esses dados não foram conferidos e não apoia a conclusão neles, mas continua sendo afirmação sem evidência.",
+    "O nome da plataforma (IntelliDoctor.ai) e o adjetivo 'brasileira' aparecem em what_happened e summary, mas nenhum trecho de evidência os traz literalmente; a URL da matéria confirma apenas o Hospital São Camilo e a IA.",
+    "Headline e why_it_matters descrevem a ferramenta como 'IA de apoio à documentação'. Nenhum trecho de evidência fala literalmente em documentação, embora seja compatível com o título da matéria ('transformou prontuários').",
+    "Nas ressalvas copiadas como 'Parcialmente confirmado', a Hexa como provedora de TI, a nota 4,3 e os 40% repetem afirmações sem trecho literal."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [
+    "Preferencialmente retirar de what_happened a nota 4,3, os 40% de conteúdo adicional e a referência de 13 minutos, deixando-os só nas ressalvas como dados não conferidos.",
+    "Ajustar a ressalva sobre o período: a URL da matéria fala em 'em seis meses'; o texto pode dizer que a matéria fala em seis meses sem informar datas exatas de início e fim da medição.",
+    "Atribuir o nome IntelliDoctor.ai à matéria ('segundo a matéria') ou obter trecho literal que o sustente, e retirar 'brasileira' se não houver trecho."
+  ],
+  "justification": "Conferi o texto final com os quatro registros de evidência, todos da matéria da Saúde Digital News de 2026-11-25. As afirmações factuais centrais têm trecho literal e batem em números e datas: operação desde fevereiro de 2026 em todas as salas e turnos do pronto-socorro, cerca de 2 mil atendimentos por 30 médicos, mediana da jornada clínica abaixo de 7 minutos e decisão final do médico, que revisa, ajusta ou descarta as sugestões. A data de publicação (novembro de 2026) confere. Não há número ou data divergente nem linguagem sensacionalista; why_it_matters separa interpretação e recomendação. As ressalvas materiais estão presentes: fonte única, dados autodeclarados sem auditoria, tom de release, escopo de pronto-socorro hospitalar, falta de comparabilidade entre 7 e 13 minutos e volume de texto não equivaler a qualidade. Os dados sem trecho literal (4,3, 40%, 13 minutos) estão marcados como não conferidos e não sustentam a conclusão; o nome da plataforma é identificação, não altera a decisão do leitor. Os problemas são de precisão e não mudam a decisão, por isso pass_with_warnings."
+}

@@ -1,0 +1,36 @@
+{
+  "headline": "ANS aprova inclusão no Rol de cirurgia antiglaucomatosa associada à catarata e de rituximabe para pênfigo vulgar; vigência ainda não informada",
+  "what_happened": "Segundo a ANS, a Diretoria Colegiada, na 646ª Reunião Ordinária, em 24/11/2026, alterou a DUT 149 do Rol para incluir a cirurgia antiglaucomatosa via angular com goniotomia excisional ou trabeculotomia transluminal, realizada durante facectomia com facoemulsificação, para pacientes com catarata e glaucoma primário de ângulo aberto controlado com colírios. Na mesma reunião, incluiu o rituximabe para pênfigo vulgar moderado a grave em adultos, com novo subitem na DUT 65 (Terapia Imunobiológica Endovenosa, Intramuscular ou Subcutânea). A diretoria também aprovou o relatório da Consulta Pública 165 e apreciou a proposta de RN sobre transferência de carteira, que prevê análise pela ANS em até 120 dias e proibição de novas carências e de cobertura parcial temporária. A página da ANS não informa a data de vigência das incorporações nem o número da resolução normativa que as formalizará.",
+  "why_it_matters": "Para clínicas de oftalmologia e de dermatologia ou centros de infusão credenciados a operadoras, as incorporações podem ampliar a demanda coberta por planos, mas a cobertura obrigatória depende da publicação e da vigência da norma, ainda não informadas. Interpretação: pedidos fora dos critérios das DUTs ou feitos antes da vigência tendem a ser negados ou glosados, e a inclusão no Rol não garante, por si só, código e valor no contrato com a operadora. Recomendação: orientar a equipe a não prometer cobertura imediata aos pacientes, conferir nos contratos se há código e remuneração para o procedimento combinado e para a administração de imunobiológicos e acompanhar no site da ANS e no Diário Oficial da União a publicação da redação final das DUTs 149 e 65. A proposta sobre transferência de carteira deve apenas ser monitorada, pois não há informação de aprovação final ou publicação.",
+  "summary": "A Diretoria Colegiada da ANS aprovou em 24/11/2026 a inclusão no Rol da cirurgia antiglaucomatosa via angular durante facectomia (DUT 149) e do rituximabe para pênfigo vulgar (DUT 65), sem vigência informada, e apreciou proposta de RN sobre transferência de carteira.",
+  "caveats": [
+    "Não foi encontrada fonte independente (imprensa ou entidade) cobrindo esta reunião; a verificação se apoia na fonte primária oficial.",
+    "A página não informa a data de vigência das incorporações ao Rol nem o número da resolução normativa que as formalizará.",
+    "A página indica que a proposta de RN de transferência de carteira foi apreciada, sem dizer se foi aprovada em definitivo ou quando será publicada; não deve ser tratada como norma vigente.",
+    "Detalhes como 'catarata', 'glaucoma primário de ângulo aberto controlado com colírios', 'moderado a grave em adultos' e a menção à Conitec foram confirmados na leitura da página, mas não foram obtidos como cópia literal; por isso não aparecem como excerto.",
+    "Os critérios de elegibilidade das DUTs 149 e 65 só poderão ser confirmados no texto normativo publicado.",
+    "A fonte não trata de remuneração de prestadores; não é possível concluir se as operadoras ampliarão rede ou valores pagos para os novos procedimentos."
+  ],
+  "claim_sources": [
+    {
+      "claim": "A 646ª Reunião Ordinária da Diretoria Colegiada da ANS ocorreu em 24/11/2026.",
+      "url": "https://www.gov.br/ans/pt-br/assuntos/noticias/sobre-ans/deliberacoes-da-646a-reuniao-da-diretoria-colegiada"
+    },
+    {
+      "claim": "A diretoria alterou a DUT 149 do Rol para incluir a cirurgia antiglaucomatosa via angular com goniotomia excisional ou trabeculotomia transluminal, realizada durante facectomia com facoemulsificação, para pacientes com catarata e glaucoma primário de ângulo aberto controlado com colírios.",
+      "url": "https://www.gov.br/ans/pt-br/assuntos/noticias/sobre-ans/deliberacoes-da-646a-reuniao-da-diretoria-colegiada"
+    },
+    {
+      "claim": "A diretoria incluiu o rituximabe para pênfigo vulgar moderado a grave em adultos, com novo subitem na DUT 65 (Terapia Imunobiológica Endovenosa, Intramuscular ou Subcutânea).",
+      "url": "https://www.gov.br/ans/pt-br/assuntos/noticias/sobre-ans/deliberacoes-da-646a-reuniao-da-diretoria-colegiada"
+    },
+    {
+      "claim": "A diretoria aprovou o relatório da Consulta Pública 165 e apreciou a proposta de RN sobre transferência de carteira, que prevê análise pela ANS em até 120 dias e proibição de novas carências e de cobertura parcial temporária.",
+      "url": "https://www.gov.br/ans/pt-br/assuntos/noticias/sobre-ans/deliberacoes-da-646a-reuniao-da-diretoria-colegiada"
+    },
+    {
+      "claim": "A página da ANS não informa a data de vigência das incorporações nem o número da resolução normativa que as formalizará.",
+      "url": "https://www.gov.br/ans/pt-br/assuntos/noticias/sobre-ans/deliberacoes-da-646a-reuniao-da-diretoria-colegiada"
+    }
+  ]
+}

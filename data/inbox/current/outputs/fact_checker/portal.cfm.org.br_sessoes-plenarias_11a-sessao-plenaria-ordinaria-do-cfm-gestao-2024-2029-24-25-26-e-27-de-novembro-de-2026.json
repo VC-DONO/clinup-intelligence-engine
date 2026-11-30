@@ -1,0 +1,90 @@
+{
+  "status": "rejected_date",
+  "published_at_confirmed": null,
+  "date_basis": "A página da pauta não exibe data de publicação nem de atualização (só o rodapé 'Copyright 2026 CFM'). A página de convocação da mesma sessão também não traz data de publicação ou de assinatura. As datas 24 a 27/11/2026 são as da realização da sessão, não da publicação da pauta, que tipicamente é divulgada antes da sessão e pode ser anterior ao início da janela (23/11/2026). Sem data de publicação verificável.",
+  "updated_at_claimed": null,
+  "substantive_update": null,
+  "event_title": "Pauta da 11ª Sessão Plenária Ordinária do CFM (24 a 27/11/2026) inclui propostas de resolução sobre MMP, procedimentos endoscópicos, revogação da Resolução CFM nº 2.418/2024 e consulta sobre soroterapia",
+  "canonical_event_key": "cfm-11a-sessao-plenaria-2026-11-pauta",
+  "official_document_id": null,
+  "regulatory_stage": "pauta de sessão plenária (propostas de resolução em discussão; nenhuma aprovação ou publicação confirmada)",
+  "is_regulatory": true,
+  "central_claims": [
+    {
+      "text": "A pauta da 11ª Sessão Plenária Ordinária do CFM, de 24 a 27/11/2026, inclui proposta de resolução sobre Microinfusão de Medicamentos na Pele (MMP).",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": ["https://portal.cfm.org.br/sessoes-plenarias/11a-sessao-plenaria-ordinaria-do-cfm-gestao-2024-2029-24-25-26-e-27-de-novembro-de-2026/"]
+    },
+    {
+      "text": "A pauta inclui propostas de resolução sobre procedimentos endoscópicos e sobre a revogação da Resolução CFM nº 2.418/2024 (que altera a Resolução CFM nº 2.381/2024, sobre emissão de documentos médicos).",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": ["https://portal.cfm.org.br/sessoes-plenarias/11a-sessao-plenaria-ordinaria-do-cfm-gestao-2024-2029-24-25-26-e-27-de-novembro-de-2026/"]
+    },
+    {
+      "text": "A pauta inclui proposta de resolução sobre a publicação dos relatórios de fiscalização e processo-consulta sobre administração parenteral de vitaminas, minerais, aminoácidos e outros nutrientes ('soroterapia') e terapias hormonais.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": ["https://portal.cfm.org.br/sessoes-plenarias/11a-sessao-plenaria-ordinaria-do-cfm-gestao-2024-2029-24-25-26-e-27-de-novembro-de-2026/"]
+    },
+    {
+      "text": "Alguma dessas propostas foi aprovada pelo plenário.",
+      "materiality": "high",
+      "status": "unsupported",
+      "evidence_urls": []
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://portal.cfm.org.br/sessoes-plenarias/11a-sessao-plenaria-ordinaria-do-cfm-gestao-2024-2029-24-25-26-e-27-de-novembro-de-2026/",
+      "source_name": "Conselho Federal de Medicina (CFM)",
+      "source_type": "primary",
+      "published_at": null,
+      "excerpt": "Proposta de Resolução – Microinfusão de Medicamentos na Pele (MMP)",
+      "locator": "Pauta, 25.11.26, 9h às 12h",
+      "supports_or_contradicts": "supports",
+      "independence_group": "cfm"
+    },
+    {
+      "url": "https://portal.cfm.org.br/sessoes-plenarias/11a-sessao-plenaria-ordinaria-do-cfm-gestao-2024-2029-24-25-26-e-27-de-novembro-de-2026/",
+      "source_name": "Conselho Federal de Medicina (CFM)",
+      "source_type": "primary",
+      "published_at": null,
+      "excerpt": "Proposta de Resolução – Revoga a Resolução CFM nº 2.418/2024, que altera a Resolução CFM n°2.381/2024,",
+      "locator": "Pauta, 26.11.26, 9h às 12h",
+      "supports_or_contradicts": "supports",
+      "independence_group": "cfm"
+    },
+    {
+      "url": "https://portal.cfm.org.br/sessoes-plenarias/11a-sessao-plenaria-ordinaria-do-cfm-gestao-2024-2029-24-25-26-e-27-de-novembro-de-2026/",
+      "source_name": "Conselho Federal de Medicina (CFM)",
+      "source_type": "primary",
+      "published_at": null,
+      "excerpt": "Proposta de Resolução – Resolução que normatiza a publicação dos relatórios de fiscalização.",
+      "locator": "Pauta, 27.11.26, 14h às 16h",
+      "supports_or_contradicts": "supports",
+      "independence_group": "cfm"
+    },
+    {
+      "url": "https://portal.cfm.org.br/sessoes-plenarias/convocacao-11a-sessao-plenaria-ordinaria-do-cfm-gestao-2024-2029-24-25-26-e-27-de-novembro-de-2026/",
+      "source_name": "Conselho Federal de Medicina (CFM)",
+      "source_type": "primary",
+      "published_at": null,
+      "excerpt": "a realizar-se nos dias 24, 25, 26 e 27 de novembro de 2026, a partir das 09h",
+      "locator": "Convocação da sessão",
+      "supports_or_contradicts": "context",
+      "independence_group": "cfm"
+    }
+  ],
+  "unresolved_conflicts": [],
+  "limitations": [
+    "Nem a pauta nem a convocação exibem data de publicação; não foi possível confirmar se a pauta foi publicada dentro da janela.",
+    "A página é só a pauta: não informa resultados das deliberações. Nenhuma fonte independente ou resultado oficial das votações foi encontrado na busca.",
+    "O processo-consulta sobre soroterapia aparece no texto da pauta em linhas quebradas; o trecho não foi usado como excerpt para evitar falha de conferência literal."
+  ],
+  "relevant_to_audience": true,
+  "relevance_note": "Propostas de resolução do CFM sobre MMP, soroterapia/terapias hormonais e documentos médicos afetam diretamente a prática e o risco regulatório de clínicas médicas; porém são apenas itens de pauta, sem aprovação confirmada.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "A página oficial do CFM foi aberta e confirma literalmente os itens de pauta citados pelo pesquisador (MMP, procedimentos endoscópicos, revogação da Resolução CFM nº 2.418/2024, relatórios de fiscalização, processo-consulta sobre soroterapia e terapias hormonais). Não há resultado de votação nem resolução publicada. Nem a pauta nem a convocação têm data de publicação verificável, e as datas citadas são as da sessão. Por isso o status é rejected_date. Se o CFM divulgar resoluções aprovadas nessa sessão, elas devem ser tratadas como um fato novo."
+}

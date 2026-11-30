@@ -1,0 +1,22 @@
+{
+  "decision": "correct",
+  "problems": [
+    "O título afirma, sem ressalva, que a resolução 'muda o reconhecimento da receita', mas o dossiê só sustenta que isso vale 'em regra'. O texto completo não foi lido e pode trazer exceções, então o título generaliza além da evidência.",
+    "Em 'provisionar caixa para o DAS de dezembro', não fica claro se se trata do DAS pago em dezembro ou do DAS da apuração de dezembro de 2026. A evidência fala apenas da 'apuração de dezembro de 2026'. O texto não deve sugerir data de pagamento que o dossiê não traz.",
+    "A frase 'quem fatura antes de receber tende a precisar de mais capital de giro' é uma interpretação, mas o texto não a marca como tal, diferente do parágrafo anterior, que traz '(interpretação; ...)'.",
+    "Todas as afirmações dependem de uma única fonte: a notícia da Receita Federal (confirmacoes_independentes = 1). Os trechos literais registrados cobrem só o número da resolução, a regra da emissão do documento fiscal e os valores não recebidos até 31/12/2026. Para a data de 16/11/2026, a transição 2027–2033, a identificação de receitas de órgãos públicos, o prazo da Defis e a data de efeitos de 1º/01/2027, o dossiê não registra trecho literal, só o status 'supported'."
+  ],
+  "contrary_evidence": [],
+  "fragile_assumptions": [
+    "A suposição de que muitas clínicas do Simples usaram regime de caixa em 2026 e têm recebíveis relevantes de convênios ou parcelamentos é uma hipótese sem dado. A exposição real varia por clínica.",
+    "O público inclui 'Profissional autônomo', mas o efeito descrito vale só para ME/EPP optantes pelo Simples Nacional. O profissional que atua como pessoa física não é atingido diretamente. O texto já restringe o efeito aos optantes pelo Simples, mas a segmentação por perfil não deve ampliar esse alcance.",
+    "A decisão 'act_now' se apoia no prazo de 31/12/2026, extraído de um resumo oficial e não do texto integral da resolução. Exceções ou regras de transição específicas, por exemplo para prestadores de serviço, glosas de convênio ou cancelamentos, podem mudar a exposição."
+  ],
+  "required_corrections": [
+    "Pôr 'em regra' no título ou suavizá-lo. Sugestão: 'Resolução CGSN nº 196/2026 adequa o Simples Nacional ao IBS e à CBS; receita passa, em regra, a ser reconhecida na emissão da nota'.",
+    "Trocar 'provisionar caixa para o DAS de dezembro' por 'provisionar caixa para o DAS referente à apuração de dezembro de 2026', sem informar data de vencimento que o dossiê não sustenta, ou indicar que o vencimento deve ser confirmado com a contabilidade.",
+    "Marcar como interpretação a frase sobre a maior necessidade de capital de giro a partir de 2027.",
+    "Manter as ressalvas de fonte única e de texto integral não lido. Para as afirmações sobre órgãos públicos, Defis e efeitos a partir de 1º/01/2027, citar a notícia da Receita Federal de forma explícita ('segundo a Receita Federal'), como já se faz para a regra de reconhecimento da receita."
+  ],
+  "violated_rule": null
+}

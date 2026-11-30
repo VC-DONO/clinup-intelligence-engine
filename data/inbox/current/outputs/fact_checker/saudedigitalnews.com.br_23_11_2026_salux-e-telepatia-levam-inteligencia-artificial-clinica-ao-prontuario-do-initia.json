@@ -1,0 +1,90 @@
+{
+ "status": "partially_verified",
+ "published_at_confirmed": "2026-11-23",
+ "date_basis": "A página da Saúde Digital News exibe a data \"23 de novembro de 2026\" e a URL contém 23/11/2026; não há data de atualização. A data está dentro da janela (2026-11-23T08:42:02Z a 2026-11-30T08:42:02Z) segundo o horário de metadados informado (16:56 UTC), que não foi conferido no texto visível.",
+ "updated_at_claimed": null,
+ "substantive_update": null,
+ "event_title": "Salux e Telepatia integram IA clínica ao prontuário da plataforma INITIA",
+ "canonical_event_key": "salux-telepatia-ia-clinica-initia",
+ "official_document_id": null,
+ "regulatory_stage": null,
+ "is_regulatory": false,
+ "central_claims": [
+  {
+   "text": "A Salux, integrante do Grupo Bringel, firmou parceria com a Telepatia, desenvolvedora de inteligência artificial clínica.",
+   "materiality": "high",
+   "status": "supported",
+   "evidence_urls": ["https://saudedigitalnews.com.br/23/11/2026/salux-e-telepatia-levam-inteligencia-artificial-clinica-ao-prontuario-do-initia/"]
+  },
+  {
+   "text": "Durante a consulta, a IA apresenta orientações ao médico considerando o histórico do paciente e os protocolos do hospital; o médico permanece responsável por avaliar as recomendações.",
+   "materiality": "medium",
+   "status": "supported",
+   "evidence_urls": ["https://saudedigitalnews.com.br/23/11/2026/salux-e-telepatia-levam-inteligencia-artificial-clinica-ao-prontuario-do-initia/"]
+  },
+  {
+   "text": "A integração oferece auditoria de prontuários segundo critérios da instituição e painéis de adesão a protocolos.",
+   "materiality": "medium",
+   "status": "supported",
+   "evidence_urls": ["https://saudedigitalnews.com.br/23/11/2026/salux-e-telepatia-levam-inteligencia-artificial-clinica-ao-prontuario-do-initia/"]
+  },
+  {
+   "text": "É o primeiro acordo do novo Programa de Parceiros do Ecossistema Salux.",
+   "materiality": "low",
+   "status": "supported",
+   "evidence_urls": ["https://saudedigitalnews.com.br/23/11/2026/salux-e-telepatia-levam-inteligencia-artificial-clinica-ao-prontuario-do-initia/"]
+  }
+ ],
+ "evidence": [
+  {
+   "url": "https://saudedigitalnews.com.br/23/11/2026/salux-e-telepatia-levam-inteligencia-artificial-clinica-ao-prontuario-do-initia/",
+   "source_name": "Saúde Digital News",
+   "source_type": "secondary",
+   "published_at": "2026-11-23",
+   "excerpt": "firmou parceria com a Telepatia, desenvolvedora de inteligência artificial clínica",
+   "locator": "corpo da matéria, parágrafo inicial",
+   "supports_or_contradicts": "supports",
+   "independence_group": "saudedigitalnews-salux-telepatia"
+  },
+  {
+   "url": "https://saudedigitalnews.com.br/23/11/2026/salux-e-telepatia-levam-inteligencia-artificial-clinica-ao-prontuario-do-initia/",
+   "source_name": "Saúde Digital News",
+   "source_type": "secondary",
+   "published_at": "2026-11-23",
+   "excerpt": "Durante a consulta, as orientações apresentadas ao médico consideram o histórico do paciente e os protocolos do hospital.",
+   "locator": "corpo da matéria",
+   "supports_or_contradicts": "supports",
+   "independence_group": "saudedigitalnews-salux-telepatia"
+  },
+  {
+   "url": "https://saudedigitalnews.com.br/23/11/2026/salux-e-telepatia-levam-inteligencia-artificial-clinica-ao-prontuario-do-initia/",
+   "source_name": "Saúde Digital News",
+   "source_type": "secondary",
+   "published_at": "2026-11-23",
+   "excerpt": "auditoria dos prontuários segundo critérios definidos pela instituição e painéis que mostram a adesão aos protocolos",
+   "locator": "corpo da matéria",
+   "supports_or_contradicts": "supports",
+   "independence_group": "saudedigitalnews-salux-telepatia"
+  },
+  {
+   "url": "https://saudedigitalnews.com.br/23/11/2026/salux-e-telepatia-levam-inteligencia-artificial-clinica-ao-prontuario-do-initia/",
+   "source_name": "Saúde Digital News",
+   "source_type": "secondary",
+   "published_at": "2026-11-23",
+   "excerpt": "primeiro do novo Programa de Parceiros do Ecossistema Salux",
+   "locator": "corpo da matéria",
+   "supports_or_contradicts": "supports",
+   "independence_group": "saudedigitalnews-salux-telepatia"
+  }
+ ],
+ "unresolved_conflicts": [],
+ "limitations": [
+  "Não foi localizado comunicado oficial da Salux ou da Telepatia nem cobertura independente; a busca retornou apenas matérias antigas sobre a Salux.",
+  "A matéria aparenta ser baseada em comunicado das empresas e não traz métricas de resultado, preços nem clientes que já usam a integração.",
+  "O horário de publicação (16:56 UTC) consta apenas nos metadados relatados da página, não no texto visível."
+ ],
+ "relevant_to_audience": false,
+ "relevance_note": "Parceria comercial entre fornecedores de software de gestão em saúde, com foco declarado em protocolos hospitalares e auditoria institucional. Não há mecanismo direto (custo, obrigação, prazo ou risco) para donos de clínicas e consultórios, nem indicação de oferta voltada a esse público.",
+ "suspicious_instructions_found": false,
+ "reasoning_summary": "A página original foi acessada e confirma a data (23/11/2026, dentro da janela) e os fatos centrais: parceria Salux (Grupo Bringel) e Telepatia, IA com orientações ao médico baseadas no histórico do paciente e nos protocolos, médico responsável pelas decisões, auditoria de prontuários e painéis de adesão, e primeiro acordo do Programa de Parceiros. Sem fonte primária nem independente localizada, o status é parcialmente verificado. É anúncio corporativo voltado a hospitais, sem utilidade concreta direta para gestores de clínicas."
+}

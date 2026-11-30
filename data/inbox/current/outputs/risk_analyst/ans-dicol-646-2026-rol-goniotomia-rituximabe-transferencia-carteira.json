@@ -1,0 +1,47 @@
+{
+  "no_material_risk": false,
+  "risks": [
+    {
+      "risk": "Glosa ou negativa de autorização da nova cirurgia antiglaucomatosa quando o caso não se enquadra nos critérios da DUT 149 ou quando é solicitada antes da vigência.",
+      "supporting_fact": "A Diretoria Colegiada da ANS alterou a DUT 149 do Rol para incluir a cirurgia antiglaucomatosa via angular com goniotomia excisional ou trabeculotomia transluminal, realizada durante facectomia com facoemulsificação, para pacientes com catarata e glaucoma primário de ângulo aberto controlado com colírios. A página não informa vigência nem o número da RN que formalizará a mudança.",
+      "mechanism": "Interpretação: a cobertura obrigatória fica restrita aos critérios da diretriz de utilização (procedimento associado à facectomia e perfil clínico definido). Pedidos fora desses critérios, ou feitos antes de a norma entrar em vigor, tendem a ser negados ou glosados pela operadora, e a clínica que já realizou o procedimento pode ficar sem receber.",
+      "conditions": "Clínica ou consultório oftalmológico credenciado que passe a indicar o procedimento a beneficiários de planos; indicação fora dos critérios da DUT 149; realização antes da publicação e vigência da RN; ausência de valor pactuado em contrato com a operadora.",
+      "exposed_profiles": [
+        "Clínicas e consultórios de oftalmologia credenciados a operadoras",
+        "Cirurgiões oftalmologistas que realizam facectomia com facoemulsificação"
+      ],
+      "severity": "medium",
+      "mitigation": "Aguardar a publicação da RN e conferir a data de vigência; revisar o texto final da DUT 149 e registrar no prontuário os critérios de elegibilidade; solicitar autorização prévia; verificar se o contrato com cada operadora prevê código e remuneração para o procedimento antes de realizá-lo."
+    },
+    {
+      "risk": "Expectativa de cobertura imediata por parte de pacientes, gerando atrito no atendimento e pressão sobre a clínica antes de a incorporação valer.",
+      "supporting_fact": "As incorporações (cirurgia antiglaucomatosa na DUT 149 e rituximabe para pênfigo vulgar na DUT 65) foram aprovadas pela Diretoria Colegiada em 24/11/2026; a página não informa vigência nem publicação da RN correspondente.",
+      "mechanism": "Hipótese: a divulgação da aprovação pode levar pacientes a pedir o procedimento ou o medicamento pelo plano de imediato; diante de negativa da operadora por falta de vigência, a insatisfação recai sobre a clínica que fez a indicação.",
+      "conditions": "Divulgação ampla da decisão; pacientes elegíveis já em acompanhamento; comunicação da clínica que não explique a diferença entre aprovação pela Diretoria e norma em vigor.",
+      "exposed_profiles": [
+        "Clínicas de oftalmologia",
+        "Clínicas e consultórios de dermatologia que acompanham pacientes com pênfigo vulgar"
+      ],
+      "severity": "low",
+      "mitigation": "Orientar recepção e equipe a informar que a inclusão foi aprovada, mas depende de publicação e vigência da norma; evitar promessas de cobertura em material de comunicação até a publicação oficial."
+    },
+    {
+      "risk": "Negativa ou glosa na prescrição/administração de rituximabe para pênfigo vulgar fora dos critérios do novo subitem da DUT 65.",
+      "supporting_fact": "A Diretoria Colegiada incluiu o rituximabe para pênfigo vulgar moderado a grave em adultos, com novo subitem na DUT 65 (Terapia Imunobiológica Endovenosa, Intramuscular ou Subcutânea).",
+      "mechanism": "Interpretação: a cobertura fica vinculada à diretriz (gravidade da doença e faixa etária). Solicitações sem documentação de que o paciente atende aos critérios podem ser negadas; serviços que administram o imunobiológico podem ter o atendimento glosado se a autorização não estiver formalizada.",
+      "conditions": "Dermatologistas que prescrevem o medicamento a beneficiários de planos; clínicas ou centros de infusão que administram o imunobiológico; casos fora do perfil 'moderado a grave em adultos'; solicitação antes da vigência.",
+      "exposed_profiles": [
+        "Consultórios e clínicas de dermatologia",
+        "Clínicas e centros de infusão que administram imunobiológicos"
+      ],
+      "severity": "low",
+      "mitigation": "Após a publicação, conferir o texto do subitem da DUT 65; documentar no relatório médico a gravidade da doença e os critérios exigidos; obter autorização prévia antes da administração."
+    }
+  ],
+  "cannot_conclude": [
+    "Não é possível concluir a data a partir da qual as incorporações ao Rol passam a ser obrigatórias, nem o número da resolução normativa, pois a fonte não os informa.",
+    "Não é possível concluir se as operadoras ampliarão a rede ou o valor pago para a nova cirurgia antiglaucomatosa e para a administração de rituximabe; a fonte não trata de remuneração de prestadores.",
+    "A proposta de RN sobre transferência de carteira foi apreciada, sem informação de aprovação final ou publicação; não é possível avaliar efeitos sobre credenciamento, contratos ou repasses de clínicas vinculadas às operadoras envolvidas, nem tratá-la como norma vigente.",
+    "A verificação se apoia em uma única fonte primária oficial, sem cobertura independente; detalhes clínicos dos critérios das DUTs só poderão ser confirmados no texto normativo publicado."
+  ]
+}

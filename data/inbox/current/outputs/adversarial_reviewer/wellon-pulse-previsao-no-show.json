@@ -1,0 +1,24 @@
+{
+  "decision": "correct",
+  "problems": [
+    "O texto afirma que a integração inclui 'pré-cadastro digital e escuta do paciente pelo módulo Opine', mas o trecho de evidência registrado cobre apenas 'integrar o modelo preditivo do Pulse a canais como o WhatsApp, via Atende e a assistente Letícia'; a parte sobre pré-cadastro e módulo Opine não tem trecho literal no dossiê e a afirmação está só parcialmente confirmada.",
+    "O texto acrescenta 'perfis de pacientes' e 'assistente virtual', enquanto o trecho da fonte fala apenas em 'horários e perfis' e 'assistente Letícia'; são pequenas extrapolações do texto da fonte.",
+    "A qualificação 'healthtech brasileira' e o nome 'Wellon Pulse' não aparecem nos trechos literais registrados; a afirmação correspondente está apenas parcialmente confirmada.",
+    "O título usa 'divulga', o que pode sugerir lançamento novo; o dossiê não traz data de lançamento do produto, só a data da matéria (2026-11-26).",
+    "Fonte única, secundária e de caráter promocional, sem fonte primária nem confirmação independente: há conflito de interesse potencial, pois as capacidades descritas são alegações da própria empresa."
+  ],
+  "contrary_evidence": [],
+  "fragile_assumptions": [
+    "Que as funcionalidades descritas na matéria correspondam a um produto efetivamente disponível e comercializado; não há fonte primária da Wellon.",
+    "Que a clínica tenha histórico de comparecimento e faltas registrado em volume suficiente para revelar padrões.",
+    "Que exista base legal adequada sob a LGPD para usar o histórico de pacientes em previsão de faltas e em comunicação por WhatsApp.",
+    "Que a previsão por 'perfis' não gere tratamento desigual de pacientes; o texto já recomenda uso apenas para priorizar lembretes, o que mitiga o risco."
+  ],
+  "required_corrections": [
+    "Retirar a menção a 'pré-cadastro digital e escuta do paciente pelo módulo Opine' ou marcá-la explicitamente como não confirmada pelos trechos verificados, também no claim_sources correspondente.",
+    "Ajustar 'horários e perfis de pacientes' para 'horários e perfis' e 'assistente virtual Letícia' para 'assistente Letícia', alinhando ao trecho literal da fonte.",
+    "Explicitar no what_happened que a matéria não informa data de lançamento do produto, ou trocar 'divulga' no título por 'é apresentada em matéria' para não sugerir lançamento datado.",
+    "Manter de forma visível que se trata de fonte única de divulgação, sem fonte primária, e que as capacidades são alegações da empresa."
+  ],
+  "violated_rule": null
+}

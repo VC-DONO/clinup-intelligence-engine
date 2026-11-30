@@ -1,0 +1,64 @@
+{
+  "category": "Finanças",
+  "management_areas": [
+    "Benefícios e custo de pessoal",
+    "Orçamento 2027",
+    "Relacionamento com operadoras",
+    "Comercial (programas corporativos de saúde)"
+  ],
+  "audience_profiles": [
+    "Clínica com equipe",
+    "Clínica em expansão",
+    "Rede/grupo",
+    "Clínica multiprofissional"
+  ],
+  "specialties": [
+    "Todas as especialidades",
+    "Medicina do trabalho e atenção primária",
+    "Psicologia",
+    "Nutrição",
+    "Odontologia"
+  ],
+  "regions": [
+    "Brasil"
+  ],
+  "decision": "prepare",
+  "justification": "Fato: segundo o relatório Global Medical Trend Rates 2027, da Aon, os custos dos planos de saúde corporativos no Brasil devem subir 11,1% em 2027, enquanto a média global recua de 9,8% para 9%. Fato: a projeção não significa reajuste automático de 11,1% em todos os contratos. Interpretação: para clínicas que oferecem plano coletivo empresarial à equipe, é um sinal para incluir a pressão de custo no orçamento de 2027 e preparar a negociação da renovação; não há prazo regulatório nem fato concreto que exija ação imediata, por isso a decisão é preparar, não agir agora. Hipóteses secundárias (pressão de operadoras sobre a rede credenciada e demanda de empresas por programas preventivos) não têm evidência verificada no dossiê e devem ser apenas avaliadas, sem investimento antecipado.",
+  "actions": [
+    "Imediato: verificar se a clínica oferece plano coletivo empresarial à equipe e anotar a data de aniversário do contrato e os reajustes aplicados nos últimos anos.",
+    "Em 7 dias: estimar o impacto no orçamento de 2027 com a fórmula custo adicional anual = mensalidade média por vida x número de vidas x 12 x percentual de reajuste; exemplo hipotético: R$ 600 x 10 vidas x 12 x 11,1% = R$ 7.992 por ano (o percentual efetivo depende do contrato e não pode ser deduzido da projeção).",
+    "Em 7 dias: pedir à operadora ou à corretora a sinistralidade do contrato e a memória de cálculo do último reajuste.",
+    "Em 30 dias: comparar alternativas antes da renovação (coparticipação, outra rede ou produto, regra de rateio com funcionários) e definir o limite de reajuste aceitável no orçamento.",
+    "Em 30 dias: para clínicas com receita relevante de convênios, acompanhar mensalmente glosas, prazos de pagamento e mudanças em regras de autorização por operadora, como sinal precoce de contenção de custos.",
+    "Opcional, em 30 dias: clínicas multiprofissionais, de atenção primária, psicologia, nutrição ou odontologia podem avaliar um piloto de programa preventivo para 5 a 10 empresas da região, com escopo, preço e indicadores definidos, antes de qualquer investimento maior."
+  ],
+  "indicators": [
+    "Percentual de reajuste efetivo proposto pela operadora na renovação do contrato da clínica",
+    "Custo de benefícios de saúde como percentual da folha de pagamento",
+    "Sinistralidade do contrato coletivo empresarial da clínica",
+    "Taxa de glosa e prazo médio de recebimento por operadora",
+    "Número de propostas e contratos corporativos fechados (se houver piloto de programa preventivo)"
+  ],
+  "data_needed": [
+    "Data de aniversário, número de vidas, mensalidade e histórico de reajustes do contrato de plano de saúde da clínica",
+    "Sinistralidade do contrato e memória de cálculo do reajuste fornecidas pela operadora",
+    "Participação da receita de convênios no faturamento da clínica e por operadora",
+    "Recorte do relatório da Aon por porte de empresa, para saber se a projeção se aplica a contratos pequenos como os de clínicas",
+    "Relatório original da Aon, que não foi aberto na verificação"
+  ],
+  "assumptions": [
+    "A clínica oferece plano de saúde coletivo empresarial aos funcionários; se não oferecer, o risco principal não se aplica.",
+    "A tendência de custo médico projetada pela Aon é um dos insumos da negociação de reajuste, mas não equivale ao reajuste de cada contrato.",
+    "A pressão de operadoras sobre a rede credenciada é hipótese sem evidência verificada no dossiê.",
+    "A demanda de empresas por programas preventivos contratados diretamente de clínicas é hipótese sem dado verificado de demanda."
+  ],
+  "uncertainty": "medium",
+  "scores": {
+    "management_impact": 3,
+    "urgency": 2,
+    "audience_relevance": 3,
+    "evidence_strength": 3,
+    "practical_utility": 4,
+    "strategic_novelty": 2
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "category": "Pessoas",
+  "management_areas": [
+    "Gestão de pessoas e escalas",
+    "Folha de pagamento e custo de pessoal",
+    "Conformidade trabalhista",
+    "Saúde e segurança do trabalho (PGR/NR-01)",
+    "Horário de atendimento e capacidade operacional"
+  ],
+  "audience_profiles": [
+    "Clínica com equipe",
+    "Clínica em expansão",
+    "Rede/grupo",
+    "Clínica multiprofissional",
+    "Clínica odontológica",
+    "Clínica médica",
+    "Consultório pequeno"
+  ],
+  "specialties": [],
+  "regions": [
+    "Brasil"
+  ],
+  "decision": "act_now",
+  "justification": "Fato: segundo a notícia oficial do MTE, a Portaria nº 2.041, publicada em 23/11/2026 em edição especial do DOU, complementa o Decreto nº 13.173/2026 para aplicar a EC nº 141/2026; a partir de 16/12/2026 todos os empregados terão dois dias de repouso semanal e a jornada normal fica limitada a 8 horas diárias e 42 horas semanais, com redução para 40 horas em 16/12/2027. Interpretação: há prazo concreto e curto (cerca de duas semanas a partir de hoje) e risco direto de passivo trabalhista (horas extras, repousos não concedidos, autuação) para clínicas com empregados CLT em 44 horas ou escala 6x1, o que justifica agir agora. Recomendação: ajustar escalas, folha de horistas e PGR antes de 16/12/2026, conferindo o texto integral da portaria no DOU, que não foi lido diretamente. A regra da escala 12x36 só foi parcialmente confirmada e não deve orientar decisões sem leitura do texto oficial e da convenção coletiva. Profissionais autônomos sem empregados não são afetados diretamente.",
+  "actions": [
+    "Imediato: levantar, para cada empregado CLT, jornada diária, jornada semanal, dias de repouso atuais e forma de remuneração (mensalista ou horista), marcando quem ultrapassa 42 horas semanais ou tem apenas um dia de repouso.",
+    "Imediato: obter e enviar ao contador ou advogado trabalhista o texto integral da Portaria MTE nº 2.041 no DOU e a convenção coletiva aplicável, pedindo confirmação de exceções, regras de transição e da regra para a escala 12x36.",
+    "Em 7 dias: montar a nova escala (revezamento, turnos ou ajuste do horário de atendimento, inclusive aos sábados) que garanta até 42 horas semanais e dois dias de repouso, e comparar com a agenda para preservar os horários de maior demanda.",
+    "Em 7 dias: simular o custo da folha com a fórmula: custo adicional mensal = horas semanais de atendimento a cobrir acima da nova capacidade da equipe × 4,33 × custo da hora extra ou da nova contratação. Exemplo hipotético: 6 horas semanais descobertas × 4,33 × R$ 30,00 = cerca de R$ 779 por mês (valores ilustrativos, não dados reais).",
+    "Em 7 dias: para horistas, pedir ao contador a parametrização do acréscimo de 16,667% sobre o salário-hora normal (ou outra forma regular de pagar os dois repousos) e verificar se os contratos precisam de aditivo antes da competência de dezembro de 2026.",
+    "Até 16/12/2026: formalizar as novas escalas, ajustar o controle de ponto, comunicar a equipe e pedir ao responsável por SST a revisão do PGR (NR-01) e a checagem das regras de prorrogação de jornada em atividades insalubres (art. 64 da Portaria MTP nº 671/2021).",
+    "Em 30 dias: comparar horas extras, horas de atendimento e custo da folha do primeiro mês com a simulação e iniciar o planejamento da etapa de 40 horas semanais prevista para 16/12/2027."
+  ],
+  "indicators": [
+    "Percentual de empregados CLT com escala de até 42 horas semanais e dois dias de repouso em 16/12/2026",
+    "Horas extras mensais antes e depois da nova escala",
+    "Horas semanais de atendimento ao paciente mantidas após o ajuste",
+    "Custo mensal da folha (total e por hora de atendimento) comparado à simulação",
+    "Diferença entre custo orçado e efetivo da folha de horistas no primeiro mês de vigência",
+    "PGR revisado e datado após a nova escala (sim/não)"
+  ],
+  "data_needed": [
+    "Texto integral da Portaria MTE nº 2.041 publicado no DOU (exceções, transição, penalidades e regra da escala 12x36)",
+    "Convenção ou acordo coletivo das categorias empregadas pela clínica",
+    "Jornada, dias de repouso e forma de remuneração de cada empregado",
+    "Horário de funcionamento e distribuição da demanda por dia e hora",
+    "Custo atual da folha, valor da hora normal e da hora extra",
+    "Situação de eventuais questionamentos judiciais ou legislativos (manifestação da AGU ao STF, PL nº 5.830/2026), não verificados",
+    "Existência de tratamento diferenciado para microempresas ou categorias da saúde com jornada própria em lei"
+  ],
+  "assumptions": [
+    "A notícia oficial do MTE reflete corretamente o conteúdo da portaria; o texto do DOU não foi lido diretamente.",
+    "As datas de vigência (16/12/2026 e 16/12/2027) não serão alteradas por decisão judicial ou nova norma até lá.",
+    "A clínica tem empregados CLT; profissionais autônomos sem equipe não são afetados diretamente.",
+    "O impacto financeiro varia conforme porte, folha e horário de funcionamento; os valores do exemplo de cálculo são hipotéticos."
+  ],
+  "uncertainty": "medium",
+  "scores": {
+    "management_impact": 4,
+    "urgency": 5,
+    "audience_relevance": 4,
+    "evidence_strength": 4,
+    "practical_utility": 4,
+    "strategic_novelty": 3
+  }
+}
