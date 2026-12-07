@@ -1,11 +1,9 @@
 {
-  "run_id": "19df1cb5-953b-4f28-bd13-b515aed82e3b",
+  "run_id": "96321337-ebe2-4126-8792-51b3706b596c",
   "state": "completed_with_warnings",
-  "finished_at": "2026-12-07T12:14:26.309Z",
-  "published": 5,
+  "finished_at": "2026-11-30T14:53:41.619Z",
+  "published": 7,
   "warnings": [
-    "Agente risk_analyst falhou em \"decreto-13194-2026-resolucao-cgibs-23-2026-regulamentos-cbs-ibs\": Entrada de outputs/risk_analyst/decreto-13194-2026-resolucao-cgibs-23-2026-regulamentos-cbs-ibs.json mudou após a checagem de fontes; resposta descartada",
-    "Agente opportunity_analyst falhou em \"decreto-13194-2026-resolucao-cgibs-23-2026-regulamentos-cbs-ibs\": Entrada de outputs/opportunity_analyst/decreto-13194-2026-resolucao-cgibs-23-2026-regulamentos-cbs-ibs.json mudou após a checagem de fontes; resposta descartada",
     "Agente competitive_intelligence_analyst falhou em \"semana\": Entrada de outputs/competitive_intelligence_analyst/semana.json mudou após a checagem de fontes; resposta descartada",
     "Agente weak_signal_analyst falhou em \"semana\": Entrada de outputs/weak_signal_analyst/semana.json mudou após a checagem de fontes; resposta descartada",
     "Agente summary falhou em \"resumo\": Entrada de outputs/summary/resumo.json mudou após a checagem de fontes; resposta descartada"

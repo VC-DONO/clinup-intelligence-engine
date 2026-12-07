@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-07T12:14:26.291Z",
+  "updated_at": "2026-11-30T14:53:41.604Z",
   "events": {
     "ec-141-2026-regulamentacao-escala-5x2": {
       "event_id": "ec-141-2026-regulamentacao-escala-5x2",
@@ -77,61 +77,6 @@
       "status": "reported",
       "reported_in_runs": [
         "96321337-ebe2-4126-8792-51b3706b596c"
-      ]
-    },
-    "rfb-cnpj-pessoa-fisica-ibs-cbs-inscricao-2027": {
-      "event_id": "rfb-cnpj-pessoa-fisica-ibs-cbs-inscricao-2027",
-      "canonical_event_key": "rfb-cnpj-pessoa-fisica-ibs-cbs-inscricao-2027",
-      "event_title": "CFP: Receita Federal abre inscrição de pessoas físicas no CNPJ para IBS/CBS; conselho orienta psicólogos autônomos a avaliar a situação com o contador",
-      "first_known_date": "2026-11-30T19:13:00-03:00",
-      "latest_development_date": "2026-11-30T19:13:00-03:00",
-      "status": "reported",
-      "reported_in_runs": [
-        "19df1cb5-953b-4f28-bd13-b515aed82e3b"
-      ]
-    },
-    "trf1-cfm-res-2336-2023-abramepo-apelacao-pos-graduacao": {
-      "event_id": "trf1-cfm-res-2336-2023-abramepo-apelacao-pos-graduacao",
-      "canonical_event_key": "trf1-cfm-res-2336-2023-abramepo-apelacao-pos-graduacao",
-      "event_title": "Segundo o CFM, tribunal federal nega apelação e mantém regras do conselho sobre divulgação de pós-graduação por médicos",
-      "first_known_date": "2026-12-01T09:48:00-03:00",
-      "latest_development_date": "2026-12-01T09:48:00-03:00",
-      "status": "reported",
-      "reported_in_runs": [
-        "19df1cb5-953b-4f28-bd13-b515aed82e3b"
-      ]
-    },
-    "ans-ap-72-2026-contratualizacao-operadoras-prestadores": {
-      "event_id": "ans-ap-72-2026-contratualizacao-operadoras-prestadores",
-      "canonical_event_key": "ans-ap-72-2026-contratualizacao-operadoras-prestadores",
-      "event_title": "ANS realiza Audiência Pública nº 72 em 7/12, em complemento à Consulta Pública nº 170",
-      "first_known_date": "2026-12-01T13:16:43-03:00",
-      "latest_development_date": "2026-12-01T13:16:43-03:00",
-      "status": "reported",
-      "reported_in_runs": [
-        "19df1cb5-953b-4f28-bd13-b515aed82e3b"
-      ]
-    },
-    "senado-sug-12-2025-piso-psicologos-planos-aplicativos": {
-      "event_id": "senado-sug-12-2025-piso-psicologos-planos-aplicativos",
-      "canonical_event_key": "senado-sug-12-2025-piso-psicologos-planos-aplicativos",
-      "event_title": "Relatora na CDH do Senado dá parecer favorável à proposta de piso de R$ 100 por sessão de psicologia em planos de saúde e aplicativos",
-      "first_known_date": "2026-12-04T16:20:00-03:00",
-      "latest_development_date": "2026-12-04T16:20:00-03:00",
-      "status": "reported",
-      "reported_in_runs": [
-        "19df1cb5-953b-4f28-bd13-b515aed82e3b"
-      ]
-    },
-    "cfm-res-2464-2026-prp-cofen-liminar-negada": {
-      "event_id": "cfm-res-2464-2026-prp-cofen-liminar-negada",
-      "canonical_event_key": "cfm-res-2464-2026-prp-cofen-liminar-negada",
-      "event_title": "Justiça Federal nega pedido de liminar do Cofen e Resolução CFM nº 2.464/2026 sobre PRP segue vigente",
-      "first_known_date": "2026-12-01T13:20:00-03:00",
-      "latest_development_date": "2026-12-01T13:20:00-03:00",
-      "status": "reported",
-      "reported_in_runs": [
-        "19df1cb5-953b-4f28-bd13-b515aed82e3b"
       ]
     }
   }

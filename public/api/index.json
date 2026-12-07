@@ -1,12 +1,6 @@
 {
   "reports": [
     {
-      "date": "2026-12-07",
-      "run_id": "19df1cb5-953b-4f28-bd13-b515aed82e3b",
-      "news": 5,
-      "url": "api/reports/2026-12-07.json"
-    },
-    {
       "date": "2026-11-30",
       "run_id": "96321337-ebe2-4126-8792-51b3706b596c",
       "news": 7,
