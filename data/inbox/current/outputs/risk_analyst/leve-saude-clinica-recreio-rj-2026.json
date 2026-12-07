@@ -1,0 +1,34 @@
+{
+  "no_material_risk": false,
+  "risks": [
+    {
+      "risk": "Redirecionamento de beneficiários da Leve Saúde para a rede própria, com redução de volume de atendimentos em clínicas e consultórios credenciados na região do Recreio dos Bandeirantes e entorno.",
+      "supporting_fact": "A Leve Saúde inaugura em 14 de dezembro uma clínica própria no Recreio dos Bandeirantes, com investimento de R$ 4 milhões, 18 salas de atendimento e mais de 20 especialidades.",
+      "mechanism": "Interpretação: operadoras que verticalizam tendem a direcionar consultas e exames de seus beneficiários para unidades próprias, reduzindo a demanda encaminhada à rede credenciada nas especialidades oferecidas pela nova unidade.",
+      "conditions": "Depende de a clínica ser credenciada à Leve Saúde, de atuar em especialidades cobertas pela nova unidade, de estar na área de influência do Recreio/Zona Oeste e de parte relevante de sua carteira ser composta por beneficiários dessa operadora. A inauguração ainda não ocorreu e a política de direcionamento da operadora não consta dos fatos verificados.",
+      "exposed_profiles": [
+        "Clínicas e consultórios médicos credenciados à Leve Saúde na Zona Oeste/Sudoeste do Rio de Janeiro",
+        "Clínicas multiprofissionais com alta dependência de beneficiários da Leve Saúde"
+      ],
+      "severity": "medium",
+      "mitigation": "Medir a participação da Leve Saúde no faturamento e nas agendas; diversificar convênios e ampliar atendimento particular; acompanhar mudanças nos volumes encaminhados após 14/12/2026; reforçar especialidades ou serviços não ofertados pela unidade própria."
+    },
+    {
+      "risk": "Aumento da pressão competitiva e de poder de negociação da operadora sobre a rede credenciada no estado do Rio de Janeiro à medida que a rede própria se expande.",
+      "supporting_fact": "Com a inauguração, a Leve Saúde passa a ter 15 clínicas próprias no estado do Rio de Janeiro, além de uma em Curitiba, e prevê abrir nova unidade em São Gonçalo (RJ) em janeiro.",
+      "mechanism": "Hipótese: com alternativa própria de atendimento em mais regiões, a operadora reduz sua dependência da rede credenciada, o que pode enfraquecer a posição de clínicas credenciadas em negociações de reajuste, manutenção de credenciamento ou volume.",
+      "conditions": "Vale sobretudo para clínicas credenciadas à Leve Saúde em regiões próximas às unidades próprias (incluindo São Gonçalo a partir da abertura prevista). Não há, nos fatos verificados, informação sobre descredenciamentos, reajustes ou mudanças contratuais.",
+      "exposed_profiles": [
+        "Clínicas e consultórios credenciados à Leve Saúde no estado do Rio de Janeiro, especialmente em São Gonçalo e Zona Oeste da capital"
+      ],
+      "severity": "low",
+      "mitigation": "Revisar contratos de credenciamento e prazos de aviso; evitar concentração de receita em uma única operadora; documentar indicadores de qualidade e resolutividade para sustentar negociações."
+    }
+  ],
+  "cannot_conclude": [
+    "Não é possível concluir o impacto efetivo, pois a inauguração está prevista para 14/12/2026 e ainda não foi confirmada.",
+    "Os fatos verificados não informam quais especialidades serão oferecidas, o tamanho da carteira da Leve Saúde na região nem se haverá direcionamento obrigatório de beneficiários para a rede própria.",
+    "Não há informação sobre efeitos para dentistas, psicólogos ou nutricionistas; não se presume que o risco valha para todas as especialidades e portes.",
+    "As duas fontes parecem derivar do mesmo release da empresa e não foi localizado comunicado oficial, o que limita a independência da confirmação."
+  ]
+}

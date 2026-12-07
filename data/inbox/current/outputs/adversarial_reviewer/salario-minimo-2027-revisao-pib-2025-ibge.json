@@ -1,0 +1,31 @@
+{
+  "decision": "correct",
+  "problems": [
+    "O título e o resumo apresentam R$ 1.744 como \"projeção\" sem atribuí-la: a cifra vem de uma única estimativa jornalística (ISTOÉ Dinheiro) baseada em INPC hipotético de 4,93%, e o leitor pode entendê-la como projeção oficial.",
+    "O resumo afirma que a revisão \"eleva a projeção do salário mínimo de 2027 para cerca de R$ 1.744\", mas a revisão do PIB só altera o componente de ganho real (de 2,3% para 2,5%); o valor de R$ 1.744 depende igualmente do INPC hipotético, que não decorre da revisão.",
+    "A vigência a partir de 1º de janeiro de 2027 aparece em what_happened como fato, mas nenhum trecho de evidência do dossiê a sustenta e não há claim_source para ela.",
+    "O texto fala em \"decreto presidencial\"; a evidência (Ache Concursos) diz apenas \"decreto no Diário Oficial da União\", e a afirmação correspondente está classificada como partially_supported no dossiê.",
+    "O valor de R$ 1.741 atribuído ao PLOA 2027 (nas ressalvas e na comparação \"diferença em relação à projeção anterior do governo é pequena\") não tem URL nem trecho de evidência no dossiê: é número sem fonte.",
+    "O piso atual de R$ 1.621 usado na conta de conferência das ressalvas não tem evidência no dossiê.",
+    "A data de 11 de dezembro para o INPC de novembro aparece em what_happened sem ressalva no próprio parágrafo; ela vem apenas da ISTOÉ Dinheiro (fonte secundária), o que só é dito nas ressalvas.",
+    "A regra de que o decreto oficializa o piso se apoia na Ache Concursos, fonte secundária de baixa autoridade para afirmação normativa."
+  ],
+  "contrary_evidence": [
+    "O próprio dossiê registra conflito: o PLOA 2027 indicava R$ 1.741 com ganho real de 2,3%, ou seja, a estimativa de R$ 1.744 não é consenso nem valor do governo.",
+    "Nenhuma evidência primária (IBGE, Ministério do Planejamento ou texto legal) sustenta a cifra de R$ 1.744, a regra do teto de 2,5% ou a data de divulgação do INPC."
+  ],
+  "fragile_assumptions": [
+    "INPC acumulado de 4,93% até novembro é hipótese da fonte jornalística; qualquer variação altera o valor final, e o efeito do INPC pesa mais que o da revisão do PIB.",
+    "O teto de ganho real de 2,5% (Lei 15.077/2024) não foi verificado no texto legal; se a regra estiver descrita de forma imprecisa, o cálculo muda.",
+    "Supõe-se que o salário mínimo nacional seja a referência relevante para clínicas, mas em estados com piso regional ou convenções coletivas próprias do setor de saúde o reajuste nacional pode não ser o que determina a folha.",
+    "O impacto prático da revisão em si é pequeno (cerca de R$ 3 por mês por funcionário entre R$ 1.741 e R$ 1.744); a relevância do item vem do reajuste anual, não da notícia da revisão, o que é coerente com strategic_novelty 1."
+  ],
+  "required_corrections": [
+    "Atribuir a cifra no título e no resumo, por exemplo: \"IBGE revisa PIB de 2025 para 2,5%; projeção da ISTOÉ Dinheiro aponta salário mínimo de 2027 em torno de R$ 1.744\", e no resumo dizer que o valor depende também de INPC hipotético de 4,93%.",
+    "Remover de what_happened a vigência \"a partir de 1º de janeiro de 2027\" ou incluí-la apenas com fonte verificável; o mesmo vale para o adjetivo \"presidencial\", que deve virar \"decreto publicado no Diário Oficial da União\", conforme a evidência.",
+    "Marcar no próprio what_happened que a data de 11 de dezembro foi informada por fonte secundária (\"segundo a ISTOÉ Dinheiro\").",
+    "Retirar o valor de R$ 1.741 (PLOA 2027) e a frase \"a diferença em relação à projeção anterior do governo é pequena\", ou acrescentar evidência com URL e trecho literal que os sustente.",
+    "Retirar das ressalvas a conta de conferência com R$ 1.621 ou acrescentar evidência para o piso atual."
+  ],
+  "violated_rule": null
+}

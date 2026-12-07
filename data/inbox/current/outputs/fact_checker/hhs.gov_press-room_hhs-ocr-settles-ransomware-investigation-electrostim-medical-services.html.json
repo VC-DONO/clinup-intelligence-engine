@@ -1,0 +1,100 @@
+{
+  "status": "verified",
+  "published_at_confirmed": "2026-12-03",
+  "date_basis": "A página oficial do HHS mostra a data de 3 de dezembro de 2026 (December 3, 2026), dentro da janela de 2026-11-30 a 2026-12-07. O acordo de resolução (PDF) foi assinado pelas partes em 5/11/2026, mas o anúncio público é de 3/12/2026.",
+  "updated_at_claimed": null,
+  "substantive_update": null,
+  "event_title": "OCR/HHS (EUA) fecha acordo de US$ 100 mil com a Electrostim Medical Services após ataque de ransomware",
+  "canonical_event_key": "hhs-ocr-electrostim-ransomware-acordo-2026",
+  "official_document_id": "Resolution Agreement and Corrective Action Plan HHS OCR – Electrostim Medical Services, Inc. (ocr-emsi-racap.pdf)",
+  "regulatory_stage": "acordo de resolução assinado e anunciado (fiscalização concluída por acordo; plano de ação corretiva de dois anos em curso)",
+  "is_regulatory": true,
+  "central_claims": [
+    {
+      "text": "O Escritório de Direitos Civis (OCR) do HHS anunciou acordo com a Electrostim Medical Services, Inc. (EMSI) em investigação sobre ataque de ransomware; é a 23ª ação de fiscalização do OCR envolvendo ransomware.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": ["https://www.hhs.gov/press-room/hhs-ocr-settles-ransomware-investigation-electrostim-medical-services.html"]
+    },
+    {
+      "text": "A EMSI pagou US$ 100 mil e aceitou plano de ação corretiva de dois anos monitorado pelo OCR.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": ["https://www.hhs.gov/press-room/hhs-ocr-settles-ransomware-investigation-electrostim-medical-services.html", "https://www.hhs.gov/sites/default/files/ocr-emsi-racap.pdf"]
+    },
+    {
+      "text": "O OCR concluiu que a EMSI não fez análise de risco precisa e completa das informações de saúde eletrônicas protegidas.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": ["https://www.hhs.gov/press-room/hhs-ocr-settles-ransomware-investigation-electrostim-medical-services.html"]
+    },
+    {
+      "text": "O ataque, descoberto em maio de 2023, pode ter exposto dados de cerca de 543 mil pessoas (542.990 segundo o HHS).",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": ["https://www.hhs.gov/press-room/hhs-ocr-settles-ransomware-investigation-electrostim-medical-services.html"]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://www.hhs.gov/press-room/hhs-ocr-settles-ransomware-investigation-electrostim-medical-services.html",
+      "source_name": "U.S. Department of Health and Human Services – Office for Civil Rights",
+      "source_type": "primary",
+      "published_at": "2026-12-03",
+      "excerpt": "Under the terms of the resolution agreement, EMSI agreed to a two-year corrective action plan and paid $100,000 to OCR.",
+      "locator": "corpo do comunicado",
+      "supports_or_contradicts": "supports",
+      "independence_group": "hhs-ocr"
+    },
+    {
+      "url": "https://www.hhs.gov/press-room/hhs-ocr-settles-ransomware-investigation-electrostim-medical-services.html",
+      "source_name": "U.S. Department of Health and Human Services – Office for Civil Rights",
+      "source_type": "primary",
+      "published_at": "2026-12-03",
+      "excerpt": "The investigation found that EMSI failed to conduct an accurate and thorough risk analysis",
+      "locator": "corpo do comunicado",
+      "supports_or_contradicts": "supports",
+      "independence_group": "hhs-ocr"
+    },
+    {
+      "url": "https://www.hhs.gov/press-room/hhs-ocr-settles-ransomware-investigation-electrostim-medical-services.html",
+      "source_name": "U.S. Department of Health and Human Services – Office for Civil Rights",
+      "source_type": "primary",
+      "published_at": "2026-12-03",
+      "excerpt": "diagnoses and medications for 542,990 individuals",
+      "locator": "corpo do comunicado",
+      "supports_or_contradicts": "supports",
+      "independence_group": "hhs-ocr"
+    },
+    {
+      "url": "https://www.hhs.gov/press-room/hhs-ocr-settles-ransomware-investigation-electrostim-medical-services.html",
+      "source_name": "U.S. Department of Health and Human Services – Office for Civil Rights",
+      "source_type": "primary",
+      "published_at": "2026-12-03",
+      "excerpt": "Settlement Marks OCR’s 23rd Ransomware Enforcement Action",
+      "locator": "subtítulo",
+      "supports_or_contradicts": "supports",
+      "independence_group": "hhs-ocr"
+    },
+    {
+      "url": "https://www.hhs.gov/sites/default/files/ocr-emsi-racap.pdf",
+      "source_name": "HHS OCR – Resolution Agreement and Corrective Action Plan (EMSI)",
+      "source_type": "primary",
+      "published_at": null,
+      "excerpt": "HHS has agreed to accept, and EMSI agreed to pay HHS, the amount of $100,000",
+      "locator": "Resolution Agreement, seção sobre pagamento",
+      "supports_or_contradicts": "supports",
+      "independence_group": "hhs-ocr"
+    }
+  ],
+  "unresolved_conflicts": [],
+  "limitations": [
+    "Não foi encontrada cobertura independente (imprensa ou escritórios de advocacia) sobre este acordo específico; todas as evidências vêm do próprio HHS.",
+    "A página do HHS foi lida por ferramenta de extração; a data de descoberta (13/05/2023) e o número de afetados foram conferidos na página, mas os trechos literais curtos foram limitados ao que a ferramenta reproduziu.",
+    "O PDF do acordo não traz data de publicação própria; as assinaturas são de 5/11/2026."
+  ],
+  "relevant_to_audience": false,
+  "relevance_note": "O fato é verdadeiro e oficial, mas trata de fiscalização da HIPAA nos Estados Unidos contra uma empresa norte-americana de dispositivos médicos. Não cria obrigação, custo ou prazo para clínicas e consultórios no Brasil. Pode servir apenas como referência internacional sobre a importância da análise de risco de segurança da informação diante de ransomware (tema que, no Brasil, se relaciona à LGPD e à ANPD), sem mecanismo direto para o público.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "Abri o comunicado oficial do HHS (datado de 3/12/2026, dentro da janela) e o PDF do acordo de resolução. Ambos confirmam o pagamento de US$ 100 mil, o plano de ação corretiva de dois anos, a falha na análise de risco, o ransomware descoberto em maio de 2023 e 542.990 pessoas potencialmente afetadas. O resumo do pesquisador está correto. Não há fonte independente, mas a fonte primária oficial basta para verificar. Relevância baixa para gestores de clínicas brasileiras por se tratar de regulação norte-americana sem efeito direto no Brasil."
+}

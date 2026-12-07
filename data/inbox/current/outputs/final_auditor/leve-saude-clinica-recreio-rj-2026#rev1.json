@@ -1,0 +1,14 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [
+    "O qualificador 'no estado do Rio de Janeiro' em 'passa a contar com 15 clínicas próprias no estado do Rio de Janeiro' não está literalmente no trecho ('passa a contar com 15 clínicas próprias'); só pode ser inferido do trecho sobre a '16ª unidade no estado'. Inferência razoável, mas não literal."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [
+    "Opcional: em what_happened, trocar 'passa a contar com 15 clínicas próprias no estado do Rio de Janeiro' por 'passa a contar com 15 clínicas próprias', como no trecho da Medicina S/A, ou atribuir a contagem por estado com cautela.",
+    "Opcional: em what_happened, usar 'tem inauguração prevista para 14 de dezembro' em vez de 'inaugura, em 14 de dezembro', alinhando ao título e à ressalva de que a abertura ainda não ocorreu."
+  ],
+  "justification": "Data (14 de dezembro), investimento (R$ 4 milhões), 18 salas, mais de 20 especialidades, total de 15 clínicas próprias e a unidade de São Gonçalo prevista para janeiro conferem com trechos literais da Medicina S/A e do Diário do Rio. As quatro ressalvas obrigatórias estão presentes nas caveats. O why_it_matters está rotulado como interpretação, recomendação e hipótese, sem linguagem sensacionalista. O único ponto é o qualificador 'no estado do Rio de Janeiro' na contagem de 15 clínicas, que é inferido e não literal, e o tempo verbal afirmativo 'inaugura' para um evento futuro já coberto por ressalva. São problemas menores que não mudam a decisão do leitor."
+}

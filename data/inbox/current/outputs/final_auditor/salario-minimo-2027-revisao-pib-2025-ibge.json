@@ -1,0 +1,17 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [
+    "A atribuição explícita da revisão ao IBGE (título e 'O IBGE revisou') não aparece literalmente nos trechos: o da Agência Gov diz 'o crescimento do PIB de 2025 passou de 2,3% para 2,5%' e o do SBT News diz 'revisou de 2,3% para 2,5% o crescimento do Produto Interno Bruto (PIB) brasileiro em 2025', sem nomear o órgão no trecho. É fato amplamente coerente com as fontes, por isso fica como aviso menor.",
+    "Em 'por que importa', a afirmação de que o reajuste 'tende a elevar a folha e os encargos em 2027' e os exemplos de funções (recepção, auxiliares, serviços gerais) não têm trecho de evidência; são interpretação e deveriam estar claramente marcados como tal."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [
+    "A ressalva de que projeções anteriores do governo (PLOA 2027) indicavam outro valor não aparece no texto final; como o número do PLOA não tem trecho literal nas evidências, a omissão é aceitável, e o texto já deixa claro que R$ 1.744 é estimativa jornalística e não valor oficial."
+  ],
+  "sensational_language": [],
+  "required_corrections": [
+    "Opcional: em 'por que importa', iniciar a primeira frase com 'Interpretação:' ou formular de modo condicional (por exemplo, 'se confirmado, o reajuste tende a elevar...') para separar fato de interpretação.",
+    "Opcional: no título e no primeiro parágrafo, manter a atribuição às fontes (Agência Gov e SBT News) já presente no corpo, evitando apresentar a revisão do IBGE como verificada na fonte oficial."
+  ],
+  "justification": "Todos os números e datas do texto final (2,3% para 2,5%, R$ 1.744, INPC de 4,93% em 12 meses até novembro, divulgação em 11 de dezembro, decreto no Diário Oficial da União, dependência do INPC acumulado até novembro de 2026) batem com trechos literais dos registros de evidência. A cifra de R$ 1.744 está corretamente atribuída à ISTOÉ Dinheiro e qualificada como projeção com INPC hipotético, e a data de 11 de dezembro está atribuída a fonte secundária. A afirmação sobre vigência a partir de 1º de janeiro de 2027, que não tinha trecho, foi retirada. As ressalvas materiais (fonte oficial do IBGE não consultada, data do INPC em fonte secundária, teto do arcabouço não verificado no texto legal, valor dependente de INPC e decreto) estão presentes. Não há linguagem sensacionalista. Restam apenas avisos menores: a atribuição ao IBGE não aparece literalmente nos trechos e parte de 'por que importa' é interpretação sem marcação explícita, o que não muda a decisão do leitor."
+}

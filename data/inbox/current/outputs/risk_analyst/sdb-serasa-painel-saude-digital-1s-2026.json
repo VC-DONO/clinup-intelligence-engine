@@ -1,0 +1,37 @@
+{
+  "no_material_risk": false,
+  "risks": [
+    {
+      "risk": "Perda de demanda ou pressão competitiva sobre clínicas e consultórios que atendem só presencialmente, sobretudo em especialidades com crescimento digital acentuado, como endocrinologia e saúde mental.",
+      "supporting_fact": "Segundo fontes secundárias (Saúde Digital News e VIVA), as consultas de saúde digital somaram 3.758.163 no 1º semestre de 2026, alta de 21,6%; a Saúde Digital News informa que Endocrinologia e Metabologia cresceu 111,5% e os atendimentos por transtornos ansiosos (F41) subiram 42,7% (de 543,1 mil para 774,9 mil). Dados parcialmente confirmados, sem acesso à fonte primária.",
+      "mechanism": "Interpretação: se parte do crescimento digital substituir consultas presenciais (e não for apenas demanda nova), pacientes de acompanhamento recorrente, como em endocrinologia e ansiedade, podem migrar para plataformas digitais com menor espera em pronto atendimento virtual (média de 7 minutos, segundo a fonte), reduzindo agenda e receita recorrente de quem não oferece alternativa remota.",
+      "conditions": "Hipótese que depende de: (a) o crescimento refletir substituição de consultas presenciais, o que o dossiê não permite afirmar; (b) a clínica atuar em especialidade e região onde o atendimento remoto seja clinicamente adequado e aceito pelos pacientes; (c) a clínica não oferecer teleconsulta nem outro diferencial de acesso. Não vale igualmente para especialidades que dependem de exame físico ou procedimento.",
+      "exposed_profiles": [
+        "Consultórios de endocrinologia e metabologia sem oferta de teleconsulta",
+        "Psicólogos e psiquiatras com atendimento exclusivamente presencial",
+        "Clínicas de pequeno porte com agenda baseada em consultas de retorno e acompanhamento"
+      ],
+      "severity": "medium",
+      "mitigation": "Recomendação: avaliar, por especialidade, quais consultas (retornos, revisão de exames, acompanhamento) podem ser oferecidas por vídeo dentro das regras do respectivo conselho profissional; acompanhar indicadores próprios de faltas, retenção e tempo até a consulta; confirmar os números no painel oficial da SDB/Serasa Experian antes de decisões de investimento."
+    },
+    {
+      "risk": "Aumento da exposição a obrigações de proteção de dados, registro clínico e segurança da informação para clínicas que ampliam o atendimento por vídeo.",
+      "supporting_fact": "Segundo as fontes secundárias, o vídeo respondeu por 74,2% das consultas digitais no 1º semestre de 2026 (ante 68,9%, dado presente apenas no dossiê consolidado e parcialmente confirmado).",
+      "mechanism": "Interpretação: a adesão crescente ao vídeo como modalidade predominante tende a levar clínicas a adotar ou ampliar ferramentas de teleconsulta; o uso de plataformas inadequadas, sem controle de acesso, consentimento e registro em prontuário, aumenta o risco de incidentes com dados sensíveis de saúde e de questionamentos ético-profissionais.",
+      "conditions": "Depende de a clínica expandir o atendimento remoto sem processos e ferramentas adequados (por exemplo, uso de aplicativos de mensagem ou videochamada de uso geral sem controles). Clínicas que já usam plataforma específica e procedimentos documentados têm exposição menor.",
+      "exposed_profiles": [
+        "Consultórios individuais e clínicas de pequeno porte sem equipe de TI ou encarregado de dados",
+        "Profissionais de saúde mental que atendem por videochamada em ferramentas de uso geral"
+      ],
+      "severity": "low",
+      "mitigation": "Recomendação: antes de ampliar a teleconsulta, revisar ferramenta utilizada, termo de consentimento, registro em prontuário e controles de acesso, conforme a legislação de proteção de dados e as normas do conselho profissional aplicável."
+    }
+  ],
+  "cannot_conclude": [
+    "Não é possível concluir se o crescimento de 21,6% representa substituição de consultas presenciais ou demanda nova; o dossiê não traz dados sobre consultas presenciais.",
+    "Os números dependem de fontes secundárias (Saúde Digital News e VIVA), provavelmente baseadas no mesmo release; o comunicado primário da SDB/Serasa Experian com dados do 1º semestre de 2026 não foi aberto.",
+    "O aumento do intervalo entre agendamento e consulta (de cerca de 12 para 13 dias) é pequeno e não permite inferir saturação de oferta ou efeito sobre clínicas presenciais.",
+    "Não há dados por região, porte de clínica, fonte pagadora (planos de saúde, particular) ou plataforma, o que impede avaliar quais perfis de clínica são mais afetados.",
+    "Há divergência entre as fontes sobre a alta em ansiedade (42% na VIVA, 42,7% na Saúde Digital News), provavelmente por arredondamento."
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "status": "verified",
+  "published_at_confirmed": "2026-12-02T16:12:00-03:00",
+  "date_basis": "A própria página da ANS exibe 'Publicado em 02/12/2026 16h12', sem data de atualização separada. A matéria da Sanar (03/12/2026) também registra a divulgação pela ANS em 2 de dezembro. Data dentro da janela (30/11 a 07/12/2026).",
+  "updated_at_claimed": null,
+  "substantive_update": null,
+  "event_title": "ANS atualiza DUT 149 (cirurgia antiglaucomatosa com goniotomia na facoemulsificação) e DUT 65 (rituximabe para pênfigo vulgar), válidas desde 1º/12/2026",
+  "canonical_event_key": "ans-rol-dut-149-dut-65-glaucoma-rituximabe-penfigo-2026",
+  "official_document_id": null,
+  "regulatory_stage": "aprovada pela Diretoria Colegiada em 24/11/2026; em vigor a partir de 1º/12/2026",
+  "is_regulatory": true,
+  "central_claims": [
+    {
+      "text": "A Diretoria Colegiada da ANS aprovou em 24/11/2026 a atualização de duas Diretrizes de Utilização (DUT) do Rol, válidas a partir de 1º/12/2026.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.gov.br/ans/pt-br/assuntos/noticias/beneficiario/atualizacoes-no-rol-ampliam-acesso-a-tratamentos-para-doencas-oculares-e-autoimune",
+        "https://sanarmed.com/noticias/ans-amplia-cobertura-cirurgia-glaucoma-rituximabe-penfigo-vulgar/"
+      ]
+    },
+    {
+      "text": "A DUT 149 passa a cobrir a cirurgia antiglaucomatosa via angular com goniotomia excisional (ou trabeculotomia) realizada junto à cirurgia de catarata por facoemulsificação, em pacientes com catarata e glaucoma primário de ângulo aberto inicial ou moderado controlado com colírios.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.gov.br/ans/pt-br/assuntos/noticias/beneficiario/atualizacoes-no-rol-ampliam-acesso-a-tratamentos-para-doencas-oculares-e-autoimune",
+        "https://sanarmed.com/noticias/ans-amplia-cobertura-cirurgia-glaucoma-rituximabe-penfigo-vulgar/"
+      ]
+    },
+    {
+      "text": "A DUT 65 passa a prever o imunobiológico injetável rituximabe para pênfigo vulgar moderado a grave em adultos.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.gov.br/ans/pt-br/assuntos/noticias/beneficiario/atualizacoes-no-rol-ampliam-acesso-a-tratamentos-para-doencas-oculares-e-autoimune",
+        "https://sanarmed.com/noticias/ans-amplia-cobertura-cirurgia-glaucoma-rituximabe-penfigo-vulgar/"
+      ]
+    },
+    {
+      "text": "As atualizações decorrem da Lei 14.307/2022, após recomendação favorável da Conitec à incorporação no SUS (no caso do rituximabe, recomendação final de incorporação aprovada por unanimidade).",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.gov.br/ans/pt-br/assuntos/noticias/beneficiario/atualizacoes-no-rol-ampliam-acesso-a-tratamentos-para-doencas-oculares-e-autoimune",
+        "https://www.gov.br/conitec/pt-br/midias/relatorios/2026/relatorio-de-recomendacao-no-1-127-rituximabe.pdf/@@display-file/file"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://www.gov.br/ans/pt-br/assuntos/noticias/beneficiario/atualizacoes-no-rol-ampliam-acesso-a-tratamentos-para-doencas-oculares-e-autoimune",
+      "source_name": "Agência Nacional de Saúde Suplementar (ANS)",
+      "source_type": "primary",
+      "published_at": "2026-12-02T16:12:00-03:00",
+      "excerpt": "As alterações serão válidas a partir de 1º/12.",
+      "locator": "corpo da notícia, primeiro parágrafo",
+      "supports_or_contradicts": "supports",
+      "independence_group": "ans"
+    },
+    {
+      "url": "https://www.gov.br/ans/pt-br/assuntos/noticias/beneficiario/atualizacoes-no-rol-ampliam-acesso-a-tratamentos-para-doencas-oculares-e-autoimune",
+      "source_name": "Agência Nacional de Saúde Suplementar (ANS)",
+      "source_type": "primary",
+      "published_at": "2026-12-02T16:12:00-03:00",
+      "excerpt": "passará a ser coberto pelas operadoras também como cirurgia antiglaucomatosa via angular com goniotomia excisional",
+      "locator": "trecho sobre a DUT 149",
+      "supports_or_contradicts": "supports",
+      "independence_group": "ans"
+    },
+    {
+      "url": "https://www.gov.br/ans/pt-br/assuntos/noticias/beneficiario/atualizacoes-no-rol-ampliam-acesso-a-tratamentos-para-doencas-oculares-e-autoimune",
+      "source_name": "Agência Nacional de Saúde Suplementar (ANS)",
+      "source_type": "primary",
+      "published_at": "2026-12-02T16:12:00-03:00",
+      "excerpt": "que agora contará com o imunobiológico injetável para tratar pênfigo vulgar moderado a grave em adultos",
+      "locator": "trecho sobre a DUT 65 (rituximabe)",
+      "supports_or_contradicts": "supports",
+      "independence_group": "ans"
+    },
+    {
+      "url": "https://www.gov.br/ans/pt-br/assuntos/noticias/beneficiario/atualizacoes-no-rol-ampliam-acesso-a-tratamentos-para-doencas-oculares-e-autoimune",
+      "source_name": "Agência Nacional de Saúde Suplementar (ANS)",
+      "source_type": "primary",
+      "published_at": "2026-12-02T16:12:00-03:00",
+      "excerpt": "A avaliação das propostas seguiu a Lei 14.307/2022",
+      "locator": "corpo da notícia",
+      "supports_or_contradicts": "context",
+      "independence_group": "ans"
+    },
+    {
+      "url": "https://sanarmed.com/noticias/ans-amplia-cobertura-cirurgia-glaucoma-rituximabe-penfigo-vulgar/",
+      "source_name": "Sanar",
+      "source_type": "republication",
+      "published_at": "2026-12-03",
+      "excerpt": "A Diretoria Colegiada da ANS aprovou em 24/11 a atualização de duas diretrizes de utilização, com validade a partir de 1º/12",
+      "locator": "corpo da matéria",
+      "supports_or_contradicts": "supports",
+      "independence_group": "ans"
+    },
+    {
+      "url": "https://www.gov.br/conitec/pt-br/midias/relatorios/2026/relatorio-de-recomendacao-no-1-127-rituximabe.pdf/@@display-file/file",
+      "source_name": "Conitec - Relatório de Recomendação nº 1.127 (rituximabe)",
+      "source_type": "primary",
+      "published_at": null,
+      "excerpt": "deliberaram, por unanimidade, recomendar a incorporação do rituximabe para o tratamento de pacientes com pênfigo vulgar",
+      "locator": "seção de recomendação final do relatório (PDF)",
+      "supports_or_contradicts": "context",
+      "independence_group": "conitec"
+    }
+  ],
+  "unresolved_conflicts": [],
+  "limitations": [
+    "A notícia da ANS não informa o número da Resolução Normativa que formaliza as alterações; não foi localizado o ato no Diário Oficial da União nesta verificação.",
+    "A página da ANS e o relatório da Conitec foram lidos por ferramenta de extração (cópia armazenada); acesso direto por curl ao gov.br foi bloqueado no ambiente de verificação.",
+    "A matéria da Sanar reproduz a notícia da ANS e não é confirmação independente.",
+    "O relatório da Conitec sobre rituximabe é de agosto de 2026 (data exata de publicação do PDF não confirmada); não foi aberto relatório específico da Conitec sobre goniotomia/trabeculotomia."
+  ],
+  "relevant_to_audience": true,
+  "relevance_note": "Amplia a cobertura obrigatória dos planos de saúde desde 1º/12/2026: clínicas de oftalmologia podem faturar a cirurgia antiglaucomatosa angular combinada à facoemulsificação nos pacientes elegíveis, e dermatologistas/serviços de infusão passam a ter rituximabe coberto para pênfigo vulgar moderado a grave em adultos, com critérios da DUT a observar nas solicitações de autorização.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "A página oficial da ANS foi acessada e confirma data de publicação (02/12/2026 16h12), aprovação pela Diretoria Colegiada em 24/11 e vigência a partir de 1º/12, além do conteúdo das alterações nas DUT 149 e 65. A Sanar republica a mesma informação e o relatório da Conitec confirma a recomendação de incorporação do rituximabe para pênfigo vulgar, contexto exigido pela Lei 14.307/2022. Fatos centrais confirmados em fonte primária; falta apenas o número da RN."
+}

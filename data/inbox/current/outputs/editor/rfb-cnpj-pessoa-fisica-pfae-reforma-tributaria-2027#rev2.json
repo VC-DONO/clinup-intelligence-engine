@@ -1,0 +1,46 @@
+{
+  "headline": "Receita libera inscrição no CNPJ para pessoas físicas com atividade econômica; inscrição passa a produzir efeitos em 1º/01/2027",
+  "what_happened": "A Receita Federal disponibiliza desde 30/11/2026 a primeira versão do sistema de inscrição no CNPJ para pessoas físicas com atividade econômica (PFAE), com a Natureza Jurídica 413-8 – Pessoas Físicas Contribuintes da CBS e do IBS. Segundo o Conselho Federal de Psicologia (CFP), a nova inscrição passará a produzir efeitos em 1º de janeiro de 2027. Segundo o CFP, a inscrição não substitui o CPF e não equivale à adesão ao MEI; segundo a Receita, ela não confere à pessoa física a condição de empresário, sociedade empresária ou pessoa jurídica. O CFP lembra ainda que a Resolução CFP nº 16/2019 estabelece as regras para a pessoa jurídica que presta serviços de Psicologia.",
+  "why_it_matters": "O prazo de referência é 1º de janeiro de 2027, quando, segundo o CFP, a nova inscrição passará a produzir efeitos. A primeira ação é confirmar com o contador se o profissional que atende como pessoa física está abrangido ou dispensado antes de se inscrever, já que as fontes não detalham quem está abrangido; se estiver abrangido, o passo seguinte é fazer a inscrição. Segundo a Agência Brasil, a data foi prorrogada para 1º de janeiro de 2027, e pode haver novos ajustes normativos, por isso vale acompanhar as publicações oficiais. Clínicas que trabalham com autônomos pessoa física podem repassar as orientações oficiais aos parceiros, sem tratar essa inscrição como se fosse de pessoa jurídica; para médicos, dentistas e nutricionistas, a abrangência ainda precisa ser confirmada.",
+  "summary": "A Receita Federal abriu em 30/11/2026 a inscrição no CNPJ para pessoas físicas com atividade econômica, que passará a produzir efeitos em 1º/01/2027 segundo o CFP, e a inscrição não confere à pessoa física a condição de pessoa jurídica.",
+  "caveats": [
+    "Não foi identificado nas fontes o número do ato normativo que fixa a data de 1º/01/2027.",
+    "A informação de que a data de 1º/01/2027 resultou de prorrogação vem de matéria da Agência Brasil de junho de 2026.",
+    "As hipóteses legais de dispensa não são detalhadas nas fontes abertas; não foi verificado quais profissionais autônomos estão efetivamente abrangidos.",
+    "As fontes verificadas tratam especificamente de psicólogos (CFP); a aplicação a outras categorias de saúde é hipótese a confirmar, e as sanções por descumprimento não constam das fontes."
+  ],
+  "claim_sources": [
+    {
+      "claim": "A Receita Federal disponibiliza desde 30/11/2026 o novo sistema de inscrição no CNPJ para pessoas físicas com atividade econômica.",
+      "url": "https://site.cfp.org.br/cfp-orienta-psicologas-e-psicologos-sobre-a-nova-inscricao-para-pessoas-fisicas/"
+    },
+    {
+      "claim": "Já está disponível a primeira versão das funcionalidades destinadas ao cadastramento de PFAE.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf"
+    },
+    {
+      "claim": "As inscrições usam a Natureza Jurídica 413-8 – Pessoas Físicas Contribuintes da CBS e do IBS.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf"
+    },
+    {
+      "claim": "Segundo o Conselho Federal de Psicologia (CFP), a nova inscrição passará a produzir efeitos em 1º de janeiro de 2027.",
+      "url": "https://site.cfp.org.br/cfp-orienta-psicologas-e-psicologos-sobre-a-nova-inscricao-para-pessoas-fisicas/"
+    },
+    {
+      "claim": "Segundo a Agência Brasil, a data foi prorrogada para 1º de janeiro de 2027.",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-06/cnpj-de-autonomos-prestadores-e-produtores-rurais-e-adiado-para-2027/"
+    },
+    {
+      "claim": "Segundo o CFP, a inscrição não substitui o CPF e não equivale à adesão ao MEI.",
+      "url": "https://site.cfp.org.br/cfp-orienta-psicologas-e-psicologos-sobre-a-nova-inscricao-para-pessoas-fisicas/"
+    },
+    {
+      "claim": "Segundo a Receita, a inscrição não confere à pessoa física a condição de empresário, sociedade empresária ou pessoa jurídica.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf"
+    },
+    {
+      "claim": "A Resolução CFP nº 16/2019 estabelece regras para a pessoa jurídica que presta serviços de Psicologia.",
+      "url": "https://site.cfp.org.br/cfp-orienta-psicologas-e-psicologos-sobre-a-nova-inscricao-para-pessoas-fisicas/"
+    }
+  ]
+}

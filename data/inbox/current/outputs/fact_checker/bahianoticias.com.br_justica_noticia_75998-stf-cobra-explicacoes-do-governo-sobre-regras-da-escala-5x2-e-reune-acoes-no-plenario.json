@@ -1,0 +1,149 @@
+{
+  "status": "partially_verified",
+  "published_at_confirmed": "2026-12-03T10:00:00-03:00",
+  "date_basis": "A página do Bahia Notícias exibe 'quinta-feira, 03/12/2026 - 10h00', por Redação, dentro da janela. O despacho relatado é de 02/12/2026, confirmado por reportagem independente do O POVO+ publicada em 02/12/2026 às 23h22.",
+  "updated_at_claimed": null,
+  "substantive_update": null,
+  "event_title": "Flávio Dino (STF) dá cinco dias para Presidência e MTE explicarem decreto e portaria da escala 5x2; ADIs serão julgadas em conjunto",
+  "canonical_event_key": "stf-dino-informacoes-decreto-13173-escala-5x2",
+  "official_document_id": "Decreto nº 13.173/2026; Portaria MTE nº 2.041/2026; ADI 8051; ADI 8052",
+  "regulatory_stage": "Decreto e portaria publicados; questionados no STF (ADIs 8051 e 8052), com pedido de informações em 5 dias e liminar de novembro mantida; primeira etapa de transição (teto de 42 horas semanais) prevista para 16/12/2026",
+  "is_regulatory": true,
+  "central_claims": [
+    {
+      "text": "O ministro Flávio Dino determinou que o Presidente da República e o ministro do Trabalho e Emprego prestem informações em cinco dias sobre os fundamentos legais do decreto e da portaria da escala 5x2.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.bahianoticias.com.br/justica/noticia/75998-stf-cobra-explicacoes-do-governo-sobre-regras-da-escala-5x2-e-reune-acoes-no-plenario",
+        "https://mais.opovo.com.br/jornal/farol/2026/12/02/fim-da-6x1-dino-da-cinco-dias-para-governo-explicar-regras-do-decreto.html"
+      ]
+    },
+    {
+      "text": "Os atos questionados são o Decreto nº 13.173/2026 e a Portaria MTE nº 2.041/2026, em ações da CNI (ADI 8051) e da CACB (ADI 8052).",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.bahianoticias.com.br/justica/noticia/75998-stf-cobra-explicacoes-do-governo-sobre-regras-da-escala-5x2-e-reune-acoes-no-plenario",
+        "https://mais.opovo.com.br/jornal/farol/2026/12/02/fim-da-6x1-dino-da-cinco-dias-para-governo-explicar-regras-do-decreto.html"
+      ]
+    },
+    {
+      "text": "O MTE deve apresentar balanço de convenções, acordos coletivos e termos aditivos firmados nos últimos 30 dias sobre o novo modelo.",
+      "materiality": "medium",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://www.bahianoticias.com.br/justica/noticia/75998-stf-cobra-explicacoes-do-governo-sobre-regras-da-escala-5x2-e-reune-acoes-no-plenario"
+      ]
+    },
+    {
+      "text": "As ADIs 8041, 8042, 8051 e 8052 serão julgadas em conjunto pelo plenário do STF.",
+      "materiality": "medium",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://www.bahianoticias.com.br/justica/noticia/75998-stf-cobra-explicacoes-do-governo-sobre-regras-da-escala-5x2-e-reune-acoes-no-plenario"
+      ]
+    },
+    {
+      "text": "A liminar concedida por Dino em novembro segue mantida e a primeira etapa de transição, com teto de 42 horas semanais, começa em 16 de dezembro.",
+      "materiality": "high",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://www.bahianoticias.com.br/justica/noticia/75998-stf-cobra-explicacoes-do-governo-sobre-regras-da-escala-5x2-e-reune-acoes-no-plenario"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://www.bahianoticias.com.br/justica/noticia/75998-stf-cobra-explicacoes-do-governo-sobre-regras-da-escala-5x2-e-reune-acoes-no-plenario",
+      "source_name": "Bahia Notícias",
+      "source_type": "secondary",
+      "published_at": "2026-12-03T10:00:00-03:00",
+      "excerpt": "determinou que o presidente da República e o ministro do Trabalho e Emprego prestem informações, no prazo de cinco dias",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "bahianoticias"
+    },
+    {
+      "url": "https://www.bahianoticias.com.br/justica/noticia/75998-stf-cobra-explicacoes-do-governo-sobre-regras-da-escala-5x2-e-reune-acoes-no-plenario",
+      "source_name": "Bahia Notícias",
+      "source_type": "secondary",
+      "published_at": "2026-12-03T10:00:00-03:00",
+      "excerpt": "movida pela Confederação Nacional da Indústria (CNI) contra o Decreto 13.173/2026 e a Portaria MTE 2.041/2026",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "bahianoticias"
+    },
+    {
+      "url": "https://www.bahianoticias.com.br/justica/noticia/75998-stf-cobra-explicacoes-do-governo-sobre-regras-da-escala-5x2-e-reune-acoes-no-plenario",
+      "source_name": "Bahia Notícias",
+      "source_type": "secondary",
+      "published_at": "2026-12-03T10:00:00-03:00",
+      "excerpt": "o balanço de convenções, acordos coletivos e termos aditivos firmados nos últimos 30 dias sobre o novo modelo",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "bahianoticias"
+    },
+    {
+      "url": "https://www.bahianoticias.com.br/justica/noticia/75998-stf-cobra-explicacoes-do-governo-sobre-regras-da-escala-5x2-e-reune-acoes-no-plenario",
+      "source_name": "Bahia Notícias",
+      "source_type": "secondary",
+      "published_at": "2026-12-03T10:00:00-03:00",
+      "excerpt": "serão julgadas em conjunto pelo plenário da Corte.",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "bahianoticias"
+    },
+    {
+      "url": "https://www.bahianoticias.com.br/justica/noticia/75998-stf-cobra-explicacoes-do-governo-sobre-regras-da-escala-5x2-e-reune-acoes-no-plenario",
+      "source_name": "Bahia Notícias",
+      "source_type": "secondary",
+      "published_at": "2026-12-03T10:00:00-03:00",
+      "excerpt": "segue mantida a liminar concedida por Dino em novembro",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "bahianoticias"
+    },
+    {
+      "url": "https://www.bahianoticias.com.br/justica/noticia/75998-stf-cobra-explicacoes-do-governo-sobre-regras-da-escala-5x2-e-reune-acoes-no-plenario",
+      "source_name": "Bahia Notícias",
+      "source_type": "secondary",
+      "published_at": "2026-12-03T10:00:00-03:00",
+      "excerpt": "a jornada passa a ter teto de 42 horas semanais",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "bahianoticias"
+    },
+    {
+      "url": "https://mais.opovo.com.br/jornal/farol/2026/12/02/fim-da-6x1-dino-da-cinco-dias-para-governo-explicar-regras-do-decreto.html",
+      "source_name": "O POVO+",
+      "source_type": "secondary",
+      "published_at": "2026-12-02T23:22:00-03:00",
+      "excerpt": "deu um prazo de cinco dias para o Governo Federal e o Ministério do Trabalho e Emprego (MTE) explicarem as regras",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "opovo"
+    },
+    {
+      "url": "https://mais.opovo.com.br/jornal/farol/2026/12/02/fim-da-6x1-dino-da-cinco-dias-para-governo-explicar-regras-do-decreto.html",
+      "source_name": "O POVO+",
+      "source_type": "secondary",
+      "published_at": "2026-12-02T23:22:00-03:00",
+      "excerpt": "A decisão diz respeito tanto ao Decreto nº 13.173/2026 quanto a Portaria MTE nº 2.041/2026",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "opovo"
+    }
+  ],
+  "unresolved_conflicts": [],
+  "limitations": [
+    "A fonte primária (notícia do STF em noticias.stf.jus.br/?p=168389 e o despacho nas ADIs 8051/8052) foi localizada na busca, mas não pôde ser aberta porque a cota de acesso web da sessão se esgotou; os fatos foram confirmados apenas por imprensa.",
+    "A página da COAD que reproduz a notícia do STF retornou erro de acesso.",
+    "Julgamento conjunto das ADIs 8041 e 8042, pedidos ao MTE (acordos dos últimos 30 dias, novas portarias, setores com particularidades), manutenção da liminar e data de 16/12 para a etapa de 42 horas foram confirmados só pelo Bahia Notícias.",
+    "O horário de publicação do O POVO+ foi informado pela ferramenta de leitura; o fuso foi assumido como horário de Brasília."
+  ],
+  "relevant_to_audience": true,
+  "relevance_note": "Clínicas e consultórios são empregadores sujeitos à transição para a escala 5x2: a primeira etapa, com teto de 42 horas semanais a partir de 16/12, afeta escalas, custo de pessoal e horas extras. O pedido de informações e o julgamento conjunto no STF mantêm incerteza jurídica, mas a liminar segue valendo e o cronograma não foi suspenso.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "A matéria original foi aberta e confirma data (03/12/2026, 10h) e os fatos centrais. O O POVO+, veículo independente, confirma o prazo de cinco dias dado por Dino ao governo e ao MTE e os atos questionados (Decreto 13.173/2026 e Portaria MTE 2.041/2026), além da CACB e da ADI 8052. A fonte primária do STF não foi aberta por esgotamento de cota, e detalhes secundários (julgamento conjunto, pedidos específicos ao MTE, liminar mantida e etapa de 16/12) dependem de uma só fonte; por isso o status é parcialmente verificado. Trata-se de controle judicial de norma já publicada, não de nova obrigação."
+}

@@ -1,0 +1,12 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [
+    "Opcional: o trecho do CFP sobre o prazo diz apenas '180 dias após a publicação da lei (art. 8º).'; a palavra 'vigência' é inferência do contexto. Se quiser máxima fidelidade, escrever 'prazo de 180 dias após a publicação da lei (art. 8º), segundo o CFP'.",
+    "Opcional: a data 04/12/2026 citada na ressalva sobre a pauta vem da data do registro de evidência da ficha do Senado, não do trecho literal; manter atribuída à ficha do Senado, como já está."
+  ],
+  "justification": "Todas as afirmações factuais do texto final têm trecho literal nos registros de evidência: relatório da senadora Ivete da Silveira com voto favorável na forma de projeto de lei e inclusão na pauta da 84ª Reunião (ficha do Senado); piso de R$ 100 por atendimento individual de até 50 minutos, proibição de descontar taxas de intermediação, comissões, mensalidades ou tarifas, alcance sobre clínicas credenciadas exceto empregadas e prazo de 180 dias (nota do CFP). Afirmações sem trecho literal presentes nas verificações intermediárias foram corretamente retiradas (reajuste pelo INPC, partido e estado da senadora, data prevista da reunião). Números e datas conferem. As ressalvas obrigatórias estão presentes: fonte única do CFP para os detalhes da minuta, leitura da página do Senado em cópia armazenada, sugestão ainda não é projeto de lei e não há obrigação vigente, e a divergência entre a nota do CFP ('aguarda inclusão na pauta') e a ficha do Senado (matéria em pauta). As implicações para clínicas e psicólogos estão rotuladas como interpretação e recomendação, com tom cauteloso e sem sensacionalismo. Restam apenas observações menores de redação (uso de 'vigência' e origem da data 04/12/2026), que não mudam a decisão do leitor."
+}

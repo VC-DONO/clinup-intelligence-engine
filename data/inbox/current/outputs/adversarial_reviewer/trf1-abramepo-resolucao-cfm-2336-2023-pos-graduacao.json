@@ -1,0 +1,25 @@
+{
+  "decision": "correct",
+  "problems": [
+    "Fonte única e parte interessada: todo o conteúdo factual vem do comunicado do CFM, que é parte vencedora no processo; a Sanar é republicação e não confirma de forma independente. O texto atribui corretamente ao CFM no título e na primeira frase, mas a segunda frase de what_happened ('Pela resolução, médicos sem RQE...') e o summary ('clínicas devem revisar') passam a afirmar sem atribuição.",
+    "As afirmações sobre a expressão \"NÃO ESPECIALISTA\" e sobre a vedação a 'órgãos ou doenças específicas' estão marcadas como supported, mas nenhuma evidência do dossiê traz trecho literal com 'NÃO ESPECIALISTA', e o único trecho sobre a vedação termina em 'sistemas orgânicos'. O suporte literal para essas duas partes não está demonstrado no dossiê.",
+    "O texto diz que 'a decisão afirma' que a norma não restringe o exercício da medicina, mas o trecho do CFM usa 'O despacho também reforça'; a natureza do ato (acórdão da Turma ou despacho) não está esclarecida e o acórdão não foi localizado. A afirmação é paráfrase do CFM sobre a decisão, não citação da decisão.",
+    "O summary transforma recomendação em obrigação ('clínicas devem revisar seus materiais de divulgação'); a resolução se dirige a médicos e o próprio texto ressalva que não é possível concluir se e como clínicas (pessoas jurídicas) respondem. Isso mistura fato e recomendação.",
+    "As ressalvas incluem nota interna de processo ('Não foi possível baixar o HTML do portal do CFM por acesso direto; os trechos foram obtidos via leitura da página pela ferramenta de busca') e duas linhas 'Parcialmente confirmado' que repetem afirmações do corpo; isso não informa o leitor e repete conteúdo."
+  ],
+  "contrary_evidence": [],
+  "fragile_assumptions": [
+    "Que o comunicado do CFM descreve com fidelidade o alcance da decisão (quais dispositivos foram mantidos e com que fundamentos), sem acesso ao acórdão, número do processo, relator ou data do julgamento.",
+    "Que a decisão não foi objeto de embargos ou recurso a tribunal superior com efeito suspensivo; não há informação sobre trânsito em julgado.",
+    "Que a decisão 'reduz a expectativa de reversão' e 'deixa mais expostos' os materiais irregulares: interpretação plausível, corretamente rotulada, mas sem evidência de mudança na fiscalização pelos conselhos.",
+    "Que as exigências descritas (expressão \"NÃO ESPECIALISTA\" e vedação a órgãos, sistemas e doenças) correspondem ao texto dos dispositivos mantidos, sem trecho literal no dossiê para todas as partes."
+  ],
+  "required_corrections": [
+    "Em what_happened, atribuir também a segunda frase: 'Segundo o CFM, pelos dispositivos mantidos, médicos sem RQE que divulgarem títulos de pós-graduação devem usar a expressão \"NÃO ESPECIALISTA\" e não podem anunciar atuação relacionada a sistemas orgânicos, órgãos ou doenças específicas.'",
+    "Trocar 'a decisão afirma' por 'segundo o CFM, a decisão considera' (ou equivalente que deixe claro tratar-se do relato do CFM), já que o acórdão não foi localizado e o CFM se refere ao ato como 'despacho'.",
+    "No summary, substituir 'e clínicas devem revisar seus materiais de divulgação' por 'e a recomendação é que clínicas revisem seus materiais de divulgação', separando fato de recomendação.",
+    "Nas caveats, remover a nota sobre falha de download do HTML/ferramenta de busca e as duas linhas 'Parcialmente confirmado', substituindo-as por uma única ressalva ao leitor: 'As informações sobre o conteúdo da decisão vêm do comunicado do CFM, parte interessada; o acórdão não foi localizado para conferência.'",
+    "Antes de publicar, garantir no dossiê trecho literal da página do CFM que contenha 'NÃO ESPECIALISTA' e a menção a 'órgãos' ou 'doenças'; se não houver, rebaixar essas afirmações para partially_supported e manter a atribuição explícita ao CFM."
+  ],
+  "violated_rule": null
+}

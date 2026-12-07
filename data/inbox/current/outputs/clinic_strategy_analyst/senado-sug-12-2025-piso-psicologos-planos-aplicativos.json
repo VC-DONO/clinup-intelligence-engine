@@ -1,0 +1,60 @@
+{
+  "category": "Regulação",
+  "management_areas": [
+    "Relacionamento com operadoras e credenciamento",
+    "Contratos e remuneração de profissionais parceiros",
+    "Gestão financeira e margem por atendimento",
+    "Acompanhamento regulatório e legislativo"
+  ],
+  "audience_profiles": [
+    "Profissional autônomo",
+    "Consultório de psicologia",
+    "Clínica com equipe",
+    "Clínica multiprofissional",
+    "Rede/grupo"
+  ],
+  "specialties": [
+    "Psicologia"
+  ],
+  "regions": [
+    "Brasil"
+  ],
+  "decision": "monitor",
+  "justification": "Fato: a ficha do Senado registra relatório da senadora Ivete da Silveira com voto favorável à Sugestão nº 12/2025, na forma de projeto de lei, e a matéria consta da pauta da 84ª Reunião da CDH, prevista para 09/12/2026. Fato (segundo nota do CFP): a minuta prevê piso de R$ 100 por atendimento psicológico individual de até 50 minutos em planos de saúde e aplicativos, sem desconto de taxas de intermediação, comissões, mensalidades ou tarifas; o piso vale também quando o repasse é feito por clínica credenciada, exceto se a psicóloga for empregada dela; reajuste anual pelo INPC e vigência 180 dias após a publicação da lei. Interpretação: trata-se de etapa inicial. Uma sugestão legislativa ainda não é projeto de lei; depende de aprovação na CDH e de tramitação completa nas duas Casas, sanção e prazo de vigência. Não há obrigação vigente nem prazo concreto para a clínica, por isso a decisão não é act_now nem prepare. Recomendação: monitorar a tramitação e, no curto prazo, apenas fazer um diagnóstico interno de baixo custo do valor líquido repassado por sessão, porque o tema pode afetar a margem de clínicas credenciadas que repassam a psicólogas não empregadas e o modelo de comissão sobre atendimentos. Evitar reajustes, reenquadramentos contratuais ou descredenciamentos com base em proposta não aprovada.",
+  "actions": [
+    "Imediato: comunicar à equipe de gestão e às psicólogas parceiras que o piso é uma proposta em fase inicial no Senado, sem obrigação vigente, para evitar expectativas de reajuste imediato.",
+    "Imediato: acompanhar o resultado da 84ª Reunião da CDH (prevista para 09/12/2026) na ficha da Sugestão nº 12/2025 no site do Senado.",
+    "7 dias: levantar, por operadora e por aplicativo, o valor líquido repassado (ou recebido, no caso de autônomos) por sessão individual de até 50 minutos, já descontadas taxas, comissões e mensalidades.",
+    "7 dias: simular o impacto de um piso de R$ 100 com a fórmula: impacto mensal = soma, para cada sessão de convênio repassada a psicóloga não empregada, de max(0; 100 - repasse líquido atual). Exemplo hipotético: 200 sessões/mês com repasse líquido de R$ 80 gerariam impacto de 200 x 20 = R$ 4.000/mês.",
+    "30 dias: revisar os contratos com psicólogas parceiras para identificar cláusulas de comissão, taxa de sala ou mensalidade abatidas do repasse de sessões de convênio ou aplicativo, sem alterá-los antes de haver texto oficial aprovado.",
+    "30 dias: se a CDH aprovar a conversão em projeto de lei, obter o texto oficial da minuta no Senado, pedir análise jurídica e preparar argumentos para renegociação de tabela com operadoras."
+  ],
+  "indicators": [
+    "Status da Sugestão nº 12/2025 na ficha do Senado (aprovada ou não na CDH, número do projeto de lei, comissões seguintes).",
+    "Valor líquido médio repassado ou recebido por sessão individual de psicologia, por operadora e por aplicativo.",
+    "Percentual de sessões de psicologia por convênio ou aplicativo com repasse líquido abaixo de R$ 100.",
+    "Margem por sessão de psicologia faturada ao plano (valor pago pela operadora menos repasse à profissional e custos diretos), por modelo de contratação."
+  ],
+  "data_needed": [
+    "Texto oficial do relatório e da minuta no Senado, para confirmar valor, duração de 50 minutos, reajuste pelo INPC, alcance sobre clínicas e vigência, hoje confirmados apenas pela nota do CFP.",
+    "Resultado da 84ª Reunião da CDH e próximos passos de tramitação.",
+    "Valores atuais pagos pelas operadoras à clínica por sessão de psicologia e valores repassados a cada psicóloga não empregada.",
+    "Forma de contratação de cada profissional de psicologia da equipe (empregada CLT ou prestadora de serviço).",
+    "Como a proposta trataria cobranças separadas (por exemplo, aluguel de sala), atendimentos em grupo e sessões com duração diferente de 50 minutos."
+  ],
+  "assumptions": [
+    "Hipótese: parte das clínicas credenciadas repassa a psicólogas não empregadas valores líquidos abaixo de R$ 100 por sessão; não há dado sobre isso no dossiê.",
+    "Hipótese: o texto pode mudar durante a tramitação, inclusive a exceção para profissionais empregadas e a vedação de descontos.",
+    "Interpretação: há divergência entre a nota do CFP (aguarda inclusão em pauta) e a ficha do Senado (incluída na pauta da 84ª Reunião); considera-se que a ficha do Senado reflete o andamento mais recente, mas a pauta pode mudar.",
+    "Hipótese: operadoras e aplicativos podem reagir a um eventual piso reduzindo rede credenciada ou volume de atendimentos; isso não pode ser concluído com os dados disponíveis."
+  ],
+  "uncertainty": "high",
+  "scores": {
+    "management_impact": 3,
+    "urgency": 1,
+    "audience_relevance": 3,
+    "evidence_strength": 3,
+    "practical_utility": 3,
+    "strategic_novelty": 3
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "no_material_opportunity": false,
+  "opportunities": [
+    {
+      "opportunity": "Clínicas e consultórios de oftalmologia que já fazem facoemulsificação podem oferecer a pacientes com catarata e glaucoma primário de ângulo aberto inicial ou moderado, controlado com colírios, a cirurgia antiglaucomatosa via angular (goniotomia excisional ou trabeculotomia) no mesmo ato cirúrgico, agora com cobertura obrigatória pelos planos de saúde quando os critérios da DUT 149 forem atendidos. Interpretação: o novo procedimento pode ampliar o que se fatura por paciente operado de catarata e reduzir a rejeição de autorizações para esse perfil de paciente. Isso é potencial, não resultado garantido.",
+      "evidence": "Fato: notícia da ANS de 02/12/2026 informa que o procedimento \"passará a ser coberto pelas operadoras também como cirurgia antiglaucomatosa via angular com goniotomia excisional\" e que \"As alterações serão válidas a partir de 1º/12.\" A aprovação pela Diretoria Colegiada ocorreu em 24/11/2026, com base na Lei 14.307/2022.",
+      "beneficiaries": [
+        "Clínicas e hospitais-dia de oftalmologia que já fazem cirurgia de catarata por facoemulsificação",
+        "Oftalmologistas especialistas em glaucoma e catarata credenciados a operadoras",
+        "Pacientes de planos de saúde com catarata e glaucoma de ângulo aberto inicial ou moderado"
+      ],
+      "capture_conditions": "Ter cirurgiões treinados e equipamento ou dispositivo adequado para goniotomia ou trabeculotomia. Estar credenciado e ter o procedimento e o valor negociados no contrato com cada operadora. Registrar no prontuário os critérios exigidos pela DUT 149 (diagnóstico, estágio do glaucoma, controle com colírios). Hipótese: o ganho depende de a remuneração negociada cobrir o custo do insumo. Não foi possível confirmar o código TUSS nem o valor pago pelas operadoras.",
+      "first_step": "Ler o texto oficial atualizado da DUT 149 no Rol da ANS, conferir se a equipe e o centro cirúrgico atendem aos requisitos e pedir às principais operadoras credenciadas a inclusão ou o reajuste do procedimento na tabela do contrato.",
+      "metric": "Número de cirurgias combinadas (facoemulsificação mais goniotomia ou trabeculotomia) autorizadas por mês, taxa de negativa de autorização e margem por procedimento combinado em comparação com a facoemulsificação feita sozinha.",
+      "horizon": "Curto a médio prazo (de 1 a 6 meses), já que a cobertura vale desde 1º/12/2026 e depende de negociação contratual com as operadoras."
+    },
+    {
+      "opportunity": "Clínicas de dermatologia e centros de infusão ou terapia imunobiológica podem atender adultos com pênfigo vulgar moderado a grave em tratamento com rituximabe coberto pelos planos de saúde, conforme a DUT 65. Interpretação: abre espaço para acompanhamento especializado continuado e, em serviços com estrutura de infusão, para a aplicação do medicamento. É uma doença rara, então o volume esperado por clínica tende a ser pequeno.",
+      "evidence": "Fato: a ANS informa que a DUT 65 \"agora contará com o imunobiológico injetável para tratar pênfigo vulgar moderado a grave em adultos\", com validade a partir de 1º/12/2026. O Relatório de Recomendação nº 1.127 da Conitec registra que os membros \"deliberaram, por unanimidade, recomendar a incorporação do rituximabe para o tratamento de pacientes com pênfigo vulgar\".",
+      "beneficiaries": [
+        "Dermatologistas que tratam doenças bolhosas autoimunes",
+        "Clínicas e centros de infusão de imunobiológicos credenciados a operadoras",
+        "Pacientes adultos de planos de saúde com pênfigo vulgar moderado a grave"
+      ],
+      "capture_conditions": "Ter estrutura e equipe para infusão monitorada, ou ter parceria com um centro de infusão. Estar credenciado às operadoras para aplicar imunobiológicos e ter definido com elas a forma de fornecimento do medicamento e de remuneração da aplicação. Documentar a gravidade da doença conforme os critérios da DUT 65. Não foi possível verificar como cada operadora fará o fornecimento (compra direta pela operadora ou pelo prestador), o que muda a margem.",
+      "first_step": "Conferir o texto oficial da DUT 65 atualizado, levantar na base da clínica os pacientes com pênfigo vulgar que podem se enquadrar e confirmar com as operadoras o fluxo de autorização e de fornecimento do rituximabe.",
+      "metric": "Número de pacientes com pênfigo vulgar que tiveram o rituximabe autorizado, tempo médio até a autorização e número de sessões de infusão feitas por mês.",
+      "horizon": "Curto prazo (de 1 a 3 meses) para pedir autorizações dos pacientes atuais. O volume tende a ser pequeno por se tratar de doença rara."
+    }
+  ],
+  "cannot_conclude": [
+    "Não foi possível identificar o número da Resolução Normativa nem o ato no Diário Oficial da União. O texto exato e completo das DUT 149 e 65 atualizadas não foi analisado, só a notícia da ANS.",
+    "Não há evidência sobre valores de remuneração, códigos TUSS ou forma de fornecimento de insumos e medicamentos pelas operadoras. Por isso, não é possível estimar o ganho financeiro para as clínicas.",
+    "Não foi aberto relatório da Conitec específico sobre goniotomia ou trabeculotomia. Os detalhes dos critérios clínicos da DUT 149 dependem do texto oficial.",
+    "Há só uma confirmação independente. A matéria da Sanar reproduz a notícia da ANS.",
+    "Não há dados sobre quantos pacientes elegíveis existem por região, o que impede dimensionar a demanda."
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "headline": "Receita e Comitê Gestor regulamentam programa de conformidade que protege a boa-fé nas obrigações acessórias do IBS e da CBS em 2027",
+  "what_happened": "O Ato Conjunto RFB/CGIBS nº 9, de 1º de dezembro de 2026, regulamenta o Programa Nacional de Conformidade Tributária (PNCT) para o período de transição de 2027. Segundo a Receita Federal, quem age de boa-fé diante de dúvida real sobre as regras do IBS e da CBS não será penalizado nas obrigações acessórias se adotar interpretação tecnicamente fundamentada. A adesão é automática, mas a proteção exige responder no prazo às comunicações do Fisco e corrigir as inconsistências apontadas, além de outras condições, entre elas a inexistência de regulamentação ou orientação do Fisco sobre o tema na data do fato gerador. As regras valem até 31 de dezembro de 2027.",
+  "why_it_matters": "Para clínicas e consultórios sujeitos ao IBS e à CBS, o programa pode reduzir o risco de penalidades por obrigações acessórias durante a fase de aprendizado da reforma, mas a proteção é condicionada e restrita ao que as fontes descrevem; não deve ser tratada como perdão geral de multas (interpretação). Como a adesão é automática, a clínica pode não perceber que tem deveres no programa: uma comunicação do Fisco ignorada ou não repassada pelo contador pode significar a perda da proteção. Recomendação: confirmar com a contabilidade se a clínica está sujeita ao IBS e à CBS em 2027, definir um responsável por monitorar as comunicações fiscais eletrônicas e documentar por escrito o fundamento técnico das interpretações adotadas em pontos de dúvida.",
+  "summary": "O Ato Conjunto RFB/CGIBS nº 9/2026 regulamenta o PNCT e afasta penalidades nas obrigações acessórias do IBS e da CBS em 2027 para quem age de boa-fé com interpretação tecnicamente fundamentada, desde que cumpridas condições como responder no prazo às comunicações do Fisco.",
+  "caveats": [
+    "A notícia da Receita não informa o número do ato. O número 9 e a data de 1º/12/2026 foram confirmados no cabeçalho do PDF anexado à mesma página.",
+    "A afirmação de que 2027 é o primeiro ano de cobrança efetiva da CBS e do IBS não foi conferida nas páginas abertas.",
+    "A frase de que o programa não é perdão geral de multas é uma interpretação do pesquisador. Ela é compatível com as condições cumulativas descritas, mas não aparece literalmente nas fontes.",
+    "A publicação no DOU não foi conferida diretamente; a data de 02/12/2026 vem do portal reformatributaria.com.",
+    "As matérias do Mix Vale e do Portal Dori citadas pelo pesquisador não foram abertas e, de qualquer forma, seriam republicações do comunicado oficial.",
+    "Os trechos do PDF podem não ser encontrados pelo conferidor automático se a extração de texto do PDF diferir.",
+    "Parcialmente confirmado: A proteção depende de condições cumulativas, entre elas a inexistência de regulamentação ou orientação do Fisco sobre o tema na data do fato gerador. Não se trata de perdão geral de multas.",
+    "Não foi possível concluir quais clínicas e consultórios estão efetivamente sujeitos ao IBS e à CBS em 2027, nem a situação de optantes pelo Simples Nacional.",
+    "As fontes mencionam apenas obrigações acessórias; não foi possível concluir se a proteção alcança o tributo devido. A lista completa das condições cumulativas do ato não consta do dossiê."
+  ],
+  "claim_sources": [
+    {
+      "claim": "O Ato Conjunto RFB/CGIBS nº 9, de 1º de dezembro de 2026, regulamenta o Programa Nacional de Conformidade Tributária (PNCT) para o período de transição de 2027.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria/ato-conjunto-rfb-cgibs-9-01-12-docx.pdf"
+    },
+    {
+      "claim": "O ato conjunto da Receita Federal e do CGIBS regulamenta o PNCT para 2027.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria"
+    },
+    {
+      "claim": "Quem age de boa-fé diante de dúvida real sobre as regras do IBS e da CBS não será penalizado nas obrigações acessórias se adotar interpretação tecnicamente fundamentada.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria"
+    },
+    {
+      "claim": "A adesão ao programa é automática, mas a proteção exige responder no prazo às comunicações do Fisco e corrigir as inconsistências apontadas.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria"
+    },
+    {
+      "claim": "Entre as condições da proteção está a inexistência de regulamentação ou orientação do Fisco sobre o tema na data do fato gerador.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria"
+    },
+    {
+      "claim": "As regras valem até 31 de dezembro de 2027.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria"
+    },
+    {
+      "claim": "O Ato Conjunto RFB/CGIBS nº 9 produz efeitos até 31 de dezembro de 2027.",
+      "url": "https://www.reformatributaria.com/iva/receita-e-comite-gestor-detalham-programa-de-conformidade-para-ibs-e-cbs-em-2027-entenda-a-boa-fe/"
+    }
+  ]
+}

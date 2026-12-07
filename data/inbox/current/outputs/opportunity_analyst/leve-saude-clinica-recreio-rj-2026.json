@@ -1,0 +1,23 @@
+{
+  "no_material_opportunity": false,
+  "opportunities": [
+    {
+      "opportunity": "Hipótese, não resultado garantido: clínicas e consultórios independentes da Zona Oeste/Sudoeste do Rio e de São Gonçalo podem se posicionar como prestadores complementares (serviços, exames ou especialidades que a rede própria da operadora não ofereça) para a demanda que a expansão verticalizada tende a organizar na região. Interpretação: a abertura de clínica própria sinaliza que a operadora quer concentrar atendimento ambulatorial em estrutura própria, o que reduz espaço para credenciados nessas especialidades, mas pode gerar encaminhamentos para o que ficar de fora.",
+      "evidence": "Fatos verificados (Medicina S/A, 01/12/2026, e Diário do Rio, 27/11/2026, possivelmente derivados do mesmo release): a Leve Saúde inaugura em 14/12/2026 clínica própria no Recreio dos Bandeirantes, com investimento de R$ 4 milhões, 18 salas de atendimento e mais de 20 especialidades; passa a ter 15 clínicas próprias no estado do Rio de Janeiro, além de uma em Curitiba; prevê nova unidade em São Gonçalo em janeiro. As fontes não informam quais especialidades nem se há credenciamento de prestadores externos.",
+      "beneficiaries": [
+        "Clínicas e consultórios independentes no Recreio dos Bandeirantes, Zona Oeste/Sudoeste do Rio e São Gonçalo",
+        "Clínicas de especialidades ou serviços diagnósticos não oferecidos na nova unidade"
+      ],
+      "capture_conditions": "Só há oportunidade se (1) a nova unidade não cobrir a especialidade ou serviço oferecido pela clínica, (2) a operadora mantiver ou abrir credenciamento/encaminhamento para prestadores externos na região e (3) a remuneração negociada for viável. Nenhuma dessas condições foi confirmada pelas fontes. Se a operadora redirecionar beneficiários de credenciados para a rede própria, o efeito para clínicas credenciadas pode ser negativo.",
+      "first_step": "Após a inauguração, levantar a lista oficial de especialidades e serviços da unidade do Recreio (e, depois, da de São Gonçalo), comparar com o próprio portfólio e, se houver lacuna, consultar a operadora sobre credenciamento ou fluxo de encaminhamento.",
+      "metric": "Número de atendimentos ou encaminhamentos mensais de beneficiários da operadora na clínica, comparado ao período anterior à inauguração; participação desses atendimentos no faturamento.",
+      "horizon": "3 a 6 meses após a inauguração (prevista para 14/12/2026; São Gonçalo prevista para janeiro)"
+    }
+  ],
+  "cannot_conclude": [
+    "Não é possível concluir se a operadora credencia ou encaminha para clínicas externas na região, nem se vai reduzir a rede credenciada após a abertura das unidades próprias.",
+    "As fontes não listam as especialidades da nova unidade, o que impede identificar lacunas concretas para clínicas independentes.",
+    "A inauguração é futura (prevista para 14/12/2026) e não pôde ser confirmada; as duas matérias parecem derivar do mesmo release, sem comunicado oficial localizado.",
+    "Não há dados sobre número de beneficiários da operadora na região, o que impede estimar o tamanho de qualquer demanda complementar."
+  ]
+}

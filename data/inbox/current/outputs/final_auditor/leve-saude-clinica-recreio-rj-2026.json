@@ -1,0 +1,13 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [
+    "Menor: 'passa a contar com 15 clínicas próprias no estado do Rio de Janeiro' — o trecho literal diz apenas 'passa a contar com 15 clínicas próprias'; o recorte 'no estado' é inferido do trecho sobre a '16ª unidade no estado', em São Gonçalo. A inferência é razoável e não muda a decisão do leitor."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [
+    "Opcional: trocar 'passa a contar com 15 clínicas próprias no estado do Rio de Janeiro' por 'passa a contar com 15 clínicas próprias', ficando igual ao trecho da Medicina S/A."
+  ],
+  "justification": "Todas as afirmações factuais materiais têm trecho literal nos registros de evidência: inauguração em 14 de dezembro no Recreio dos Bandeirantes (Medicina S/A e Diário do Rio), investimento de R$ 4 milhões, 18 salas e mais de 20 especialidades (Diário do Rio), 15 clínicas próprias (Medicina S/A) e unidade em São Gonçalo prevista para janeiro (ambas). As datas de publicação citadas (27/11/2026 e 01/12/2026) batem com os registros. As quatro ressalvas obrigatórias aparecem no texto, e a seção de impacto aparece rotulada como interpretação, hipótese e recomendação, sem linguagem sensacionalista. Único ponto menor: o 'no estado do Rio de Janeiro' junto das 15 clínicas é inferência coerente com o trecho sobre a 16ª unidade no estado, e não cópia literal."
+}

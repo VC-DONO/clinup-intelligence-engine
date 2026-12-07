@@ -1,0 +1,37 @@
+{
+  "no_material_risk": false,
+  "risks": [
+    {
+      "risk": "Profissionais de saúde autônomos (pessoa física) abrangidos pela nova regra podem ficar irregulares a partir de 1º/01/2027 se não fizerem a inscrição no CNPJ de PFAE nem passarem a emitir documentos fiscais.",
+      "supporting_fact": "A obrigatoriedade de inscrição e de emissão de documentos fiscais pelas pessoas físicas abrangidas passa a produzir efeitos em 1º de janeiro de 2027, observadas as dispensas legais; o sistema de inscrição está disponível desde 30/11/2026 (Receita Federal e CFP).",
+      "mechanism": "Interpretação: quem atende como pessoa física e se enquadra na obrigação precisa se inscrever e adaptar a emissão de documentos fiscais em cerca de um mês; a falta de adequação pode gerar pendência fiscal ou dificuldade de receber de clientes e fontes pagadoras que exijam documento fiscal. As consequências concretas (multas ou outras sanções) não constam das fontes verificadas.",
+      "conditions": "Vale só para quem atua como pessoa física com atividade econômica e não está nas hipóteses legais de dispensa, que não foram detalhadas nas fontes. Não se aplica a quem já atua exclusivamente por pessoa jurídica.",
+      "exposed_profiles": [
+        "Psicólogas e psicólogos autônomos que atendem como pessoa física",
+        "Outros profissionais de saúde autônomos (médicos, dentistas, nutricionistas) que atendem como pessoa física, se abrangidos",
+        "Profissionais pessoa física que prestam serviço a clínicas multiprofissionais"
+      ],
+      "severity": "medium",
+      "mitigation": "Verificar com contador se o profissional está abrangido ou dispensado; se abrangido, fazer a inscrição pelo sistema da Receita antes de 1º/01/2027 e preparar a emissão de documentos fiscais. Acompanhar a publicação do ato normativo que detalha a obrigação."
+    },
+    {
+      "risk": "Confusão entre o CNPJ de PFAE ('CNPJ técnico'), a abertura de empresa, a adesão ao MEI e o registro de pessoa jurídica no conselho profissional pode levar a decisões cadastrais ou de enquadramento equivocadas.",
+      "supporting_fact": "O CNPJ técnico não abre empresa, não substitui o CPF e não equivale à adesão ao MEI; não confere a condição de empresário ou pessoa jurídica (Receita Federal). A inscrição fiscal não substitui nem altera as obrigações de registro de pessoa jurídica nos CRPs, regidas pela Resolução CFP nº 16/2019 (CFP).",
+      "mechanism": "Interpretação: o profissional pode supor que a inscrição de PFAE o transforma em pessoa jurídica ou o dispensa de obrigações no conselho, ou, ao contrário, pode abrir empresa ou aderir ao MEI sem necessidade. Clínicas que contratam autônomos também podem tratar o CNPJ de PFAE como se fosse de pessoa jurídica na formalização do vínculo.",
+      "conditions": "Depende do entendimento do profissional e da clínica contratante; o alerta do CFP é dirigido a psicólogos, e não foi verificado se outros conselhos publicaram orientação equivalente.",
+      "exposed_profiles": [
+        "Psicólogas e psicólogos autônomos",
+        "Clínicas que contratam profissionais autônomos pessoa física",
+        "Profissionais de saúde autônomos de outras categorias, se abrangidos"
+      ],
+      "severity": "low",
+      "mitigation": "Tratar a inscrição de PFAE apenas como cadastro fiscal ligado à CBS e ao IBS; manter separadas as decisões sobre abrir pessoa jurídica, aderir ao MEI e registrar pessoa jurídica no conselho; revisar contratos com autônomos com apoio contábil e jurídico."
+    }
+  ],
+  "cannot_conclude": [
+    "Não foi possível identificar o ato normativo que fixa a obrigatoriedade a partir de 1º/01/2027, nem as sanções aplicáveis em caso de descumprimento.",
+    "Não foi possível concluir quais profissionais de saúde autônomos estão efetivamente abrangidos ou dispensados, pois as hipóteses legais de dispensa não estão detalhadas nas fontes.",
+    "Não foi possível avaliar o efeito financeiro (carga de CBS e IBS) sobre os profissionais abrangidos; as fontes tratam apenas da inscrição cadastral e da emissão de documentos fiscais.",
+    "Não foi verificado se conselhos de outras profissões de saúde (CFM, CFO, CFN) publicaram orientações próprias."
+  ]
+}

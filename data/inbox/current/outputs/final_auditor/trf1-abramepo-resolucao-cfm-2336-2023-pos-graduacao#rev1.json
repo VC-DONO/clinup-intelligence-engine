@@ -1,0 +1,9 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [],
+  "justification": "Todas as afirmações factuais do texto final têm trecho literal correspondente nos registros de evidência: a negativa unânime da apelação da Abramepo e a manutenção dos dispositivos da Resolução CFM nº 2.336/2023 (trecho da Sanar e trecho do CFM sobre a 7ª Turma), a vedação à publicidade de atuação relacionada a sistemas orgânicos, a afirmação de que a norma não restringe o exercício da medicina e o reforço da competência do CFM para regulamentar a publicidade médica (trechos do CFM). Essas afirmações estão corretamente atribuídas ao CFM, e o título traz 'segundo o CFM'. Não há datas no texto, e o número da resolução confere com as evidências. As seis ressalvas obrigatórias aparecem nas ressalvas do texto (acórdão e número do processo não localizados, CFM como parte interessada e Sanar como republicação, conferência apenas em trechos curtos, decisão de segunda instância sem informação sobre trânsito em julgado e as duas confirmações parciais), e foram reescritas sem notas internas do processo. A seção 'por que importa' separa interpretação e recomendação com rótulos, e a linguagem é sóbria. Avisos menores que não mudam a decisão do leitor: (1) a ressalva de que a Sanar registra que o CFM não informou número do processo, relator, data do julgamento nem possibilidade de recurso não tem trecho literal nos registros de evidência, mas aparece como limitação, não como fato da notícia; (2) a expressão 'entre os pontos mantidos' é uma leitura razoável do comunicado, mas o trecho sobre sistemas orgânicos não diz textualmente que o ponto foi mantido; (3) a 7ª Turma aparece em claim_sources, mas não no corpo do texto; isso é aceitável."
+}

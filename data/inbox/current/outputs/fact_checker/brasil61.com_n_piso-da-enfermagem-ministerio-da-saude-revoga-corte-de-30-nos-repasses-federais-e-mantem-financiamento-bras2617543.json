@@ -1,0 +1,134 @@
+{
+  "status": "verified",
+  "published_at_confirmed": "2026-12-01T14:00:00-03:00",
+  "date_basis": "A página do Brasil 61 exibe '01 de dezembro de 2026' e os metadados indicam 14h00 (-03:00) em 1º/12/2026, dentro da janela (30/11/2026 09h30 a 07/12/2026 09h30, horário de Brasília). O fato em si, a revogação, foi publicado no DOU em edição extra de 27/11/2026, antes da janela. A matéria é posterior e repercute o ato.",
+  "updated_at_claimed": null,
+  "substantive_update": null,
+  "event_title": "Ministério da Saúde torna sem efeito a portaria que cortava gradualmente a assistência financeira complementar da União ao piso da enfermagem",
+  "canonical_event_key": "ms-portaria-12611-2026-revoga-corte-afc-piso-enfermagem",
+  "official_document_id": "Portaria GM/MS nº 12.611, de 27 de novembro de 2026 (torna sem efeito a Portaria GM/MS nº 12.566, de 25 de novembro de 2026)",
+  "regulatory_stage": "publicada (revogação publicada no DOU em edição extra de 27/11/2026)",
+  "is_regulatory": true,
+  "central_claims": [
+    {
+      "text": "O Ministério da Saúde revogou (tornou sem efeito) a portaria que previa a redução gradual da assistência financeira complementar da União para o piso da enfermagem, por meio da Portaria GM/MS nº 12.611/2026, publicada em edição extra do DOU em 27/11/2026.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://brasil61.com/n/piso-da-enfermagem-ministerio-da-saude-revoga-corte-de-30-nos-repasses-federais-e-mantem-financiamento-bras2617543",
+        "https://atlaspublico.com.br/regulacao/dou/portaria-gm-ms-n-12-566-de-25-de-novembro-de-2026-951498"
+      ]
+    },
+    {
+      "text": "A norma revogada (Portaria GM/MS nº 12.566/2026) previa corte inicial de 30% nos repasses a partir de novembro de 2026, com aumento anual até a cessação completa em 2033.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://brasil61.com/n/piso-da-enfermagem-ministerio-da-saude-revoga-corte-de-30-nos-repasses-federais-e-mantem-financiamento-bras2617543",
+        "https://atlaspublico.com.br/regulacao/dou/portaria-gm-ms-n-12-566-de-25-de-novembro-de-2026-951498"
+      ]
+    },
+    {
+      "text": "A revogação ocorreu após mobilização da CNM e da FNP.",
+      "materiality": "low",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://brasil61.com/n/piso-da-enfermagem-ministerio-da-saude-revoga-corte-de-30-nos-repasses-federais-e-mantem-financiamento-bras2617543"
+      ]
+    },
+    {
+      "text": "A decisão mantém os critérios anteriores de financiamento, mas não altera os valores do piso nem confirma o pagamento da parcela de novembro.",
+      "materiality": "medium",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://brasil61.com/n/piso-da-enfermagem-ministerio-da-saude-revoga-corte-de-30-nos-repasses-federais-e-mantem-financiamento-bras2617543"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://brasil61.com/n/piso-da-enfermagem-ministerio-da-saude-revoga-corte-de-30-nos-repasses-federais-e-mantem-financiamento-bras2617543",
+      "source_name": "Brasil 61",
+      "source_type": "secondary",
+      "published_at": "2026-12-01T14:00:00-03:00",
+      "excerpt": "O Ministério da Saúde revogou a portaria que estabelecia a redução gradual dos recursos federais",
+      "locator": "primeiro parágrafo",
+      "supports_or_contradicts": "supports",
+      "independence_group": "brasil61"
+    },
+    {
+      "url": "https://brasil61.com/n/piso-da-enfermagem-ministerio-da-saude-revoga-corte-de-30-nos-repasses-federais-e-mantem-financiamento-bras2617543",
+      "source_name": "Brasil 61",
+      "source_type": "secondary",
+      "published_at": "2026-12-01T14:00:00-03:00",
+      "excerpt": "por meio da Portaria GM/MS nº 12.611/2026",
+      "locator": "corpo da matéria, trecho sobre a publicação no DOU",
+      "supports_or_contradicts": "supports",
+      "independence_group": "brasil61"
+    },
+    {
+      "url": "https://brasil61.com/n/piso-da-enfermagem-ministerio-da-saude-revoga-corte-de-30-nos-repasses-federais-e-mantem-financiamento-bras2617543",
+      "source_name": "Brasil 61",
+      "source_type": "secondary",
+      "published_at": "2026-12-01T14:00:00-03:00",
+      "excerpt": "mobilização da Confederação Nacional de Municípios (CNM)",
+      "locator": "corpo da matéria",
+      "supports_or_contradicts": "supports",
+      "independence_group": "brasil61"
+    },
+    {
+      "url": "https://brasil61.com/n/piso-da-enfermagem-ministerio-da-saude-revoga-corte-de-30-nos-repasses-federais-e-mantem-financiamento-bras2617543",
+      "source_name": "Brasil 61",
+      "source_type": "secondary",
+      "published_at": "2026-12-01T14:00:00-03:00",
+      "excerpt": "não confirma o efetivo pagamento da parcela referente a novembro",
+      "locator": "corpo da matéria",
+      "supports_or_contradicts": "supports",
+      "independence_group": "brasil61"
+    },
+    {
+      "url": "https://atlaspublico.com.br/regulacao/dou/portaria-gm-ms-n-12-566-de-25-de-novembro-de-2026-951498",
+      "source_name": "Atlas Público (reprodução do DOU, Seção 1)",
+      "source_type": "republication",
+      "published_at": "2026-11-26",
+      "excerpt": "Tornado sem efeito por Portaria GM/MS nº 12.611, de 27 de novembro de 2026",
+      "locator": "nota sobre a situação do ato",
+      "supports_or_contradicts": "supports",
+      "independence_group": "dou-ministerio-da-saude"
+    },
+    {
+      "url": "https://atlaspublico.com.br/regulacao/dou/portaria-gm-ms-n-12-566-de-25-de-novembro-de-2026-951498",
+      "source_name": "Atlas Público (reprodução do DOU, Seção 1)",
+      "source_type": "republication",
+      "published_at": "2026-11-26",
+      "excerpt": "o percentual de redução do repasse federal será de 30%",
+      "locator": "art. 1º, § 3º, da Portaria GM/MS nº 12.566/2026",
+      "supports_or_contradicts": "supports",
+      "independence_group": "dou-ministerio-da-saude"
+    },
+    {
+      "url": "https://atlaspublico.com.br/regulacao/dou/portaria-gm-ms-n-12-566-de-25-de-novembro-de-2026-951498",
+      "source_name": "Atlas Público (reprodução do DOU, Seção 1)",
+      "source_type": "republication",
+      "published_at": "2026-11-26",
+      "excerpt": "exercício de 2033: redução de 100% (cem por cento), ensejando a cessação completa do repasse",
+      "locator": "cronograma de redução da Portaria GM/MS nº 12.566/2026",
+      "supports_or_contradicts": "supports",
+      "independence_group": "dou-ministerio-da-saude"
+    }
+  ],
+  "unresolved_conflicts": [
+    "Um resumo automático da página do Brasil 61 chegou a sugerir que a portaria revogada seria a 12.611; a leitura direcionada do texto e a reprodução do DOU indicam que a 12.611 é o ato revogador e que a portaria revogada é a 12.566/2026.",
+    "A autoria da matéria do Brasil 61 diverge entre o texto assinado e os metadados da página; não afeta os fatos."
+  ],
+  "limitations": [
+    "O texto da Portaria GM/MS nº 12.611/2026 não foi aberto diretamente no portal da Imprensa Nacional; a confirmação do ato revogador vem da reprodução da Portaria 12.566/2026 no Atlas Público (espelho do DOU), com a nota de que o ato foi tornado sem efeito.",
+    "A participação da CNM e da FNP e a ressalva sobre a parcela de novembro aparecem apenas na matéria do Brasil 61; não encontrei comunicado próprio dessas entidades nem nota oficial do Ministério da Saúde.",
+    "As edições de 27/11 e 30/11/2026 da Legislação Diária do Conasems foram consultadas e não listam a Portaria 12.611 nem a 12.566.",
+    "Os trechos do Brasil 61 são fragmentos curtos das frases, porque a ferramenta de leitura limitou a extensão das citações."
+  ],
+  "relevant_to_audience": true,
+  "relevance_note": "O impacto é indireto e restrito. A assistência financeira complementar da União custeia o piso da enfermagem em entes públicos e em prestadores privados e filantrópicos que atendem ao SUS. Clínicas contratualizadas com o SUS que empregam profissionais de enfermagem deixam de enfrentar o corte de 30% a partir de novembro e a exclusão de novos vínculos do cálculo federal. Para clínicas sem vínculo com o SUS, nada muda: o piso continua devido e não recebe repasse.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "Abri a matéria do Brasil 61, de 01/12/2026 e dentro da janela, e a reprodução do DOU da Portaria GM/MS nº 12.566/2026 no Atlas Público. A Portaria 12.566 foi publicada em edição extra de 26/11/2026 e previa corte de 30% em novembro de 2026, crescente até 100% em 2033. A reprodução registra que ela foi tornada sem efeito pela Portaria GM/MS nº 12.611, de 27/11/2026. O fato central (revogação, número do ato, data, 30% e 2033) foi confirmado por duas origens independentes. A atribuição à mobilização de CNM e FNP e a ressalva sobre a parcela de novembro vêm só da matéria. A medida é regulatória e foi publicada."
+}

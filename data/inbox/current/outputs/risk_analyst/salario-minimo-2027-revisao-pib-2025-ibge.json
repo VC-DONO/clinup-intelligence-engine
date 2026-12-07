@@ -1,0 +1,36 @@
+{
+  "no_material_risk": false,
+  "risks": [
+    {
+      "risk": "Aumento do custo de folha em 2027 para clínicas com funcionários remunerados pelo salário mínimo ou com salário atrelado a ele (ex.: recepção, auxiliares, serviços gerais).",
+      "supporting_fact": "O IBGE revisou o crescimento do PIB de 2025 de 2,3% para 2,5% (Agência Gov/EBC), e a projeção jornalística indica salário mínimo de 2027 de cerca de R$ 1.744 se o INPC acumulado até novembro atingir 4,93%, acima da projeção anterior do PLOA 2027 (R$ 1.741).",
+      "mechanism": "Interpretação: o reajuste do mínimo eleva diretamente salários pagos no piso e, por consequência, encargos e verbas calculadas sobre a remuneração; a revisão do PIB aumenta a parcela de ganho real em relação à projeção anterior.",
+      "conditions": "Vale para clínicas com empregados CLT que recebem o mínimo ou cuja remuneração é indexada a ele. O valor efetivo só será conhecido após o INPC de novembro (divulgação prevista para 11 de dezembro, segundo fontes secundárias) e o decreto presidencial. Não se aplica da mesma forma a clínicas cujos empregados recebem acima do mínimo ou são regidos por pisos de convenção coletiva próprios.",
+      "exposed_profiles": [
+        "Clínicas e consultórios de pequeno porte com equipe administrativa remunerada no salário mínimo",
+        "Clínicas multiprofissionais com maior número de funcionários de apoio",
+        "Consultórios com margens apertadas e preços fixados por convênio"
+      ],
+      "severity": "medium",
+      "mitigation": "Recomendação: projetar a folha de 2027 com cenários (R$ 1.741 e R$ 1.744, por exemplo) e ajustar após o decreto oficial; conferir a convenção coletiva aplicável para saber se o piso da categoria segue o mínimo ou tem reajuste próprio."
+    },
+    {
+      "risk": "Planejamento financeiro e orçamento de 2027 baseados em valor ainda não oficial.",
+      "supporting_fact": "A cifra de R$ 1.744 é estimativa jornalística com INPC hipotético de 4,93%; o valor oficial depende do INPC de novembro e será fixado por decreto para vigorar a partir de 1º de janeiro de 2027 (afirmação parcialmente confirmada).",
+      "mechanism": "Interpretação: se a clínica fixar orçamento, reajuste de preços ou contratos com base na projeção e o INPC real divergir, haverá diferença entre custo planejado e custo efetivo.",
+      "conditions": "Depende de o INPC acumulado até novembro diferir de 4,93% e de a clínica já ter tomado decisões com base no número projetado.",
+      "exposed_profiles": [
+        "Gestores de clínicas que fecham orçamento anual em dezembro",
+        "Clínicas que negociam reajuste de tabela com convênios com base em custos projetados"
+      ],
+      "severity": "low",
+      "mitigation": "Recomendação: tratar R$ 1.744 como estimativa, aguardar o decreto oficial antes de comunicar valores a funcionários e revisar o orçamento em janeiro de 2027."
+    }
+  ],
+  "cannot_conclude": [
+    "Não é possível afirmar o valor final do salário mínimo de 2027: depende do INPC de novembro e de decreto presidencial ainda não publicados.",
+    "Os fatos verificados não permitem estimar o impacto percentual na folha das clínicas, pois a proporção de funcionários no salário mínimo varia por especialidade, porte e região.",
+    "Não foi verificado nesta análise se e como o reajuste afeta contribuições de profissionais como MEI ou contribuintes individuais, nem pisos de convenções coletivas do setor de saúde; não há evidência no dossiê sobre esses pontos.",
+    "A diferença entre a projeção do PLOA 2027 (R$ 1.741) e a estimativa jornalística (R$ 1.744) é pequena; o risco incremental atribuível especificamente à revisão do PIB tende a ser limitado, mas não foi quantificado com dados das clínicas."
+  ]
+}

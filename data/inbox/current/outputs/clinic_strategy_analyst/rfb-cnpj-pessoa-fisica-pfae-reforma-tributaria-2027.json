@@ -1,0 +1,65 @@
+{
+  "category": "Tributos",
+  "management_areas": [
+    "Tributos e obrigações fiscais",
+    "Cadastro e documentação fiscal",
+    "Faturamento e recebimentos",
+    "Gestão de profissionais parceiros e contratos"
+  ],
+  "audience_profiles": [
+    "Profissional autônomo",
+    "Consultório de psicologia",
+    "Consultório pequeno",
+    "Consultório de nutrição",
+    "Clínica multiprofissional",
+    "Clínica com equipe"
+  ],
+  "specialties": [
+    "Psicologia",
+    "Medicina",
+    "Odontologia",
+    "Nutrição"
+  ],
+  "regions": [
+    "Brasil"
+  ],
+  "decision": "act_now",
+  "justification": "Fato: a Receita Federal disponibiliza desde 30/11/2026 o sistema de inscrição no CNPJ para pessoas físicas com atividade econômica (PFAE), e a obrigatoriedade de inscrição e de emissão de documentos fiscais pelas pessoas físicas abrangidas produz efeitos em 1º/01/2027, observadas as dispensas legais (Receita Federal e CFP). Fato: a inscrição não abre empresa, não substitui o CPF, não equivale ao MEI e não altera o registro de pessoa jurídica no CRP (Resolução CFP nº 16/2019). Interpretação: há prazo concreto e curto (menos de quatro semanas a partir de 07/12/2026) para que profissionais autônomos que atendem como pessoa física confirmem se estão abrangidos e, se estiverem, se inscrevam e preparem a emissão de documentos fiscais; por isso a decisão é agir agora, ainda que limitada à verificação do enquadramento com o contador. Limitação: o ato normativo que fixa a obrigação, as hipóteses de dispensa e as sanções não foram identificados nas fontes, e a orientação verificada é dirigida a psicólogos; para outras categorias, a abrangência é hipótese a confirmar.",
+  "actions": [
+    "Imediato: profissionais autônomos que atendem como pessoa física devem consultar o contador para confirmar se estão abrangidos pela obrigação de inscrição de PFAE ou se se enquadram em alguma dispensa legal, registrando a conclusão por escrito.",
+    "Imediato: clínicas e consultórios devem repassar aos profissionais parceiros as orientações oficiais da Receita Federal e do CFP, deixando claro que a inscrição é cadastral e fiscal (Natureza Jurídica 413-8, ligada à CBS e ao IBS) e não exige, por si só, abrir empresa, aderir ao MEI ou registrar pessoa jurídica no conselho.",
+    "Em 7 dias: se o profissional estiver abrangido, realizar a inscrição no sistema da Receita Federal (primeira versão já disponível) e definir com o contador como passará a emitir documentos fiscais a partir de 1º/01/2027.",
+    "Em 7 dias: clínicas devem mapear os profissionais autônomos pessoa física que recebem repasses e preparar a solicitação de confirmação de inscrição ou de dispensa para atualizar o cadastro de fornecedores.",
+    "Em 30 dias (janeiro de 2027): testar a emissão do primeiro documento fiscal sem atraso nos recebimentos; clínicas devem revisar, com apoio contábil e jurídico, contratos com autônomos para evitar tratar o CNPJ de PFAE como se fosse de pessoa jurídica.",
+    "Contínuo: acompanhar a publicação do ato normativo que detalha a obrigação, as dispensas e eventuais sanções, as orientações de outros conselhos (CFM, CFO, CFN) e a liberação da funcionalidade de baixa cadastral, prevista para março de 2027."
+  ],
+  "indicators": [
+    "Inscrição concluída ou dispensa documentada antes de 1º/01/2027 (sim/não por profissional).",
+    "Percentual de profissionais parceiros com situação cadastral (inscrição ou dispensa) registrada no cadastro da clínica = parceiros com situação registrada / total de parceiros autônomos pessoa física; meta de acompanhamento até o fim do 1º trimestre de 2027.",
+    "Primeiro documento fiscal emitido em janeiro de 2027 sem atraso no recebimento de pacientes, convênios ou clínicas.",
+    "Número de aberturas de empresa ou adesões ao MEI motivadas apenas pela nova inscrição (esperado: zero)."
+  ],
+  "data_needed": [
+    "Número e teor do ato normativo (Instrução Normativa ou ato do CGIBS) que fixa a obrigatoriedade a partir de 1º/01/2027.",
+    "Hipóteses legais de dispensa e critérios de enquadramento como PFAE para profissionais de saúde autônomos.",
+    "Sanções aplicáveis em caso de descumprimento da inscrição ou da emissão de documentos fiscais.",
+    "Efeito financeiro da CBS e do IBS sobre profissionais abrangidos e sobre clínicas tomadoras de serviço; para estimar, usar a fórmula hipotética: custo adicional = receita bruta sujeita × alíquota efetiva aplicável + custo mensal de emissão e contabilidade, com variáveis a confirmar com o contador.",
+    "Orientações de outros conselhos profissionais de saúde (CFM, CFO, CFN) sobre a inscrição de PFAE.",
+    "Funcionamento da baixa cadastral prevista para março de 2027 para quem se inscrever e depois se verificar dispensado."
+  ],
+  "assumptions": [
+    "Parte relevante do público-alvo (profissionais que atendem como pessoa física) pode estar abrangida pela obrigação; isso depende das dispensas legais, não detalhadas nas fontes.",
+    "Outras categorias de saúde (médicos, dentistas, nutricionistas) seguem a mesma regra cadastral que os psicólogos; as fontes verificadas tratam especificamente de psicólogos (CFP), então esta é uma hipótese.",
+    "A primeira versão do sistema da Receita Federal permite concluir a inscrição antes de 1º/01/2027, embora possam ocorrer ajustes de funcionalidade.",
+    "Contadores terão capacidade de orientar os clientes em dezembro de 2026, período de maior demanda."
+  ],
+  "uncertainty": "medium",
+  "scores": {
+    "management_impact": 3,
+    "urgency": 4,
+    "audience_relevance": 4,
+    "evidence_strength": 4,
+    "practical_utility": 4,
+    "strategic_novelty": 3
+  }
+}

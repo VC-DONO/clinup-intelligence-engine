@@ -1,0 +1,62 @@
+{
+  "no_material_opportunity": false,
+  "opportunities": [
+    {
+      "opportunity": "Oferecer ou ampliar consultas por teleconsulta (preferencialmente por vídeo) como canal complementar ao atendimento presencial, para captar parte de uma demanda digital que, segundo os dados divulgados, segue em crescimento. Interpretação: o dado indica demanda crescente no agregado do mercado, não garante procura para uma clínica específica.",
+      "evidence": "Fato (fontes secundárias, com base no Painel SDB/Serasa Experian): 3.758.163 consultas de saúde digital entre janeiro e junho de 2026, alta de 21,6% sobre o mesmo período do ano anterior; o vídeo respondeu por 74,2% das consultas. A fonte primária com os dados do 1º semestre de 2026 não foi aberta, e as duas reportagens provavelmente derivam do mesmo release.",
+      "beneficiaries": [
+        "Consultórios médicos com agenda presencial ociosa em alguns horários",
+        "Clínicas multiprofissionais que atendem pacientes de outras cidades ou com dificuldade de deslocamento",
+        "Profissionais que fazem retornos e acompanhamento de doenças crônicas"
+      ],
+      "capture_conditions": "Cumprir as normas do respectivo conselho profissional para atendimento a distância (registro, prontuário, consentimento, prescrição e identificação do paciente); plataforma com segurança e adequação à LGPD; definição de quais casos são adequados à teleconsulta e de fluxo para encaminhamento presencial; política de preço e de cobertura por convênio definida antes do lançamento.",
+      "first_step": "Levantar, nos últimos 3 meses, quantos retornos e consultas de acompanhamento poderiam ser feitos por vídeo e testar um bloco semanal de horários de teleconsulta com esses pacientes.",
+      "metric": "Número de teleconsultas realizadas por mês, taxa de ocupação dos horários virtuais, taxa de faltas comparada à presencial e percentual de teleconsultas que exigiram retorno presencial não planejado.",
+      "horizon": "Curto prazo (1 a 3 meses para piloto)"
+    },
+    {
+      "opportunity": "Para psicólogos, psiquiatras e clínicas de saúde mental: estruturar oferta de acompanhamento on-line para quadros de ansiedade, área em que os dados divulgados indicam aumento expressivo de atendimentos digitais. Hipótese: parte dessa demanda pode buscar continuidade de cuidado com acompanhamento regular, não apenas consultas avulsas.",
+      "evidence": "Fato (fonte secundária única para o número exato): atendimentos digitais por transtornos ansiosos passaram de 543,1 mil no 1º semestre de 2025 para 774,9 mil em 2026, alta de 42,7% (a VIVA cita 42%). Não confirmado na fonte primária.",
+      "beneficiaries": [
+        "Psicólogos em consultório próprio",
+        "Psiquiatras",
+        "Clínicas multiprofissionais com equipe de saúde mental"
+      ],
+      "capture_conditions": "Seguir as regras do CFP e do CFM para atendimento on-line; protocolos de triagem e de manejo de risco (incluindo encaminhamento para atendimento presencial ou de urgência); comunicação ética, sem promessa de resultado e dentro das regras de publicidade dos conselhos; capacidade de agenda para acompanhamento contínuo.",
+      "first_step": "Revisar a agenda e definir um número de vagas fixas semanais para acompanhamento on-line de pacientes com queixa de ansiedade, com protocolo escrito de triagem e encaminhamento.",
+      "metric": "Novos pacientes on-line por mês, taxa de continuidade após a 4ª sessão e tempo médio entre primeiro contato e primeira sessão.",
+      "horizon": "Curto a médio prazo (1 a 6 meses)"
+    },
+    {
+      "opportunity": "Para endocrinologistas e clínicas com essa especialidade: avaliar a inclusão de teleconsulta para retornos e acompanhamento, dado o crescimento informado da especialidade no ambiente digital. Interpretação: as fontes não explicam a causa do crescimento; qualquer associação a um motivo específico seria hipótese sem evidência.",
+      "evidence": "Afirmação parcialmente confirmada em fontes secundárias: Endocrinologia e Metabologia cresceu 111,5% nos atendimentos digitais do 1º semestre de 2026. A base absoluta não foi informada no dossiê, então o tamanho real da demanda é desconhecido.",
+      "beneficiaries": [
+        "Endocrinologistas em consultório",
+        "Clínicas multiprofissionais com endocrinologia e nutrição"
+      ],
+      "capture_conditions": "Definir quais retornos são viáveis a distância (por exemplo, revisão de exames já realizados) e quais exigem exame físico presencial; fluxo para solicitação e recebimento de exames; cumprimento das normas do CFM sobre telemedicina e prescrição eletrônica.",
+      "first_step": "Mapear os retornos de endocrinologia dos últimos 3 meses e identificar a fração que consistiu apenas em revisão de exames e ajuste de conduta, candidata a teleconsulta.",
+      "metric": "Percentual de retornos convertidos em teleconsulta, tempo médio de espera por retorno e satisfação do paciente.",
+      "horizon": "Curto prazo (1 a 3 meses)"
+    },
+    {
+      "opportunity": "Usar os indicadores públicos do Painel SDB/Serasa Experian como referência (benchmark) para operação de teleatendimento da clínica, como tempo de espera e duração de consulta. Interpretação: útil como parâmetro de comparação, não como meta obrigatória.",
+      "evidence": "Fato (fontes secundárias): intervalo médio entre agendamento e consulta passou de cerca de 12 para 13 dias; espera média em pronto atendimento virtual de 7 minutos e duração média das consultas entre 18 e 19 minutos (estas duas últimas parcialmente confirmadas). A Serasa Experian confirma em comunicado de 2025-12-04 que o painel é público.",
+      "beneficiaries": [
+        "Gestores de clínicas que já oferecem teleconsulta",
+        "Clínicas que planejam implantar teleatendimento"
+      ],
+      "capture_conditions": "A clínica precisa medir os próprios indicadores (tempo até a consulta, duração, faltas) para que a comparação faça sentido; considerar que o painel agrega empresas associadas e pode não representar consultórios pequenos.",
+      "first_step": "Registrar por 30 dias o intervalo entre agendamento e consulta e a duração das teleconsultas da clínica e comparar com os valores divulgados.",
+      "metric": "Intervalo médio entre agendamento e consulta da clínica versus referência do painel; duração média das teleconsultas.",
+      "horizon": "Curto prazo (1 mês)"
+    }
+  ],
+  "cannot_conclude": [
+    "Não é possível afirmar quanto desse crescimento chega a consultórios e clínicas independentes, pois o painel parece refletir empresas de saúde digital associadas à SDB; a composição da amostra não foi verificada.",
+    "Os números do 1º semestre de 2026 não foram confirmados na fonte primária (comunicado ou painel da SDB/Serasa Experian); as duas fontes secundárias provavelmente derivam do mesmo release.",
+    "Não foi possível concluir a causa do crescimento de 111,5% em Endocrinologia e Metabologia nem a base absoluta de atendimentos da especialidade.",
+    "Não há dados no dossiê sobre remuneração, ticket médio ou cobertura por operadoras para teleconsultas, então não é possível estimar retorno financeiro.",
+    "A divergência entre 42% (VIVA) e 42,7% (Saúde Digital News) na alta de atendimentos por ansiedade não foi resolvida sem a fonte primária."
+  ]
+}

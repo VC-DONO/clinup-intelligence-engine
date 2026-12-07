@@ -1,0 +1,160 @@
+{
+  "status": "verified",
+  "published_at_confirmed": "2026-11-30T19:13:00-03:00",
+  "date_basis": "A página do CFP exibe 30/11/2026, 19:13, e os metadados indicam publicação em 2026-11-30T22:13:29+00:00 (19:13 em Brasília) e modificação 6 minutos depois, no mesmo dia. A data fica dentro da janela (início em 2026-11-30T09:30 de Brasília).",
+  "updated_at_claimed": null,
+  "substantive_update": null,
+  "event_title": "Receita Federal libera inscrição no CNPJ para pessoas físicas com atividade econômica (PFAE), com obrigação a partir de 1º/01/2027; CFP orienta psicólogas e psicólogos",
+  "canonical_event_key": "rfb-cnpj-pessoa-fisica-pfae-reforma-tributaria-2027",
+  "official_document_id": null,
+  "regulatory_stage": "Sistema de inscrição disponível desde 30/11/2026 (primeira versão das funcionalidades); obrigatoriedade de inscrição e de emissão de documentos fiscais pelas pessoas físicas abrangidas passa a produzir efeitos em 1º/01/2027, ressalvadas as dispensas legais; baixa cadastral prevista para março de 2027.",
+  "is_regulatory": true,
+  "central_claims": [
+    {
+      "text": "A Receita Federal disponibiliza desde 30/11/2026 o novo sistema de inscrição no CNPJ para pessoas físicas com atividade econômica.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://site.cfp.org.br/cfp-orienta-psicologas-e-psicologos-sobre-a-nova-inscricao-para-pessoas-fisicas/",
+        "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf"
+      ]
+    },
+    {
+      "text": "A obrigatoriedade de inscrição e de emissão de documentos fiscais pelas pessoas físicas abrangidas passa a produzir efeitos em 1º de janeiro de 2027, observadas as dispensas legais.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://site.cfp.org.br/cfp-orienta-psicologas-e-psicologos-sobre-a-nova-inscricao-para-pessoas-fisicas/",
+        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-06/cnpj-de-autonomos-prestadores-e-produtores-rurais-e-adiado-para-2027/"
+      ]
+    },
+    {
+      "text": "O chamado CNPJ técnico não abre empresa, não substitui o CPF e não equivale à adesão ao MEI; a inscrição é cadastral e fiscal, ligada à CBS e ao IBS.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://site.cfp.org.br/cfp-orienta-psicologas-e-psicologos-sobre-a-nova-inscricao-para-pessoas-fisicas/",
+        "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf"
+      ]
+    },
+    {
+      "text": "A inscrição fiscal não substitui nem altera as obrigações de registro de pessoa jurídica nos CRPs, regidas pela Resolução CFP nº 16/2019.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://site.cfp.org.br/cfp-orienta-psicologas-e-psicologos-sobre-a-nova-inscricao-para-pessoas-fisicas/"
+      ]
+    },
+    {
+      "text": "As inscrições de PFAE usam a Natureza Jurídica 413-8 e a baixa cadastral está prevista para março de 2027.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://site.cfp.org.br/cfp-orienta-psicologas-e-psicologos-sobre-a-nova-inscricao-para-pessoas-fisicas/",
+      "source_name": "Conselho Federal de Psicologia (CFP)",
+      "source_type": "primary",
+      "published_at": "2026-11-30T19:13:00-03:00",
+      "excerpt": "A partir de 30 de novembro de 2026, a Receita Federal disponibiliza o novo sistema de inscrição no Cadastro Nacional",
+      "locator": "Primeiro parágrafo",
+      "supports_or_contradicts": "supports",
+      "independence_group": "cfp"
+    },
+    {
+      "url": "https://site.cfp.org.br/cfp-orienta-psicologas-e-psicologos-sobre-a-nova-inscricao-para-pessoas-fisicas/",
+      "source_name": "Conselho Federal de Psicologia (CFP)",
+      "source_type": "primary",
+      "published_at": "2026-11-30T19:13:00-03:00",
+      "excerpt": "passará a produzir efeitos em 1º de janeiro de 2027",
+      "locator": "Corpo do texto, trecho sobre obrigatoriedade",
+      "supports_or_contradicts": "supports",
+      "independence_group": "cfp"
+    },
+    {
+      "url": "https://site.cfp.org.br/cfp-orienta-psicologas-e-psicologos-sobre-a-nova-inscricao-para-pessoas-fisicas/",
+      "source_name": "Conselho Federal de Psicologia (CFP)",
+      "source_type": "primary",
+      "published_at": "2026-11-30T19:13:00-03:00",
+      "excerpt": "não substitui o CPF e não equivale à adesão ao regime de Microempreendedor Individual (MEI)",
+      "locator": "Corpo do texto",
+      "supports_or_contradicts": "supports",
+      "independence_group": "cfp"
+    },
+    {
+      "url": "https://site.cfp.org.br/cfp-orienta-psicologas-e-psicologos-sobre-a-nova-inscricao-para-pessoas-fisicas/",
+      "source_name": "Conselho Federal de Psicologia (CFP)",
+      "source_type": "primary",
+      "published_at": "2026-11-30T19:13:00-03:00",
+      "excerpt": "A Resolução CFP nº 16/2019 estabelece que a pessoa jurídica que presta serviços de Psicologia",
+      "locator": "Trecho sobre registro de pessoa jurídica nos CRPs",
+      "supports_or_contradicts": "supports",
+      "independence_group": "cfp"
+    },
+    {
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf",
+      "source_name": "Receita Federal",
+      "source_type": "primary",
+      "published_at": "2026-12-01T12:04:00-03:00",
+      "excerpt": "já se encontra disponível a primeira versão das funcionalidades destinadas ao cadastramento",
+      "locator": "Primeiro parágrafo",
+      "supports_or_contradicts": "supports",
+      "independence_group": "receita-federal"
+    },
+    {
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf",
+      "source_name": "Receita Federal",
+      "source_type": "primary",
+      "published_at": "2026-12-01T12:04:00-03:00",
+      "excerpt": "As inscrições serão realizadas utilizando a Natureza Jurídica 413-8 – Pessoas Físicas Contribuintes da CBS e do IBS.",
+      "locator": "Tabela, linha PFAE",
+      "supports_or_contradicts": "supports",
+      "independence_group": "receita-federal"
+    },
+    {
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf",
+      "source_name": "Receita Federal",
+      "source_type": "primary",
+      "published_at": "2026-12-01T12:04:00-03:00",
+      "excerpt": "não confere à pessoa física a condição de empresário, sociedade empresária ou pessoa jurídica",
+      "locator": "Tabela, linha sobre natureza da inscrição",
+      "supports_or_contradicts": "supports",
+      "independence_group": "receita-federal"
+    },
+    {
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf",
+      "source_name": "Receita Federal",
+      "source_type": "primary",
+      "published_at": "2026-12-01T12:04:00-03:00",
+      "excerpt": "Sua disponibilização está prevista para março de 2027.",
+      "locator": "Tabela, linha Baixa cadastral",
+      "supports_or_contradicts": "supports",
+      "independence_group": "receita-federal"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-06/cnpj-de-autonomos-prestadores-e-produtores-rurais-e-adiado-para-2027/",
+      "source_name": "Agência Brasil",
+      "source_type": "secondary",
+      "published_at": "2026-06-26T18:58:00-03:00",
+      "excerpt": "foi prorrogada para 1º de janeiro de 2027",
+      "locator": "Corpo do texto",
+      "supports_or_contradicts": "context",
+      "independence_group": "agencia-brasil"
+    }
+  ],
+  "unresolved_conflicts": [],
+  "limitations": [
+    "Não foi identificado o número do ato normativo (Instrução Normativa ou ato do CGIBS) que fixa a obrigatoriedade a partir de 1º/01/2027; nem a página do CFP nem a da Receita o citam, por isso official_document_id ficou null.",
+    "A matéria da Agência Brasil é de junho de 2026 (anterior à janela) e serve apenas como contexto independente para a data de 1º/01/2027.",
+    "As hipóteses legais de dispensa não são detalhadas nas fontes abertas; não foi verificado quais psicólogos autônomos estão efetivamente abrangidos.",
+    "O download direto das páginas foi bloqueado pelo proxy; os trechos foram obtidos via ferramenta de leitura de páginas e podem ter pequenas diferenças de pontuação."
+  ],
+  "relevant_to_audience": true,
+  "relevance_note": "Afeta diretamente psicólogos e outros profissionais de saúde autônomos (pessoa física) donos de consultório: nova inscrição no CNPJ e emissão de documentos fiscais no contexto de IBS/CBS, com prazo em 1º/01/2027, sem alterar o registro de PJ nos conselhos.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "A página do CFP foi aberta e confirma data (30/11/2026, 19:13) e conteúdo: sistema disponível desde 30/11/2026, efeitos em 1º/01/2027 com dispensas legais, CNPJ técnico não é empresa, não substitui o CPF nem equivale ao MEI, e não altera o registro de PJ nos CRPs (Resolução CFP 16/2019). O comunicado da Receita Federal de 01/12/2026 confirma a primeira versão das funcionalidades PFAE, a Natureza Jurídica 413-8, o caráter cadastral e fiscal e a baixa prevista para março de 2027. A Agência Brasil (jun/2026) confirma de forma independente a data de 1º/01/2027. Fatos centrais confirmados; o número do ato normativo não foi identificado."
+}

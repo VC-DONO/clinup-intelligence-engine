@@ -1,0 +1,59 @@
+{
+  "category": "Finanças",
+  "management_areas": [
+    "Folha de pagamento e encargos",
+    "Orçamento anual",
+    "Precificação da tabela particular",
+    "Negociação com convênios"
+  ],
+  "audience_profiles": [
+    "Consultório pequeno",
+    "Clínica com equipe",
+    "Clínica multiprofissional",
+    "Clínica odontológica",
+    "Clínica médica"
+  ],
+  "specialties": [],
+  "regions": [
+    "Brasil"
+  ],
+  "decision": "prepare",
+  "justification": "Fato: a Agência Gov (EBC) informa que o IBGE revisou o crescimento do PIB de 2025 de 2,3% para 2,5%; a ISTOÉ Dinheiro projeta salário mínimo de 2027 de até R$ 1.744 se o INPC acumulado em 12 meses até novembro atingir 4,93%, contra R$ 1.741 indicados anteriormente no PLOA 2027. Interpretação: a diferença em relação à projeção anterior é pequena, mas o reajuste do piso vale a partir de 1º de janeiro de 2027 e afeta diretamente clínicas com equipe de apoio remunerada no mínimo ou com salários atrelados a ele. Como o valor oficial ainda depende do INPC de novembro (divulgação prevista para 11 de dezembro, segundo fontes secundárias) e de decreto presidencial, a decisão adequada é preparar cenários agora e confirmar após o decreto, sem comunicar valores à equipe antes disso. Não é act_now porque não há valor oficial nem ação obrigatória imediata para a clínica.",
+  "actions": [
+    "Imediato: listar os cargos da clínica cuja remuneração é o salário mínimo ou é indexada a ele (recepção, auxiliares, serviços gerais) e verificar na convenção coletiva aplicável se o piso da categoria segue o mínimo nacional, um piso estadual ou reajuste próprio.",
+    "Até 7 dias: montar planilha com dois cenários (R$ 1.741 e R$ 1.744) usando a fórmula: aumento mensal da folha = número de funcionários no piso x (novo piso - piso atual) x (1 + percentual de encargos da clínica). Exemplo explicitamente hipotético: 3 funcionários no piso, diferença de R$ 120 e encargos de 70% resultariam em 3 x 120 x 1,70 = R$ 612 por mês; os números devem ser substituídos pelos dados reais da clínica.",
+    "Após 11 de dezembro (INPC de novembro) e a publicação do decreto: substituir os cenários pelo valor oficial, atualizar o orçamento de 2027 e só então comunicar os novos valores aos funcionários.",
+    "Até 30 dias: calcular o peso da folha sobre o faturamento antes e depois do reajuste e, se a margem cair, avaliar reajuste da tabela particular e levar o aumento de custo como argumento na próxima negociação com convênios.",
+    "Primeiro semestre de 2027 (opcional, para clínicas de ticket baixo): comparar volume de atendimentos particulares de baixo valor com o mesmo período de 2026 antes de investir em ampliação de oferta, já que o efeito de demanda é apenas hipótese."
+  ],
+  "indicators": [
+    "Valor oficial do salário mínimo de 2027 publicado em decreto no Diário Oficial da União",
+    "INPC acumulado em 12 meses até novembro de 2026",
+    "Variação do custo mensal de folha e encargos em 2027 versus 2026",
+    "Percentual do faturamento comprometido com folha antes e depois do reajuste",
+    "Reajuste do piso da convenção coletiva aplicável à clínica"
+  ],
+  "data_needed": [
+    "Número de funcionários da clínica no salário mínimo ou com remuneração indexada a ele",
+    "Percentual efetivo de encargos sobre a folha da clínica (depende do regime tributário)",
+    "Convenção coletiva aplicável e existência de piso estadual na região da clínica",
+    "Faturamento mensal médio e margem atual",
+    "INPC oficial de novembro e decreto do salário mínimo de 2027"
+  ],
+  "assumptions": [
+    "R$ 1.744 é projeção jornalística (ISTOÉ Dinheiro) com INPC hipotético de 4,93% e ganho real de 2,5%; não é valor oficial.",
+    "A data de 11 de dezembro para o INPC de novembro foi confirmada apenas em fontes secundárias.",
+    "O impacto relevante só existe para clínicas com folha vinculada ao mínimo; clínicas com equipe acima do piso ou sem empregados CLT são pouco afetadas.",
+    "Não foi verificado o efeito sobre contribuições de MEI ou contribuintes individuais nem sobre pisos de convenções do setor de saúde.",
+    "O possível aumento de demanda de pacientes de menor renda é hipótese sem evidência no dossiê."
+  ],
+  "uncertainty": "medium",
+  "scores": {
+    "management_impact": 3,
+    "urgency": 3,
+    "audience_relevance": 3,
+    "evidence_strength": 3,
+    "practical_utility": 4,
+    "strategic_novelty": 1
+  }
+}

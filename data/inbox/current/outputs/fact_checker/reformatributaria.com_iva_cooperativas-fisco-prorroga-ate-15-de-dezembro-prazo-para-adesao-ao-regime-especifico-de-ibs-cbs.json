@@ -1,0 +1,93 @@
+{
+  "status": "verified",
+  "published_at_confirmed": "2026-12-04T14:12:26-03:00",
+  "date_basis": "A página da ReformaTributaria.com mostra publicação em 04/12/2026 às 17:12:26 UTC (14:12 em Brasília), com modificação 20 segundos depois, sem mudança de conteúdo relevante. O comunicado conjunto primário no site do CGIBS tem data de 04/12/2026 às 08h39. As duas datas ficam dentro da janela (30/11 a 07/12/2026).",
+  "updated_at_claimed": null,
+  "substantive_update": null,
+  "event_title": "Receita Federal e CGIBS prorrogam até 15/12/2026 o prazo para cooperativas optarem pelo regime específico de IBS e CBS",
+  "canonical_event_key": "rfb-cgibs-cooperativas-regime-especifico-ibs-cbs-prazo-15-dez-2026",
+  "official_document_id": null,
+  "regulatory_stage": "publicada (comunicado conjunto RFB/CGIBS de 04/12/2026; prazo de opção para o regime de 2027 aberto até 15/12/2026)",
+  "is_regulatory": true,
+  "central_claims": [
+    {
+      "text": "A Receita Federal e o Comitê Gestor do IBS prorrogaram até 15 de dezembro de 2026 o prazo para as sociedades cooperativas optarem pelo regime específico de IBS e CBS.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i",
+        "https://www.reformatributaria.com/iva/cooperativas-fisco-prorroga-ate-15-de-dezembro-prazo-para-adesao-ao-regime-especifico-de-ibs-cbs/"
+      ]
+    },
+    {
+      "text": "A prorrogação decorre de decisão judicial.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i",
+        "https://www.reformatributaria.com/iva/cooperativas-fisco-prorroga-ate-15-de-dezembro-prazo-para-adesao-ao-regime-especifico-de-ibs-cbs/"
+      ]
+    },
+    {
+      "text": "O prazo anterior era 31 de outubro.",
+      "materiality": "low",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i"
+      ]
+    },
+    {
+      "text": "A opção é feita pelo Portal de Serviços da Receita Federal, com envio da relação de associados.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i",
+      "source_name": "Comitê Gestor do IBS (CGIBS)",
+      "source_type": "primary",
+      "published_at": "2026-12-04T08:39:00-03:00",
+      "excerpt": "A prorrogação decorre de decisão judicial.",
+      "locator": "Comunicado conjunto RFB/CGIBS",
+      "supports_or_contradicts": "supports",
+      "independence_group": "rfb-cgibs-comunicado"
+    },
+    {
+      "url": "https://cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i",
+      "source_name": "Comitê Gestor do IBS (CGIBS)",
+      "source_type": "primary",
+      "published_at": "2026-12-04T08:39:00-03:00",
+      "excerpt": "O procedimento deve ser realizado por meio do Portal de Serviços da Receita Federal.",
+      "locator": "Comunicado conjunto RFB/CGIBS, procedimento de opção",
+      "supports_or_contradicts": "supports",
+      "independence_group": "rfb-cgibs-comunicado"
+    },
+    {
+      "url": "https://www.reformatributaria.com/iva/cooperativas-fisco-prorroga-ate-15-de-dezembro-prazo-para-adesao-ao-regime-especifico-de-ibs-cbs/",
+      "source_name": "ReformaTributaria.com",
+      "source_type": "republication",
+      "published_at": "2026-12-04T14:12:26-03:00",
+      "excerpt": "prorrogaram até 15 de dezembro de 2026 o prazo para que as sociedades cooperativas formalizem a opção",
+      "locator": "Primeiro parágrafo",
+      "supports_or_contradicts": "supports",
+      "independence_group": "rfb-cgibs-comunicado"
+    }
+  ],
+  "unresolved_conflicts": [
+    "A matéria diz que o prazo anterior era 31 de outubro. O comunicado do CGIBS menciona que a versão 2 do sistema da CBS mostra 30 de novembro de 2026 como prazo para a opção. Isso indica uma ampliação intermediária até 30/11, que não foi confirmada em página aberta nesta verificação."
+  ],
+  "limitations": [
+    "A cota de WebFetch acabou durante a verificação. Por isso não foi possível abrir a cobertura sobre a decisão judicial (ReformaTributaria.com, 'Justiça do DF suspende prazo de opção das cooperativas pelo regime do IBS'), nem LegisWeb, nem a nota da Fenacon.",
+    "O comunicado não informa número do processo nem identifica o ato formal: não há documento oficial numerado.",
+    "As afirmações do resumo sobre adesão facultativa e regras próprias de crédito não foram confirmadas nas páginas abertas.",
+    "A matéria e o comunicado não fazem referência a cooperativas da área da saúde."
+  ],
+  "relevant_to_audience": false,
+  "relevance_note": "O fato é verdadeiro e tem prazo próximo, mas a obrigação cabe à cooperativa, não à clínica ou ao consultório, e a notícia não cita cooperativas de saúde. O efeito para médicos ou dentistas cooperados (por exemplo, em cooperativas médicas ou odontológicas) é indireto e depende da decisão da cooperativa. O tema pode servir como contexto, mas não tem mecanismo direto para gestores de clínicas.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "Abri a matéria e o comunicado primário do CGIBS, ambos de 04/12/2026, dentro da janela. O comunicado confirma a prorrogação até 15/12/2026 por RFB e CGIBS, que a prorrogação decorre de decisão judicial e que a opção é feita pelo Portal de Serviços da Receita Federal. A informação de que o prazo anterior era 31/10 está em conflito parcial com a referência do comunicado a 30/11. Não foi possível obter fonte independente adicional porque a cota de WebFetch acabou. Considerei a notícia pouco relevante para o público, porque o efeito é indireto."
+}

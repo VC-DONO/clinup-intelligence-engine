@@ -1,0 +1,57 @@
+{
+  "no_material_risk": false,
+  "risks": [
+    {
+      "risk": "Negativas de autorização e glosas para a cirurgia antiglaucomatosa combinada à facoemulsificação quando o caso não se enquadrar exatamente nos critérios da DUT 149.",
+      "supporting_fact": "A DUT 149 passa a cobrir a cirurgia antiglaucomatosa via angular com goniotomia excisional (ou trabeculotomia) junto à facoemulsificação apenas em pacientes com catarata e glaucoma primário de ângulo aberto inicial ou moderado controlado com colírios.",
+      "mechanism": "Interpretação: a cobertura é condicionada a critérios clínicos. Operadoras tendem a exigir documentação que comprove o enquadramento (tipo e estágio do glaucoma, controle com colírios); pedidos com laudo incompleto ou casos fora do critério (outros tipos de glaucoma, doença avançada, procedimento isolado sem catarata) podem ser negados ou glosados.",
+      "conditions": "Clínica ou cirurgião oftalmológico que realiza o procedimento combinado para beneficiários de planos e que não ajusta laudos, exames e justificativas aos critérios da diretriz.",
+      "exposed_profiles": [
+        "Clínicas e consultórios de oftalmologia que operam catarata e glaucoma via convênio",
+        "Equipes de faturamento e autorização de clínicas oftalmológicas"
+      ],
+      "severity": "medium",
+      "mitigation": "Ler o texto oficial da DUT 149 assim que publicado, montar checklist de documentação (diagnóstico, estadiamento, uso de colírios) para os pedidos de autorização e orientar pacientes de que a cobertura obrigatória vale só para os casos que cumprem os critérios."
+    },
+    {
+      "risk": "Atraso ou divergência na remuneração do procedimento combinado por falta de valor negociado com as operadoras.",
+      "supporting_fact": "A atualização da DUT 149, válida a partir de 1º/12/2026, inclui a goniotomia/trabeculotomia junto à facoemulsificação como nova forma de cobertura.",
+      "mechanism": "Hipótese: a obrigação de cobertura não define preço. Se os contratos entre clínica e operadora não preveem valor para a combinação, a operadora pode remunerar apenas a facoemulsificação ou aplicar valor de tabela própria, comprimindo a margem do serviço.",
+      "conditions": "Clínicas credenciadas cujos contratos ou tabelas não contemplam o procedimento combinado; vale apenas se a operadora não tiver tabela já ajustada.",
+      "exposed_profiles": [
+        "Clínicas oftalmológicas credenciadas a operadoras de planos de saúde"
+      ],
+      "severity": "low",
+      "mitigation": "Antes de agendar casos, confirmar com cada operadora o código, o valor e o fluxo de autorização aplicáveis e, se necessário, negociar aditivo contratual."
+    },
+    {
+      "risk": "Frustração de expectativa de pacientes com pênfigo e pressão sobre o consultório quando o rituximabe for negado ou direcionado a outro prestador.",
+      "supporting_fact": "A DUT 65 passa a prever o rituximabe injetável para pênfigo vulgar moderado a grave em adultos.",
+      "mechanism": "Interpretação: a cobertura é restrita a pênfigo vulgar moderado a grave em adultos. Pacientes com quadro leve, outras formas de pênfigo ou menores de idade podem ter o pedido negado. Além disso, por ser medicamento injetável de alto custo, a operadora pode exigir aplicação em rede própria ou hospital/centro de infusão, de modo que o consultório que prescreve não necessariamente administra o tratamento.",
+      "conditions": "Dermatologistas ou clínicas que prescrevem para beneficiários de planos sem documentar a gravidade da doença, ou que não têm estrutura de infusão credenciada.",
+      "exposed_profiles": [
+        "Consultórios e clínicas de dermatologia",
+        "Clínicas com centro de infusão de imunobiológicos"
+      ],
+      "severity": "low",
+      "mitigation": "Registrar em prontuário a classificação de gravidade e o diagnóstico confirmado, explicar ao paciente os limites da cobertura e verificar com a operadora onde a aplicação será autorizada."
+    },
+    {
+      "risk": "Contestação da vigência pelas operadoras enquanto o ato normativo formal não for localizado.",
+      "supporting_fact": "A notícia da ANS informa aprovação em 24/11/2026 e validade a partir de 1º/12/2026, mas não traz o número da Resolução Normativa; o ato no Diário Oficial da União não foi localizado na verificação.",
+      "mechanism": "Hipótese: sem a referência formal à mão, a clínica tem menos argumento para contestar negativas nas primeiras semanas de vigência, podendo atrasar autorizações.",
+      "conditions": "Pedidos feitos logo após 1º/12/2026 em operadoras que ainda não atualizaram seus sistemas de autorização.",
+      "exposed_profiles": [
+        "Clínicas oftalmológicas e dermatológicas que atendem por convênio"
+      ],
+      "severity": "low",
+      "mitigation": "Guardar a notícia oficial da ANS e, quando publicada, a Resolução Normativa correspondente, para anexar a recursos contra negativas; usar os canais da ANS em caso de recusa indevida."
+    }
+  ],
+  "cannot_conclude": [
+    "Número e texto integral da Resolução Normativa que formaliza as alterações das DUT 149 e 65 não foram localizados; os critérios detalhados podem diferir do resumo da notícia.",
+    "Não há evidência sobre códigos TUSS, valores de remuneração ou prazos de adequação das operadoras para os novos procedimentos.",
+    "Não foi possível avaliar se haverá exigência de aplicação do rituximabe em rede específica; o risco é hipotético.",
+    "Não foi aberto relatório da Conitec sobre goniotomia/trabeculotomia, portanto não é possível avaliar restrições técnicas adicionais (ex.: tipo de dispositivo) para a DUT 149."
+  ]
+}

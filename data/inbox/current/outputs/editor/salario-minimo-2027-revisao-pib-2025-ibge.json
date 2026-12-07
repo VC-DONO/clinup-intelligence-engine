@@ -1,0 +1,41 @@
+{
+  "headline": "IBGE revisa PIB de 2025 para 2,5%, e projeção aponta salário mínimo de 2027 em torno de R$ 1.744",
+  "what_happened": "O IBGE revisou o crescimento do PIB brasileiro de 2025 de 2,3% para 2,5%, na divulgação das contas do terceiro trimestre de 2026. Segundo projeção da ISTOÉ Dinheiro, com essa revisão o salário mínimo de 2027 pode chegar a R$ 1.744 se o INPC acumulado em 12 meses até novembro atingir 4,93%. O valor ainda não é oficial: depende do INPC de novembro, com divulgação prevista para 11 de dezembro, e será fixado por decreto presidencial publicado no Diário Oficial da União, para vigorar a partir de 1º de janeiro de 2027.",
+  "why_it_matters": "Para clínicas e consultórios com funcionários remunerados no salário mínimo ou com salários atrelados a ele, como recepção, auxiliares e serviços gerais, o reajuste eleva a folha e os encargos a partir de janeiro. A diferença em relação à projeção anterior do governo é pequena, mas a janela até o decreto permite simular cenários de custo e avaliar, com antecedência, a tabela particular e a negociação com convênios. Recomendação: tratar o número como estimativa, conferir a convenção coletiva aplicável e só comunicar valores à equipe após o decreto oficial.",
+  "summary": "A revisão do PIB de 2025 para 2,5% eleva a projeção do salário mínimo de 2027 para cerca de R$ 1.744, valor que ainda depende do INPC de novembro e de decreto presidencial.",
+  "caveats": [
+    "R$ 1.744 é projeção jornalística (ISTOÉ Dinheiro) com INPC hipotético de 4,93% e ganho real de 2,5%, não valor oficial; projeções anteriores do governo (PLOA 2027) indicavam R$ 1.741 com ganho real de 2,3%.",
+    "O valor oficial depende do INPC de novembro e de decreto presidencial ainda não publicados.",
+    "A data de 11 de dezembro para o INPC de novembro foi confirmada apenas em fontes secundárias, não no calendário oficial do IBGE.",
+    "Não foi aberta a página oficial do IBGE (Agência de Notícias IBGE) sobre a revisão; a confirmação veio da Agência Gov (EBC, governo federal) e do SBT News.",
+    "O teto de 2,5% de ganho real previsto no arcabouço fiscal (Lei 15.077/2024) é citado por fontes secundárias, mas o texto legal não foi aberto nesta verificação.",
+    "Conta de conferência: R$ 1.621 x 1,0493 x 1,025 ≈ R$ 1.743,4, coerente com R$ 1.744 após arredondamento; o valor final depende do INPC real.",
+    "O impacto relevante se limita a clínicas com folha vinculada ao mínimo; pisos estaduais e convenções coletivas do setor de saúde podem ter valores e datas próprios e não foram verificados."
+  ],
+  "claim_sources": [
+    {
+      "claim": "O IBGE revisou o crescimento do PIB brasileiro de 2025 de 2,3% para 2,5%.",
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/pib-avanca-1-9-no-acumulado-do-ano-ate-setembro"
+    },
+    {
+      "claim": "O IBGE revisou o crescimento do PIB brasileiro de 2025 de 2,3% para 2,5%.",
+      "url": "https://sbtnews.sbt.com.br/noticia/economia/ibge-alta-do-pib-de-2025-e-revisada-de-2-3-para-2-5"
+    },
+    {
+      "claim": "O salário mínimo de 2027 pode chegar a R$ 1.744 se o INPC acumulado em 12 meses até novembro atingir 4,93%.",
+      "url": "https://istoedinheiro.com.br/salario-minimo-2027-revisao-pib-1744"
+    },
+    {
+      "claim": "O INPC de novembro tem divulgação prevista para 11 de dezembro.",
+      "url": "https://istoedinheiro.com.br/salario-minimo-2027-revisao-pib-1744"
+    },
+    {
+      "claim": "O valor final do salário mínimo de 2027 depende do INPC acumulado até novembro de 2026.",
+      "url": "https://diariodocomercio.com.br/economia/salario-minimo-tera-ganho-real/"
+    },
+    {
+      "claim": "O piso de 2027 será oficializado por decreto publicado no Diário Oficial da União.",
+      "url": "https://www.acheconcursos.com.br/noticias/salario-minimo-2027-pode-subir-para-r-1-744-apos-revisao-do-pib-veja-calculo-95131"
+    }
+  ]
+}

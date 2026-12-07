@@ -1,0 +1,57 @@
+{
+  "category": "Pessoas",
+  "management_areas": [
+    "Folha de pagamento e obrigações trabalhistas",
+    "Fluxo de caixa",
+    "Conformidade trabalhista"
+  ],
+  "audience_profiles": [
+    "Consultório pequeno",
+    "Clínica com equipe",
+    "Clínica em expansão",
+    "Rede/grupo",
+    "Clínica multiprofissional",
+    "Clínica odontológica",
+    "Clínica médica"
+  ],
+  "specialties": [],
+  "regions": [
+    "Brasil"
+  ],
+  "decision": "act_now",
+  "justification": "Fato: o MTE (02/12/2026) reafirma que a segunda parcela do 13º salário deve ser paga até 20 de dezembro e corresponde ao valor restante, com fiscalização pela Inspeção do Trabalho e canal de denúncia. Interpretação: não há norma nova, mas há prazo legal concreto e próximo para toda clínica ou consultório com empregados CLT que não quitou o 13º integral até 30 de novembro; o descumprimento pode gerar autuação, passivo trabalhista e desgaste com a equipe. Por isso a decisão é agir agora, restrita a quem tem folha CLT. O dossiê não traz valores de multa, e em 2026 o dia 20 de dezembro cai em um domingo; não há orientação verificada sobre antecipar o pagamento nesse caso, então a recomendação prudente é confirmar a data com a contabilidade. Não há oportunidade material: é gestão de conformidade e de caixa.",
+  "actions": [
+    "Imediato: confirmar com a contabilidade ou o setor de folha se a primeira parcela foi paga até 30 de novembro e qual a data programada para quitar a segunda parcela, antes de 20 de dezembro.",
+    "Imediato: perguntar à contabilidade qual data de pagamento adotar, considerando que 20 de dezembro de 2026 cai em um domingo, e registrar a orientação recebida.",
+    "Até 7 dias: conferir a base de cálculo da segunda parcela (valor restante após a primeira parcela) para cada empregado CLT e verificar se o saldo de caixa cobre o valor. Fórmula: necessidade de caixa = soma, por empregado, do 13º devido menos a primeira parcela já paga, mais encargos indicados pela contabilidade. Exemplo hipotético: 4 empregados com 13º devido de R$ 3.000 cada e primeira parcela de R$ 1.500 paga resultam em R$ 6.000 de segunda parcela, antes de descontos e encargos.",
+    "Até 7 dias: efetuar o pagamento dentro do prazo e guardar os comprovantes de pagamento e os recibos assinados.",
+    "Até 30 dias: para o próximo ano, provisionar mensalmente o valor do 13º no planejamento financeiro e avaliar pagar a primeira parcela mais cedo dentro da janela de fevereiro a novembro, reduzindo a concentração de saída de caixa em dezembro."
+  ],
+  "indicators": [
+    "Data efetiva de pagamento da segunda parcela em relação ao prazo de 20 de dezembro",
+    "Percentual de empregados CLT com 13º quitado dentro do prazo",
+    "Saldo de caixa disponível frente ao valor total da segunda parcela",
+    "Existência de provisão mensal do 13º no orçamento do ano seguinte"
+  ],
+  "data_needed": [
+    "Número de empregados CLT da clínica e respectivos salários",
+    "Valor já pago na primeira parcela por empregado",
+    "Saldo de caixa e recebíveis previstos (inclusive de convênios) até 20 de dezembro",
+    "Orientação da contabilidade sobre a data de pagamento quando o prazo cai em dia não útil",
+    "Valores de multa ou penalidade por atraso, não informados no dossiê"
+  ],
+  "assumptions": [
+    "A clínica ou consultório tem empregados com vínculo CLT; profissionais que atuam sozinhos sem empregados ou com prestadores sem vínculo empregatício não são afetados da mesma forma.",
+    "A clínica não antecipou o pagamento integral do 13º até 30 de novembro.",
+    "Os valores do exemplo de cálculo são hipotéticos e servem apenas para ilustrar a fórmula."
+  ],
+  "uncertainty": "low",
+  "scores": {
+    "management_impact": 3,
+    "urgency": 4,
+    "audience_relevance": 4,
+    "evidence_strength": 4,
+    "practical_utility": 3,
+    "strategic_novelty": 0
+  }
+}

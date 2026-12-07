@@ -1,0 +1,35 @@
+{
+  "no_material_opportunity": false,
+  "opportunities": [
+    {
+      "opportunity": "Planejamento antecipado de folha e de preços: a janela entre a projeção atual (cerca de R$ 1.744) e o decreto oficial permite à clínica simular o impacto do novo piso na folha e encargos de 2027 e preparar, com antecedência, eventual reajuste da tabela particular e a renegociação de valores com convênios, em vez de reagir depois da vigência em 1º de janeiro.",
+      "evidence": "Fato: a Agência Gov (EBC) informa que o crescimento do PIB de 2025 passou de 2,3% para 2,5%; a ISTOÉ Dinheiro projeta que o mínimo de 2027 pode chegar a R$ 1.744 se o INPC acumulado até novembro atingir 4,93%, e informa que o INPC de novembro será divulgado em 11 de dezembro. Interpretação: o valor ainda é projeção jornalística (o PLOA 2027 indicava R$ 1.741), mas a faixa provável já é conhecida o bastante para simulação.",
+      "beneficiaries": [
+        "Clínicas e consultórios com funcionários remunerados pelo piso nacional ou com salários atrelados ao mínimo (recepção, auxiliares, limpeza)",
+        "Gestores financeiros e contadores de clínicas"
+      ],
+      "capture_conditions": "Só gera benefício se a clínica tiver folha relevante vinculada ao mínimo e usar a simulação para decidir antes de janeiro. Pisos estaduais e convenções coletivas da categoria podem ter valores e datas próprios e devem ser conferidos; o número final depende do INPC real e do decreto.",
+      "first_step": "Montar uma planilha com dois cenários (R$ 1.741 e R$ 1.744) aplicados aos cargos atrelados ao mínimo, incluindo encargos, e atualizar com o valor oficial assim que o INPC de novembro e o decreto forem publicados.",
+      "metric": "Variação projetada do custo mensal de folha em 2027 versus 2026 e percentual do faturamento comprometido com folha antes e depois do reajuste.",
+      "horizon": "Curto prazo: até a publicação do decreto e a vigência em 1º de janeiro de 2027."
+    },
+    {
+      "opportunity": "Possível aumento modesto de poder de compra de pacientes de menor renda, relevante para clínicas populares e serviços de ticket baixo, que podem revisar oferta e comunicação para esse público em 2027.",
+      "evidence": "Fato: projeções indicam reajuste do mínimo com ganho real de cerca de 2,5% em 2027 (ISTOÉ Dinheiro; Agência Gov sobre a revisão do PIB). Hipótese: parte desse ganho real pode se converter em demanda por consultas e procedimentos particulares de baixo custo; não há evidência no dossiê que comprove esse efeito.",
+      "beneficiaries": [
+        "Clínicas populares e consultórios com público de renda próxima ao salário mínimo",
+        "Serviços com pacotes ou planos de pagamento de ticket baixo"
+      ],
+      "capture_conditions": "Depende de o ganho real se confirmar no decreto, de a inflação de serviços e alimentos não absorver o ganho e de a clínica efetivamente atender esse público. O efeito tende a ser pequeno e diluído; não deve ser tratado como aumento garantido de demanda.",
+      "first_step": "Comparar o volume de atendimentos particulares de baixo ticket nos primeiros meses de 2026 com os mesmos meses de 2027 antes de investir em ampliação de oferta.",
+      "metric": "Número de atendimentos particulares de ticket baixo e taxa de conversão de agendamentos no primeiro trimestre de 2027 versus primeiro trimestre de 2026.",
+      "horizon": "Médio prazo: primeiro semestre de 2027."
+    }
+  ],
+  "cannot_conclude": [
+    "O valor oficial do salário mínimo de 2027: depende do INPC de novembro e de decreto presidencial ainda não publicados; R$ 1.744 é projeção jornalística.",
+    "Se a revisão do PIB e o reajuste do mínimo terão efeito mensurável na demanda por serviços de saúde privados; o dossiê não traz dados sobre isso.",
+    "Impacto sobre pisos estaduais e convenções coletivas de categorias da saúde, que não foram verificados.",
+    "Reflexos sobre reajustes de planos de saúde ou tabelas de convênios: não há evidência no dossiê."
+  ]
+}

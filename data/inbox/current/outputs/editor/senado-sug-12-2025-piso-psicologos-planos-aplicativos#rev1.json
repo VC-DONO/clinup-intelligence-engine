@@ -1,0 +1,44 @@
+{
+  "headline": "Relatora na CDH do Senado dá parecer favorável a transformar em projeto de lei sugestão de piso de R$ 100 por sessão de psicologia em planos e aplicativos",
+  "what_happened": "A ficha da Sugestão nº 12/2025 no Senado registra o recebimento do relatório da senadora Ivete da Silveira na Comissão de Direitos Humanos (CDH), com voto favorável à sugestão, na forma de um projeto de lei que cria piso nacional para psicólogas(os) em atendimentos por aplicativos e planos de saúde. Segundo nota do Conselho Federal de Psicologia (CFP), a minuta prevê piso de R$ 100 por atendimento psicológico individual de até 50 minutos, proíbe descontar do piso taxas de intermediação, comissões, mensalidades ou tarifas e estabelece vigência 180 dias após a publicação da lei. Ainda segundo o CFP, o piso vale também quando o repasse é feito por clínica credenciada, exceto se a psicóloga for empregada dela. A ficha do Senado registra a matéria na pauta da 84ª Reunião da CDH (prevista para 09/12/2026, segundo a pauta consultada em 05/12/2026; a pauta pode mudar).",
+  "why_it_matters": "Trata-se de uma etapa inicial: a sugestão legislativa ainda não é projeto de lei e não cria obrigação vigente, por isso a recomendação é monitorar, e não alterar contratos agora. Interpretação: se a proposta avançar sem mudanças nesse ponto, clínicas credenciadas que repassam a psicólogas não empregadas menos de R$ 100 líquidos por sessão podem ter a margem comprimida, e modelos com comissão ou taxa abatida do repasse precisariam ser revistos. Interpretação: para psicólogas e psicólogos autônomos, o valor proposto pode ser citado como referência em negociações com operadoras e aplicativos, mas a proposta não tem efeito legal sobre essas negociações e ninguém é obrigado a aceitá-lo. Recomendação: um diagnóstico interno do valor líquido repassado ou recebido por sessão ajuda a dimensionar o tema antes de qualquer decisão.",
+  "summary": "Parecer favorável na CDH do Senado propõe converter em projeto de lei a sugestão de piso de R$ 100 por sessão de psicologia em planos e aplicativos, ainda sem obrigação vigente.",
+  "caveats": [
+    "Os detalhes da minuta (valor, 50 minutos, alcance sobre clínicas, vigência) foram confirmados apenas pela nota do CFP; o texto do relatório e da minuta no Senado não foi consultado.",
+    "O CFP, única fonte dos detalhes da minuta, é entidade que defende a proposta.",
+    "A nota do CFP menciona reajuste anual do piso pelo INPC, mas essa informação não foi confirmada por trecho verificado e por isso não consta do texto.",
+    "A página do Senado foi consultada em cópia de 05/12/2026; a tramitação pode ter avançado depois.",
+    "A sugestão legislativa ainda não é projeto de lei; depende de aprovação na CDH e, depois, de tramitação completa no Congresso. Não há obrigação vigente.",
+    "O CFP diz que a proposta 'aguarda inclusão na pauta da comissão', mas a ficha do Senado registra em 04/12/2026 a inclusão na pauta da 84ª Reunião da CDH, prevista para 09/12/2026. Provavelmente o andamento foi posterior à nota do CFP; a pauta pode mudar."
+  ],
+  "claim_sources": [
+    {
+      "claim": "Foi recebido o relatório da senadora Ivete da Silveira com voto favorável à Sugestão nº 12/2025, na forma do projeto de lei que apresenta.",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/171087"
+    },
+    {
+      "claim": "A proposta cria piso nacional para psicólogas(os) em atendimentos por aplicativos e planos de saúde.",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/171087"
+    },
+    {
+      "claim": "A minuta prevê piso de R$ 100 por atendimento psicológico individual de até 50 minutos.",
+      "url": "https://site.cfp.org.br/mobilizacao-abre-caminho-no-senado-federal-para-projeto-de-lei-que-regulamenta-atendimentos-psicologicos-em-planos-de-saude-e-aplicativos/"
+    },
+    {
+      "claim": "É proibido descontar do piso taxas de intermediação, comissões, mensalidades ou tarifas.",
+      "url": "https://site.cfp.org.br/mobilizacao-abre-caminho-no-senado-federal-para-projeto-de-lei-que-regulamenta-atendimentos-psicologicos-em-planos-de-saude-e-aplicativos/"
+    },
+    {
+      "claim": "Vigência 180 dias após a publicação da lei.",
+      "url": "https://site.cfp.org.br/mobilizacao-abre-caminho-no-senado-federal-para-projeto-de-lei-que-regulamenta-atendimentos-psicologicos-em-planos-de-saude-e-aplicativos/"
+    },
+    {
+      "claim": "O piso vale também quando o repasse é feito por clínica credenciada, exceto se a psicóloga for empregada dela.",
+      "url": "https://site.cfp.org.br/mobilizacao-abre-caminho-no-senado-federal-para-projeto-de-lei-que-regulamenta-atendimentos-psicologicos-em-planos-de-saude-e-aplicativos/"
+    },
+    {
+      "claim": "A matéria consta da pauta da 84ª Reunião da CDH.",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/171087"
+    }
+  ]
+}

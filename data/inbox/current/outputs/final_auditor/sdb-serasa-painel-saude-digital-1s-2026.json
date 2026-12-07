@@ -1,0 +1,19 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [
+    "A associação da alta de 42,7% (de 543,1 mil para 774,9 mil) à ansiedade não aparece em nenhum trecho literal das evidências; o trecho registrado só traz os números, sem dizer a que grupo de atendimentos se referem. O texto já atribui com cautela (\"associada pelas reportagens à ansiedade\").",
+    "Na ressalva 3, a menção de que \"a VIVA cita alta de 42% em diagnósticos de ansiedade\" não tem trecho literal nas evidências; consta apenas das ressalvas obrigatórias.",
+    "A ligação dos dados do 1º semestre de 2026 ao painel da SDB e da Serasa Experian (título e primeira frase) não está em trecho literal: os trechos das reportagens não citam SDB nem Serasa, e o trecho da Serasa trata só do lançamento do painel em dez/2025. A atribuição é feita às reportagens e a ressalva sobre a falta de fonte primária está presente, o que reduz o risco.",
+    "Na ressalva 4, a caracterização da SDB como \"entidade do setor de saúde digital, com interesse na expansão do segmento\" não tem trecho nas evidências; é interpretação razoável, mas não fato documentado no dossiê.",
+    "\"o principal formato de atendimento\" é uma inferência: o trecho diz apenas \"responsável por 74,2% das consultas\", sem identificar o formato. Não há erro, mas a formulação depende do contexto não registrado."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [
+    "Opcional: em what_happened, trocar \"associada pelas reportagens à ansiedade\" por formulação que deixe claro que o grupo de atendimentos não foi identificado nas evidências conferidas, ou manter a atribuição cautelosa já existente.",
+    "Opcional: na ressalva 3, retirar ou atribuir com mais cautela a menção aos 42% da VIVA, que não tem trecho literal no dossiê.",
+    "Opcional: na ressalva 4, suavizar a caracterização da SDB (por exemplo, \"a SDB representa empresas do setor de saúde digital\" só se houver trecho; caso contrário, manter apenas a limitação de representatividade da amostra)."
+  ],
+  "justification": "Todos os números centrais do texto (3.758.163 consultas, arredondado para 3,76 milhões no título; alta de 21,6%; 74,2%; intervalo de cerca de 12 para 13 dias; 543,1 mil para 774,9 mil, alta de 42,7%) e as datas (reportagens de 3/12/2026; lançamento do painel em dez/2025) batem com os trechos literais das evidências. As ressalvas materiais estão presentes: ausência da fonte primária do 1º semestre de 2026, provável origem comum das duas reportagens, números presentes só na Saúde Digital News e divergência 42% x 42,7%. Afirmações não confirmadas plenamente pelo verificador (8 para 7 minutos, 68,9%, 18 a 19 minutos, 111,5%, 3.091.533) foram corretamente retiradas do texto. Não há linguagem sensacionalista; \"salto\" aparece atribuído à VIVA. Os pontos restantes são menores e já estão atribuídos ou marcados como interpretação: a ligação à ansiedade e aos 42% da VIVA, a atribuição dos dados de 2026 ao painel SDB/Serasa e a caracterização da SDB não têm trecho literal. A recomendação ao leitor é apresentada como recomendação, com cautela. Esses pontos não mudam a decisão do leitor, por isso o resultado é pass_with_warnings."
+}

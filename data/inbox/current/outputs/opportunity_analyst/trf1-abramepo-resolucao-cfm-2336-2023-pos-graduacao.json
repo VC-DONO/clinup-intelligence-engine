@@ -1,0 +1,35 @@
+{
+  "no_material_opportunity": false,
+  "opportunities": [
+    {
+      "opportunity": "Clínicas com médicos especialistas registrados (com RQE) podem comunicar com mais clareza a especialização formal da equipe, já que médicos sem RQE que divulgam pós-graduação precisam usar a expressão \"NÃO ESPECIALISTA\". Interpretação: a regra, agora mantida em segunda instância, tende a tornar mais visível para o paciente a diferença entre especialista com RQE e pós-graduado. Não há garantia de ganho de pacientes.",
+      "evidence": "Fato (CFM, 2026-12-01): a 7ª Turma do TRF1 negou, por unanimidade, a apelação da Abramepo e manteve dispositivos da Resolução CFM nº 2.336/2023, incluindo a exigência da expressão \"NÃO ESPECIALISTA\" e a vedação à publicidade, por esses profissionais, de atuação relacionada a sistemas orgânicos. Fonte única é o próprio CFM, parte no processo.",
+      "beneficiaries": [
+        "Clínicas e consultórios médicos com especialistas que têm RQE",
+        "Pacientes, pela informação mais clara sobre qualificação"
+      ],
+      "capture_conditions": "Só vale se a comunicação da clínica obedecer integralmente às regras de publicidade médica do CFM (sem promessa de resultado, sem comparação depreciativa com colegas). O benefício depende de o paciente perceber a diferença e de a decisão não ser revertida em recurso, cuja existência não foi informada.",
+      "first_step": "Listar os médicos do corpo clínico e conferir quais têm RQE registrado no CRM. Em seguida, revisar site, perfis em redes sociais e materiais para que o RQE apareça corretamente junto à especialidade.",
+      "metric": "Percentual de peças de divulgação da clínica revisadas e conformes; número de profissionais com RQE corretamente informado nos canais da clínica.",
+      "horizon": "Curto prazo (0 a 3 meses) para a revisão; efeito sobre percepção do paciente é incerto e de médio prazo."
+    },
+    {
+      "opportunity": "Menor risco jurídico e de ética na publicidade: com a legalidade da norma mantida em segunda instância, clínicas que empregam ou cedem espaço a médicos pós-graduados sem RQE ganham uma referência mais estável para padronizar seus materiais e reduzir a chance de processos ético-profissionais ligados a anúncios irregulares.",
+      "evidence": "Fato (CFM, 2026-12-01): segundo o CFM, a decisão afirma que a norma não restringe o exercício da medicina e reforça a competência do CFM para regulamentar a publicidade médica. Interpretação: a regra segue em vigor e deve ser seguida; o acórdão e o número do processo não foram localizados.",
+      "beneficiaries": [
+        "Clínicas multiprofissionais e de médicos com pós-graduação sem RQE",
+        "Gestores responsáveis pelo marketing de clínicas médicas"
+      ],
+      "capture_conditions": "Depende de a clínica adequar de fato os materiais (uso da expressão \"NÃO ESPECIALISTA\" e retirada de menções a atuação em sistemas orgânicos, órgãos ou doenças específicas por médicos sem RQE). A redução de risco é potencial e não elimina a responsabilidade individual de cada médico perante o CRM.",
+      "first_step": "Fazer um levantamento dos anúncios, bio de redes sociais, site e placas que citem pós-graduação de médicos sem RQE e ajustar conforme a Resolução CFM nº 2.336/2023, com apoio jurídico se houver dúvida.",
+      "metric": "Número de peças irregulares identificadas e corrigidas; ocorrência de notificações ou denúncias ao CRM relacionadas à publicidade da clínica.",
+      "horizon": "Curto prazo (0 a 3 meses)."
+    }
+  ],
+  "cannot_conclude": [
+    "Não é possível concluir se a decisão é definitiva: o acórdão, o número do processo, o relator e a existência de recurso a tribunais superiores não foram informados.",
+    "A única fonte é o comunicado do CFM, parte interessada; não há confirmação independente do teor exato da decisão.",
+    "Não há dados que permitam estimar impacto em captação de pacientes ou faturamento de clínicas com especialistas com RQE.",
+    "A norma trata de médicos; não se pode concluir efeito direto sobre dentistas, psicólogos ou nutricionistas, regidos por seus próprios conselhos."
+  ]
+}

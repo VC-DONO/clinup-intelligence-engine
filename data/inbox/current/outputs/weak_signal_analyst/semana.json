@@ -1,0 +1,37 @@
+{
+  "material_signal_found": true,
+  "hypotheses": [
+    {
+      "hypothesis": "Hipótese (não tendência comprovada): o atendimento psicológico prestado por profissionais pessoa física por meio de plataformas digitais e planos de saúde pode estar entrando num período de maior atenção regulatória e econômica, combinando três frentes distintas observadas na semana: (1) a mudança de enquadramento tributário da pessoa física com atividade econômica, sobre a qual o CFP orientou a categoria (inscrição no CNPJ com efeitos a partir de 1º/01/2027, segundo o CFP); (2) o avanço no Senado da Sugestão nº 12/2025, com relatório favorável a um projeto de lei de piso de R$ 100 por sessão em aplicativos e planos, segundo a ficha do Senado e o CFP; e (3) reportagens que, com base em painel da SDB e Serasa Experian, apontam alta de 21,6% nas consultas de saúde digital no 1º semestre de 2026 e associam um grupo de atendimentos com alta de 42,7% à ansiedade, números ainda não confirmados no painel oficial. Para donos de clínicas e consultórios com psicólogos credenciados ou que atuam em plataformas, a combinação pode afetar custo de repasse e organização fiscal dos profissionais a partir de 2027. Trata-se de convergência temática, sem relação causal demonstrada entre os eventos.",
+      "component_event_ids": [
+        "rfb-cnpj-pessoa-fisica-pfae-reforma-tributaria-2027",
+        "senado-sug-12-2025-piso-psicologos-planos-aplicativos",
+        "sdb-serasa-painel-saude-digital-1s-2026"
+      ],
+      "contrary_evidence": [
+        "A Sugestão nº 12/2025 ainda está em fase de parecer de relatora; não há projeto de lei aprovado, e a própria ficha do Senado indica que a pauta pode mudar.",
+        "A inscrição de pessoa física no CNPJ decorre da reforma tributária e vale para todas as pessoas físicas com atividade econômica, não sendo específica da psicologia nem do atendimento por plataformas.",
+        "Os números de crescimento da saúde digital vêm de reportagens e não foram confirmados no comunicado ou no painel oficial com os dados do 1º semestre de 2026; não há recorte por especialidade confirmado.",
+        "Dois dos três eventos têm o CFP como fonte ou intermediário, o que pode refletir a agenda de comunicação do conselho mais do que uma convergência independente de mercado."
+      ],
+      "alternative_explanations": [
+        "Coincidência de calendário: o fim de ano concentra regulamentações da reforma tributária com efeitos em 1º/01/2027 e pautas legislativas de encerramento de sessão, independentemente de qualquer movimento do setor de psicologia.",
+        "A visibilidade dos temas pode refletir atuação institucional do CFP junto à categoria, e não uma mudança real nas condições de mercado.",
+        "O crescimento da saúde digital pode ser continuidade de tendência já existente, sem ligação com a discussão de remuneração ou com o novo enquadramento tributário."
+      ],
+      "confidence": "low",
+      "indicators_to_monitor": [
+        "Votação do relatório da Sugestão nº 12/2025 na comissão do Senado e eventual conversão formal em projeto de lei, com sua tramitação.",
+        "Manifestações de operadoras de planos de saúde e plataformas de atendimento psicológico sobre o piso proposto.",
+        "Publicação oficial pela SDB/Serasa Experian dos dados do 1º semestre de 2026, com eventual recorte por especialidade.",
+        "Novas orientações da Receita Federal, do Comitê Gestor do IBS ou de conselhos profissionais sobre a inscrição de pessoa física no CNPJ para profissionais de saúde autônomos.",
+        "Iniciativas semelhantes de piso por atendimento para outras categorias de saúde em plataformas ou planos."
+      ],
+      "invalidating_conditions": [
+        "Arquivamento ou rejeição da Sugestão nº 12/2025, ou ausência de avanço na tramitação nos próximos meses.",
+        "Dados oficiais da SDB/Serasa Experian que não confirmem o crescimento reportado ou que mostrem estabilidade nos atendimentos ligados à saúde mental.",
+        "Orientação oficial indicando que a nova inscrição de pessoa física no CNPJ não altera, na prática, a forma de atuação e de tributação de profissionais de saúde autônomos em 2027."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "status": "verified",
+  "published_at_confirmed": "2026-12-03T15:31:40+00:00",
+  "date_basis": "Metadados da própria página do HIPAA Journal indicam publicação em 2026-12-03T15:31:40+00:00 (atualizada em 2026-12-04T15:21:30+00:00). Comunicado da LifeStance via PR Newswire (republicado no Finviz) datado de 3 de dezembro de 2026, e matéria independente do GovInfoSecurity também de 3 de dezembro de 2026. Dentro da janela de 168 horas.",
+  "updated_at_claimed": "2026-12-04T15:21:30+00:00",
+  "substantive_update": null,
+  "event_title": "LifeStance Health (EUA) investiga vazamento de dados de pacientes via fornecedor terceirizado de marketing; grupo Redwire alega mais de 2 milhões de registros",
+  "canonical_event_key": "lifestance-health-vazamento-fornecedor-redwire-2026",
+  "official_document_id": null,
+  "regulatory_stage": null,
+  "is_regulatory": false,
+  "central_claims": [
+    {
+      "text": "A LifeStance Health, rede de saúde mental com atuação em 35 estados dos EUA, investiga incidente em que um terceiro não autorizado acessou dados por meio de um fornecedor terceirizado de marketing/engajamento de pacientes.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.hipaajournal.com/lifestance-health-investigating-cyberattack-data-breach/",
+        "https://finviz.com/news/429812/lifestance-health-group-statement-on-cybersecurity-incident",
+        "https://www.govinfosecurity.com/mental-health-firm-third-party-hack-affects-patients-staff-a-33597"
+      ]
+    },
+    {
+      "text": "Segundo a empresa, o fornecedor não recebia números de seguridade social, números de apólice de convênio nem dados financeiros, e não tinha acesso ao prontuário eletrônico.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.hipaajournal.com/lifestance-health-investigating-cyberattack-data-breach/"
+      ]
+    },
+    {
+      "text": "O grupo Redwire alega ter roubado e publicado mais de 2 milhões de registros de pacientes (cerca de 2,1 milhões).",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.hipaajournal.com/lifestance-health-investigating-cyberattack-data-breach/",
+        "https://www.govinfosecurity.com/mental-health-firm-third-party-hack-affects-patients-staff-a-33597"
+      ]
+    },
+    {
+      "text": "Troy Hunt (Have I Been Pwned) encontrou cerca de 1,7 milhão de e-mails únicos no material vazado.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.hipaajournal.com/lifestance-health-investigating-cyberattack-data-breach/"
+      ]
+    },
+    {
+      "text": "A empresa orientou pacientes a não clicar em links de mensagens suspeitas ou não solicitadas.",
+      "materiality": "low",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://www.hipaajournal.com/lifestance-health-investigating-cyberattack-data-breach/"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://www.hipaajournal.com/lifestance-health-investigating-cyberattack-data-breach/",
+      "source_name": "The HIPAA Journal",
+      "source_type": "secondary",
+      "published_at": "2026-12-03T15:31:40+00:00",
+      "excerpt": "The investigation indicates that an unauthorized individual accessed data through a third-party marketing vendor.",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "hipaajournal"
+    },
+    {
+      "url": "https://www.hipaajournal.com/lifestance-health-investigating-cyberattack-data-breach/",
+      "source_name": "The HIPAA Journal",
+      "source_type": "secondary",
+      "published_at": "2026-12-03T15:31:40+00:00",
+      "excerpt": "LifeStance Health said the vendor was not provided with Social Security numbers",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "hipaajournal"
+    },
+    {
+      "url": "https://www.hipaajournal.com/lifestance-health-investigating-cyberattack-data-breach/",
+      "source_name": "The HIPAA Journal",
+      "source_type": "secondary",
+      "published_at": "2026-12-03T15:31:40+00:00",
+      "excerpt": "Hunt’s analysis only found 1.7 million unique email addresses.",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "hipaajournal"
+    },
+    {
+      "url": "https://www.hipaajournal.com/lifestance-health-investigating-cyberattack-data-breach/",
+      "source_name": "The HIPAA Journal",
+      "source_type": "secondary",
+      "published_at": "2026-12-03T15:31:40+00:00",
+      "excerpt": "a provider of telehealth and in-person mental and behavioral health services in 35 U.S. states",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "hipaajournal"
+    },
+    {
+      "url": "https://finviz.com/news/429812/lifestance-health-group-statement-on-cybersecurity-incident",
+      "source_name": "LifeStance Health Group (comunicado via PR Newswire, republicado no Finviz)",
+      "source_type": "republication",
+      "published_at": "2026-12-03",
+      "excerpt": "one of its third-party vendors experienced a cybersecurity incident",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "lifestance-comunicado"
+    },
+    {
+      "url": "https://www.govinfosecurity.com/mental-health-firm-third-party-hack-affects-patients-staff-a-33597",
+      "source_name": "GovInfoSecurity",
+      "source_type": "secondary",
+      "published_at": "2026-12-03",
+      "excerpt": "RedWire, a new threat actor group, claimed on Tuesday on its darkweb site to have published stolen records",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "govinfosecurity"
+    },
+    {
+      "url": "https://www.govinfosecurity.com/mental-health-firm-third-party-hack-affects-patients-staff-a-33597",
+      "source_name": "GovInfoSecurity",
+      "source_type": "secondary",
+      "published_at": "2026-12-03",
+      "excerpt": "a data theft involving patient, staff and contractor information",
+      "locator": null,
+      "supports_or_contradicts": "context",
+      "independence_group": "govinfosecurity"
+    }
+  ],
+  "unresolved_conflicts": [
+    "Número de registros: o grupo Redwire alega cerca de 2,1 milhões de registros de pacientes; a análise de Troy Hunt encontrou 1,7 milhão de e-mails únicos; a LifeStance não confirmou o total de pessoas afetadas.",
+    "Natureza do fornecedor: o HIPAA Journal e o GovInfoSecurity falam em fornecedor de marketing; o aviso da LifeStance, segundo o GovInfoSecurity, descreve um fornecedor de engajamento de pacientes (patient engagement vendor)."
+  ],
+  "limitations": [
+    "O aviso original da LifeStance no próprio site não foi aberto; o comunicado foi acessado via republicação do PR Newswire no Finviz, que não detalha os tipos de dado nem orienta sobre links.",
+    "A orientação de não clicar em links e a ausência de acesso ao prontuário eletrônico foram confirmadas só no HIPAA Journal (atribuídas ao aviso da empresa).",
+    "O GovInfoSecurity indica que dados de funcionários e prestadores também foram afetados, ponto ausente do resumo do pesquisador.",
+    "A página do HIPAA Journal não pôde ser baixada diretamente por linha de comando (bloqueio de proxy); o conteúdo foi lido via WebFetch."
+  ],
+  "relevant_to_audience": false,
+  "relevance_note": "Fato verificado, mas trata-se de incidente numa rede de saúde mental dos EUA, regido pela HIPAA, sem mecanismo direto (custo, obrigação, prazo ou risco operacional) para clínicas e consultórios no Brasil. Serve no máximo como exemplo genérico do risco de compartilhar dados de pacientes com fornecedores de marketing (tema LGPD), sem fato novo aplicável ao público.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "A matéria do HIPAA Journal foi aberta e tem data de publicação de 03/12/2026, dentro da janela. Os fatos centrais (incidente via fornecedor terceirizado, alegação do Redwire de mais de 2 milhões de registros, 1,7 milhão de e-mails únicos segundo Troy Hunt, dados que o fornecedor não recebia) constam da página e foram corroborados pelo comunicado oficial da LifeStance (via PR Newswire) e pela cobertura independente do GovInfoSecurity. O total de afetados é uma alegação dos criminosos, não confirmada pela empresa. Status verificado, mas relevância baixa para gestores de clínicas brasileiras por falta de mecanismo direto."
+}

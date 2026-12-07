@@ -1,0 +1,48 @@
+{
+  "headline": "Consultas de saúde digital somam 3,76 milhões no 1º semestre de 2026, alta de 21,6%, segundo reportagens sobre painel da SDB e Serasa Experian",
+  "what_happened": "Segundo reportagens publicadas em 3 de dezembro de 2026 pela Saúde Digital News e pela VIVA, o Painel de Indicadores da Saúde Digital, mantido pela Saúde Digital Brasil (SDB) com a Serasa Experian, registrou 3.758.163 consultas de saúde digital entre janeiro e junho de 2026, alta de 21,6% em relação ao mesmo período do ano anterior. O vídeo respondeu por 74,2% das consultas, e o intervalo médio entre o agendamento e a consulta passou de cerca de 12 para 13 dias. A Saúde Digital News informa ainda que os atendimentos por transtornos ansiosos subiram de 543,1 mil para 774,9 mil (alta de 42,7%) e que Endocrinologia e Metabologia cresceu 111,5%. Os números não foram confirmados na fonte primária da SDB e da Serasa Experian.",
+  "why_it_matters": "Interpretação: os dados indicam demanda digital crescente no agregado do mercado, sobretudo em saúde mental e endocrinologia, mas não mostram se esse crescimento substitui consultas presenciais nem quanto chega a consultórios e clínicas independentes. Para o gestor, a recomendação é avaliar, sem pressa, se retornos e consultas de acompanhamento podem ser oferecidos por vídeo como canal complementar, começando por um piloto de baixo custo. Antes de ampliar a teleconsulta, vale revisar plataforma, termo de consentimento, registro em prontuário e controles de acesso, conforme a LGPD e as normas do conselho profissional. Os indicadores do painel podem servir como referência de comparação para a operação da clínica, não como meta, e convém confirmá-los na fonte oficial antes de decisões de investimento.",
+  "summary": "Reportagens apontam 3.758.163 consultas de saúde digital no 1º semestre de 2026 (alta de 21,6%), um sinal para clínicas avaliarem a teleconsulta como canal complementar, com dados ainda não confirmados na fonte primária.",
+  "caveats": [
+    "Não foi localizado nem aberto o comunicado primário da SDB/Serasa Experian ou o painel com os dados do 1º semestre de 2026; a página da Serasa acessada é o lançamento do painel de dez/2025, com dados de 2020 a 2025.",
+    "A Saúde Digital News e a VIVA provavelmente se baseiam no mesmo release; a confirmação não é totalmente independente.",
+    "A página do Futuro da Saúde sobre o tema não carregou (erro do site).",
+    "Na VIVA não aparecem o número exato 3.758.163, o intervalo de 13 dias nem o percentual de 42,7%; esses dados dependem apenas da Saúde Digital News.",
+    "Parcialmente confirmado: Foram registradas 3.758.163 consultas de saúde digital no 1º semestre de 2026, alta de 21,6% sobre as 3.091.533 do 1º semestre de 2025, segundo o Painel de Indicadores da SDB com a Serasa Experian.",
+    "Parcialmente confirmado: A espera média na fila de pronto atendimento virtual caiu de 8 para 7 minutos; o intervalo entre agendamento e consulta passou de cerca de 12 para 13 dias.",
+    "Parcialmente confirmado: O vídeo respondeu por 74,2% dos atendimentos no 1º semestre de 2026 (ante 68,9%) e a duração média das consultas ficou entre 18 e 19 minutos.",
+    "Parcialmente confirmado: Endocrinologia e Metabologia cresceu 111,5% e atendimentos por transtornos ansiosos (F41) subiram 42,7% (de 543,1 mil para 774,9 mil).",
+    "A VIVA cita alta de 42% nos diagnósticos de ansiedade, enquanto a Saúde Digital News informa 42,7%; provável arredondamento, não resolvido sem a fonte primária.",
+    "Não é possível concluir se o crescimento representa substituição de consultas presenciais ou demanda nova, nem quanto dele alcança consultórios e clínicas independentes; o painel parece refletir empresas associadas à SDB."
+  ],
+  "claim_sources": [
+    {
+      "claim": "Foram 3.758.163 consultas de saúde digital entre janeiro e junho de 2026.",
+      "url": "https://saudedigitalnews.com.br/03/12/2026/consultas-de-saude-digital-crescem-e-ultrapassam-37-milhoes-de-atendimentos-no-primeiro-semestre-de-2026-revela-pesquisa-da-sdb-e-serasa-experian/"
+    },
+    {
+      "claim": "O volume representa alta de 21,6% em relação ao mesmo período do ano anterior.",
+      "url": "https://viva.com.br/saude-e-bem-estar/consultas-online-crescem-216-e-chegam-a-37-milhoes-no-brasil-em-2026.html"
+    },
+    {
+      "claim": "O vídeo respondeu por 74,2% das consultas.",
+      "url": "https://viva.com.br/saude-e-bem-estar/consultas-online-crescem-216-e-chegam-a-37-milhoes-no-brasil-em-2026.html"
+    },
+    {
+      "claim": "O intervalo médio entre o agendamento e a consulta passou de cerca de 12 para 13 dias.",
+      "url": "https://saudedigitalnews.com.br/03/12/2026/consultas-de-saude-digital-crescem-e-ultrapassam-37-milhoes-de-atendimentos-no-primeiro-semestre-de-2026-revela-pesquisa-da-sdb-e-serasa-experian/"
+    },
+    {
+      "claim": "Os atendimentos por transtornos ansiosos passaram de 543,1 mil para 774,9 mil, alta de 42,7%.",
+      "url": "https://saudedigitalnews.com.br/03/12/2026/consultas-de-saude-digital-crescem-e-ultrapassam-37-milhoes-de-atendimentos-no-primeiro-semestre-de-2026-revela-pesquisa-da-sdb-e-serasa-experian/"
+    },
+    {
+      "claim": "Endocrinologia e Metabologia cresceu 111,5% nos atendimentos digitais.",
+      "url": "https://saudedigitalnews.com.br/03/12/2026/consultas-de-saude-digital-crescem-e-ultrapassam-37-milhoes-de-atendimentos-no-primeiro-semestre-de-2026-revela-pesquisa-da-sdb-e-serasa-experian/"
+    },
+    {
+      "claim": "A SDB e a Serasa Experian mantêm o Painel de Indicadores da Saúde Digital.",
+      "url": "https://www.serasaexperian.com.br/sala-de-imprensa/institucional/brasil-ganha-primeiro-painel-publico-de-indicadores-da-saude-digital-com-parceria-inedita-entre-saude-digital-brasil-sdb-e-serasa-experian/"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "headline": "Leve Saúde anuncia clínica própria no Recreio dos Bandeirantes (RJ), com inauguração prevista para 14 de dezembro",
+  "what_happened": "A operadora Leve Saúde inaugura, em 14 de dezembro, uma clínica própria no Recreio dos Bandeirantes, no Rio de Janeiro, segundo matérias do Diário do Rio e da Medicina S/A. O investimento informado é de R$ 4 milhões, e a unidade terá 18 salas de atendimento e mais de 20 especialidades médicas. Com a inauguração, a operadora passa a contar com 15 clínicas próprias no estado do Rio de Janeiro. A Leve Saúde também prepara a abertura de uma clínica em São Gonçalo (RJ), prevista para janeiro.",
+  "why_it_matters": "Interpretação: a expansão da rede própria pode reduzir encaminhamentos de beneficiários da operadora para clínicas e consultórios credenciados na região e aumentar o poder de negociação da operadora com a rede credenciada. O efeito tende a ser local e restrito a clínicas credenciadas à Leve Saúde na Zona Oeste/Sudoeste do Rio e em São Gonçalo, nas especialidades que coincidirem com as da nova unidade. Recomendação: monitorar; para clínicas expostas, medir a participação da operadora no faturamento, registrar a linha de base de atendimentos antes da inauguração prevista para 14 de dezembro e revisar o contrato de credenciamento. Há também a hipótese, não confirmada, de espaço para prestadores complementares em serviços que a unidade própria não ofereça.",
+  "summary": "A Leve Saúde anunciou clínica própria no Recreio dos Bandeirantes (RJ), com inauguração prevista para 14 de dezembro, o que pede monitoramento por clínicas credenciadas à operadora na região.",
+  "caveats": [
+    "Não foi localizado comunicado oficial da Leve Saúde; as duas matérias parecem derivar do mesmo release da empresa, o que limita a independência entre elas.",
+    "O fato foi divulgado primeiro em 27/11/2026 (Diário do Rio), antes do início da janela; a publicação candidata (01/12/2026) está dentro da janela, mas é cobertura posterior.",
+    "A inauguração está prevista para 14/12/2026, data futura em relação a T0; a abertura em si não pôde ser confirmada.",
+    "Localização descrita de forma diferente: Medicina S/A diz 'Zona Oeste' e Diário do Rio diz 'Zona Sudoeste'; ambas se referem ao Recreio dos Bandeirantes, sem impacto material.",
+    "As fontes não informam quais especialidades serão oferecidas, o tamanho da carteira da operadora na região nem se haverá direcionamento de beneficiários para a rede própria; os impactos descritos são interpretação e hipótese."
+  ],
+  "claim_sources": [
+    {
+      "claim": "A Leve Saúde inaugura em 14 de dezembro uma clínica própria no Recreio dos Bandeirantes, no Rio de Janeiro.",
+      "url": "https://medicinasa.com.br/?p=175337"
+    },
+    {
+      "claim": "A Leve Saúde inaugura em 14 de dezembro uma clínica própria no Recreio dos Bandeirantes, no Rio de Janeiro.",
+      "url": "https://diariodorio.com/saude/2026/11/27/nova-clinica-da-leve-saude-sera-inaugurada-no-recreio-em-dezembro-sao-goncalo-tera-unidade-em-janeiro.html"
+    },
+    {
+      "claim": "O investimento informado é de R$ 4 milhões.",
+      "url": "https://medicinasa.com.br/?p=175337"
+    },
+    {
+      "claim": "A unidade terá 18 salas de atendimento e mais de 20 especialidades médicas, com investimento de R$ 4 milhões.",
+      "url": "https://diariodorio.com/saude/2026/11/27/nova-clinica-da-leve-saude-sera-inaugurada-no-recreio-em-dezembro-sao-goncalo-tera-unidade-em-janeiro.html"
+    },
+    {
+      "claim": "Com a inauguração, a operadora passa a contar com 15 clínicas próprias no estado do Rio de Janeiro.",
+      "url": "https://medicinasa.com.br/?p=175337"
+    },
+    {
+      "claim": "A Leve Saúde prepara a abertura de uma clínica em São Gonçalo (RJ), prevista para janeiro.",
+      "url": "https://medicinasa.com.br/?p=175337"
+    },
+    {
+      "claim": "A Leve Saúde prepara a abertura de uma clínica em São Gonçalo (RJ), prevista para janeiro.",
+      "url": "https://diariodorio.com/saude/2026/11/27/nova-clinica-da-leve-saude-sera-inaugurada-no-recreio-em-dezembro-sao-goncalo-tera-unidade-em-janeiro.html"
+    }
+  ]
+}

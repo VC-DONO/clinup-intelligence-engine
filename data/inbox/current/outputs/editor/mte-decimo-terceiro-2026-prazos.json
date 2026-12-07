@@ -1,0 +1,35 @@
+{
+  "headline": "MTE reforça prazo: segunda parcela do 13º salário deve ser paga até 20 de dezembro",
+  "what_happened": "Em 2 de dezembro de 2026, o Ministério do Trabalho e Emprego (MTE) publicou orientação sobre o 13º salário. Segundo o MTE, a primeira parcela deve ser paga entre fevereiro e novembro, com prazo máximo até 30 de novembro, e a segunda parcela deve ser paga até 20 de dezembro, correspondendo ao valor restante. O empregador também pode antecipar o pagamento integral até 30 de novembro. A Inspeção do Trabalho fiscaliza o pagamento e o cumprimento dos prazos, e o MTE mantém canal de denúncia.",
+  "why_it_matters": "Não há regra nova, mas o prazo é legal, está próximo e é fiscalizado. Para clínicas e consultórios com empregados CLT que não quitaram o 13º integral até 30 de novembro, a recomendação é confirmar com a contabilidade a data de pagamento da segunda parcela, conferir a base de cálculo e verificar se o caixa cobre o valor. Como 20 de dezembro de 2026 cai em um domingo e não há orientação verificada sobre antecipação nesse caso, vale definir a data com a contabilidade. Para os próximos anos, provisionar o 13º mensalmente reduz a concentração de saída de caixa em dezembro.",
+  "summary": "O MTE reafirmou que a segunda parcela do 13º salário deve ser paga até 20 de dezembro, e clínicas com empregados CLT devem confirmar a data de pagamento e o caixa com a contabilidade.",
+  "caveats": [
+    "A página do MTE é uma orientação de rotina sobre regra vigente desde 1965; não há norma nova.",
+    "O texto da Lei 4.749/1965 foi lido no Planalto, mas a ferramenta só devolveu trechos curtos; o prazo de 20 de dezembro (art. 1º) foi confirmado por resumo da ferramenta, não por trecho literal registrado.",
+    "Não foi buscada cobertura de imprensa independente por se tratar de regra legal consolidada, com fonte primária disponível.",
+    "A orientação não informa valores de multa ou penalidade por atraso, por isso não é possível estimar o custo do descumprimento.",
+    "Em 2026, 20 de dezembro cai em um domingo; não há orientação verificada sobre antecipar o pagamento quando o prazo cai em dia não útil."
+  ],
+  "claim_sources": [
+    {
+      "claim": "A primeira parcela do 13º deve ser paga entre fevereiro e novembro, com prazo máximo até 30 de novembro.",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/decimo-terceiro-salario-saiba-quem-tem-direito-como-calcular-e-quando-receber"
+    },
+    {
+      "claim": "A segunda parcela deve ser paga até 20 de dezembro e corresponde ao valor restante.",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/decimo-terceiro-salario-saiba-quem-tem-direito-como-calcular-e-quando-receber"
+    },
+    {
+      "claim": "O empregador pode antecipar o pagamento integral do 13º até 30 de novembro.",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/decimo-terceiro-salario-saiba-quem-tem-direito-como-calcular-e-quando-receber"
+    },
+    {
+      "claim": "A Inspeção do Trabalho fiscaliza o pagamento e o cumprimento dos prazos.",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/decimo-terceiro-salario-saiba-quem-tem-direito-como-calcular-e-quando-receber"
+    },
+    {
+      "claim": "O adiantamento do 13º é pago entre fevereiro e novembro, conforme a Lei 4.749/1965.",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/L4749.htm"
+    }
+  ]
+}

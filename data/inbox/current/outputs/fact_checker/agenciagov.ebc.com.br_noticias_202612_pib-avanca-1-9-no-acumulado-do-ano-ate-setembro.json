@@ -1,0 +1,142 @@
+{
+  "status": "verified",
+  "published_at_confirmed": "2026-12-02T09:47:30-03:00",
+  "date_basis": "Metadados da própria página da Agência Gov indicam criação em 2026-12-02T09:47:30-03:00 (linha de autoria exibe 02/12/2026 09:49), dentro da janela. Há modificação nos metadados às 12:41 do mesmo dia, sem nota de atualização no corpo. A divulgação do IBGE e as matérias independentes (IstoÉ Dinheiro, 02/12/2026 9h52; Folha PE/Agência Brasil, 02/12/2026 9h23) confirmam a mesma data.",
+  "updated_at_claimed": "2026-12-02T12:41:15-03:00",
+  "substantive_update": null,
+  "event_title": "IBGE divulga PIB do 3º trimestre de 2026: queda de 0,4% frente ao trimestre anterior e alta de 1,9% no acumulado do ano",
+  "canonical_event_key": "ibge-pib-3tri-2026",
+  "official_document_id": "IBGE - Contas Nacionais Trimestrais, 3º trimestre de 2026",
+  "regulatory_stage": null,
+  "is_regulatory": false,
+  "central_claims": [
+    {
+      "text": "O PIB acumulou alta de 1,9% no ano até setembro de 2026.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://agenciagov.ebc.com.br/noticias/202612/pib-avanca-1-9-no-acumulado-do-ano-ate-setembro",
+        "https://istoedinheiro.com.br/pib-brasil-terceiro-trimestre-2026-queda"
+      ]
+    },
+    {
+      "text": "O PIB recuou 0,4% no 3º trimestre de 2026 frente ao 2º trimestre, na série com ajuste sazonal, primeira queda desde 2021.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://agenciagov.ebc.com.br/noticias/202612/pib-avanca-1-9-no-acumulado-do-ano-ate-setembro",
+        "https://istoedinheiro.com.br/pib-brasil-terceiro-trimestre-2026-queda",
+        "https://www.folhape.com.br/economia/economia-brasileira-recua-04-no-terceiro-trimestre-mostra-ibge/527379/"
+      ]
+    },
+    {
+      "text": "Os Serviços recuaram 0,4% no trimestre, primeira queda do setor nessa comparação desde o 2º trimestre de 2020; a Indústria cresceu 1,0%.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://agenciagov.ebc.com.br/noticias/202612/pib-avanca-1-9-no-acumulado-do-ano-ate-setembro",
+        "https://istoedinheiro.com.br/pib-brasil-terceiro-trimestre-2026-queda"
+      ]
+    },
+    {
+      "text": "O consumo das famílias caiu 0,1% frente ao trimestre anterior.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://agenciagov.ebc.com.br/noticias/202612/pib-avanca-1-9-no-acumulado-do-ano-ate-setembro",
+        "https://istoedinheiro.com.br/pib-brasil-terceiro-trimestre-2026-queda"
+      ]
+    },
+    {
+      "text": "Na comparação com o 3º trimestre de 2025, o PIB cresceu 1,1%.",
+      "materiality": "low",
+      "status": "supported",
+      "evidence_urls": [
+        "https://agenciagov.ebc.com.br/noticias/202612/pib-avanca-1-9-no-acumulado-do-ano-ate-setembro",
+        "https://istoedinheiro.com.br/pib-brasil-terceiro-trimestre-2026-queda"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/pib-avanca-1-9-no-acumulado-do-ano-ate-setembro",
+      "source_name": "Agência Gov (EBC)",
+      "source_type": "secondary",
+      "published_at": "2026-12-02T09:47:30-03:00",
+      "excerpt": "O Produto Interno Bruto (PIB) do país avançou 1,9% no acumulado do ano até setembro.",
+      "locator": "primeiro parágrafo",
+      "supports_or_contradicts": "supports",
+      "independence_group": "ebc"
+    },
+    {
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/pib-avanca-1-9-no-acumulado-do-ano-ate-setembro",
+      "source_name": "Agência Gov (EBC)",
+      "source_type": "secondary",
+      "published_at": "2026-12-02T09:47:30-03:00",
+      "excerpt": "os Serviços recuaram 0,4%, a primeira queda do setor nessa comparação desde o segundo trimestre de 2020",
+      "locator": "corpo da matéria",
+      "supports_or_contradicts": "supports",
+      "independence_group": "ebc"
+    },
+    {
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/pib-avanca-1-9-no-acumulado-do-ano-ate-setembro",
+      "source_name": "Agência Gov (EBC)",
+      "source_type": "secondary",
+      "published_at": "2026-12-02T09:47:30-03:00",
+      "excerpt": "Na comparação com o terceiro trimestre de 2025, o PIB cresceu 1,1%, a vigésima terceira alta seguida.",
+      "locator": "corpo da matéria",
+      "supports_or_contradicts": "supports",
+      "independence_group": "ebc"
+    },
+    {
+      "url": "https://istoedinheiro.com.br/pib-brasil-terceiro-trimestre-2026-queda",
+      "source_name": "IstoÉ Dinheiro",
+      "source_type": "secondary",
+      "published_at": "2026-12-02T09:52:00-03:00",
+      "excerpt": "O PIB do Brasil recuou 0,4% no terceiro trimestre de 2026 em relação aos três meses anteriores, na série com ajuste sazonal.",
+      "locator": "primeiro parágrafo",
+      "supports_or_contradicts": "supports",
+      "independence_group": "istoe-dinheiro"
+    },
+    {
+      "url": "https://istoedinheiro.com.br/pib-brasil-terceiro-trimestre-2026-queda",
+      "source_name": "IstoÉ Dinheiro",
+      "source_type": "secondary",
+      "published_at": "2026-12-02T09:52:00-03:00",
+      "excerpt": "Pela ótica da despesa, o consumo das famílias caiu 0,1% em relação ao segundo trimestre.",
+      "locator": "corpo da matéria",
+      "supports_or_contradicts": "supports",
+      "independence_group": "istoe-dinheiro"
+    },
+    {
+      "url": "https://istoedinheiro.com.br/pib-brasil-terceiro-trimestre-2026-queda",
+      "source_name": "IstoÉ Dinheiro",
+      "source_type": "secondary",
+      "published_at": "2026-12-02T09:52:00-03:00",
+      "excerpt": "De janeiro a setembro, o PIB acumulou crescimento de 1,9%.",
+      "locator": "corpo da matéria",
+      "supports_or_contradicts": "supports",
+      "independence_group": "istoe-dinheiro"
+    },
+    {
+      "url": "https://www.folhape.com.br/economia/economia-brasileira-recua-04-no-terceiro-trimestre-mostra-ibge/527379/",
+      "source_name": "Folha de Pernambuco (texto da Agência Brasil)",
+      "source_type": "republication",
+      "published_at": "2026-12-02T09:23:00-03:00",
+      "excerpt": "A economia brasileira recua 0,4% no terceiro trimestre de 2026 na comparação com o trimestre anterior.",
+      "locator": "primeiro parágrafo",
+      "supports_or_contradicts": "supports",
+      "independence_group": "ebc"
+    }
+  ],
+  "unresolved_conflicts": [],
+  "limitations": [
+    "As páginas primárias do IBGE (release 48823 e notícia 48824 da Agência de Notícias IBGE) foram localizadas, mas não puderam ser abertas (erro do site); a confirmação apoia-se na Agência Gov e em fonte jornalística independente (IstoÉ Dinheiro).",
+    "A matéria da Folha PE é republicação da Agência Brasil (EBC), mesma origem institucional da Agência Gov, e não conta como confirmação independente.",
+    "Folha PE cita alta de 2% no acumulado de quatro trimestres; é outra métrica (12 meses), não conflita com 1,9% no acumulado do ano."
+  ],
+  "relevant_to_audience": false,
+  "relevance_note": "Dado macroeconômico verdadeiro e dentro da janela, mas sem mecanismo direto (custo, receita, obrigação ou prazo) para clínicas e consultórios. A queda dos Serviços e do consumo das famílias é contexto geral, sem recorte de saúde na divulgação.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "A página da Agência Gov foi aberta e confirma título, data (02/12/2026) e números: PIB +1,9% no acumulado do ano, -0,4% frente ao 2º trimestre, Serviços -0,4% (primeira queda desde o 2º tri de 2020), Indústria +1,0%, consumo das famílias -0,1% e +1,1% frente ao 3º tri de 2025. IstoÉ Dinheiro, fonte independente, confirma os mesmos números. As páginas do IBGE não abriram. O fato é verificado, mas a relevância para gestores de clínicas é baixa, por isso foi marcado como não relevante."
+}

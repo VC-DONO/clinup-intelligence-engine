@@ -1,0 +1,102 @@
+{
+  "status": "verified",
+  "published_at_confirmed": "2026-12-04T14:14:00-03:00",
+  "date_basis": "A página do MTE exibe publicação em 04/12/2026 às 14h14 e atualização às 14h15. A Portaria MTE nº 2.141, de 3 de dezembro de 2026, foi publicada no DOU de 03/12/2026, segundo a própria notícia e o PDF oficial. Ambas as datas estão dentro da janela (30/11 a 07/12/2026).",
+  "updated_at_claimed": "2026-12-04T14:15:00-03:00",
+  "substantive_update": null,
+  "event_title": "MTE publica Portaria nº 2.141/2026 sobre jornada e repouso semanal em regimes especiais e altera o Anexo II da NR-17 (teleatendimento)",
+  "canonical_event_key": "mte-portaria-2141-2026-jornada-regimes-especiais",
+  "official_document_id": "Portaria MTE nº 2.141, de 3 de dezembro de 2026",
+  "regulatory_stage": "publicada",
+  "is_regulatory": true,
+  "central_claims": [
+    {
+      "text": "O MTE publicou no DOU de 03/12/2026 a Portaria MTE nº 2.141/2026, sobre duração do trabalho e repouso semanal em regimes especiais de jornada.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/governo-federal-regulamenta-jornada-de-trabalho-e-repouso-semanal-em-regimes-especiais",
+        "https://www.congressoemfoco.com.br/noticia/132171/fim-da-escala-6x1-governo-define-regras-para-jornadas-especiais"
+      ]
+    },
+    {
+      "text": "A portaria complementa o Decreto nº 13.173/2026 e a Portaria MTE nº 2.041/2026.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/governo-federal-regulamenta-jornada-de-trabalho-e-repouso-semanal-em-regimes-especiais"
+      ]
+    },
+    {
+      "text": "Convenção ou acordo coletivo pode estabelecer compensação de jornada e de repousos para as categorias em regime especial (telefonistas, teleatendimento, jornalistas, radialistas, mineiros, artistas, entre outras).",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/governo-federal-regulamenta-jornada-de-trabalho-e-repouso-semanal-em-regimes-especiais",
+        "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/legislacao/portarias-1/portarias-vigentes-3/PortariaMTE2.141de2026formatada.pdf"
+      ]
+    },
+    {
+      "text": "No teleatendimento/telemarketing (Anexo II da NR-17), há transição: até 7h12 diárias de 16/12/2026 a 15/12/2027, até 6h48 de 16/12/2027 a 15/12/2028 e, a partir de 16/12/2028, no máximo 6 horas diárias e 30 semanais.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/legislacao/portarias-1/portarias-vigentes-3/PortariaMTE2.141de2026formatada.pdf",
+        "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/governo-federal-regulamenta-jornada-de-trabalho-e-repouso-semanal-em-regimes-especiais",
+        "https://www.congressoemfoco.com.br/noticia/132171/fim-da-escala-6x1-governo-define-regras-para-jornadas-especiais"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/governo-federal-regulamenta-jornada-de-trabalho-e-repouso-semanal-em-regimes-especiais",
+      "source_name": "Ministério do Trabalho e Emprego",
+      "source_type": "primary",
+      "published_at": "2026-12-04T14:14:00-03:00",
+      "excerpt": "A Portaria estabelece disposições complementares ao Decreto nº 13.173/26 e à Portaria MTE nº 2.041/26",
+      "locator": "corpo da notícia",
+      "supports_or_contradicts": "supports",
+      "independence_group": "mte"
+    },
+    {
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/governo-federal-regulamenta-jornada-de-trabalho-e-repouso-semanal-em-regimes-especiais",
+      "source_name": "Ministério do Trabalho e Emprego",
+      "source_type": "primary",
+      "published_at": "2026-12-04T14:14:00-03:00",
+      "excerpt": "será de, no máximo, seis horas diárias e 30 horas semanais, incluídas as pausas",
+      "locator": "trecho sobre teleatendimento e telemarketing",
+      "supports_or_contradicts": "supports",
+      "independence_group": "mte"
+    },
+    {
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/legislacao/portarias-1/portarias-vigentes-3/PortariaMTE2.141de2026formatada.pdf",
+      "source_name": "Portaria MTE nº 2.141/2026 (texto oficial, MTE)",
+      "source_type": "primary",
+      "published_at": "2026-12-03",
+      "excerpt": "jornadas diárias de até 7h12 (sete horas e doze minutos)",
+      "locator": "Art. 11 (item 11.2 do Anexo II da NR-17)",
+      "supports_or_contradicts": "supports",
+      "independence_group": "mte"
+    },
+    {
+      "url": "https://www.congressoemfoco.com.br/noticia/132171/fim-da-escala-6x1-governo-define-regras-para-jornadas-especiais",
+      "source_name": "Congresso em Foco",
+      "source_type": "secondary",
+      "published_at": "2026-12-04T08:13:00-03:00",
+      "excerpt": "A Portaria 2.141/2026, assinada pelo ministro Luiz Marinho",
+      "locator": "corpo da matéria",
+      "supports_or_contradicts": "supports",
+      "independence_group": "congressoemfoco"
+    }
+  ],
+  "unresolved_conflicts": [],
+  "limitations": [
+    "Acesso às páginas feito por ferramenta de leitura que resume o conteúdo; os trechos usados foram os devolvidos como citação literal, mas não foi possível baixar o HTML bruto para conferência caractere a caractere.",
+    "O PDF da portaria é versão formatada no site do MTE, não a página do DOU (in.gov.br), que não foi aberta.",
+    "A matéria do Congresso em Foco provavelmente se baseia em comunicado oficial; serve como confirmação secundária, não como apuração totalmente independente."
+  ],
+  "relevant_to_audience": false,
+  "relevance_note": "Fato: a portaria trata de categorias em regime especial (telefonistas, teleatendimento/telemarketing, jornalistas, radialistas, aeronautas, mineiros, artistas, motoristas, petroleiros, aquaviários) e não menciona serviços de saúde, enfermagem, hospitais nem escala 12x36. Interpretação: o impacto em clínicas e consultórios é marginal; só alcançaria clínicas com central própria de teleatendimento enquadrada no Anexo II da NR-17, caso que exige análise jurídica específica e não se aplica à recepção comum.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "A notícia do MTE foi aberta e confirmada (publicação 04/12/2026 14h14). O texto oficial da Portaria MTE nº 2.141, de 3 de dezembro de 2026, confirma complementação ao Decreto 13.173/26 e à Portaria 2.041/26, compensação por negociação coletiva e a transição do Anexo II da NR-17 (7h12, 6h48 e 6h/30h a partir de 16/12/2028). Congresso em Foco confirma de forma secundária. Norma publicada, dentro da janela; fatos centrais verificados, mas sem mecanismo direto para gestores de clínicas, por isso marcada como não relevante para o público."
+}

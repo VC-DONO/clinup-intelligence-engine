@@ -1,0 +1,22 @@
+{
+  "signals": [
+    {
+      "organization": "Saúde Digital Brasil (SDB) e Serasa Experian",
+      "move": "Divulgação, por reportagens de 3/12/2026, de dados do Painel de Indicadores da Saúde Digital: segundo a Saúde Digital News, 3.758.163 consultas de saúde digital entre janeiro e junho de 2026; segundo a VIVA, alta de 21,6% em relação ao mesmo período do ano anterior.",
+      "source_url": "https://saudedigitalnews.com.br/03/12/2026/consultas-de-saude-digital-crescem-e-ultrapassam-37-milhoes-de-atendimentos-no-primeiro-semestre-de-2026-revela-pesquisa-da-sdb-e-serasa-experian/",
+      "event_id": "sdb-serasa-painel-saude-digital-1s-2026",
+      "competition": "trend",
+      "confirmation": "Números atribuídos à SDB e à Serasa Experian por reportagens; não confirmados no comunicado ou no painel oficial com os dados do 1º semestre de 2026. O total exato aparece apenas na Saúde Digital News.",
+      "implication": "Interpretação: se confirmados, os dados indicam crescimento da demanda por atendimento digital, canal em que clínicas e consultórios disputam pacientes com plataformas de telessaúde. Hipótese a acompanhar: pressão para oferecer teleconsulta como parte do atendimento. Não há dado sobre participação de mercado de nenhuma empresa."
+    },
+    {
+      "organization": "Senado Federal (Sugestão nº 12/2025) / plataformas e planos de saúde que contratam psicólogas(os)",
+      "move": "Relatório da senadora Ivete da Silveira com voto favorável a transformar a sugestão em projeto de lei que cria piso nacional para psicólogas(os) em atendimentos por aplicativos e planos de saúde; segundo o CFP, a minuta prevê piso de R$ 100 por atendimento individual de até 50 minutos, sem desconto de taxas de intermediação, comissões, mensalidades ou tarifas.",
+      "source_url": "https://site.cfp.org.br/mobilizacao-abre-caminho-no-senado-federal-para-projeto-de-lei-que-regulamenta-atendimentos-psicologicos-em-planos-de-saude-e-aplicativos/",
+      "event_id": "senado-sug-12-2025-piso-psicologos-planos-aplicativos",
+      "competition": "adjacent",
+      "confirmation": "Parecer registrado na ficha da Sugestão nº 12/2025 no Senado; detalhes da minuta segundo nota do CFP. Ainda não é lei: a matéria constava da pauta da 84ª Reunião, e a pauta pode mudar.",
+      "implication": "Interpretação: a proposta mira o modelo de remuneração de aplicativos de terapia e planos, concorrentes e canais de captação de consultórios de psicologia. Hipótese: se aprovada, pode reduzir a diferença de preço entre plataformas e atendimento particular. Segundo o CFP, o piso vale também quando o repasse é feito por clínica credenciada, exceto se a psicóloga for empregada dela, o que pode afetar clínicas que credenciam psicólogas(os). Recomendação: acompanhar a tramitação antes de qualquer mudança de preço."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "result": "fail",
+  "unsupported_claims": [
+    "Os números das diretrizes (\"DUT 149\" e \"DUT 65\"), citados em what_happened, summary e claim_sources, não aparecem em nenhum trecho das evidências; os trechos falam apenas em \"duas diretrizes de utilização\".",
+    "\"(ou trabeculotomia)\": nenhum trecho menciona trabeculotomia; a evidência cita só \"cirurgia antiglaucomatosa via angular com goniotomia excisional\". O mesmo vale para \"goniotomia ou trabeculotomia\" no summary.",
+    "\"realizada junto à cirurgia de catarata por facoemulsificação\" e \"cirurgia de glaucoma junto à catarata\" (headline): nenhum trecho menciona catarata nem facoemulsificação.",
+    "\"em pacientes com catarata e glaucoma primário de ângulo aberto inicial ou moderado controlado com colírios\": os critérios clínicos de elegibilidade da cirurgia não constam em nenhum trecho. Isso contamina também a recomendação de checklist em why_it_matters (\"diagnóstico, estadiamento e controle com colírios no glaucoma\").",
+    "Ressalva \"O relatório da Conitec sobre rituximabe é de agosto de 2026\": a data do relatório não está em trecho nenhum e o registro de evidência tem data null."
+  ],
+  "mismatched_dates_or_numbers": [
+    "Os números de DUT (149 e 65) não têm apoio nas evidências, então não dá para conferir se estão certos.",
+    "\"agosto de 2026\" como data do relatório da Conitec não tem apoio: o registro de evidência traz data null."
+  ],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [
+    "Tirar os números \"149\" e \"65\" de what_happened, summary e claim_sources e falar em \"duas Diretrizes de Utilização (DUT) do Rol\". Outra saída é dizer que os números das diretrizes devem ser conferidos no Rol vigente.",
+    "Descrever o procedimento só como \"cirurgia antiglaucomatosa via angular com goniotomia excisional\". Tirar \"(ou trabeculotomia)\", \"junto à cirurgia de catarata por facoemulsificação\" e os critérios de elegibilidade (catarata, glaucoma primário de ângulo aberto inicial ou moderado, controle com colírios) de what_happened, summary e claim_sources.",
+    "Na headline, trocar \"cirurgia de glaucoma junto à catarata\" por algo apoiado nas evidências, por exemplo \"cirurgia antiglaucomatosa por goniotomia excisional\".",
+    "Em why_it_matters, tirar do checklist os itens próprios do glaucoma que dependem de critérios sem evidência (\"estadiamento e controle com colírios\"). Recomendar em termos gerais que se confiram os critérios de cada DUT no texto oficial do Rol vigente.",
+    "Na ressalva sobre a Conitec, tirar \"é de agosto de 2026 (data exata de publicação do PDF não confirmada)\" e escrever só que a data de publicação do relatório não foi confirmada."
+  ],
+  "justification": "A data de vigência (1º/12), a aprovação em 24/11 pela Diretoria Colegiada, a cobertura da cirurgia antiglaucomatosa via angular com goniotomia excisional, o imunobiológico injetável para pênfigo vulgar moderado a grave em adultos, a Lei 14.307/2022 e a recomendação unânime da Conitec para o rituximabe têm trechos literais que as apoiam. A identificação do imunobiológico como rituximabe é uma inferência e vem atribuída com cautela, com ressalva. Mas o texto traz afirmações factuais materiais sem trecho nenhum que as apoie: os números das DUT (149 e 65), a trabeculotomia, a associação com a facoemulsificação de catarata e os critérios clínicos de elegibilidade. Esses critérios orientam a decisão operacional do leitor (quais casos agendar e que documentação juntar). Uma das ressalvas traz ainda uma data sem apoio (agosto de 2026). Não houve ressalva material omitida: a ressalva sobre o método de leitura das páginas foi deixada de fora com razão, porque é nota interna do processo. Também não há linguagem sensacionalista. Pela regra, uma afirmação material sem evidência basta para o resultado fail."
+}

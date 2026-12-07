@@ -1,0 +1,110 @@
+{
+  "status": "verified",
+  "published_at_confirmed": "2026-12-02T15:44:00-03:00",
+  "date_basis": "A própria página do MTE exibe 'Publicado em 02/12/2026 15h44', sem data de atualização. A data está dentro da janela (2026-11-30T12:30Z a 2026-12-07T12:30Z).",
+  "updated_at_claimed": null,
+  "substantive_update": null,
+  "event_title": "MTE orienta sobre o 13º salário: segunda parcela deve ser paga até 20 de dezembro",
+  "canonical_event_key": "mte-decimo-terceiro-2026-prazos",
+  "official_document_id": "Lei nº 4.749/1965 (regulamenta a Lei nº 4.090/1962)",
+  "regulatory_stage": "em vigor",
+  "is_regulatory": true,
+  "central_claims": [
+    {
+      "text": "A primeira parcela do décimo terceiro deve ser paga entre fevereiro e novembro, com prazo máximo até 30 de novembro.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/decimo-terceiro-salario-saiba-quem-tem-direito-como-calcular-e-quando-receber",
+        "https://www.planalto.gov.br/ccivil_03/leis/L4749.htm"
+      ]
+    },
+    {
+      "text": "A segunda parcela deve ser paga até 20 de dezembro e corresponde ao valor restante.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/decimo-terceiro-salario-saiba-quem-tem-direito-como-calcular-e-quando-receber",
+        "https://www.planalto.gov.br/ccivil_03/leis/L4749.htm"
+      ]
+    },
+    {
+      "text": "O empregador pode antecipar o pagamento integral do décimo terceiro até 30 de novembro.",
+      "materiality": "low",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/decimo-terceiro-salario-saiba-quem-tem-direito-como-calcular-e-quando-receber"
+      ]
+    },
+    {
+      "text": "A Inspeção do Trabalho fiscaliza o pagamento e os prazos, e há canal de denúncia do MTE.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/decimo-terceiro-salario-saiba-quem-tem-direito-como-calcular-e-quando-receber"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/decimo-terceiro-salario-saiba-quem-tem-direito-como-calcular-e-quando-receber",
+      "source_name": "Ministério do Trabalho e Emprego",
+      "source_type": "primary",
+      "published_at": "2026-12-02T15:44:00-03:00",
+      "excerpt": "deve ser paga até 20 de dezembro e corresponde ao valor restante do décimo terceiro",
+      "locator": "Seção sobre a segunda parcela",
+      "supports_or_contradicts": "supports",
+      "independence_group": "mte"
+    },
+    {
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/decimo-terceiro-salario-saiba-quem-tem-direito-como-calcular-e-quando-receber",
+      "source_name": "Ministério do Trabalho e Emprego",
+      "source_type": "primary",
+      "published_at": "2026-12-02T15:44:00-03:00",
+      "excerpt": "deve ser paga entre fevereiro e novembro, com prazo máximo até 30 de novembro.",
+      "locator": "Seção sobre a primeira parcela",
+      "supports_or_contradicts": "supports",
+      "independence_group": "mte"
+    },
+    {
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/decimo-terceiro-salario-saiba-quem-tem-direito-como-calcular-e-quando-receber",
+      "source_name": "Ministério do Trabalho e Emprego",
+      "source_type": "primary",
+      "published_at": "2026-12-02T15:44:00-03:00",
+      "excerpt": "O empregador também pode antecipar o pagamento integral do décimo terceiro salário até 30 de novembro.",
+      "locator": "Seção sobre parcelas",
+      "supports_or_contradicts": "supports",
+      "independence_group": "mte"
+    },
+    {
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/decimo-terceiro-salario-saiba-quem-tem-direito-como-calcular-e-quando-receber",
+      "source_name": "Ministério do Trabalho e Emprego",
+      "source_type": "primary",
+      "published_at": "2026-12-02T15:44:00-03:00",
+      "excerpt": "é responsável por fiscalizar o pagamento correto da gratificação e o cumprimento dos prazos.",
+      "locator": "Seção sobre fiscalização",
+      "supports_or_contradicts": "supports",
+      "independence_group": "mte"
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/L4749.htm",
+      "source_name": "Planalto - Lei nº 4.749/1965",
+      "source_type": "primary",
+      "published_at": "1965-08-12",
+      "excerpt": "Entre os meses de fevereiro e novembro de cada ano, o empregador pagará, como adiantamento da gratificação",
+      "locator": "Art. 2º, caput",
+      "supports_or_contradicts": "supports",
+      "independence_group": "planalto-legislacao"
+    }
+  ],
+  "unresolved_conflicts": [],
+  "limitations": [
+    "A página do MTE é uma orientação de rotina sobre regra vigente desde 1965; não há norma nova.",
+    "O texto da Lei 4.749/1965 foi lido no Planalto, mas a ferramenta só devolveu trechos curtos; o prazo de 20 de dezembro (art. 1º) foi confirmado por resumo da ferramenta, não por trecho literal registrado.",
+    "Não foi buscada cobertura de imprensa independente por se tratar de regra legal consolidada, com fonte primária disponível."
+  ],
+  "relevant_to_audience": true,
+  "relevance_note": "Clínicas e consultórios com empregados CLT (inclusive domésticos em consultórios) precisam pagar a segunda parcela do 13º até 20 de dezembro; atraso sujeita a fiscalização e autuação. É lembrete de prazo e obrigação trabalhista, sem regra nova.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "Fato: a página oficial do MTE, publicada em 02/12/2026 15h44, foi aberta e confirma os prazos (1ª parcela até 30/11, 2ª até 20/12), a possibilidade de pagamento integral até 30/11 e a fiscalização pela Inspeção do Trabalho, com canal de denúncia. A Lei 4.749/1965 no Planalto confirma a base legal. Interpretação: é orientação de prazo vigente, útil a gestores de clínicas como lembrete operacional, não uma mudança regulatória."
+}

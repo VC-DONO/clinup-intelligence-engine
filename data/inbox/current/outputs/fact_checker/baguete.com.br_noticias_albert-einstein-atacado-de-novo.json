@@ -1,0 +1,98 @@
+{
+  "status": "partially_verified",
+  "published_at_confirmed": "2026-12-03T10:21:06-03:00",
+  "date_basis": "Data e hora de publicação exibidas na própria página do Baguete (3 de dezembro de 2026, 10:21; metadados 2026-12-03T10:21:06-03:00), dentro da janela de 2026-11-30T12:30Z a 2026-12-07T12:30Z. O Breachsense registra a alegação do grupo em 03/12/2026, coerente com essa data.",
+  "updated_at_claimed": null,
+  "substantive_update": null,
+  "event_title": "Grupo WhiteArmor alega vazamento de 164 GB de dados do Hospital Israelita Albert Einstein; hospital apura",
+  "canonical_event_key": "einstein-whitearmor-alegacao-vazamento-dados-2026-12",
+  "official_document_id": null,
+  "regulatory_stage": null,
+  "is_regulatory": false,
+  "central_claims": [
+    {
+      "text": "O grupo criminoso WhiteArmor alega ter obtido 164 GB de dados do Hospital Israelita Albert Einstein.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.baguete.com.br/noticias/albert-einstein-atacado-de-novo",
+        "https://www.breachsense.com/breaches/hospital-israelita-albert-einstein-data-breach/"
+      ]
+    },
+    {
+      "text": "O hospital afirma que apura o caso e ainda não confirmou a autenticidade dos dados.",
+      "materiality": "high",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://www.baguete.com.br/noticias/albert-einstein-atacado-de-novo"
+      ]
+    },
+    {
+      "text": "Os dados incluiriam cerca de 225 mil registros médicos com CPF, e o grupo diz que o ataque foi coordenado por inteligência artificial.",
+      "materiality": "medium",
+      "status": "unsupported",
+      "evidence_urls": []
+    },
+    {
+      "text": "Em outubro de 2026 o hospital já havia confirmado um incidente cibernético anterior, levado à Polícia Federal.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://sbtnews.sbt.com.br/noticia/saude/einstein-diz-que-ataque-hacker-acessou-dados-de-pacientes"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://www.baguete.com.br/noticias/albert-einstein-atacado-de-novo",
+      "source_name": "Baguete",
+      "source_type": "secondary",
+      "published_at": "2026-12-03T10:21:06-03:00",
+      "excerpt": "O conjunto total de informações vazadas somaria 164 GB",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "tecmundo-baguete"
+    },
+    {
+      "url": "https://www.baguete.com.br/noticias/albert-einstein-atacado-de-novo",
+      "source_name": "Baguete",
+      "source_type": "secondary",
+      "published_at": "2026-12-03T10:21:06-03:00",
+      "excerpt": "afirma que apura o caso",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "tecmundo-baguete"
+    },
+    {
+      "url": "https://www.breachsense.com/breaches/hospital-israelita-albert-einstein-data-breach/",
+      "source_name": "Breachsense",
+      "source_type": "secondary",
+      "published_at": "2026-12-03",
+      "excerpt": "Breach claims on this page are published by threat actors and haven't been verified by Breachsense.",
+      "locator": null,
+      "supports_or_contradicts": "context",
+      "independence_group": "breachsense"
+    },
+    {
+      "url": "https://sbtnews.sbt.com.br/noticia/saude/einstein-diz-que-ataque-hacker-acessou-dados-de-pacientes",
+      "source_name": "SBT News",
+      "source_type": "secondary",
+      "published_at": "2026-10-08",
+      "excerpt": "que o caso também foi formalmente levado à Polícia Federal, que investiga o episódio.",
+      "locator": null,
+      "supports_or_contradicts": "context",
+      "independence_group": "sbtnews"
+    }
+  ],
+  "unresolved_conflicts": [],
+  "limitations": [
+    "A matéria original do TecMundo (estadao.com.br/tecmundo), citada como fonte que revelou o caso, bloqueou o acesso automatizado; não foi possível conferir a nota do hospital na fonte original.",
+    "Não foi encontrada nota oficial do Hospital Israelita Albert Einstein sobre a nova alegação; a declaração de que o hospital apura o caso vem apenas da imprensa.",
+    "Os números de cerca de 225 mil registros com CPF e a alegação de uso de IA não puderam ser conferidos com trecho literal em fonte acessada.",
+    "A extensão e a autenticidade do vazamento são alegações do grupo criminoso, não confirmadas; o Breachsense lista a alegação (WhiteArmor, 164 GB) mas declara que não a verificou."
+  ],
+  "relevant_to_audience": true,
+  "relevance_note": "Incidente de segurança com dados de pacientes em um grande hospital, o segundo alegado em poucos meses, com suposto uso de IA ofensiva. Reforça o risco operacional e de LGPD para clínicas e consultórios que guardam prontuários e CPF de pacientes. É uma alegação ainda não confirmada, não um fato consumado.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "A página do Baguete foi acessada e a data (03/12/2026 10:21 -03:00) está dentro da janela. A alegação do WhiteArmor de 164 GB aparece de forma independente no Breachsense, que registra a alegação em 03/12/2026 sem verificá-la. Pelo Baguete, o hospital diz que apura o caso, mas a fonte original (TecMundo) estava bloqueada e não há nota oficial acessível. O incidente de outubro, com investigação da PF, foi confirmado pelo SBT News. Os 225 mil registros e o uso de IA ficaram sem confirmação literal. Status: parcialmente verificado. O fato confirmado é a alegação, não o vazamento."
+}

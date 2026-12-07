@@ -1,0 +1,19 @@
+{
+  "result": "fail",
+  "unsupported_claims": [
+    "\"A obrigatoriedade de inscrição e de emissão de documentos fiscais pelas pessoas físicas abrangidas passa a produzir efeitos em 1º de janeiro de 2027, observadas as dispensas legais\" (what_happened e claim_sources): o trecho do CFP diz apenas \"passará a produzir efeitos em 1º de janeiro de 2027\" e o da Agência Brasil \"foi prorrogada para 1º de janeiro de 2027\"; nenhum trecho menciona emissão de documentos fiscais nem \"dispensas legais\".",
+    "\"o passo seguinte é fazer a inscrição e preparar a emissão de documentos fiscais\" (why_it_matters): a obrigação de emitir documentos fiscais não está em nenhum trecho das evidências e orienta diretamente a ação do leitor.",
+    "\"A data já foi prorrogada uma vez\" (why_it_matters): o trecho da Agência Brasil sustenta que houve prorrogação para 1º/01/2027, mas não que tenha sido uma única vez.",
+    "\"o registro de pessoa jurídica que presta serviços de Psicologia continua regido pela Resolução CFP nº 16/2019\": o trecho diz apenas que \"A Resolução CFP nº 16/2019 estabelece que a pessoa jurídica que presta serviços de Psicologia\"; o \"continua\" é interpretação leve, aceitável, mas não literal."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [
+    "Em what_happened e na claim_source correspondente, substituir a frase sobre obrigatoriedade por formulação fiel ao trecho, por exemplo: \"Segundo o Conselho Federal de Psicologia (CFP), a nova inscrição passará a produzir efeitos em 1º de janeiro de 2027.\" Retirar \"e de emissão de documentos fiscais\" e \"observadas as dispensas legais\".",
+    "Em why_it_matters, retirar \"e preparar a emissão de documentos fiscais\" (por exemplo: \"se estiver abrangido, o passo seguinte é fazer a inscrição\").",
+    "Em why_it_matters, trocar \"A data já foi prorrogada uma vez, segundo a Agência Brasil\" por \"Segundo a Agência Brasil, a data foi prorrogada para 1º de janeiro de 2027\".",
+    "Opcional: no headline, \"obrigação para os abrangidos começa em 1º/01/2027\" pode ser mantido como síntese, mas \"inscrição passa a produzir efeitos em 1º/01/2027\" fica mais próximo do trecho."
+  ],
+  "justification": "A maior parte do texto está sustentada por trechos literais: abertura do sistema em 30/11/2026 (CFP), primeira versão das funcionalidades e Natureza Jurídica 413-8 (Receita), não substituição do CPF e não equivalência ao MEI (CFP), ausência da condição de empresário ou pessoa jurídica (Receita), prorrogação para 1º/01/2027 (Agência Brasil) e Resolução CFP nº 16/2019. As datas e números conferem com as evidências e não há linguagem sensacionalista. As ressalvas materiais (ato normativo não identificado, data da matéria da Agência Brasil, dispensas não detalhadas, aplicação a outras categorias) estão presentes; a ressalva sobre o método de coleta é interna e foi corretamente omitida. Porém, a afirmação de que a obrigação abrange a emissão de documentos fiscais, observadas as dispensas legais, não consta de nenhum trecho e é material, pois define a ação recomendada ao leitor. Por isso o resultado é fail até a correção dessas frases."
+}

@@ -1,0 +1,47 @@
+{
+  "no_material_risk": false,
+  "risks": [
+    {
+      "risk": "Falsa sensação de segurança: tratar o PNCT como perdão amplo e relaxar o cumprimento das obrigações do IBS e da CBS em 2027.",
+      "supporting_fact": "Fato: a proteção depende de condições cumulativas, entre elas a inexistência de regulamentação ou orientação do Fisco sobre o tema na data do fato gerador (afirmação parcialmente confirmada). A fonte trata de não penalização nas obrigações acessórias.",
+      "mechanism": "Interpretação: se a clínica ou o contador entende o programa como anistia geral, pode deixar de acompanhar as orientações publicadas ao longo de 2027. Quando já existe regulamentação ou orientação sobre o tema, a proteção deixa de se aplicar e o erro pode gerar penalidade.",
+      "conditions": "Ocorre se a clínica estiver sujeita ao IBS e à CBS em 2027, adotar interpretação própria sobre tema já regulamentado ou orientado pelo Fisco, ou não cumprir as demais condições do ato.",
+      "exposed_profiles": [
+        "Clínicas e consultórios sujeitos ao IBS e à CBS que dependem de contabilidade terceirizada sem acompanhamento próximo",
+        "Gestores que acompanham a reforma apenas por notícias resumidas"
+      ],
+      "severity": "medium",
+      "mitigation": "Recomendação: pedir ao contador que confira, para cada tema duvidoso, se já há regulamentação ou orientação do Fisco na data do fato gerador e que registre por escrito o fundamento técnico da interpretação adotada."
+    },
+    {
+      "risk": "Perda da proteção por falta de resposta no prazo às comunicações do Fisco ou por não corrigir inconsistências apontadas.",
+      "supporting_fact": "Fato: a adesão ao programa é automática, mas a proteção exige responder no prazo às comunicações do Fisco e corrigir as inconsistências apontadas.",
+      "mechanism": "Interpretação: como a adesão é automática, a clínica pode não perceber que tem deveres no programa. Uma comunicação ignorada em caixa postal eletrônica ou não repassada pelo contador pode fazer a clínica perder a proteção.",
+      "conditions": "Ocorre se a clínica receber comunicação do Fisco sobre inconsistência no IBS ou na CBS e não responder ou não corrigir dentro do prazo.",
+      "exposed_profiles": [
+        "Consultórios pequenos sem rotina de checar caixas postais fiscais eletrônicas",
+        "Clínicas em que a comunicação entre gestor e contador é esporádica"
+      ],
+      "severity": "medium",
+      "mitigation": "Recomendação: definir quem monitora as comunicações fiscais eletrônicas, com prazo interno de resposta e registro das correções feitas."
+    },
+    {
+      "risk": "Exposição a cobranças e penalidades depois do fim da vigência do programa.",
+      "supporting_fact": "Fato: as regras valem até 31 de dezembro de 2027 e também cobrem as manifestações técnicas protocoladas até essa data.",
+      "mechanism": "Interpretação: práticas toleradas em 2027 sob boa-fé podem deixar de estar protegidas a partir de 2028 se a clínica não ajustar seus procedimentos à regulamentação consolidada.",
+      "conditions": "Ocorre se a clínica mantiver em 2028 interpretações que só estavam protegidas pelo programa no período de transição.",
+      "exposed_profiles": [
+        "Clínicas e consultórios sujeitos ao IBS e à CBS"
+      ],
+      "severity": "low",
+      "mitigation": "Recomendação: planejar com o contador uma revisão dos procedimentos fiscais antes do fim de 2027 e protocolar manifestações técnicas dentro do prazo, quando cabíveis."
+    }
+  ],
+  "cannot_conclude": [
+    "Não foi possível concluir quais clínicas e consultórios estão efetivamente sujeitos ao IBS e à CBS em 2027 nem se há tratamento diferente por regime tributário (por exemplo, Simples Nacional), porte ou especialidade; o dossiê não traz essa informação.",
+    "Não foi possível concluir se a proteção alcança também o tributo devido ou apenas as penalidades de obrigações acessórias; as fontes citadas mencionam somente obrigações acessórias.",
+    "A lista completa das condições cumulativas do ato não consta do dossiê; só uma delas foi verificada.",
+    "A afirmação de que o programa não é perdão geral de multas é interpretação compatível com as fontes, não texto literal delas.",
+    "A data de publicação no DOU não foi conferida diretamente."
+  ]
+}

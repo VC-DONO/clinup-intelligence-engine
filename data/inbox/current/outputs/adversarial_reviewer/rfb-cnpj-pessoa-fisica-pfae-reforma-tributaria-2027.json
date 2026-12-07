@@ -1,0 +1,26 @@
+{
+  "decision": "correct",
+  "problems": [
+    "Duas ressalvas do texto proposto são notas internas do processo e não informação para o leitor: a menção a 'official_document_id ficou null' (jargão do esquema interno) e a observação de que 'o download direto das páginas foi bloqueado pelo proxy'. Elas não devem ser publicadas como ressalvas.",
+    "A afirmação de que a baixa cadastral está prevista para março de 2027 se apoia no trecho 'Sua disponibilização está prevista para março de 2027.', cujo sujeito ('Sua') não aparece no trecho. O dossiê não demonstra literalmente que o referente é a funcionalidade de baixa cadastral; o fato é plausível, mas a evidência copiada é ambígua.",
+    "O texto atribui em conjunto à Receita e ao CFP que a inscrição 'não abre empresa, não substitui o CPF e não equivale à adesão ao MEI'. Pelas evidências, 'não substitui o CPF' e 'não equivale ao MEI' vêm do CFP; a Receita afirma que a inscrição 'não confere à pessoa física a condição de empresário, sociedade empresária ou pessoa jurídica'. A atribuição deve seguir a fonte de cada parte.",
+    "A obrigação de emissão de documentos fiscais a partir de 1º/01/2027 aparece no texto como fato, mas o trecho literal citado ('passará a produzir efeitos em 1º de janeiro de 2027') não mostra o sujeito da frase, e o ato normativo que fixa a obrigação não foi identificado. O fato está marcado como 'supported' no dossiê, mas a base é uma página de conselho profissional, não a norma.",
+    "A frase 'há menos de quatro semanas' é cálculo a partir da data de hoje, não dado da fonte; deve ficar claramente como interpretação e, de preferência, ser substituída pela data-limite (1º/01/2027), que não envelhece."
+  ],
+  "contrary_evidence": [],
+  "fragile_assumptions": [
+    "Que uma parte relevante dos profissionais de saúde que atendem como pessoa física esteja abrangida pela obrigação: as hipóteses de dispensa legal não foram identificadas, então a abrangência real pode ser pequena ou grande.",
+    "Que médicos, dentistas e nutricionistas sigam a mesma regra descrita pelo CFP para psicólogos: a orientação verificada é só do CFP, e não há manifestação de CFM, CFO ou CFN no dossiê.",
+    "Que a urgência 'act_now' se sustente sem o ato normativo, sem as dispensas e sem as sanções identificadas: a recomendação imediata deve se limitar a verificar o enquadramento com o contador, não a induzir inscrição de quem pode estar dispensado.",
+    "Que a primeira versão do sistema da Receita permita concluir a inscrição antes de 1º/01/2027 sem ajustes relevantes.",
+    "Que a data de 1º/01/2027 não seja novamente prorrogada: a própria Agência Brasil registra uma prorrogação anterior, o que mostra que o cronograma já mudou uma vez."
+  ],
+  "required_corrections": [
+    "Remover das ressalvas publicadas a menção a 'official_document_id ficou null' e a observação sobre bloqueio do proxy; manter apenas que o número do ato normativo que fixa a obrigação não foi identificado nas fontes.",
+    "Ajustar a atribuição: 'Segundo o CFP, a inscrição não substitui o CPF e não equivale à adesão ao MEI; segundo a Receita, ela não confere à pessoa física a condição de empresário, sociedade empresária ou pessoa jurídica.'",
+    "Confirmar na página da Receita que 'Sua disponibilização está prevista para março de 2027' se refere à funcionalidade de baixa cadastral; se não for possível confirmar, retirar a afirmação ou apresentá-la como 'prevista, segundo a Receita, para funcionalidade ainda não disponível', sem nomear a baixa cadastral.",
+    "Trocar 'há menos de quatro semanas' por referência explícita ao prazo: 'até 1º de janeiro de 2027, quando a obrigação passa a produzir efeitos para os abrangidos'.",
+    "Deixar explícito em why_it_matters que a primeira ação é confirmar com o contador o enquadramento ou a dispensa antes de se inscrever, e que a data já foi prorrogada uma vez, podendo haver novos ajustes normativos."
+  ],
+  "violated_rule": null
+}

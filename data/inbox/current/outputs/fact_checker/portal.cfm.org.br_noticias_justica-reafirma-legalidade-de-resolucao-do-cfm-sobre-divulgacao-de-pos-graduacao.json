@@ -1,0 +1,111 @@
+{
+  "status": "partially_verified",
+  "published_at_confirmed": "2026-12-01T09:48:00-03:00",
+  "date_basis": "A página do CFM exibe a linha de data \"01/12/2026 | 09:48\" (horário de Brasília). A republicação da Sanar também mostra 01/12/2026. Está dentro da janela (2026-11-30T12:30Z a 2026-12-07T12:30Z). A data do julgamento no TRF1 não é informada.",
+  "updated_at_claimed": null,
+  "substantive_update": null,
+  "event_title": "TRF1 nega apelação da Abramepo e mantém regras da Resolução CFM nº 2.336/2023 sobre divulgação de pós-graduação por médicos",
+  "canonical_event_key": "trf1-abramepo-resolucao-cfm-2336-2023-pos-graduacao",
+  "official_document_id": "Resolução CFM nº 2.336/2023",
+  "regulatory_stage": "em vigor; legalidade mantida em apelação pela 7ª Turma do TRF1 (cabe recurso, não informado)",
+  "is_regulatory": true,
+  "central_claims": [
+    {
+      "text": "A 7ª Turma do TRF1 negou, por unanimidade, a apelação da Abramepo contra o CFM e manteve dispositivos da Resolução CFM nº 2.336/2023.",
+      "materiality": "high",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://portal.cfm.org.br/noticias/justica-reafirma-legalidade-de-resolucao-do-cfm-sobre-divulgacao-de-pos-graduacao/",
+        "https://sanarmed.com/noticias/trf1-confirma-regra-cfm-divulgacao-pos-graduacao/"
+      ]
+    },
+    {
+      "text": "Médicos sem RQE que divulgarem títulos de pós-graduação devem usar a expressão \"NÃO ESPECIALISTA\".",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://portal.cfm.org.br/noticias/justica-reafirma-legalidade-de-resolucao-do-cfm-sobre-divulgacao-de-pos-graduacao/",
+        "https://sanarmed.com/noticias/trf1-confirma-regra-cfm-divulgacao-pos-graduacao/"
+      ]
+    },
+    {
+      "text": "Esses médicos não podem anunciar atuação relacionada a sistemas orgânicos, órgãos ou doenças específicas.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://portal.cfm.org.br/noticias/justica-reafirma-legalidade-de-resolucao-do-cfm-sobre-divulgacao-de-pos-graduacao/"
+      ]
+    },
+    {
+      "text": "Segundo o CFM, a decisão afirma que a norma não restringe o exercício da medicina e reforça a competência do CFM para regulamentar a publicidade médica.",
+      "materiality": "medium",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://portal.cfm.org.br/noticias/justica-reafirma-legalidade-de-resolucao-do-cfm-sobre-divulgacao-de-pos-graduacao/"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://portal.cfm.org.br/noticias/justica-reafirma-legalidade-de-resolucao-do-cfm-sobre-divulgacao-de-pos-graduacao/",
+      "source_name": "Conselho Federal de Medicina (CFM)",
+      "source_type": "primary",
+      "published_at": "2026-12-01T09:48:00-03:00",
+      "excerpt": "Por unanimidade, a 7ª Turma negou provimento à apelação",
+      "locator": "segundo parágrafo",
+      "supports_or_contradicts": "supports",
+      "independence_group": "cfm"
+    },
+    {
+      "url": "https://portal.cfm.org.br/noticias/justica-reafirma-legalidade-de-resolucao-do-cfm-sobre-divulgacao-de-pos-graduacao/",
+      "source_name": "Conselho Federal de Medicina (CFM)",
+      "source_type": "primary",
+      "published_at": "2026-12-01T09:48:00-03:00",
+      "excerpt": "a vedação à publicidade, por esses profissionais, de atuação relacionada a sistemas orgânicos",
+      "locator": "corpo da notícia",
+      "supports_or_contradicts": "supports",
+      "independence_group": "cfm"
+    },
+    {
+      "url": "https://portal.cfm.org.br/noticias/justica-reafirma-legalidade-de-resolucao-do-cfm-sobre-divulgacao-de-pos-graduacao/",
+      "source_name": "Conselho Federal de Medicina (CFM)",
+      "source_type": "primary",
+      "published_at": "2026-12-01T09:48:00-03:00",
+      "excerpt": "a norma não restringe o exercício da medicina",
+      "locator": "corpo da notícia",
+      "supports_or_contradicts": "supports",
+      "independence_group": "cfm"
+    },
+    {
+      "url": "https://portal.cfm.org.br/noticias/justica-reafirma-legalidade-de-resolucao-do-cfm-sobre-divulgacao-de-pos-graduacao/",
+      "source_name": "Conselho Federal de Medicina (CFM)",
+      "source_type": "primary",
+      "published_at": "2026-12-01T09:48:00-03:00",
+      "excerpt": "O despacho também reforça a competência do CFM para regulamentar a publicidade médica",
+      "locator": "corpo da notícia",
+      "supports_or_contradicts": "supports",
+      "independence_group": "cfm"
+    },
+    {
+      "url": "https://sanarmed.com/noticias/trf1-confirma-regra-cfm-divulgacao-pos-graduacao/",
+      "source_name": "Sanar",
+      "source_type": "republication",
+      "published_at": "2026-12-01",
+      "excerpt": "O TRF1 negou, por unanimidade, apelação da Abramepo e manteve os dispositivos da Resolução CFM nº 2.336/2023",
+      "locator": "abertura da notícia",
+      "supports_or_contradicts": "supports",
+      "independence_group": "cfm"
+    }
+  ],
+  "unresolved_conflicts": [],
+  "limitations": [
+    "Não foi localizado o acórdão do TRF1 nem o número do processo; a própria republicação da Sanar registra que o CFM não informou número do processo, relator, data do julgamento nem possibilidade de recurso.",
+    "A única fonte é o comunicado do CFM, que é parte interessada no processo; a matéria da Sanar é republicação baseada no CFM e não conta como confirmação independente.",
+    "Não foi possível baixar o HTML do portal do CFM por acesso direto; os trechos foram obtidos via leitura da página pela ferramenta de busca, em fragmentos curtos.",
+    "Decisão de segunda instância; não há informação sobre trânsito em julgado ou recursos a tribunais superiores."
+  ],
+  "relevant_to_audience": true,
+  "relevance_note": "Afeta diretamente a publicidade de médicos e clínicas: quem divulga pós-graduação sem RQE precisa usar \"NÃO ESPECIALISTA\" e não pode anunciar atuação em sistemas orgânicos ou doenças específicas, sob risco ético-disciplinar. Clínicas devem revisar sites, redes sociais e materiais de seus médicos.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "A notícia do CFM foi acessada e confirma data (01/12/2026 09:48), tribunal (7ª Turma do TRF1), unanimidade, parte apelante (Abramepo) e o conteúdo das regras mantidas da Resolução CFM nº 2.336/2023. O conteúdo da resolução (expressão NÃO ESPECIALISTA, vedação de anúncio por sistemas orgânicos/doenças) é norma vigente do CFM. Porém o julgamento em si só é atestado pelo comunicado do CFM, parte no processo, sem acórdão, número de processo ou fonte independente; por isso partially_verified."
+}

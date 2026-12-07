@@ -1,0 +1,51 @@
+{
+  "headline": "Receita libera inscrição no CNPJ para pessoas físicas com atividade econômica; obrigação para os abrangidos começa em 1º/01/2027",
+  "what_happened": "A Receita Federal disponibiliza desde 30/11/2026 a primeira versão do sistema de inscrição no CNPJ para pessoas físicas com atividade econômica (PFAE), com a Natureza Jurídica 413-8, ligada à CBS e ao IBS. A obrigatoriedade de inscrição e de emissão de documentos fiscais pelas pessoas físicas abrangidas passa a produzir efeitos em 1º de janeiro de 2027, observadas as dispensas legais. Segundo a Receita e o Conselho Federal de Psicologia (CFP), essa inscrição não abre empresa, não substitui o CPF e não equivale à adesão ao MEI, e não altera as obrigações de registro de pessoa jurídica nos CRPs, regidas pela Resolução CFP nº 16/2019. A funcionalidade de baixa cadastral está prevista para março de 2027.",
+  "why_it_matters": "Para quem atende como pessoa física e está abrangido pela regra, há menos de quatro semanas para confirmar o enquadramento, fazer a inscrição e preparar a emissão de documentos fiscais. A recomendação é verificar com o contador se o profissional está abrangido ou dispensado, já que as hipóteses de dispensa não estão detalhadas nas fontes. Clínicas que trabalham com autônomos pessoa física podem repassar as orientações oficiais aos parceiros e atualizar o cadastro de fornecedores, sem tratar o CNPJ de PFAE como se fosse de pessoa jurídica. A orientação verificada é dirigida a psicólogos; para médicos, dentistas e nutricionistas, a abrangência ainda precisa ser confirmada.",
+  "summary": "A Receita Federal abriu em 30/11/2026 a inscrição no CNPJ para pessoas físicas com atividade econômica, com obrigação para os abrangidos a partir de 1º/01/2027, e o CFP esclarece que a inscrição não abre empresa nem substitui o registro de pessoa jurídica no conselho.",
+  "caveats": [
+    "Não foi identificado o número do ato normativo (Instrução Normativa ou ato do CGIBS) que fixa a obrigatoriedade a partir de 1º/01/2027; nem a página do CFP nem a da Receita o citam, por isso official_document_id ficou null.",
+    "A matéria da Agência Brasil é de junho de 2026 (anterior à janela) e serve apenas como contexto independente para a data de 1º/01/2027.",
+    "As hipóteses legais de dispensa não são detalhadas nas fontes abertas; não foi verificado quais psicólogos autônomos estão efetivamente abrangidos.",
+    "O download direto das páginas foi bloqueado pelo proxy; os trechos foram obtidos via ferramenta de leitura de páginas e podem ter pequenas diferenças de pontuação.",
+    "As fontes verificadas tratam especificamente de psicólogos (CFP); a aplicação a outras categorias de saúde é hipótese a confirmar, e as sanções por descumprimento não constam das fontes."
+  ],
+  "claim_sources": [
+    {
+      "claim": "A Receita Federal disponibiliza desde 30/11/2026 o novo sistema de inscrição no CNPJ para pessoas físicas com atividade econômica.",
+      "url": "https://site.cfp.org.br/cfp-orienta-psicologas-e-psicologos-sobre-a-nova-inscricao-para-pessoas-fisicas/"
+    },
+    {
+      "claim": "Já está disponível a primeira versão das funcionalidades destinadas ao cadastramento de PFAE.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf"
+    },
+    {
+      "claim": "As inscrições usam a Natureza Jurídica 413-8 – Pessoas Físicas Contribuintes da CBS e do IBS.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf"
+    },
+    {
+      "claim": "A obrigatoriedade de inscrição e de emissão de documentos fiscais pelas pessoas físicas abrangidas passa a produzir efeitos em 1º de janeiro de 2027, observadas as dispensas legais.",
+      "url": "https://site.cfp.org.br/cfp-orienta-psicologas-e-psicologos-sobre-a-nova-inscricao-para-pessoas-fisicas/"
+    },
+    {
+      "claim": "A data de 1º de janeiro de 2027 resultou de prorrogação.",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-06/cnpj-de-autonomos-prestadores-e-produtores-rurais-e-adiado-para-2027/"
+    },
+    {
+      "claim": "A inscrição não substitui o CPF e não equivale à adesão ao MEI.",
+      "url": "https://site.cfp.org.br/cfp-orienta-psicologas-e-psicologos-sobre-a-nova-inscricao-para-pessoas-fisicas/"
+    },
+    {
+      "claim": "A inscrição não confere à pessoa física a condição de empresário, sociedade empresária ou pessoa jurídica.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf"
+    },
+    {
+      "claim": "A inscrição fiscal não substitui nem altera as obrigações de registro de pessoa jurídica nos CRPs, regidas pela Resolução CFP nº 16/2019.",
+      "url": "https://site.cfp.org.br/cfp-orienta-psicologas-e-psicologos-sobre-a-nova-inscricao-para-pessoas-fisicas/"
+    },
+    {
+      "claim": "A funcionalidade de baixa cadastral está prevista para março de 2027.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf"
+    }
+  ]
+}

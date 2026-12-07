@@ -1,0 +1,60 @@
+{
+  "category": "Competitivo",
+  "management_areas": [
+    "Relacionamento com operadoras e credenciamento",
+    "Mix de convênios e concentração de receita",
+    "Posicionamento competitivo local",
+    "Portfólio de especialidades e serviços"
+  ],
+  "audience_profiles": [
+    "Clínica médica",
+    "Clínica multiprofissional",
+    "Clínica com equipe",
+    "Consultório pequeno"
+  ],
+  "specialties": [
+    "Medicina (especialidades ambulatoriais)",
+    "Clínicas multiprofissionais"
+  ],
+  "regions": [
+    "Rio de Janeiro (RJ) - Recreio dos Bandeirantes e Zona Oeste/Sudoeste",
+    "São Gonçalo (RJ)"
+  ],
+  "decision": "monitor",
+  "justification": "Fato: a Leve Saúde inaugura em 14/12/2026 uma clínica própria no Recreio dos Bandeirantes (R$ 4 milhões, 18 salas, mais de 20 especialidades), chega a 15 clínicas próprias no estado do Rio de Janeiro e prevê unidade em São Gonçalo em janeiro. Interpretação: a expansão da rede própria pode reduzir encaminhamentos a credenciados e aumentar o poder de negociação da operadora na região. Limites: a inauguração é futura, as fontes parecem derivar do mesmo release, não há lista de especialidades nem informação sobre direcionamento de beneficiários ou descredenciamentos. O efeito é local e restrito a clínicas credenciadas a essa operadora; não há prazo ou risco concreto que justifique agir já. Recomendação: monitorar e, para clínicas expostas, medir a dependência da operadora antes da abertura.",
+  "actions": [
+    "Imediato (clínicas na Zona Oeste/Sudoeste do Rio ou em São Gonçalo): verificar se a clínica é credenciada à Leve Saúde e calcular a participação da operadora no faturamento (fórmula: receita Leve Saúde no mês / receita total do mês; exemplo hipotético: R$ 15 mil / R$ 100 mil = 15%).",
+    "7 dias: registrar a linha de base de atendimentos mensais de beneficiários da Leve Saúde por especialidade nos últimos 3 a 6 meses, para comparar após 14/12/2026.",
+    "7 dias: revisar o contrato de credenciamento com a operadora (prazos de aviso, regras de reajuste, cláusulas de volume).",
+    "30 dias: após a inauguração, obter a lista oficial de especialidades e serviços da unidade do Recreio e comparar com o portfólio da clínica para identificar sobreposição ou lacunas complementares.",
+    "30 dias: se a dependência for relevante (por exemplo, acima de um limite definido pela própria clínica), planejar diversificação de convênios e ampliação do atendimento particular."
+  ],
+  "indicators": [
+    "Participação da Leve Saúde no faturamento mensal da clínica",
+    "Número mensal de atendimentos de beneficiários da Leve Saúde, antes e depois de 14/12/2026",
+    "Taxa de ocupação da agenda nas especialidades que coincidirem com as da nova unidade",
+    "Comunicações da operadora sobre credenciamento, reajuste ou direcionamento de beneficiários",
+    "Confirmação da abertura da unidade de São Gonçalo"
+  ],
+  "data_needed": [
+    "Confirmação de que a inauguração ocorreu em 14/12/2026",
+    "Lista oficial de especialidades e serviços da unidade do Recreio dos Bandeirantes",
+    "Política da operadora de direcionamento de beneficiários para a rede própria",
+    "Número de beneficiários da Leve Saúde na região",
+    "Comunicado oficial da Leve Saúde sobre a expansão"
+  ],
+  "assumptions": [
+    "Hipótese: operadoras com rede própria tendem a direcionar parte das consultas e exames para suas unidades; não confirmado para a Leve Saúde.",
+    "Hipótese: o impacto se concentra em clínicas credenciadas à Leve Saúde próximas às unidades próprias e nas especialidades sobrepostas.",
+    "Não se presume efeito para odontologia, psicologia ou nutrição, pois as fontes não informam essas especialidades."
+  ],
+  "uncertainty": "high",
+  "scores": {
+    "management_impact": 2,
+    "urgency": 2,
+    "audience_relevance": 2,
+    "evidence_strength": 3,
+    "practical_utility": 3,
+    "strategic_novelty": 2
+  }
+}

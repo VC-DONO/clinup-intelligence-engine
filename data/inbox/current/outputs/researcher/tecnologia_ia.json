@@ -1,0 +1,97 @@
+{
+  "candidates": [
+    {
+      "title": "Albert Einstein atacado de novo?",
+      "url": "https://www.baguete.com.br/noticias/albert-einstein-atacado-de-novo",
+      "publisher": "Baguete",
+      "publisher_type": "trade_press",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-12-03T10:21:06-03:00",
+      "updated_at_claimed": null,
+      "summary": "O Hospital Israelita Albert Einstein (São Paulo) apura suposto vazamento de dados de pacientes e funcionários alegado pelo grupo criminoso WhiteArmor, que diz ter obtido 164 GB, incluindo cerca de 225 mil registros médicos com CPF, e afirma ter usado inteligência artificial no ataque. O hospital ainda não confirmou a autenticidade dos dados. O caso foi revelado pelo TecMundo. O grupo nega relação com o incidente de outubro, investigado pela Polícia Federal. Fato: alegação do grupo e investigação em curso; a extensão real do vazamento não está confirmada.",
+      "topic_categories": ["cibersegurança", "vazamento de dados", "LGPD"],
+      "relevance_rationale": "Segundo incidente alegado em poucos meses em uma das maiores instituições privadas do país, com uso declarado de IA pelos atacantes. Para clínicas e consultórios, reforça a necessidade de plano de resposta a incidentes (comunicação à ANPD e aos titulares), controle de acesso a prontuários e avaliação de fornecedores de software, além de preparar a equipe para golpes com dados vazados contra pacientes.",
+      "republication_of_url": null
+    },
+    {
+      "title": "Consultas de saúde digital crescem e ultrapassam 3,7 milhões de atendimentos no primeiro semestre de 2026, revela pesquisa da SDB e Serasa Experian",
+      "url": "https://saudedigitalnews.com.br/03/12/2026/consultas-de-saude-digital-crescem-e-ultrapassam-37-milhoes-de-atendimentos-no-primeiro-semestre-de-2026-revela-pesquisa-da-sdb-e-serasa-experian/",
+      "publisher": "Saúde Digital News",
+      "publisher_type": "trade_press",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-12-03",
+      "updated_at_claimed": null,
+      "summary": "Dados do Painel de Indicadores da Saúde Digital Brasil (SDB), com a Serasa Experian, apontam 3.758.163 consultas de saúde digital no 1º semestre de 2026, alta de 21,6% sobre o 1º semestre de 2025 (3.091.533). A espera média em fila de pronto atendimento virtual caiu para 7 minutos; o intervalo entre agendamento e consulta agendada ficou em cerca de 13 dias; vídeo respondeu por 74,2% dos atendimentos. Endocrinologia e Metabologia cresceram 111,5% e atendimentos por transtornos ansiosos (F41) subiram 42,7%. A duração média das consultas ficou entre 18 e 19 minutos.",
+      "topic_categories": ["telessaúde", "dados de mercado"],
+      "relevance_rationale": "Dado setorial recente sobre demanda por teleconsulta, útil para clínicas decidirem oferta de atendimento remoto, especialidades com maior procura (endocrinologia, saúde mental) e dimensionamento de agenda. Os números são da associação do setor e não foram conferidos de forma independente.",
+      "republication_of_url": null
+    },
+    {
+      "title": "ECRI Lands FDA Contract to Track Real-World AI Device Performance",
+      "url": "https://www.mddionline.com/artificial-intelligence/ecri-lands-fda-contract-to-track-real-world-ai-device-performance",
+      "publisher": "MD+DI (Informa)",
+      "publisher_type": "trade_press",
+      "language": "en",
+      "region": "United States",
+      "published_at_claimed": "2026-12-04",
+      "updated_at_claimed": null,
+      "summary": "A FDA contratou a organização sem fins lucrativos ECRI para construir um sistema de monitoramento do desempenho, após a comercialização, de dispositivos médicos com IA e para testar de forma independente produtos selecionados. A ECRI formará um grupo nacional de hospitais que fornecerá um ano de dados de uso real para um painel público na web. A matéria registra que a FDA já autorizou mais de 1.600 dispositivos desse tipo. A motivação é o risco de ferramentas que vão bem nos testes pré-mercado se comportarem de outra forma na prática clínica.",
+      "topic_categories": ["regulação de IA em saúde", "dispositivos médicos", "vigilância pós-mercado"],
+      "relevance_rationale": "Sinaliza a tendência regulatória de exigir evidência de desempenho real de ferramentas de IA, que tende a influenciar a Anvisa e fornecedores que vendem ao Brasil. Para clínicas, reforça a prática de exigir do fornecedor dados de desempenho e de monitorar erros das ferramentas de IA em uso, como já pede a Resolução CFM 2.454/2026.",
+      "republication_of_url": null
+    },
+    {
+      "title": "HHS' Office for Civil Rights Settles Ransomware Investigation of Electrostim Medical Services, Inc.",
+      "url": "https://www.hhs.gov/press-room/hhs-ocr-settles-ransomware-investigation-electrostim-medical-services.html",
+      "publisher": "U.S. Department of Health and Human Services (HHS) – Office for Civil Rights",
+      "publisher_type": "official",
+      "language": "en",
+      "region": "United States",
+      "published_at_claimed": "2026-12-03",
+      "updated_at_claimed": null,
+      "summary": "O OCR/HHS fechou acordo com a Electrostim Medical Services (EMSI), empresa de dispositivos médicos da Flórida, após ataque de ransomware descoberto em maio de 2023 que pode ter exposto dados de cerca de 543 mil pessoas. O OCR concluiu que a empresa não havia feito análise de risco precisa e completa das informações de saúde eletrônicas. A EMSI pagou US$ 100 mil e cumprirá plano de ação corretiva de dois anos monitorado pelo OCR.",
+      "topic_categories": ["cibersegurança", "ransomware", "fiscalização de privacidade"],
+      "relevance_rationale": "Mostra que o ponto central da punição foi a falta de análise de risco documentada, e não só o ataque em si. A lógica é análoga à da ANPD, que avalia medidas de segurança e prova de diligência após incidentes. Clínicas brasileiras podem usar o caso como referência para manter análise de risco e registro de medidas de segurança atualizados.",
+      "republication_of_url": null
+    },
+    {
+      "title": "LifeStance Health Investigating Cyberattack as Attacker Leaks 2 Million Patient Records",
+      "url": "https://www.hipaajournal.com/lifestance-health-investigating-cyberattack-data-breach/",
+      "publisher": "The HIPAA Journal",
+      "publisher_type": "trade_press",
+      "language": "en",
+      "region": "United States",
+      "published_at_claimed": "2026-12-03",
+      "updated_at_claimed": null,
+      "summary": "A LifeStance Health, rede de saúde mental com atuação em 35 estados dos EUA, investiga um incidente num fornecedor terceirizado de marketing que recebia parte dos dados de pacientes. Segundo a empresa, o fornecedor não recebia número de seguridade social, dados de convênio ou financeiros, e não há sinais de acesso ao prontuário eletrônico até o momento. O grupo de extorsão Redwire diz ter roubado mais de 2 milhões de registros; o pesquisador Troy Hunt encontrou cerca de 1,7 milhão de e-mails únicos no material vazado. A empresa orientou pacientes a não clicar em links de mensagens não solicitadas.",
+      "topic_categories": ["cibersegurança", "risco de terceiros", "saúde mental"],
+      "relevance_rationale": "Incidente originado em fornecedor de marketing, e não no prontuário, cenário comum em clínicas que compartilham listas de pacientes com agências, CRMs e plataformas de mensagens. Indica a necessidade de minimizar dados enviados a terceiros, prever cláusulas de segurança em contrato e alertar pacientes sobre golpes.",
+      "republication_of_url": null
+    },
+    {
+      "title": "Munich Medical Practices Hit by Ransomware, Affecting Up to 225,000 Patients",
+      "url": "https://hacked.com/news/medical-practices-munich-ransomware-patient-data/",
+      "publisher": "Hacked.com",
+      "publisher_type": "news_outlet",
+      "language": "en",
+      "region": "European Union",
+      "published_at_claimed": "2026-12-04T12:10:00+00:00",
+      "updated_at_claimed": null,
+      "summary": "Ataque de ransomware à rede Sonnen-Gesundheitszentrum, com 41 consultórios na região de Munique e no sul da Baviera (Alemanha), pode ter exposto dados de até 225 mil pacientes, segundo a promotoria de crimes cibernéticos da Baviera, citada pela agência dpa. Os investigadores sabem de tentativas de extorsão, mas não identificaram os autores nem confirmaram publicação dos dados. Um consultório afiliado desligou os sistemas por precaução e passou a emitir receitas em papel, sem conseguir receber agendamentos online ou por telefone. A empresa estimou em cerca de 15% a fração de dados de pacientes afetada.",
+      "topic_categories": ["cibersegurança", "ransomware", "continuidade operacional"],
+      "relevance_rationale": "Caso de rede de consultórios ambulatoriais, perfil próximo ao de clínicas brasileiras, que ilustra o impacto operacional direto: parada de agenda online e telefônica e volta ao papel. Serve de base para plano de contingência (agenda e prescrição offline), backups isolados e segmentação de rede entre unidades.",
+      "republication_of_url": null
+    }
+  ],
+  "coverage_gaps": [
+    "Não foram encontradas na janela publicações novas do CFM, da ANPD ou da Anvisa sobre regras de uso de IA em saúde; a Resolução CFM 2.454/2026 é de fevereiro de 2026 e não houve fato novo verificado na semana.",
+    "Tramitação do PL 2.338/2023 (marco legal da IA) na Câmara: não foi localizada notícia com data verificável dentro da janela.",
+    "Softwares de gestão de clínicas e healthtechs brasileiras: os itens encontrados (por exemplo, aquisição da Botdesigner pela Selbetti, em 06/10/2026) estavam fora da janela.",
+    "Transcrição/escribas de IA: a ação coletiva contra o Dayton Children's Hospital (EUA) por gravação ambiente com Abridge foi ajuizada em 20/11/2026, fora da janela; a cobertura de 07/12/2026 (distilinfo.com) é comentário sem fato novo.",
+    "Fala do Ministério da Saúde (04/12/2026, evento da ImpulsoGov) sobre IA como apoio, sem substituir a decisão clínica, foi descartada: trata de política do SUS e não tem mecanismo direto para clínicas privadas; a página gov.br original não foi aberta.",
+    "Reino Unido (NHS/MHRA) e América Latina: nenhum item verificado dentro da janela.",
+    "Páginas que falharam ao abrir: futurodasaude.com.br (erro do site), ocafezinho.com (erro do site), databreaches.net (bloqueio a robôs)."
+  ]
+}

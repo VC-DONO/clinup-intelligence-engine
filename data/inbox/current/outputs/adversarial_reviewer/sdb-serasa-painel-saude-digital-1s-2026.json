@@ -1,0 +1,31 @@
+{
+  "decision": "correct",
+  "problems": [
+    "O dado de 111,5% em Endocrinologia e Metabologia aparece em what_happened e em claim_sources, mas não há nenhum trecho literal no dossiê que o sustente; é número sem evidência registrada.",
+    "what_happened atribui o conjunto de números às reportagens da Saúde Digital News e da VIVA, mas o dossiê registra que na VIVA não aparecem o número exato 3.758.163, o intervalo de 13 dias nem os 42,7%; a frase sugere dupla confirmação que não existe para esses dados.",
+    "O trecho da VIVA usado para os 74,2% ('responsável por 74,2% das consultas') não menciona vídeo; a atribuição ao formato vídeo não está literalmente sustentada no trecho registrado.",
+    "Os caveats repetem números que não estão no texto nem têm trecho de evidência (3.091.533 consultas no 1º semestre de 2025, espera de 8 para 7 minutos, 68,9% de vídeo, duração de 18 a 19 minutos), o que acaba divulgando dados não verificados na própria seção de ressalvas.",
+    "Os caveats estão duplicados (a divergência 42% x 42,7% aparece duas vezes; quatro itens 'Parcialmente confirmado' repetem as afirmações) e não estão redigidos para o leitor final.",
+    "O texto não menciona que a SDB é uma associação de empresas de saúde digital, parte interessada na expansão da teleconsulta, o que é um potencial conflito de interesse da fonte dos dados.",
+    "why_it_matters destaca saúde mental e endocrinologia como áreas de demanda crescente; o destaque de endocrinologia depende de um número sem trecho de evidência e sem base absoluta."
+  ],
+  "contrary_evidence": [
+    "O dossiê não traz evidência contrária direta aos números; a única divergência registrada é 42% (VIVA) versus 42,7% (Saúde Digital News) para ansiedade, provavelmente arredondamento.",
+    "A única fonte primária aberta (Serasa Experian, 2025-12-04) trata do lançamento do painel com dados de 2020 a 2025, não dos dados do 1º semestre de 2026."
+  ],
+  "fragile_assumptions": [
+    "Que o crescimento de 21,6% reflete aumento de demanda no mercado; pode refletir mudança na composição das empresas que reportam ao painel (por exemplo, entrada de novas associadas), o que o dossiê não permite descartar.",
+    "Que as duas reportagens são confirmações independentes; o próprio dossiê indica que provavelmente derivam do mesmo release.",
+    "Que os indicadores do painel são úteis como referência para consultórios pequenos e clínicas independentes; o painel parece refletir empresas associadas à SDB.",
+    "Que o crescimento percentual em Endocrinologia e Metabologia é relevante para a gestão; sem base absoluta, um percentual alto pode corresponder a volume pequeno."
+  ],
+  "required_corrections": [
+    "Remover o dado de 111,5% em Endocrinologia e Metabologia de what_happened e de claim_sources, ou incluí-lo apenas com trecho literal verificado; ajustar why_it_matters para não destacar endocrinologia sem essa evidência.",
+    "Em what_happened, deixar claro que o número exato 3.758.163, o intervalo de 13 dias e os 42,7% constam apenas da Saúde Digital News; a VIVA sustenta a alta de 21,6% e o percentual de 74,2%.",
+    "Atribuir os 74,2% ao vídeo apenas se a fonte disser isso literalmente; caso contrário, escrever que 74,2% das consultas correspondem ao principal formato segundo a VIVA, sem afirmar o formato além do que o trecho sustenta.",
+    "Reescrever os caveats de forma enxuta e sem duplicações, retirando os números sem evidência (3.091.533, 8 para 7 minutos, 68,9%, 18 a 19 minutos) e os itens 'Parcialmente confirmado' copiados do dossiê.",
+    "Acrescentar ressalva de que a SDB reúne empresas de saúde digital e tem interesse na expansão do setor, e de que a amostra do painel pode não representar consultórios e clínicas independentes nem ser estável entre os períodos comparados.",
+    "Manter explícito no texto que os números não foram confirmados na fonte primária do 1º semestre de 2026."
+  ],
+  "violated_rule": null
+}

@@ -1,0 +1,13 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [
+    "A data de aprovação (24/11), a menção à Diretoria Colegiada e a contagem de 'duas' diretrizes aparecem literalmente apenas no trecho da Sanar; o texto atribui a afirmação à 'notícia oficial da agência' e o claim_sources aponta só para a URL da ANS, cujo trecho registrado sustenta apenas a validade a partir de 1º/12."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [
+    "Na primeira afirmação, incluir a URL da Sanar em claim_sources (ou atribuir a data de 24/11 e a Diretoria Colegiada à ANS conforme reproduzido pela Sanar), já que o trecho literal da ANS registra apenas 'As alterações serão válidas a partir de 1º/12.'"
+  ],
+  "justification": "Todas as afirmações materiais do texto final têm trecho literal nas evidências: validade a partir de 1º/12 (ANS), cobertura da cirurgia antiglaucomatosa via angular com goniotomia excisional (ANS), imunobiológico injetável para pênfigo vulgar moderado a grave em adultos (ANS), recomendação unânime da Conitec para rituximabe no pênfigo vulgar (Conitec) e avaliação segundo a Lei 14.307/2022 (ANS). Não há datas ou números divergentes; o ano 2026 é coerente com a data de publicação das fontes. As ressalvas obrigatórias materiais estão presentes (ausência do número da RN, Sanar não independente, data do relatório da Conitec não confirmada); a ressalva sobre o método de leitura das páginas é nota interna do processo e sua omissão no texto ao leitor é adequada. O texto acrescenta ressalvas úteis (rituximabe não nomeado pela ANS, texto integral das DUT não consultado, ausência de TUSS e valores). A seção why_it_matters separa interpretação e recomendação e não usa linguagem sensacionalista. O único problema é de atribuição: 24/11 e Diretoria Colegiada estão sustentados apenas pelo trecho da Sanar, que reproduz a ANS; isso não muda a decisão do leitor, por isso pass_with_warnings."
+}

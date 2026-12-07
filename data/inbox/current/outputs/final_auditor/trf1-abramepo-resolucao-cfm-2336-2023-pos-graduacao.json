@@ -1,0 +1,20 @@
+{
+  "result": "fail",
+  "unsupported_claims": [
+    "Exigência de usar a expressão \"NÃO ESPECIALISTA\" junto a títulos de pós-graduação: nenhum trecho das evidências contém essa expressão, embora ela apareça no headline implícito, em what_happened, why_it_matters, summary e claim_sources.",
+    "Referência a \"médicos sem RQE\": nenhum trecho menciona RQE; o trecho disponível fala apenas em \"esses profissionais\", sem defini-los.",
+    "\"não podem anunciar atuação relacionada a sistemas orgânicos, órgãos ou doenças específicas\": o trecho sustenta apenas \"a vedação à publicidade, por esses profissionais, de atuação relacionada a sistemas orgânicos\"; \"órgãos ou doenças específicas\" não tem trecho.",
+    "\"A regra já estava em vigor\": afirmação factual sem trecho nas evidências (vigência da Resolução CFM nº 2.336/2023 não aparece nos registros)."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [
+    "Retirar a expressão \"NÃO ESPECIALISTA\" de what_happened, why_it_matters, summary e claim_sources, ou obter trecho literal de fonte que a contenha; sem isso, o summary precisa ser reescrito em torno do que tem trecho (TRF1 negou por unanimidade a apelação da Abramepo e manteve dispositivos da Resolução CFM nº 2.336/2023).",
+    "Substituir \"médicos sem RQE\" por formulação sustentada (por exemplo, \"médicos com pós-graduação alcançados pela regra\", atribuída ao CFM) ou obter trecho que mencione RQE.",
+    "Limitar a vedação ao que está no trecho: \"vedação à publicidade, por esses profissionais, de atuação relacionada a sistemas orgânicos\", retirando \"órgãos ou doenças específicas\".",
+    "Retirar \"A regra já estava em vigor\" ou reformular sem afirmar vigência (por exemplo, \"a decisão mantém dispositivos da resolução\").",
+    "Ajustar as recomendações de why_it_matters (incluir a expressão, conferir RQE no CRM) para que não dependam de afirmações sem trecho; recomendações podem permanecer genéricas (revisar materiais de divulgação de pós-graduação à luz da Resolução CFM nº 2.336/2023 e acompanhar o acórdão)."
+  ],
+  "justification": "Os trechos das evidências sustentam: a 7ª Turma negou por unanimidade a apelação (CFM); o TRF1 negou apelação da Abramepo e manteve os dispositivos da Resolução CFM nº 2.336/2023 (Sanar, republicação); a vedação de publicidade de atuação relacionada a sistemas orgânicos por \"esses profissionais\"; que a norma não restringe o exercício da medicina; e que o despacho reforça a competência do CFM para regulamentar a publicidade médica. A data de 1º de dezembro de 2026 coincide com a data dos registros. Porém, a exigência de \"NÃO ESPECIALISTA\", a menção a RQE, a extensão da vedação a \"órgãos ou doenças específicas\" e a afirmação de que a regra já estava em vigor não aparecem em nenhum trecho. A expressão \"NÃO ESPECIALISTA\" é o núcleo do summary e das recomendações, portanto é afirmação material sem evidência, o que exige fail. As ressalvas materiais (ausência do acórdão e do número do processo, fonte única e parte interessada, segunda instância sem informação sobre recursos) estão presentes; a ressalva sobre o modo de obtenção dos trechos é nota de processo e corretamente não aparece para o leitor. Não há linguagem sensacionalista; interpretações estão sinalizadas como tal."
+}

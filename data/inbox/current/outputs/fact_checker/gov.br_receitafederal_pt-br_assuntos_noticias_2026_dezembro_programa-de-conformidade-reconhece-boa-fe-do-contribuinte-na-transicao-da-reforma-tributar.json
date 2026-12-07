@@ -1,0 +1,160 @@
+{
+  "status": "verified",
+  "published_at_confirmed": "2026-12-02T07:41:00-03:00",
+  "date_basis": "A página da Receita Federal mostra \"Publicado em 02/12/2026 07h41\" e não mostra data de atualização. O ato anexado é datado de 1º de dezembro de 2026, e o portal reformatributaria.com informa que ele foi publicado em 2 de dezembro de 2026. As duas datas estão dentro da janela de 30/11 a 07/12/2026.",
+  "updated_at_claimed": null,
+  "substantive_update": null,
+  "event_title": "Ato Conjunto RFB/CGIBS nº 9/2026 regulamenta o Programa Nacional de Conformidade Tributária (PNCT) para a transição do IBS e da CBS em 2027",
+  "canonical_event_key": "ato-conjunto-rfb-cgibs-9-2026-pnct-ibs-cbs-2027",
+  "official_document_id": "Ato Conjunto RFB/CGIBS nº 9, de 1º de dezembro de 2026",
+  "regulatory_stage": "publicada (em vigor desde a publicação; produz efeitos até 31/12/2027)",
+  "is_regulatory": true,
+  "central_claims": [
+    {
+      "text": "O Ato Conjunto RFB/CGIBS nº 9, de 1º de dezembro de 2026, regulamenta o Programa Nacional de Conformidade Tributária (PNCT) para o período de transição de 2027.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
+        "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria/ato-conjunto-rfb-cgibs-9-01-12-docx.pdf",
+        "https://www.reformatributaria.com/iva/receita-e-comite-gestor-detalham-programa-de-conformidade-para-ibs-e-cbs-em-2027-entenda-a-boa-fe/"
+      ]
+    },
+    {
+      "text": "Quem agir de boa-fé diante de dúvida real sobre as regras do IBS e da CBS não será penalizado nas obrigações acessórias se adotar interpretação tecnicamente fundamentada.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
+        "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria/ato-conjunto-rfb-cgibs-9-01-12-docx.pdf"
+      ]
+    },
+    {
+      "text": "A adesão ao programa é automática para os sujeitos ao IBS e à CBS, mas a proteção exige responder no prazo às comunicações do Fisco e corrigir as inconsistências apontadas.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria"
+      ]
+    },
+    {
+      "text": "A proteção depende de condições cumulativas, entre elas a inexistência de regulamentação ou orientação do Fisco sobre o tema na data do fato gerador. Não se trata de perdão geral de multas.",
+      "materiality": "high",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria"
+      ]
+    },
+    {
+      "text": "As regras valem até 31 de dezembro de 2027 e também cobrem as manifestações técnicas protocoladas até essa data.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
+        "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria/ato-conjunto-rfb-cgibs-9-01-12-docx.pdf",
+        "https://www.reformatributaria.com/iva/receita-e-comite-gestor-detalham-programa-de-conformidade-para-ibs-e-cbs-em-2027-entenda-a-boa-fe/"
+      ]
+    },
+    {
+      "text": "2027 é o primeiro ano de cobrança efetiva da CBS e do IBS.",
+      "materiality": "low",
+      "status": "unsupported",
+      "evidence_urls": []
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
+      "source_name": "Receita Federal (gov.br)",
+      "source_type": "primary",
+      "published_at": "2026-12-02T07:41:00-03:00",
+      "excerpt": "Ato Conjunto da Receita Federal e do CGIBS regulamenta o Programa Nacional de Conformidade Tributária - PNCT para 2027",
+      "locator": "subtítulo",
+      "supports_or_contradicts": "supports",
+      "independence_group": "receita-federal-cgibs"
+    },
+    {
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
+      "source_name": "Receita Federal (gov.br)",
+      "source_type": "primary",
+      "published_at": "2026-12-02T07:41:00-03:00",
+      "excerpt": "não será penalizado nas obrigações acessórias por adotar uma interpretação tecnicamente bem fundamentada",
+      "locator": "corpo da notícia",
+      "supports_or_contradicts": "supports",
+      "independence_group": "receita-federal-cgibs"
+    },
+    {
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
+      "source_name": "Receita Federal (gov.br)",
+      "source_type": "primary",
+      "published_at": "2026-12-02T07:41:00-03:00",
+      "excerpt": "A adesão é automática.",
+      "locator": "corpo da notícia",
+      "supports_or_contradicts": "supports",
+      "independence_group": "receita-federal-cgibs"
+    },
+    {
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
+      "source_name": "Receita Federal (gov.br)",
+      "source_type": "primary",
+      "published_at": "2026-12-02T07:41:00-03:00",
+      "excerpt": "na data do fato gerador, não havia regulamentação nem orientação do Fisco sobre o tema",
+      "locator": "lista de condições",
+      "supports_or_contradicts": "supports",
+      "independence_group": "receita-federal-cgibs"
+    },
+    {
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
+      "source_name": "Receita Federal (gov.br)",
+      "source_type": "primary",
+      "published_at": "2026-12-02T07:41:00-03:00",
+      "excerpt": "seguem em vigor até 31 de dezembro de 2027.",
+      "locator": "corpo da notícia",
+      "supports_or_contradicts": "supports",
+      "independence_group": "receita-federal-cgibs"
+    },
+    {
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria/ato-conjunto-rfb-cgibs-9-01-12-docx.pdf",
+      "source_name": "Ato Conjunto RFB/CGIBS nº 9/2026 (PDF anexo à notícia)",
+      "source_type": "primary",
+      "published_at": "2026-12-01",
+      "excerpt": "ATO CONJUNTO RFB/CGIBS Nº 9, DE 1º DE DEZEMBRO DE 2026",
+      "locator": "cabeçalho",
+      "supports_or_contradicts": "supports",
+      "independence_group": "receita-federal-cgibs"
+    },
+    {
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria/ato-conjunto-rfb-cgibs-9-01-12-docx.pdf",
+      "source_name": "Ato Conjunto RFB/CGIBS nº 9/2026 (PDF anexo à notícia)",
+      "source_type": "primary",
+      "published_at": "2026-12-01",
+      "excerpt": "Não caracterizará descumprimento das obrigações acessórias relativas ao IBS e à CBS",
+      "locator": "art. 6º",
+      "supports_or_contradicts": "supports",
+      "independence_group": "receita-federal-cgibs"
+    },
+    {
+      "url": "https://www.reformatributaria.com/iva/receita-e-comite-gestor-detalham-programa-de-conformidade-para-ibs-e-cbs-em-2027-entenda-a-boa-fe/",
+      "source_name": "reformatributaria.com",
+      "source_type": "secondary",
+      "published_at": "2026-12-02",
+      "excerpt": "O Ato Conjunto RFB/CGIBS nº 9 produz efeitos até 31 de dezembro de 2027.",
+      "locator": "corpo da matéria",
+      "supports_or_contradicts": "supports",
+      "independence_group": "reformatributaria-com"
+    }
+  ],
+  "unresolved_conflicts": [],
+  "limitations": [
+    "A notícia da Receita não informa o número do ato. O número 9 e a data de 1º/12/2026 foram confirmados no cabeçalho do PDF anexado à mesma página.",
+    "A afirmação de que 2027 é o primeiro ano de cobrança efetiva da CBS e do IBS não foi conferida nas páginas abertas.",
+    "A frase de que o programa não é perdão geral de multas é uma interpretação do pesquisador. Ela é compatível com as condições cumulativas descritas, mas não aparece literalmente nas fontes.",
+    "A publicação no DOU não foi conferida diretamente; a data de 02/12/2026 vem do portal reformatributaria.com.",
+    "As matérias do Mix Vale e do Portal Dori citadas pelo pesquisador não foram abertas e, de qualquer forma, seriam republicações do comunicado oficial.",
+    "Os trechos do PDF podem não ser encontrados pelo conferidor automático se a extração de texto do PDF diferir."
+  ],
+  "relevant_to_audience": true,
+  "relevance_note": "Clínicas e consultórios que prestam serviços estão sujeitos à CBS e ao IBS a partir da transição de 2027 e já fazem parte do programa automaticamente. A norma muda o risco de multa sobre obrigações acessórias e exige responder no prazo aos avisos do Fisco. Também permite indicar um contador para receber essas comunicações. O assunto deve ser alinhado com a contabilidade.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "Abri a notícia da Receita Federal (publicada em 02/12/2026 às 07h41, dentro da janela), o PDF do ato anexado à mesma página e uma matéria independente do reformatributaria.com. O cabeçalho do PDF confirma o Ato Conjunto RFB/CGIBS nº 9, de 1º/12/2026, e o art. 6º confirma a proteção nas obrigações acessórias. A notícia oficial confirma a adesão automática, a condição de não haver regulamentação nem orientação prévia e a vigência até 31/12/2027. O ato foi publicado e está em vigor. Os fatos centrais estão confirmados; só um detalhe de contexto sobre o calendário da reforma não foi conferido."
+}

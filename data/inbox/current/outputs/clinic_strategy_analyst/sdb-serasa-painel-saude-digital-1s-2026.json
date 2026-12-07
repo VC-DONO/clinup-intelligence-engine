@@ -1,0 +1,69 @@
+{
+  "category": "Mercado",
+  "management_areas": [
+    "Canais de atendimento e teleconsulta",
+    "Gestão de agenda e acesso do paciente",
+    "Portfólio de serviços por especialidade",
+    "Conformidade em telessaúde e proteção de dados (LGPD)",
+    "Indicadores operacionais e benchmarking"
+  ],
+  "audience_profiles": [
+    "Profissional autônomo",
+    "Consultório pequeno",
+    "Clínica médica",
+    "Consultório de psicologia",
+    "Clínica multiprofissional",
+    "Clínica com equipe"
+  ],
+  "specialties": [
+    "Endocrinologia e Metabologia",
+    "Psiquiatria",
+    "Psicologia",
+    "Medicina (retornos e acompanhamento de doenças crônicas)"
+  ],
+  "regions": [
+    "Brasil (nacional)"
+  ],
+  "decision": "evaluate_opportunity",
+  "justification": "Fato (fontes secundárias, Saúde Digital News e VIVA, com base no Painel de Indicadores da Saúde Digital da SDB com a Serasa Experian): 3.758.163 consultas de saúde digital no 1º semestre de 2026, alta de 21,6%; o vídeo respondeu por 74,2% das consultas; a Saúde Digital News informa alta de 42,7% nos atendimentos por transtornos ansiosos (de 543,1 mil para 774,9 mil) e de 111,5% em Endocrinologia e Metabologia. Interpretação: há sinal de demanda digital crescente no agregado do mercado, sobretudo em saúde mental e endocrinologia, o que justifica avaliar a oferta de teleconsulta como canal complementar. Limites: os números não foram confirmados na fonte primária do 1º semestre de 2026, as duas reportagens provavelmente derivam do mesmo release, o painel parece refletir empresas associadas à SDB e não permite saber se o crescimento substitui consultas presenciais. Não há prazo, norma nova ou risco concreto que justifique agir já; a decisão é avaliar a oportunidade com piloto de baixo custo e confirmar os dados antes de investir.",
+  "actions": [
+    "Imediato: confirmar os números no Painel de Indicadores da Saúde Digital (SDB/Serasa Experian) ou no comunicado oficial antes de usá-los em decisões de investimento ou em comunicação com pacientes.",
+    "7 dias: levantar os retornos e consultas de acompanhamento dos últimos 3 meses e estimar a fração que poderia ser feita por vídeo (fórmula: retornos elegíveis a teleconsulta / total de retornos; exemplo hipotético: 60 / 200 = 30%).",
+    "7 dias: revisar a conformidade do atendimento remoto (plataforma usada, termo de consentimento, registro em prontuário, controle de acesso) conforme a LGPD e as normas do conselho profissional aplicável (CFM, CFP ou outro).",
+    "30 dias: se a avaliação for favorável, testar um bloco semanal fixo de horários de teleconsulta, com critérios escritos de quais casos são elegíveis e fluxo de encaminhamento presencial; em saúde mental, incluir protocolo de triagem e manejo de risco.",
+    "30 dias: medir os próprios indicadores (intervalo entre agendamento e consulta, duração, faltas) e compará-los, apenas como referência, com os valores divulgados pelo painel (cerca de 13 dias entre agendamento e consulta, segundo a fonte secundária).",
+    "30 dias: definir preço da teleconsulta e verificar cobertura junto aos convênios atendidos antes de divulgar a oferta (fórmula de margem: preço da teleconsulta - custo variável por atendimento, como plataforma e tempo do profissional; não há dado de ticket médio no dossiê)."
+  ],
+  "indicators": [
+    "Número de teleconsultas realizadas por mês",
+    "Taxa de ocupação dos horários virtuais",
+    "Taxa de faltas na teleconsulta comparada à presencial",
+    "Percentual de teleconsultas que exigiram retorno presencial não planejado",
+    "Intervalo médio entre agendamento e consulta da clínica",
+    "Taxa de retenção de pacientes em acompanhamento (por exemplo, continuidade após a 4ª sessão em saúde mental)",
+    "Próximas divulgações do Painel de Indicadores da Saúde Digital"
+  ],
+  "data_needed": [
+    "Comunicado primário ou painel da SDB/Serasa Experian com os dados do 1º semestre de 2026",
+    "Composição da amostra do painel (quais empresas e se inclui consultórios e clínicas independentes)",
+    "Base absoluta de atendimentos digitais em Endocrinologia e Metabologia",
+    "Dados sobre consultas presenciais no mesmo período, para avaliar substituição ou demanda nova",
+    "Cobertura e remuneração de teleconsultas pelos convênios atendidos pela clínica",
+    "Distribuição regional dos atendimentos digitais"
+  ],
+  "assumptions": [
+    "Hipótese: parte do crescimento digital pode substituir consultas presenciais de acompanhamento; o dossiê não permite confirmar.",
+    "Hipótese: retornos de revisão de exames e acompanhamento são os casos mais adequados à teleconsulta; depende da especialidade e das normas do conselho.",
+    "Interpretação: os indicadores do painel servem como referência de comparação, não como meta, e podem não representar consultórios pequenos.",
+    "Não se presume efeito relevante para especialidades que dependem de exame físico ou procedimento, como odontologia."
+  ],
+  "uncertainty": "medium",
+  "scores": {
+    "management_impact": 3,
+    "urgency": 2,
+    "audience_relevance": 4,
+    "evidence_strength": 2,
+    "practical_utility": 4,
+    "strategic_novelty": 2
+  }
+}

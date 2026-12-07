@@ -1,0 +1,58 @@
+{
+  "no_material_risk": false,
+  "risks": [
+    {
+      "risk": "Exposição a processo ético-profissional por médicos sem RQE que divulgam títulos de pós-graduação sem a expressão \"NÃO ESPECIALISTA\".",
+      "supporting_fact": "Fato (status supported): médicos sem RQE que divulgarem títulos de pós-graduação devem usar a expressão \"NÃO ESPECIALISTA\"; a 7ª Turma do TRF1 negou a apelação da Abramepo e manteve os dispositivos da Resolução CFM nº 2.336/2023 (status partially_supported, fonte única: comunicado do CFM).",
+      "mechanism": "Interpretação: com a legalidade da regra mantida em segunda instância, diminui a margem para alegar que a exigência não é aplicável, e materiais de divulgação sem a expressão ficam mais expostos a questionamento pelos conselhos de medicina.",
+      "conditions": "Médico sem RQE que divulgue título de pós-graduação (redes sociais, site, cartão, placa, perfis em plataformas) sem a expressão exigida; depende de fiscalização ou denúncia. Não se aplica a médicos com RQE na área divulgada.",
+      "exposed_profiles": [
+        "Médicos sem RQE com pós-graduação lato sensu que divulgam esse título",
+        "Consultórios médicos individuais cuja comunicação destaca pós-graduação"
+      ],
+      "severity": "medium",
+      "mitigation": "Recomendação: revisar todos os materiais de divulgação dos médicos sem RQE e incluir a expressão \"NÃO ESPECIALISTA\" junto a qualquer título de pós-graduação; documentar a revisão."
+    },
+    {
+      "risk": "Necessidade de reposicionar a comunicação de médicos sem RQE que hoje anunciam foco em órgãos, sistemas orgânicos ou doenças específicas, com possível perda de apelo de marketing.",
+      "supporting_fact": "Fato (status supported): médicos sem RQE que divulgam pós-graduação não podem anunciar atuação relacionada a sistemas orgânicos, órgãos ou doenças específicas.",
+      "mechanism": "Interpretação: posicionamentos do tipo \"atendimento em [doença/órgão]\" deixam de ser permitidos a esses profissionais, o que pode exigir refazer bios, sites, campanhas pagas e páginas de serviço, e reduzir a diferenciação percebida pelo paciente.",
+      "conditions": "Profissional sem RQE cuja divulgação associa pós-graduação a órgão, sistema ou doença específica. Hipótese: o impacto comercial é maior em nichos muito dependentes de marketing digital (ex.: áreas estéticas e de emagrecimento), mas isso não foi verificado.",
+      "exposed_profiles": [
+        "Médicos sem RQE que anunciam atuação focada em órgãos, sistemas ou doenças",
+        "Clínicas que estruturam páginas de serviço por condição tratada e escalam médicos sem RQE"
+      ],
+      "severity": "medium",
+      "mitigation": "Recomendação: mapear anúncios e páginas que vinculam profissionais sem RQE a órgãos, sistemas ou doenças e reescrevê-los; avaliar com assessoria jurídica ou com o CRM regional o enquadramento de casos limítrofes."
+    },
+    {
+      "risk": "Clínicas multiprofissionais e com corpo clínico médico podem replicar, em sua comunicação institucional, divulgações individuais em desacordo com a resolução.",
+      "supporting_fact": "Fato: a regra sobre \"NÃO ESPECIALISTA\" e a vedação de anunciar atuação em órgãos, sistemas ou doenças valem para médicos sem RQE que divulgam pós-graduação (status supported).",
+      "mechanism": "Hipótese: sites, redes e materiais da clínica que apresentam o corpo clínico com títulos de pós-graduação sem a expressão exigida reproduzem a irregularidade e podem expor os médicos citados e o responsável técnico. O dossiê não traz informação sobre responsabilização da pessoa jurídica, por isso esse ponto não é afirmado.",
+      "conditions": "Clínica que divulga médicos sem RQE com títulos de pós-graduação ou com foco em órgãos/doenças em canais institucionais.",
+      "exposed_profiles": [
+        "Clínicas multiprofissionais com médicos sem RQE no corpo clínico",
+        "Gestores de marketing e responsáveis técnicos de clínicas médicas"
+      ],
+      "severity": "low",
+      "mitigation": "Recomendação: padronizar a apresentação do corpo clínico (RQE quando houver; \"NÃO ESPECIALISTA\" ao lado de pós-graduação quando não houver) e incluir essa checagem no fluxo de aprovação de peças."
+    },
+    {
+      "risk": "Decisões de comunicação tomadas com base em informação incompleta sobre o processo, já que a situação judicial pode mudar.",
+      "supporting_fact": "Fato: o dossiê registra que não foram localizados o acórdão, o número do processo, o relator nem informação sobre recurso; a única fonte é o CFM, parte interessada; trata-se de decisão de segunda instância.",
+      "mechanism": "Interpretação: quem aguardava o desfecho para se adequar não deve contar com reversão; ao mesmo tempo, os limites exatos fixados pelo tribunal não podem ser conferidos no texto da decisão.",
+      "conditions": "Gestores que adiaram a adequação esperando o resultado da ação da Abramepo, ou que dependem de detalhes da fundamentação do acórdão.",
+      "exposed_profiles": [
+        "Médicos e clínicas que adiaram a adequação à Resolução CFM nº 2.336/2023"
+      ],
+      "severity": "low",
+      "mitigation": "Recomendação: adequar-se à resolução, que segue em vigor, e acompanhar a publicação do acórdão e eventual recurso a tribunais superiores."
+    }
+  ],
+  "cannot_conclude": [
+    "Não é possível concluir sobre o teor exato do acórdão, número do processo, relator, data do julgamento ou existência de recurso, pois o acórdão não foi localizado e a única fonte é o comunicado do CFM.",
+    "Não é possível concluir se e como clínicas (pessoas jurídicas) respondem por divulgação em desacordo com a resolução; o dossiê não traz esse fato.",
+    "Não é possível estimar o volume de profissionais afetados nem o impacto financeiro; não há dados no dossiê.",
+    "A regra trata de médicos; não há base no dossiê para estendê-la a dentistas, psicólogos, nutricionistas ou outras profissões."
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "status": "verified",
+  "published_at_confirmed": "2026-12-01",
+  "date_basis": "A página da Medicina S/A exibe a data 01/12/2026 (metadado de publicação 2026-12-01T08:05:13+00:00), dentro da janela. Observação: o mesmo anúncio já havia sido publicado pelo Diário do Rio em 27/11/2026 às 10h10 (2026-11-27T10:10:31-03:00), antes do início da janela; a matéria candidata é, portanto, uma cobertura posterior de um fato divulgado inicialmente fora da janela.",
+  "updated_at_claimed": null,
+  "substantive_update": null,
+  "event_title": "Leve Saúde inaugura clínica própria no Recreio dos Bandeirantes (RJ) com investimento de R$ 4 milhões",
+  "canonical_event_key": "leve-saude-clinica-recreio-rj-2026",
+  "official_document_id": null,
+  "regulatory_stage": null,
+  "is_regulatory": false,
+  "central_claims": [
+    {
+      "text": "A operadora Leve Saúde inaugura em 14 de dezembro uma clínica própria no Recreio dos Bandeirantes, no Rio de Janeiro.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://medicinasa.com.br/?p=175337",
+        "https://diariodorio.com/saude/2026/11/27/nova-clinica-da-leve-saude-sera-inaugurada-no-recreio-em-dezembro-sao-goncalo-tera-unidade-em-janeiro.html"
+      ]
+    },
+    {
+      "text": "O investimento na unidade é de R$ 4 milhões, com 18 salas de atendimento e mais de 20 especialidades.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://medicinasa.com.br/?p=175337",
+        "https://diariodorio.com/saude/2026/11/27/nova-clinica-da-leve-saude-sera-inaugurada-no-recreio-em-dezembro-sao-goncalo-tera-unidade-em-janeiro.html"
+      ]
+    },
+    {
+      "text": "Com a inauguração, a Leve Saúde passa a ter 15 clínicas próprias no estado do Rio de Janeiro, além de uma em Curitiba.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://medicinasa.com.br/?p=175337",
+        "https://diariodorio.com/saude/2026/11/27/nova-clinica-da-leve-saude-sera-inaugurada-no-recreio-em-dezembro-sao-goncalo-tera-unidade-em-janeiro.html"
+      ]
+    },
+    {
+      "text": "A operadora prevê abrir uma nova unidade em São Gonçalo (RJ) em janeiro.",
+      "materiality": "low",
+      "status": "supported",
+      "evidence_urls": [
+        "https://medicinasa.com.br/?p=175337",
+        "https://diariodorio.com/saude/2026/11/27/nova-clinica-da-leve-saude-sera-inaugurada-no-recreio-em-dezembro-sao-goncalo-tera-unidade-em-janeiro.html"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://medicinasa.com.br/?p=175337",
+      "source_name": "Medicina S/A",
+      "source_type": "secondary",
+      "published_at": "2026-12-01",
+      "excerpt": "A Leve Saúde inaugura, em 14 de dezembro, uma nova clínica no Recreio dos Bandeirantes, na Zona Oeste do Rio de Janeiro.",
+      "locator": "primeiro parágrafo",
+      "supports_or_contradicts": "supports",
+      "independence_group": "medicinasa"
+    },
+    {
+      "url": "https://medicinasa.com.br/?p=175337",
+      "source_name": "Medicina S/A",
+      "source_type": "secondary",
+      "published_at": "2026-12-01",
+      "excerpt": "Com investimento de R$ 4 milhões, a unidade amplia a estrutura da rede própria da operadora",
+      "locator": "corpo da matéria",
+      "supports_or_contradicts": "supports",
+      "independence_group": "medicinasa"
+    },
+    {
+      "url": "https://medicinasa.com.br/?p=175337",
+      "source_name": "Medicina S/A",
+      "source_type": "secondary",
+      "published_at": "2026-12-01",
+      "excerpt": "Com a inauguração no Recreio dos Bandeirantes, a Leve Saúde passa a contar com 15 clínicas próprias",
+      "locator": "corpo da matéria",
+      "supports_or_contradicts": "supports",
+      "independence_group": "medicinasa"
+    },
+    {
+      "url": "https://medicinasa.com.br/?p=175337",
+      "source_name": "Medicina S/A",
+      "source_type": "secondary",
+      "published_at": "2026-12-01",
+      "excerpt": "A operadora já prepara a abertura de sua 16ª unidade no estado, em São Gonçalo, com inauguração prevista para janeiro.",
+      "locator": "parágrafo final",
+      "supports_or_contradicts": "supports",
+      "independence_group": "medicinasa"
+    },
+    {
+      "url": "https://diariodorio.com/saude/2026/11/27/nova-clinica-da-leve-saude-sera-inaugurada-no-recreio-em-dezembro-sao-goncalo-tera-unidade-em-janeiro.html",
+      "source_name": "Diário do Rio",
+      "source_type": "secondary",
+      "published_at": "2026-11-27T10:10:31-03:00",
+      "excerpt": "A Leve Saúde inaugura, em 14 de dezembro, uma nova clínica no Recreio dos Bandeirantes, na Zona Sudoeste.",
+      "locator": "primeiro parágrafo",
+      "supports_or_contradicts": "supports",
+      "independence_group": "diariodorio"
+    },
+    {
+      "url": "https://diariodorio.com/saude/2026/11/27/nova-clinica-da-leve-saude-sera-inaugurada-no-recreio-em-dezembro-sao-goncalo-tera-unidade-em-janeiro.html",
+      "source_name": "Diário do Rio",
+      "source_type": "secondary",
+      "published_at": "2026-11-27T10:10:31-03:00",
+      "excerpt": "Com investimento de R$ 4 milhões, a unidade terá 18 salas de atendimento, mais de 20 especialidades médicas",
+      "locator": "corpo da matéria",
+      "supports_or_contradicts": "supports",
+      "independence_group": "diariodorio"
+    },
+    {
+      "url": "https://diariodorio.com/saude/2026/11/27/nova-clinica-da-leve-saude-sera-inaugurada-no-recreio-em-dezembro-sao-goncalo-tera-unidade-em-janeiro.html",
+      "source_name": "Diário do Rio",
+      "source_type": "secondary",
+      "published_at": "2026-11-27T10:10:31-03:00",
+      "excerpt": "A operadora também prepara a abertura de uma clínica em São Gonçalo, prevista para janeiro.",
+      "locator": "corpo da matéria",
+      "supports_or_contradicts": "supports",
+      "independence_group": "diariodorio"
+    }
+  ],
+  "unresolved_conflicts": [
+    "Localização descrita de forma diferente: Medicina S/A diz 'Zona Oeste' e Diário do Rio diz 'Zona Sudoeste'; ambas se referem ao Recreio dos Bandeirantes, sem impacto material."
+  ],
+  "limitations": [
+    "Não foi localizado comunicado oficial da Leve Saúde; as duas matérias parecem derivar do mesmo release da empresa, o que limita a independência entre elas.",
+    "O fato foi divulgado primeiro em 27/11/2026 (Diário do Rio), antes do início da janela; a publicação candidata (01/12/2026) está dentro da janela, mas é cobertura posterior.",
+    "A inauguração está prevista para 14/12/2026, data futura em relação a T0; a abertura em si não pôde ser confirmada."
+  ],
+  "relevant_to_audience": true,
+  "relevance_note": "Relevância moderada e regional: a expansão da rede própria de uma operadora (verticalização) no Rio de Janeiro tende a direcionar beneficiários para clínicas próprias, reduzindo encaminhamentos a clínicas e consultórios credenciados e aumentando a concorrência local na Zona Oeste/Sudoeste do Rio e em São Gonçalo. Impacto limitado para clínicas fora dessas regiões.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "A matéria da Medicina S/A (01/12/2026) foi aberta e confirma inauguração em 14/12 no Recreio, investimento de R$ 4 milhões, 18 salas, mais de 20 especialidades, 15 clínicas próprias no Rio e uma em Curitiba, e previsão de unidade em São Gonçalo em janeiro. O Diário do Rio (27/11/2026) traz os mesmos fatos, provavelmente a partir do mesmo release. Fatos centrais confirmados; ressalva de que o anúncio original antecede a janela e não há comunicado primário localizado."
+}

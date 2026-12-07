@@ -1,0 +1,21 @@
+{
+  "decision": "correct",
+  "problems": [
+    "O texto em what_happened afirma que 'o MTE mantém canal de denúncia', mas nenhuma evidência do dossiê traz trecho literal sobre o canal de denúncia; o único trecho sobre o tema cobre apenas a fiscalização do pagamento e dos prazos, e claim_sources também não lista essa afirmação.",
+    "A ressalva sobre a Lei 4.749/1965 descreve um detalhe interno do processo ('a ferramenta só devolveu trechos curtos', 'resumo da ferramenta'), o que não é informação útil ao leitor e soa como bastidor de apuração. O prazo de 20 de dezembro já está sustentado por trecho literal da fonte primária do MTE.",
+    "O texto não diz o que fazer se a clínica descobrir que a primeira parcela não foi paga até 30 de novembro; nesse caso o prazo já foi descumprido, e a ação 'confirmar se a primeira parcela foi paga' fica sem desdobramento.",
+    "A prioridade act_now é defensável pelo prazo próximo (20 de dezembro) e pela fiscalização, mas o tema não tem novidade normativa (strategic_novelty 0); o texto já deixa isso claro, então não há rebaixamento necessário, apenas atenção para não apresentar a orientação como fato novo."
+  ],
+  "contrary_evidence": [],
+  "fragile_assumptions": [
+    "Pressupõe que a clínica não antecipou o 13º integral até 30 de novembro; para quem antecipou, a recomendação não se aplica (o texto já restringe, mas o resumo é genérico).",
+    "O exemplo hipotético trata a primeira parcela como metade do 13º devido; a regra legal do adiantamento usa a metade do salário do mês anterior, o que pode divergir do valor final devido. O exemplo está rotulado como hipotético e 'antes de descontos e encargos', o que reduz o risco.",
+    "A data de pagamento quando 20 de dezembro cai em domingo não foi verificada no dossiê; o texto corretamente remete à contabilidade e não deve afirmar data alternativa."
+  ],
+  "required_corrections": [
+    "Remover de what_happened a menção ao canal de denúncia do MTE ou incluir evidência com trecho literal que a sustente e acrescentá-la a claim_sources.",
+    "Reescrever a ressalva sobre a Lei 4.749/1965 sem citar detalhes de ferramenta, por exemplo: 'O prazo de 20 de dezembro foi confirmado na orientação do MTE; o trecho literal correspondente da Lei 4.749/1965 não foi registrado no dossiê.'",
+    "Acrescentar em why_it_matters ou nas ações uma frase orientando que, se a primeira parcela não foi paga até 30 de novembro, a clínica deve regularizar com a contabilidade o quanto antes, sem afirmar valores de multa."
+  ],
+  "violated_rule": null
+}

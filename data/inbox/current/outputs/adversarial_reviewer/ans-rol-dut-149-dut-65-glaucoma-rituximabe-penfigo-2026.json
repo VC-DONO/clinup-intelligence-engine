@@ -1,0 +1,26 @@
+{
+  "decision": "correct",
+  "problems": [
+    "A afirmação de que as atualizações ocorreram 'após recomendação favorável da Conitec à incorporação no SUS' é apresentada para as duas DUT, mas o trecho literal da ANS no dossiê só sustenta que 'A avaliação das propostas seguiu a Lei 14.307/2022'; a recomendação da Conitec só foi conferida em documento próprio para o rituximabe. Para a goniotomia/trabeculotomia, o próprio dossiê registra que nenhum relatório da Conitec foi aberto.",
+    "O trecho da ANS usado como evidência para a DUT 65 cita 'o imunobiológico injetável' sem nomear o rituximabe; o nome do medicamento vem do relatório da Conitec, não da notícia da ANS citada em claim_sources.",
+    "claim_sources inclui a matéria da Sanar como fonte de uma afirmação já sustentada pela ANS. A Sanar é republicação e não confirmação independente (confirmacoes_independentes = 1); manter a citação pode passar ao leitor a impressão de duas fontes.",
+    "Em why_it_matters, a frase 'A obrigação de cobertura não define preço' é interpretação sem evidência no dossiê e não está rotulada como tal, ao contrário da frase anterior.",
+    "A norma é tratada como vigente desde 1º/12/2026 com base apenas na notícia oficial da ANS, sem o número da Resolução Normativa nem a publicação no DOU. A fonte é primária e oficial, então a vigência é plausível, mas falta o ato formal.",
+    "Uma das ressalvas descreve um detalhe interno de verificação ('acesso direto por curl ao gov.br foi bloqueado no ambiente de verificação'), que não serve ao gestor de clínica e não deve aparecer no texto publicado."
+  ],
+  "contrary_evidence": [],
+  "fragile_assumptions": [
+    "Hipótese de que os critérios clínicos do texto oficial das DUT 149 e 65 coincidem com o resumo da notícia da ANS: o texto integral das diretrizes não foi lido.",
+    "Hipótese de que a recomendação favorável da Conitec vale também para a goniotomia/trabeculotomia: não há relatório da Conitec específico no dossiê.",
+    "Hipótese de que as operadoras ainda não definiram remuneração ou fluxo de autorização: não há evidência a favor nem contra; é recomendação de checagem, não fato.",
+    "Relevância de público: o impacto se limita a clínicas de oftalmologia que operam catarata por convênio e a dermatologistas que tratam pênfigo vulgar (doença rara). Generalizar para 'clínicas' em geral superestimaria o alcance."
+  ],
+  "required_corrections": [
+    "Em what_happened e em claim_sources, reescrever a frase sobre a Conitec para algo como: 'Segundo a ANS, a avaliação seguiu a Lei 14.307/2022. No caso do rituximabe, o Relatório de Recomendação nº 1.127 da Conitec registra recomendação de incorporação aprovada por unanimidade.' Não afirmar recomendação da Conitec para a goniotomia/trabeculotomia sem documento verificado, ou atribuí-la explicitamente à ANS como fonte única.",
+    "Atribuir o nome 'rituximabe' à combinação das fontes: a ANS fala em 'imunobiológico injetável' para pênfigo vulgar e o relatório da Conitec identifica o rituximabe. Alternativa: citar também o relatório da Conitec no claim_source da DUT 65.",
+    "Remover a matéria da Sanar de claim_sources ou marcá-la explicitamente como republicação da notícia da ANS.",
+    "Rotular como interpretação a frase 'A obrigação de cobertura não define preço' ou reformular como: 'não há, nas fontes consultadas, informação sobre valores de remuneração'.",
+    "Trocar a ressalva sobre bloqueio de curl por uma ressalva voltada ao leitor, por exemplo: 'O número da Resolução Normativa e o texto integral das DUT atualizadas não foram consultados; os critérios detalhados devem ser conferidos no Rol vigente.'"
+  ],
+  "violated_rule": null
+}

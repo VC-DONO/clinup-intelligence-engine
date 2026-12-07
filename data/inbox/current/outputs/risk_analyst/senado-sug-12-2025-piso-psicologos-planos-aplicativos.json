@@ -1,0 +1,46 @@
+{
+  "no_material_risk": false,
+  "risks": [
+    {
+      "risk": "Compressão de margem em clínicas credenciadas a planos de saúde que repassam a psicólogas não empregadas valores inferiores a R$ 100 por sessão individual.",
+      "supporting_fact": "Segundo a nota do CFP, a minuta prevê piso de R$ 100 por atendimento psicológico individual de até 50 minutos e o piso vale também quando o repasse é feito por clínica credenciada, exceto se a psicóloga for empregada dela.",
+      "mechanism": "Fato: a minuta estende o piso ao repasse feito pela clínica credenciada. Interpretação: se o valor pago pela operadora à clínica não acompanhar o piso, a diferença entre o que a clínica recebe e o mínimo que deve repassar à profissional reduz ou elimina a margem por sessão.",
+      "conditions": "Só se materializa se a sugestão for aprovada na CDH, convertida em projeto de lei, aprovada no Congresso, sancionada sem mudança relevante nesse ponto e após o prazo de vigência de 180 dias; e se a clínica trabalhar com psicólogas não empregadas (por exemplo, prestadoras de serviço) com repasse atual abaixo de R$ 100 e não conseguir renegociar a tabela com a operadora.",
+      "exposed_profiles": [
+        "Clínicas multiprofissionais e de psicologia credenciadas a operadoras de planos de saúde que contratam psicólogas como prestadoras, não como empregadas"
+      ],
+      "severity": "medium",
+      "mitigation": "Recomendação: mapear hoje o valor líquido repassado por sessão a cada psicóloga não empregada em convênios; simular o impacto de um piso de R$ 100 sem descontos; acompanhar a tramitação (pauta da 84ª Reunião da CDH) antes de qualquer mudança contratual; preparar argumentos para renegociação de tabela com operadoras caso a proposta avance."
+    },
+    {
+      "risk": "Fim da possibilidade de descontar taxas administrativas ou comissões do valor repassado à psicóloga, afetando modelos de remuneração de clínicas e plataformas que retêm percentual por atendimento.",
+      "supporting_fact": "A nota do CFP informa que é proibido descontar do piso taxas de intermediação, comissões, mensalidades ou tarifas.",
+      "mechanism": "Fato: a minuta veda descontos sobre o piso. Interpretação: modelos em que a clínica cobra da profissional taxa de sala, comissão ou mensalidade abatida do repasse por sessão de convênio ou aplicativo teriam de ser reestruturados para que o valor líquido não fique abaixo de R$ 100.",
+      "conditions": "Depende da aprovação da proposta com esse dispositivo mantido e da interpretação final sobre o alcance da vedação (por exemplo, se cobranças separadas, como aluguel de sala, seriam consideradas desconto). O texto da minuta no Senado não foi conferido nesta verificação.",
+      "exposed_profiles": [
+        "Clínicas que remuneram psicólogas por percentual ou com retenção de taxa sobre atendimentos de convênio",
+        "Clínicas que captam pacientes de psicologia por meio de aplicativos ou plataformas intermediárias"
+      ],
+      "severity": "low",
+      "mitigation": "Recomendação: revisar contratos com psicólogas parceiras para identificar cláusulas de comissão ou taxa abatida do repasse; aguardar o texto oficial da minuta antes de alterar contratos; buscar orientação jurídica se a proposta for aprovada."
+    },
+    {
+      "risk": "Decisões precipitadas de reajuste, reenquadramento contratual ou descredenciamento com base em proposta ainda não aprovada.",
+      "supporting_fact": "A matéria é uma sugestão legislativa com relatório favorável na CDH, incluída na pauta da 84ª Reunião; ainda não é projeto de lei nem norma vigente.",
+      "mechanism": "Interpretação: a repercussão da nota do CFP pode levar gestores a tratar o piso como obrigação já em vigor, gerando custos antecipados ou ruptura de convênios sem necessidade, além de expectativas de profissionais sobre reajuste imediato.",
+      "conditions": "Ocorre se a informação circular sem a ressalva de que se trata de etapa inicial e de que a pauta e o texto podem mudar.",
+      "exposed_profiles": [
+        "Gestores de clínicas com equipe de psicologia atendendo por convênio ou aplicativo"
+      ],
+      "severity": "low",
+      "mitigation": "Recomendação: comunicar internamente que não há obrigação vigente; acompanhar a ficha da Sugestão nº 12/2025 no site do Senado e só agir após aprovação e publicação de lei."
+    }
+  ],
+  "cannot_conclude": [
+    "Não é possível estimar quantas clínicas pagam hoje repasses abaixo de R$ 100 por sessão a psicólogas não empregadas; não há dado sobre isso no dossiê.",
+    "Não é possível concluir se as operadoras reajustariam tabelas pagas às clínicas para acompanhar o piso, nem se poderiam reduzir a rede credenciada de psicologia em reação.",
+    "Os detalhes da minuta (valor, duração de 50 minutos, INPC, alcance sobre clínicas, vigência) foram confirmados apenas pela nota do CFP; o texto oficial do relatório no Senado não foi conferido, e pode haver diferenças.",
+    "Não é possível concluir sobre o resultado da 84ª Reunião da CDH (prevista para 09/12/2026) nem sobre a tramitação posterior no Congresso; a pauta pode mudar.",
+    "Não há informação sobre como o piso se aplicaria a atendimentos em grupo, sessões com duração diferente de 50 minutos ou a outras categorias profissionais; não se deve presumir extensão a outras especialidades."
+  ]
+}

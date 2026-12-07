@@ -1,0 +1,36 @@
+{
+  "no_material_risk": false,
+  "risks": [
+    {
+      "risk": "Atraso ou falta de pagamento da segunda parcela do 13º salário aos empregados CLT da clínica dentro do prazo legal.",
+      "supporting_fact": "Segundo o MTE (02/12/2026), a segunda parcela do décimo terceiro deve ser paga até 20 de dezembro e corresponde ao valor restante; a Inspeção do Trabalho fiscaliza o pagamento e o cumprimento dos prazos, e há canal de denúncia do MTE.",
+      "mechanism": "Fato: o prazo é legal e fiscalizado. Interpretação: o descumprimento pode gerar autuação pela Inspeção do Trabalho, a partir de fiscalização de rotina ou de denúncia de empregado, além de passivo trabalhista e desgaste com a equipe. O dossiê não traz valores de multa, por isso não se estima o custo.",
+      "conditions": "Vale apenas para clínicas e consultórios que têm empregados com vínculo CLT (por exemplo, recepção, secretariado, auxiliares e técnicos) e que não quitaram o 13º integral até 30 de novembro. Não se aplica da mesma forma a profissionais que atuam sozinhos sem empregados nem a relações de prestação de serviço sem vínculo empregatício.",
+      "exposed_profiles": [
+        "Clínicas e consultórios com empregados CLT",
+        "Clínicas multiprofissionais com equipe administrativa e assistencial contratada",
+        "Gestores sem contabilidade ou folha de pagamento terceirizada com controle de prazos"
+      ],
+      "severity": "medium",
+      "mitigation": "Recomendação: confirmar com a contabilidade ou o setor de folha a data de quitação da segunda parcela antes de 20 de dezembro, conferir a base de cálculo (valor restante após a primeira parcela) e guardar comprovantes de pagamento."
+    },
+    {
+      "risk": "Pressão de caixa em dezembro por concentração do pagamento do 13º.",
+      "supporting_fact": "O MTE informa que a primeira parcela deve ser paga entre fevereiro e novembro (prazo máximo 30 de novembro) e a segunda até 20 de dezembro, correspondendo ao valor restante.",
+      "mechanism": "Interpretação: a segunda parcela concentra em dezembro uma saída de caixa relevante para quem tem folha CLT. Hipótese: em clínicas com faturamento sazonalmente menor no fim do ano ou com recebíveis de convênios ainda pendentes, isso pode apertar o caixa e levar a atraso ou a crédito de curto prazo mais caro.",
+      "conditions": "Depende do tamanho da folha CLT, da reserva de caixa e do fluxo de recebimentos da clínica em dezembro. Clínicas que anteciparam o pagamento integral até 30 de novembro ou que provisionaram o valor ao longo do ano têm exposição baixa.",
+      "exposed_profiles": [
+        "Clínicas de pequeno e médio porte com folha CLT e caixa apertado",
+        "Clínicas com alta dependência de recebíveis de convênios"
+      ],
+      "severity": "low",
+      "mitigation": "Recomendação: verificar agora o saldo disponível frente ao valor da segunda parcela e, para os próximos anos, provisionar mensalmente o 13º ou usar a opção de pagar a primeira parcela mais cedo dentro da janela de fevereiro a novembro."
+    }
+  ],
+  "cannot_conclude": [
+    "O dossiê não informa valores de multa ou penalidades pelo atraso; não é possível estimar o custo do descumprimento.",
+    "Em 2026, 20 de dezembro cai em um domingo; o dossiê não traz orientação verificada sobre antecipação do pagamento quando o prazo cai em dia não útil, então não é possível concluir se é preciso pagar antes.",
+    "Não há norma nova: trata-se de orientação de rotina sobre regra vigente desde a Lei 4.749/1965. O prazo de 20 de dezembro na lei foi confirmado por resumo, não por trecho literal registrado; o trecho literal do MTE sustenta o prazo.",
+    "Não foi possível avaliar a situação de quem já está em atraso com a primeira parcela (prazo de 30 de novembro), pois o dossiê não traz consequências específicas para esse caso."
+  ]
+}

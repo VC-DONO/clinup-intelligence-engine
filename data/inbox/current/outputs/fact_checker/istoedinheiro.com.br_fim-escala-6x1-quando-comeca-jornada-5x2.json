@@ -1,0 +1,132 @@
+{
+  "status": "partially_verified",
+  "published_at_confirmed": "2026-11-30T11:39:00-03:00",
+  "date_basis": "A própria página da ISTOÉ Dinheiro exibe '30/11/2026 - 11:39' (horário de Brasília) e não mostra data de atualização. O horário (14:39 UTC) fica dentro da janela, que começa em 2026-11-30T12:30:21Z.",
+  "updated_at_claimed": null,
+  "substantive_update": null,
+  "event_title": "Fim da escala 6x1: limite semanal cai para 42 horas a partir de 16/12/2026 (EC 141/2026)",
+  "canonical_event_key": "ec-141-2026-reducao-jornada-fim-escala-6x1",
+  "official_document_id": "Emenda Constitucional nº 141, de 16 de outubro de 2026",
+  "regulatory_stage": "Emenda publicada; limite de 42 horas semanais entra em vigor em 16/12/2026 e de 40 horas um ano depois; regulamentação complementar (Decreto nº 13.173/2026 e Portaria MTE nº 2.041/2026) e liminar do STF citadas pela reportagem, não conferidas nas fontes primárias nesta verificação",
+  "is_regulatory": true,
+  "central_claims": [
+    {
+      "text": "A Emenda Constitucional nº 141/2026 reduz a jornada normal máxima para 42 horas semanais, sem redução salarial.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://istoedinheiro.com.br/fim-escala-6x1-quando-comeca-jornada-5x2",
+        "https://planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm"
+      ]
+    },
+    {
+      "text": "O novo limite de 42 horas começa a valer em 16 de dezembro de 2026.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://istoedinheiro.com.br/fim-escala-6x1-quando-comeca-jornada-5x2",
+        "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/luiz-marinho-apresenta-mudancas-na-jornada-de-trabalho-a-representantes-do-empresariado-frances",
+        "https://planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm"
+      ]
+    },
+    {
+      "text": "Na segunda etapa, o limite semanal cai para 40 horas em 16 de dezembro de 2027.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://istoedinheiro.com.br/fim-escala-6x1-quando-comeca-jornada-5x2",
+        "https://planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm",
+        "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/luiz-marinho-apresenta-mudancas-na-jornada-de-trabalho-a-representantes-do-empresariado-frances"
+      ]
+    },
+    {
+      "text": "O Decreto nº 13.173/2026 e a Portaria MTE nº 2.041/2026 detalham a transição (repousos, cálculo do salário-hora).",
+      "materiality": "medium",
+      "status": "unsupported",
+      "evidence_urls": [
+        "https://istoedinheiro.com.br/fim-escala-6x1-quando-comeca-jornada-5x2"
+      ]
+    },
+    {
+      "text": "Liminar do ministro Flávio Dino (STF) permite, sem acordo ou convenção coletiva, distribuir as 42 horas em cinco dias de até 8h24, sem adicional de hora extra sobre os 24 minutos além da oitava hora.",
+      "materiality": "high",
+      "status": "unsupported",
+      "evidence_urls": [
+        "https://istoedinheiro.com.br/fim-escala-6x1-quando-comeca-jornada-5x2"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://istoedinheiro.com.br/fim-escala-6x1-quando-comeca-jornada-5x2",
+      "source_name": "ISTOÉ Dinheiro",
+      "source_type": "secondary",
+      "published_at": "2026-11-30T11:39:00-03:00",
+      "excerpt": "O fim da escala 6×1 começa a ser aplicado em 16 de dezembro de 2026.",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "istoe-dinheiro"
+    },
+    {
+      "url": "https://istoedinheiro.com.br/fim-escala-6x1-quando-comeca-jornada-5x2",
+      "source_name": "ISTOÉ Dinheiro",
+      "source_type": "secondary",
+      "published_at": "2026-11-30T11:39:00-03:00",
+      "excerpt": "A segunda etapa reduzirá o limite semanal para 40 horas em 16 de dezembro de 2027.",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "istoe-dinheiro"
+    },
+    {
+      "url": "https://istoedinheiro.com.br/fim-escala-6x1-quando-comeca-jornada-5x2",
+      "source_name": "ISTOÉ Dinheiro",
+      "source_type": "secondary",
+      "published_at": "2026-11-30T11:39:00-03:00",
+      "excerpt": "os 24 minutos além da oitava hora não geram adicional de horas extras",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "istoe-dinheiro"
+    },
+    {
+      "url": "https://planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm",
+      "source_name": "Planalto - Emenda Constitucional nº 141",
+      "source_type": "primary",
+      "published_at": "2026-10-16",
+      "excerpt": "a duração do trabalho normal não excederá a 42 (quarenta e duas) horas semanais;",
+      "locator": "Art. 6º, I",
+      "supports_or_contradicts": "supports",
+      "independence_group": "planalto-ec-141"
+    },
+    {
+      "url": "https://planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm",
+      "source_name": "Planalto - Emenda Constitucional nº 141",
+      "source_type": "primary",
+      "published_at": "2026-10-16",
+      "excerpt": "sem qualquer redução salarial nominal, proporcional ou de qualquer outra espécie.",
+      "locator": "Art. 2º",
+      "supports_or_contradicts": "supports",
+      "independence_group": "planalto-ec-141"
+    },
+    {
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/luiz-marinho-apresenta-mudancas-na-jornada-de-trabalho-a-representantes-do-empresariado-frances",
+      "source_name": "Ministério do Trabalho e Emprego",
+      "source_type": "primary",
+      "published_at": "2026-12-04T16:45:00-03:00",
+      "excerpt": "o novo modelo prevê a redução da jornada semanal de 44 para 42 horas, em uma primeira etapa, a partir de 16 de dezembro",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "mte"
+    }
+  ],
+  "unresolved_conflicts": [],
+  "limitations": [
+    "A cota de WebFetch da sessão se esgotou durante a verificação; por isso o Decreto nº 13.173/2026, a Portaria MTE nº 2.041/2026 e a decisão liminar do ministro Flávio Dino não foram abertos nas fontes primárias (Planalto/DOU/STF). Resultados de busca indicam que esses atos existem, mas não servem como evidência.",
+    "A afirmação sobre a escala 12x36 (compensação ou pagamento do excedente conforme negociação coletiva), presente no resumo do pesquisador, não foi confirmada; a página da reportagem só diz que regimes especiais como a 12x36 seguem condições próprias.",
+    "A data de 16/12/2026 decorre de a emenda valer 2 meses após a publicação (16/10/2026), confirmada também pela página do MTE; a data exata de publicação no DOU não foi conferida separadamente.",
+    "Busca no Planalto: o texto foi obtido de cópia armazenada pelo WebFetch; trechos copiados conforme retornados."
+  ],
+  "relevant_to_audience": true,
+  "relevance_note": "Clínicas e consultórios com funcionários CLT (recepção, técnicos, auxiliares, enfermagem) precisam ajustar escalas, contratos e custo de folha à jornada máxima de 42 horas a partir de 16/12/2026, sem reduzir salários, e planejar a etapa de 40 horas em 2027. Escalas 12x36 comuns em saúde também são afetadas.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "Abri a reportagem (30/11/2026 11:39, dentro da janela), o texto da EC 141/2026 no Planalto e a nota do MTE de 04/12/2026. Os fatos centrais (42 horas a partir de 16/12/2026, 40 horas um ano depois, sem redução salarial) estão confirmados em fonte primária. Os detalhes de regulamentação (decreto, portaria) e da liminar do STF sobre jornadas de 8h24 não puderam ser conferidos em fonte primária por falta de cota de acesso, então o status é parcialmente verificado."
+}

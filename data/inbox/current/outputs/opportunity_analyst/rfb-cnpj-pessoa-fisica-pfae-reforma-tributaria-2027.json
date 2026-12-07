@@ -1,0 +1,49 @@
+{
+  "no_material_opportunity": false,
+  "opportunities": [
+    {
+      "opportunity": "Antecipar a regularização cadastral antes da data de efeitos: profissionais de saúde autônomos (pessoa física) que se enquadrem como PFAE podem fazer a inscrição no CNPJ já na primeira versão do sistema, disponível desde 30/11/2026, e organizar a rotina de emissão de documentos fiscais antes de 1º/01/2027, sem a pressão de prazo do início do ano. Interpretação: quem se organiza cedo reduz o risco de interrupção no faturamento a pacientes e convênios quando a obrigação passar a valer.",
+      "evidence": "Fato: Receita Federal informa que 'já se encontra disponível a primeira versão das funcionalidades destinadas ao cadastramento'; CFP informa que a obrigatoriedade 'passará a produzir efeitos em 1º de janeiro de 2027', observadas as dispensas legais.",
+      "beneficiaries": [
+        "psicólogas e psicólogos autônomos",
+        "demais profissionais de saúde que atendem como pessoa física em consultório próprio"
+      ],
+      "capture_conditions": "Só vale para quem estiver de fato abrangido pela obrigação; as hipóteses de dispensa legal não estão detalhadas nas fontes. O sistema está em primeira versão, então podem ocorrer ajustes de funcionalidade. Depende de confirmação do enquadramento com o contador.",
+      "first_step": "Levantar com o contador, até meados de dezembro de 2026, se o profissional está abrangido ou dispensado e, se abrangido, realizar a inscrição com a Natureza Jurídica 413-8 e testar a emissão de documento fiscal antes de 1º/01/2027.",
+      "metric": "Inscrição concluída (ou dispensa documentada) antes de 1º/01/2027; primeiro documento fiscal emitido em janeiro de 2027 sem atraso no recebimento.",
+      "horizon": "Curto prazo (dezembro de 2026 a janeiro de 2027)"
+    },
+    {
+      "opportunity": "Evitar custos e decisões desnecessárias por desinformação: as fontes oficiais deixam claro que o chamado CNPJ técnico não abre empresa, não substitui o CPF, não equivale à adesão ao MEI e não altera o registro de pessoa jurídica no CRP. Interpretação: o profissional autônomo não precisa, só por causa dessa inscrição, abrir empresa, migrar para MEI ou registrar pessoa jurídica no conselho, o que evita gastos e trâmites prematuros. A decisão sobre abrir ou não pessoa jurídica pode continuar sendo tomada por critérios próprios de planejamento.",
+      "evidence": "Fato: Receita Federal afirma que a inscrição 'não confere à pessoa física a condição de empresário, sociedade empresária ou pessoa jurídica'; CFP afirma que ela 'não substitui o CPF e não equivale à adesão ao regime de Microempreendedor Individual (MEI)' e lembra que a Resolução CFP nº 16/2019 continua regendo o registro de pessoa jurídica.",
+      "beneficiaries": [
+        "psicólogas e psicólogos autônomos",
+        "profissionais de saúde autônomos em geral",
+        "clínicas que orientam profissionais parceiros"
+      ],
+      "capture_conditions": "Depende de o profissional receber orientação correta; a confirmação das regras para outras profissões (médicos, dentistas, nutricionistas) junto aos respectivos conselhos não consta das fontes analisadas.",
+      "first_step": "Clínicas e consultórios podem repassar a profissionais parceiros as orientações oficiais da Receita Federal e do CFP, com recomendação de validação individual com o contador.",
+      "metric": "Número de profissionais parceiros orientados; ausência de aberturas de empresa ou adesões ao MEI motivadas apenas pela nova inscrição.",
+      "horizon": "Curto prazo (dezembro de 2026 a janeiro de 2027)"
+    },
+    {
+      "opportunity": "Clínicas que repassam pagamentos a profissionais autônomos (pessoa física) podem usar a transição para padronizar o cadastro desses parceiros e a documentação fiscal dos repasses. Hipótese: com a inscrição de PFAE e a emissão de documentos fiscais pelos abrangidos, a clínica tende a ter registros mais uniformes dos serviços prestados por terceiros, o que pode facilitar conciliação e controles internos.",
+      "evidence": "Fato: a obrigatoriedade de inscrição e de emissão de documentos fiscais pelas pessoas físicas abrangidas produz efeitos em 1º/01/2027 (CFP; Receita Federal). O efeito sobre a gestão das clínicas é interpretação, não está nas fontes.",
+      "beneficiaries": [
+        "clínicas multiprofissionais com profissionais autônomos parceiros",
+        "gestores administrativos e financeiros de clínicas"
+      ],
+      "capture_conditions": "Depende de os parceiros estarem abrangidos pela obrigação e de a clínica ter rotina de cadastro de fornecedores. As fontes não detalham efeitos tributários para o tomador do serviço; isso precisa ser verificado com o contador antes de qualquer mudança contratual.",
+      "first_step": "Mapear os profissionais autônomos que recebem repasses da clínica e pedir, em janeiro de 2027, a confirmação de inscrição ou de dispensa, atualizando o cadastro de fornecedores.",
+      "metric": "Percentual de parceiros autônomos com situação cadastral (inscrição ou dispensa) registrada no cadastro da clínica até o fim do 1º trimestre de 2027.",
+      "horizon": "Curto a médio prazo (janeiro a março de 2027)"
+    }
+  ],
+  "cannot_conclude": [
+    "Não foi possível concluir quais profissionais de saúde autônomos estão efetivamente obrigados ou dispensados: as hipóteses legais de dispensa não estão detalhadas nas fontes.",
+    "Não foi identificado o número do ato normativo que fixa a obrigatoriedade a partir de 1º/01/2027.",
+    "Não há base nas fontes para estimar efeito financeiro (carga tributária de CBS e IBS) sobre profissionais ou clínicas; qualquer ganho ou economia é hipótese.",
+    "As fontes tratam especificamente de psicólogos (CFP); não foi verificado se conselhos de outras profissões de saúde publicaram orientações equivalentes.",
+    "A funcionalidade de baixa cadastral está prevista para março de 2027; não é possível concluir como funcionará para quem se inscrever e depois se verificar dispensado."
+  ]
+}

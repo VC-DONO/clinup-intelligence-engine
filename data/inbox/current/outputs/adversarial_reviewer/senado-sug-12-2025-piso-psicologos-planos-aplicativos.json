@@ -1,0 +1,27 @@
+{
+  "decision": "correct",
+  "problems": [
+    "A ressalva 'Parcialmente confirmado: A proposta aguarda inclusão na pauta da comissão.' está desatualizada e contradiz o próprio what_happened, que registra a matéria na pauta da 84ª Reunião. Também repete o conflito descrito na ressalva seguinte. Publicada assim, confunde o leitor sobre a etapa da proposta.",
+    "Não há trecho literal no dossiê para o reajuste anual pelo INPC. A única evidência associada a essa afirmação ('180 dias após a publicação da lei (art. 8º).') cobre só a vigência. Mesmo assim, o claim_sources atribui as duas coisas à nota do CFP como se fossem uma afirmação só.",
+    "A data '09/12/2026' da 84ª Reunião da CDH não aparece em nenhum trecho de evidência. O trecho do Senado diz apenas 'Matéria constante da Pauta da 84ª Reunião'. A data vem só do resumo do dossiê (etapa_regulatoria e conflitos), e a página foi lida de uma cópia armazenada de 05/12/2026.",
+    "Quase todo o conteúdo econômico (valor de R$ 100, limite de 50 minutos, vedação de descontos, alcance sobre clínicas credenciadas, INPC, vigência) vem de uma única fonte, o CFP. O CFP é parte interessada: a nota fala em 'mobilização' a favor da proposta. O texto atribui esses pontos ao CFP, e isso está correto, mas não informa que a fonte defende a medida.",
+    "A frase de que o valor proposto 'pode servir desde já como referência pública' em negociações com operadoras e aplicativos é interpretação editorial, sem evidência. O texto não a identifica como interpretação, e ela pode ser lida como incentivo a usar uma proposta não aprovada como parâmetro."
+  ],
+  "contrary_evidence": [
+    "O próprio dossiê registra que o CFP diz que a proposta 'aguarda inclusão na pauta da comissão', enquanto a ficha do Senado a coloca na pauta da 84ª Reunião. As fontes divergem sobre a etapa atual, e a pauta pode mudar ou ser adiada."
+  ],
+  "fragile_assumptions": [
+    "Supõe-se que o texto da minuta citado pelo CFP é igual ao do relatório no Senado. A minuta oficial não foi aberta nesta verificação.",
+    "Supõe-se que a 84ª Reunião ocorrerá em 09/12/2026 e votará a matéria. Esse dado não tem trecho literal e vem de uma cópia de 05/12/2026.",
+    "Supõe-se que o piso recairia sobre o repasse da clínica credenciada à psicóloga não empregada. O alcance exato (quem paga o piso: operadora, aplicativo ou clínica) depende do texto oficial e pode mudar durante a tramitação.",
+    "A ideia de que clínicas credenciadas repassam menos de R$ 100 líquidos por sessão é hipótese, sem dado no dossiê. O texto a usa de forma condicional, e isso deve ser mantido."
+  ],
+  "required_corrections": [
+    "Remover dos caveats a linha 'Parcialmente confirmado: A proposta aguarda inclusão na pauta da comissão.' e manter só a ressalva que explica a divergência entre a nota do CFP e a ficha do Senado.",
+    "Em what_happened, atribuir a data da reunião de forma cautelosa, por exemplo: 'A ficha do Senado registra a matéria na pauta da 84ª Reunião da CDH (prevista para 09/12/2026, segundo a pauta consultada em 05/12/2026; a pauta pode mudar)'.",
+    "Separar no claim_sources a afirmação sobre o reajuste pelo INPC da afirmação sobre a vigência de 180 dias. Se não houver trecho literal do CFP sobre o INPC, retirar o INPC do texto ou indicar nos caveats que essa informação não tem trecho verificado.",
+    "Acrescentar um caveat de que o CFP, fonte única dos detalhes da minuta, é entidade que defende a proposta.",
+    "Em why_it_matters, marcar a frase sobre 'referência pública' como interpretação (por exemplo, 'Interpretação: ...') ou retirá-la, deixando claro que a proposta não tem efeito legal sobre negociações."
+  ],
+  "violated_rule": null
+}

@@ -1,0 +1,125 @@
+{
+  "status": "verified",
+  "published_at_confirmed": "2026-11-30T16:45:00-03:00",
+  "date_basis": "A página do Diário do Comércio mostra 30/11/2026 às 16:45 (horário de Brasília), e os metadados dão 19:45 UTC. O texto é da Agência Folhapress, assinado por Leonardo Vieceli. A apresentação oficial do IBGE, 'Estruturas de ponderação a partir da POF 2024-2025', é datada de 30 de novembro de 2026. A Agência Estado, republicada por A Crítica, também é de 30/11/2026. A data está dentro da janela.",
+  "updated_at_claimed": null,
+  "substantive_update": null,
+  "event_title": "IBGE divulga novas estruturas de ponderação do IPCA e do INPC com base na POF 2024-2025, em vigor a partir de janeiro de 2027",
+  "canonical_event_key": "ibge-ipca-inpc-nova-ponderacao-pof-2024-2025",
+  "official_document_id": "IBGE – Estruturas de ponderação a partir da POF 2024-2025 (apresentação de 30/11/2026)",
+  "regulatory_stage": null,
+  "is_regulatory": false,
+  "central_claims": [
+    {
+      "text": "O IBGE atualizou a cesta do IPCA e do INPC com base na POF 2024-2025, e a nova estrutura passa a valer em janeiro de 2027.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/6075a8fa64349082473fe06d3584ddf2.pdf",
+        "https://diariodocomercio.com.br/legislacao/ibge-inclui-vacina-ipca/",
+        "https://acritica.net/economia/planos-de-saude-gasolina-aluguel-maiores-pesos-nova-cesta-ipca/"
+      ]
+    },
+    {
+      "text": "Vacinas passam a integrar a cesta do IPCA.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://diariodocomercio.com.br/legislacao/ibge-inclui-vacina-ipca/",
+        "https://acritica.net/economia/planos-de-saude-gasolina-aluguel-maiores-pesos-nova-cesta-ipca/",
+        "https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/6075a8fa64349082473fe06d3584ddf2.pdf"
+      ]
+    },
+    {
+      "text": "O plano de telefonia fixa sai da cesta.",
+      "materiality": "low",
+      "status": "supported",
+      "evidence_urls": [
+        "https://diariodocomercio.com.br/legislacao/ibge-inclui-vacina-ipca/",
+        "https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/6075a8fa64349082473fe06d3584ddf2.pdf"
+      ]
+    },
+    {
+      "text": "O plano de saúde passa a ser o subitem de maior peso do IPCA (5,95%), à frente da gasolina (4,97%).",
+      "materiality": "medium",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://diariodocomercio.com.br/legislacao/ibge-inclui-vacina-ipca/",
+        "https://acritica.net/economia/planos-de-saude-gasolina-aluguel-maiores-pesos-nova-cesta-ipca/"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://diariodocomercio.com.br/legislacao/ibge-inclui-vacina-ipca/",
+      "source_name": "Diário do Comércio (Agência Folhapress)",
+      "source_type": "secondary",
+      "published_at": "2026-11-30T16:45:00-03:00",
+      "excerpt": "Outro destaque é o plano de saúde, que terá o principal peso no IPCA (5,95%), deixando a gasolina em segundo lugar (4,97%).",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "folhapress"
+    },
+    {
+      "url": "https://diariodocomercio.com.br/legislacao/ibge-inclui-vacina-ipca/",
+      "source_name": "Diário do Comércio (Agência Folhapress)",
+      "source_type": "secondary",
+      "published_at": "2026-11-30T16:45:00-03:00",
+      "excerpt": "A nova fórmula entra em vigor em janeiro de 2027.",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "folhapress"
+    },
+    {
+      "url": "https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/6075a8fa64349082473fe06d3584ddf2.pdf",
+      "source_name": "IBGE – apresentação Estruturas de ponderação",
+      "source_type": "primary",
+      "published_at": "2026-11-30",
+      "excerpt": "Estruturas de ponderação a partir da POF 2024-2025",
+      "locator": "Título da apresentação",
+      "supports_or_contradicts": "supports",
+      "independence_group": "ibge"
+    },
+    {
+      "url": "https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/6075a8fa64349082473fe06d3584ddf2.pdf",
+      "source_name": "IBGE – apresentação Estruturas de ponderação",
+      "source_type": "primary",
+      "published_at": "2026-11-30",
+      "excerpt": "Plano de telefonia fixa",
+      "locator": "Destaques e lista de subitens que saem da cesta (grupo Comunicação)",
+      "supports_or_contradicts": "supports",
+      "independence_group": "ibge"
+    },
+    {
+      "url": "https://acritica.net/economia/planos-de-saude-gasolina-aluguel-maiores-pesos-nova-cesta-ipca/",
+      "source_name": "A Crítica de Campo Grande (Agência Estado)",
+      "source_type": "republication",
+      "published_at": "2026-11-30",
+      "excerpt": "As novas ponderações passam a valer no IPCA e no INPC de janeiro de 2027",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "agencia-estado"
+    },
+    {
+      "url": "https://acritica.net/economia/planos-de-saude-gasolina-aluguel-maiores-pesos-nova-cesta-ipca/",
+      "source_name": "A Crítica de Campo Grande (Agência Estado)",
+      "source_type": "republication",
+      "published_at": "2026-11-30",
+      "excerpt": "Planos de saúde, gasolina e aluguel residencial estão entre os itens de maior peso",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "agencia-estado"
+    }
+  ],
+  "unresolved_conflicts": [],
+  "limitations": [
+    "A notícia oficial da Agência IBGE (48806, 'Com inclusão de nova área, IPCA e INPC atualizam suas cestas') não abriu porque o site falhou e o proxy bloqueou o acesso. Por isso, a fonte primária usada foi a apresentação em PDF do IBGE.",
+    "No PDF do IBGE, os pesos de cada subitem ficam em imagens que não puderam ser extraídas. Os números 5,95% (plano de saúde) e 4,97% (gasolina) só foram confirmados no texto da Folhapress.",
+    "A Agência Estado (A Crítica e Times Brasil) diz que planos de saúde e gasolina estão entre os itens de maior peso, mas sem dar os números.",
+    "A página d'O Povo (01/12) parece ter conteúdo restrito e não mostrou os pesos numéricos. O valor 5,9534% citado pelo pesquisador não foi verificado."
+  ],
+  "relevant_to_audience": false,
+  "relevance_note": "O fato é verdadeiro, mas é uma mudança metodológica de um índice estatístico. Não cria obrigação, prazo, custo ou receita direta para clínicas e consultórios. Os pesos da cesta não mudam reajustes de contratos nem de planos de saúde. A entrada de vacinas e o peso do plano de saúde servem só de contexto macroeconômico.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "Abri a matéria do Diário do Comércio (Folhapress, 30/11/2026 16:45), que traz os fatos centrais. A apresentação oficial do IBGE de 30/11/2026 confirma a nova estrutura de ponderação com base na POF 2024-2025, vigente em janeiro de 2027, a entrada de vacinas e a saída do plano de telefonia fixa. A Agência Estado é independente da Folhapress e confirma a vigência, a entrada de vacinas e que o plano de saúde está entre os itens de maior peso. Os percentuais exatos dependem de uma única origem jornalística, porque a tabela do IBGE não pôde ser lida. A data está dentro da janela. O fato não tem mecanismo direto sobre a gestão de clínicas."
+}

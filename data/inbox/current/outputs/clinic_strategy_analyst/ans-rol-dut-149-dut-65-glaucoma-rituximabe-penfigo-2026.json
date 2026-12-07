@@ -1,0 +1,65 @@
+{
+  "category": "Regulação",
+  "management_areas": [
+    "Faturamento e autorização junto a operadoras",
+    "Contratos e credenciamento com operadoras",
+    "Documentação clínica e prontuário",
+    "Portfólio de procedimentos",
+    "Comunicação com pacientes"
+  ],
+  "audience_profiles": [
+    "Clínica médica",
+    "Clínica com equipe",
+    "Consultório pequeno",
+    "Rede/grupo"
+  ],
+  "specialties": [
+    "Oftalmologia",
+    "Dermatologia"
+  ],
+  "regions": [
+    "Brasil"
+  ],
+  "decision": "prepare",
+  "justification": "Fato: a Diretoria Colegiada da ANS aprovou em 24/11/2026 a atualização da DUT 149 (cirurgia antiglaucomatosa via angular com goniotomia excisional ou trabeculotomia junto à facoemulsificação, para catarata com glaucoma primário de ângulo aberto inicial ou moderado controlado com colírios) e da DUT 65 (rituximabe para pênfigo vulgar moderado a grave em adultos), válidas desde 1º/12/2026, segundo notícia oficial da ANS de 02/12/2026. Interpretação: a cobertura já vale, mas é condicionada a critérios clínicos, e não há informação sobre número da Resolução Normativa, códigos TUSS, valores de remuneração nem fluxo de fornecimento do medicamento. Recomendação: 'prepare' em vez de 'act_now', porque o impacto se concentra em um nicho (clínicas de oftalmologia que operam catarata por convênio e dermatologistas que tratam pênfigo) e a captura depende de ler o texto oficial das diretrizes e negociar com operadoras antes de mudar a rotina. Para clínicas oftalmológicas já credenciadas, a preparação deve ser rápida, pois a cobertura está em vigor.",
+  "actions": [
+    "Imediato: guardar a notícia oficial da ANS de 02/12/2026 e buscar o texto atualizado das DUT 149 e 65 no Rol (e a Resolução Normativa correspondente, quando localizada) para anexar a pedidos e recursos contra negativas.",
+    "Imediato (oftalmologia): identificar na agenda e na base de pacientes os casos de catarata com glaucoma primário de ângulo aberto inicial ou moderado controlado com colírios que podem se enquadrar no procedimento combinado.",
+    "Em 7 dias: montar checklist de documentação para autorização (diagnóstico, estadiamento do glaucoma, registro do uso e controle com colírios; no pênfigo, diagnóstico confirmado e classificação de gravidade) e treinar a equipe de faturamento e autorização.",
+    "Em 7 dias: confirmar com as principais operadoras credenciadas o código, o valor e o fluxo de autorização do procedimento combinado e, no caso do rituximabe, onde a aplicação será autorizada e como o medicamento será fornecido.",
+    "Em 30 dias: negociar aditivo contratual ou inclusão do procedimento combinado na tabela das operadoras se não houver valor previsto; avaliar se a remuneração cobre o custo do insumo usando a fórmula margem por caso = valor pago pela operadora - (custo de insumo/dispositivo + honorários e equipe + custo de sala), sem assumir valores não confirmados.",
+    "Em 30 dias: conferir se a equipe cirúrgica tem treinamento e equipamento para goniotomia/trabeculotomia; em dermatologia, decidir entre estrutura própria de infusão ou parceria com centro de infusão credenciado.",
+    "Contínuo: orientar pacientes de que a cobertura obrigatória vale apenas para os casos que cumprem os critérios das diretrizes e registrar negativas para recurso à operadora e aos canais da ANS."
+  ],
+  "indicators": [
+    "Número de cirurgias combinadas (facoemulsificação mais goniotomia ou trabeculotomia) solicitadas e autorizadas por mês, por operadora",
+    "Taxa de negativa e de glosa nos pedidos do procedimento combinado e do rituximabe",
+    "Tempo médio entre pedido e autorização",
+    "Margem por procedimento combinado comparada à facoemulsificação isolada",
+    "Número de pacientes com pênfigo vulgar com rituximabe autorizado e de sessões de infusão por mês"
+  ],
+  "data_needed": [
+    "Número e texto integral da Resolução Normativa e das DUT 149 e 65 atualizadas",
+    "Códigos TUSS e valores de remuneração praticados por cada operadora para o procedimento combinado e para a aplicação do rituximabe",
+    "Forma de fornecimento do rituximabe (compra pela operadora ou pelo prestador) e exigência de rede específica para aplicação",
+    "Custo do dispositivo ou insumo para goniotomia/trabeculotomia",
+    "Número de pacientes elegíveis na base da clínica (catarata com glaucoma de ângulo aberto inicial ou moderado; pênfigo vulgar moderado a grave em adultos)",
+    "Relatório da Conitec sobre goniotomia/trabeculotomia, para eventuais restrições técnicas adicionais"
+  ],
+  "assumptions": [
+    "Hipótese: os critérios clínicos do texto oficial das DUT coincidem com o resumo publicado na notícia da ANS.",
+    "Hipótese: operadoras poderão exigir documentação detalhada e, nas primeiras semanas, ainda não ter atualizado sistemas de autorização.",
+    "Hipótese: a remuneração do procedimento combinado não está definida em muitos contratos atuais e precisará de negociação.",
+    "Interpretação: por se tratar de doença rara, o volume de casos de pênfigo vulgar por clínica tende a ser pequeno.",
+    "A evidência se apoia em uma única fonte primária (ANS) e no relatório da Conitec; a matéria da Sanar é republicação e não confirmação independente."
+  ],
+  "uncertainty": "medium",
+  "scores": {
+    "management_impact": 3,
+    "urgency": 3,
+    "audience_relevance": 2,
+    "evidence_strength": 4,
+    "practical_utility": 4,
+    "strategic_novelty": 2
+  }
+}

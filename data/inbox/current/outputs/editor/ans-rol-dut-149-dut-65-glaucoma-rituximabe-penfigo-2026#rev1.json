@@ -1,0 +1,36 @@
+{
+  "headline": "ANS atualiza diretrizes do Rol: cirurgia de glaucoma junto à catarata e imunobiológico para pênfigo vulgar têm cobertura desde 1º/12, com critérios clínicos",
+  "what_happened": "A Diretoria Colegiada da ANS aprovou em 24/11/2026 a atualização de duas Diretrizes de Utilização (DUT) do Rol, válidas a partir de 1º/12/2026, segundo notícia oficial da agência publicada em 02/12/2026. A DUT 149 passa a cobrir a cirurgia antiglaucomatosa via angular com goniotomia excisional (ou trabeculotomia) realizada junto à cirurgia de catarata por facoemulsificação, em pacientes com catarata e glaucoma primário de ângulo aberto inicial ou moderado controlado com colírios. A DUT 65 passa a prever um imunobiológico injetável para pênfigo vulgar moderado a grave em adultos, que, combinando a notícia da ANS e o relatório da Conitec, é o rituximabe. Segundo a ANS, a avaliação seguiu a Lei 14.307/2022; no caso do rituximabe, o Relatório de Recomendação nº 1.127 da Conitec registra recomendação de incorporação aprovada por unanimidade.",
+  "why_it_matters": "Para clínicas de oftalmologia que operam catarata por convênio e para dermatologistas que tratam pênfigo, a cobertura já está em vigor, mas é condicionada a critérios clínicos; interpretação: pedidos com documentação incompleta ou casos fora dos critérios podem ser negados ou glosados. Não há, nas fontes consultadas, informação sobre códigos TUSS, valores de remuneração ou forma de fornecimento do rituximabe; por isso, vale confirmar com cada operadora código, valor e fluxo de autorização antes de agendar casos. Recomendação: ler o texto oficial das DUT no Rol vigente, montar um checklist de documentação (diagnóstico, estadiamento e controle com colírios no glaucoma; diagnóstico confirmado e gravidade no pênfigo) e orientar pacientes sobre os limites da cobertura.",
+  "summary": "Segundo a ANS, desde 1º/12/2026 as DUT 149 e 65 do Rol preveem, dentro de critérios clínicos, a cirurgia de glaucoma por goniotomia ou trabeculotomia associada à facoemulsificação e o rituximabe para pênfigo vulgar moderado a grave em adultos.",
+  "caveats": [
+    "A notícia da ANS não informa o número da Resolução Normativa que formaliza as alterações; não foi localizado o ato no Diário Oficial da União nesta verificação.",
+    "O número da Resolução Normativa e o texto integral das DUT atualizadas não foram consultados; os critérios detalhados devem ser conferidos no Rol vigente e podem diferir do resumo publicado na notícia da ANS.",
+    "A matéria da Sanar reproduz a notícia da ANS e não é confirmação independente.",
+    "O relatório da Conitec sobre rituximabe é de agosto de 2026 (data exata de publicação do PDF não confirmada); não foi aberto relatório específico da Conitec sobre goniotomia/trabeculotomia.",
+    "A notícia da ANS menciona um imunobiológico injetável sem nomeá-lo; a identificação como rituximabe vem do relatório da Conitec.",
+    "Não há evidência sobre códigos TUSS, valores de remuneração ou forma de fornecimento do rituximabe pelas operadoras."
+  ],
+  "claim_sources": [
+    {
+      "claim": "A Diretoria Colegiada da ANS aprovou em 24/11/2026 a atualização de duas DUT do Rol, válidas a partir de 1º/12/2026.",
+      "url": "https://www.gov.br/ans/pt-br/assuntos/noticias/beneficiario/atualizacoes-no-rol-ampliam-acesso-a-tratamentos-para-doencas-oculares-e-autoimune"
+    },
+    {
+      "claim": "A DUT 149 passa a cobrir a cirurgia antiglaucomatosa via angular com goniotomia excisional (ou trabeculotomia) junto à facoemulsificação, em pacientes com catarata e glaucoma primário de ângulo aberto inicial ou moderado controlado com colírios.",
+      "url": "https://www.gov.br/ans/pt-br/assuntos/noticias/beneficiario/atualizacoes-no-rol-ampliam-acesso-a-tratamentos-para-doencas-oculares-e-autoimune"
+    },
+    {
+      "claim": "A DUT 65 passa a prever imunobiológico injetável para pênfigo vulgar moderado a grave em adultos.",
+      "url": "https://www.gov.br/ans/pt-br/assuntos/noticias/beneficiario/atualizacoes-no-rol-ampliam-acesso-a-tratamentos-para-doencas-oculares-e-autoimune"
+    },
+    {
+      "claim": "O imunobiológico para pênfigo vulgar é o rituximabe, cuja incorporação foi recomendada por unanimidade no Relatório de Recomendação nº 1.127 da Conitec.",
+      "url": "https://www.gov.br/conitec/pt-br/midias/relatorios/2026/relatorio-de-recomendacao-no-1-127-rituximabe.pdf/@@display-file/file"
+    },
+    {
+      "claim": "Segundo a ANS, a avaliação das propostas seguiu a Lei 14.307/2022.",
+      "url": "https://www.gov.br/ans/pt-br/assuntos/noticias/beneficiario/atualizacoes-no-rol-ampliam-acesso-a-tratamentos-para-doencas-oculares-e-autoimune"
+    }
+  ]
+}

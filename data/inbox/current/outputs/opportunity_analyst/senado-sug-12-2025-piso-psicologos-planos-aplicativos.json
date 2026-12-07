@@ -1,0 +1,35 @@
+{
+  "no_material_opportunity": false,
+  "opportunities": [
+    {
+      "opportunity": "Psicólogas e psicólogos autônomos que atendem por planos de saúde ou aplicativos podem usar o piso de R$ 100 proposto como referência pública (não obrigatória) ao negociar valores de credenciamento e repasse. Interpretação: o parecer favorável e a mobilização do CFP dão visibilidade ao tema, mas não criam obrigação hoje.",
+      "evidence": "Fato: a minuta descrita pelo CFP prevê \"piso de R$100 por atendimento psicológico individual de até 50 minutos\" e proíbe descontar taxas de intermediação, comissões, mensalidades ou tarifas. Fato: a ficha do Senado registra relatório da Senadora Ivete da Silveira com voto favorável à sugestão, na forma de projeto de lei. Limitação: os detalhes da minuta foram confirmados apenas pela nota do CFP.",
+      "beneficiaries": [
+        "Psicólogas e psicólogos autônomos credenciados a planos de saúde",
+        "Psicólogas e psicólogos que atendem por aplicativos de intermediação"
+      ],
+      "capture_conditions": "Só há ganho garantido se a sugestão for aprovada na CDH, convertida em projeto de lei, aprovada nas duas Casas, sancionada e passar a vigorar (a minuta prevê vigência 180 dias após a publicação). Antes disso, o piso serve apenas como argumento de negociação, sem força legal; operadoras e aplicativos não são obrigados a aceitá-lo.",
+      "first_step": "Levantar o valor líquido recebido hoje por sessão em cada plano e aplicativo (descontadas taxas e comissões) e comparar com R$ 100, para saber se o tema é relevante para o consultório e preparar a renegociação de contratos.",
+      "metric": "Valor líquido médio recebido por sessão individual de até 50 minutos, por operadora ou aplicativo, antes e depois de eventual renegociação.",
+      "horizon": "Curto prazo para o diagnóstico e a negociação voluntária; efeito obrigatório apenas no longo prazo e de forma incerta, se a lei for aprovada e entrar em vigor."
+    },
+    {
+      "opportunity": "Clínicas multiprofissionais que empregam psicólogas e psicólogos com vínculo CLT ficariam fora do piso por sessão, pela regra da minuta. Hipótese: se a lei for aprovada, o modelo com vínculo empregatício pode ficar comparativamente mais previsível em custo do que o repasse a autônomos credenciados, o que pode orientar decisões de estrutura de equipe.",
+      "evidence": "Fato: segundo o CFP, \"O piso vale também quando o repasse é feito por clínica credenciada, exceto se a psicóloga for empregada dela.\"",
+      "beneficiaries": [
+        "Clínicas multiprofissionais credenciadas a planos de saúde que oferecem psicologia",
+        "Clínicas que já contratam psicólogas e psicólogos como empregados"
+      ],
+      "capture_conditions": "Depende da aprovação da lei com essa exceção mantida no texto final, o que é incerto. A comparação precisa considerar encargos trabalhistas, que podem anular a diferença. Não é recomendável reestruturar a equipe agora com base numa sugestão legislativa.",
+      "first_step": "Mapear quantas sessões de psicologia a clínica repassa hoje a profissionais autônomos por planos de saúde, e a que valor, para estimar o impacto de um piso de R$ 100 em cada modelo de contratação. Acompanhar a 84ª Reunião da CDH, prevista para 09/12/2026.",
+      "metric": "Custo médio por sessão de psicologia em cada modelo de contratação (autônomo credenciado versus empregado) e margem por sessão faturada ao plano.",
+      "horizon": "Médio a longo prazo; nada muda antes da aprovação e da vigência de uma eventual lei."
+    }
+  ],
+  "cannot_conclude": [
+    "Não é possível concluir se a sugestão será aprovada na CDH: a inclusão na pauta da 84ª Reunião, prevista para 09/12/2026, pode mudar, e há divergência entre a nota do CFP (aguarda pauta) e a ficha do Senado (já pautada).",
+    "Não é possível confirmar o texto final da minuta: valor, duração de 50 minutos, reajuste pelo INPC, alcance sobre clínicas e vigência foram confirmados apenas pela nota do CFP, sem abertura do relatório no Senado.",
+    "Não é possível estimar o efeito sobre a oferta de credenciamento: operadoras e aplicativos podem reagir ao piso reduzindo vagas ou volume de atendimentos, o que reduziria o benefício para os profissionais.",
+    "Não há obrigação vigente; qualquer ganho descrito é potencial e depende de tramitação completa no Congresso."
+  ]
+}

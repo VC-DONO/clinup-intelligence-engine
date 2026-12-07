@@ -1,0 +1,125 @@
+{
+  "status": "partially_verified",
+  "published_at_confirmed": "2026-12-03",
+  "date_basis": "A página da Saúde Digital News exibe '3 de dezembro de 2026' (metadado 2026-12-03T14:10:36+00:00). A matéria independente da VIVA sobre os mesmos dados foi publicada em 03/12/2026 às 09h49 (-03:00), o que confirma divulgação dos números nessa data, dentro da janela.",
+  "updated_at_claimed": null,
+  "substantive_update": null,
+  "event_title": "Painel de Indicadores da Saúde Digital (SDB e Serasa Experian) aponta 3,76 milhões de consultas digitais no 1º semestre de 2026, alta de 21,6%",
+  "canonical_event_key": "sdb-serasa-painel-saude-digital-1s-2026",
+  "official_document_id": null,
+  "regulatory_stage": null,
+  "is_regulatory": false,
+  "central_claims": [
+    {
+      "text": "Foram registradas 3.758.163 consultas de saúde digital no 1º semestre de 2026, alta de 21,6% sobre as 3.091.533 do 1º semestre de 2025, segundo o Painel de Indicadores da SDB com a Serasa Experian.",
+      "materiality": "high",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://saudedigitalnews.com.br/03/12/2026/consultas-de-saude-digital-crescem-e-ultrapassam-37-milhoes-de-atendimentos-no-primeiro-semestre-de-2026-revela-pesquisa-da-sdb-e-serasa-experian/",
+        "https://viva.com.br/saude-e-bem-estar/consultas-online-crescem-216-e-chegam-a-37-milhoes-no-brasil-em-2026.html"
+      ]
+    },
+    {
+      "text": "A espera média na fila de pronto atendimento virtual caiu de 8 para 7 minutos; o intervalo entre agendamento e consulta passou de cerca de 12 para 13 dias.",
+      "materiality": "medium",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://saudedigitalnews.com.br/03/12/2026/consultas-de-saude-digital-crescem-e-ultrapassam-37-milhoes-de-atendimentos-no-primeiro-semestre-de-2026-revela-pesquisa-da-sdb-e-serasa-experian/",
+        "https://viva.com.br/saude-e-bem-estar/consultas-online-crescem-216-e-chegam-a-37-milhoes-no-brasil-em-2026.html"
+      ]
+    },
+    {
+      "text": "O vídeo respondeu por 74,2% dos atendimentos no 1º semestre de 2026 (ante 68,9%) e a duração média das consultas ficou entre 18 e 19 minutos.",
+      "materiality": "medium",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://saudedigitalnews.com.br/03/12/2026/consultas-de-saude-digital-crescem-e-ultrapassam-37-milhoes-de-atendimentos-no-primeiro-semestre-de-2026-revela-pesquisa-da-sdb-e-serasa-experian/",
+        "https://viva.com.br/saude-e-bem-estar/consultas-online-crescem-216-e-chegam-a-37-milhoes-no-brasil-em-2026.html"
+      ]
+    },
+    {
+      "text": "Endocrinologia e Metabologia cresceu 111,5% e atendimentos por transtornos ansiosos (F41) subiram 42,7% (de 543,1 mil para 774,9 mil).",
+      "materiality": "medium",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://saudedigitalnews.com.br/03/12/2026/consultas-de-saude-digital-crescem-e-ultrapassam-37-milhoes-de-atendimentos-no-primeiro-semestre-de-2026-revela-pesquisa-da-sdb-e-serasa-experian/",
+        "https://viva.com.br/saude-e-bem-estar/consultas-online-crescem-216-e-chegam-a-37-milhoes-no-brasil-em-2026.html"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://saudedigitalnews.com.br/03/12/2026/consultas-de-saude-digital-crescem-e-ultrapassam-37-milhoes-de-atendimentos-no-primeiro-semestre-de-2026-revela-pesquisa-da-sdb-e-serasa-experian/",
+      "source_name": "Saúde Digital News",
+      "source_type": "secondary",
+      "published_at": "2026-12-03",
+      "excerpt": "Ao todo, foram 3.758.163 consultas de saúde digitais entre janeiro e junho deste ano",
+      "locator": "corpo da matéria",
+      "supports_or_contradicts": "supports",
+      "independence_group": "release-sdb-serasa"
+    },
+    {
+      "url": "https://saudedigitalnews.com.br/03/12/2026/consultas-de-saude-digital-crescem-e-ultrapassam-37-milhoes-de-atendimentos-no-primeiro-semestre-de-2026-revela-pesquisa-da-sdb-e-serasa-experian/",
+      "source_name": "Saúde Digital News",
+      "source_type": "secondary",
+      "published_at": "2026-12-03",
+      "excerpt": "o intervalo médio entre o agendamento e a consulta passou de cerca de 12 para 13 dias",
+      "locator": "corpo da matéria",
+      "supports_or_contradicts": "supports",
+      "independence_group": "release-sdb-serasa"
+    },
+    {
+      "url": "https://saudedigitalnews.com.br/03/12/2026/consultas-de-saude-digital-crescem-e-ultrapassam-37-milhoes-de-atendimentos-no-primeiro-semestre-de-2026-revela-pesquisa-da-sdb-e-serasa-experian/",
+      "source_name": "Saúde Digital News",
+      "source_type": "secondary",
+      "published_at": "2026-12-03",
+      "excerpt": "passando de 543,1 mil atendimentos no primeiro semestre de 2025 para 774,9 mil em 2026 — alta de 42,7%",
+      "locator": "corpo da matéria, trecho sobre transtornos ansiosos (F41)",
+      "supports_or_contradicts": "supports",
+      "independence_group": "release-sdb-serasa"
+    },
+    {
+      "url": "https://viva.com.br/saude-e-bem-estar/consultas-online-crescem-216-e-chegam-a-37-milhoes-no-brasil-em-2026.html",
+      "source_name": "VIVA",
+      "source_type": "secondary",
+      "published_at": "2026-12-03T09:49:00-03:00",
+      "excerpt": "O volume representa um salto de 21,6% em relação ao mesmo período do ano anterior",
+      "locator": "corpo da matéria",
+      "supports_or_contradicts": "supports",
+      "independence_group": "viva"
+    },
+    {
+      "url": "https://viva.com.br/saude-e-bem-estar/consultas-online-crescem-216-e-chegam-a-37-milhoes-no-brasil-em-2026.html",
+      "source_name": "VIVA",
+      "source_type": "secondary",
+      "published_at": "2026-12-03T09:49:00-03:00",
+      "excerpt": "responsável por 74,2% das consultas",
+      "locator": "corpo da matéria, trecho sobre vídeo",
+      "supports_or_contradicts": "supports",
+      "independence_group": "viva"
+    },
+    {
+      "url": "https://www.serasaexperian.com.br/sala-de-imprensa/institucional/brasil-ganha-primeiro-painel-publico-de-indicadores-da-saude-digital-com-parceria-inedita-entre-saude-digital-brasil-sdb-e-serasa-experian/",
+      "source_name": "Serasa Experian (sala de imprensa)",
+      "source_type": "primary",
+      "published_at": "2025-12-04",
+      "excerpt": "A Saúde Digital Brasil (SDB) e a Serasa Experian lançam o Painel de Indicadores da Saúde Digital,",
+      "locator": "comunicado de lançamento do painel (dez/2025)",
+      "supports_or_contradicts": "context",
+      "independence_group": "serasa-experian"
+    }
+  ],
+  "unresolved_conflicts": [
+    "A VIVA cita alta de 42% nos diagnósticos de ansiedade, enquanto a Saúde Digital News informa 42,7%; provável arredondamento, não resolvido sem a fonte primária."
+  ],
+  "limitations": [
+    "Não foi localizado nem aberto o comunicado primário da SDB/Serasa Experian ou o painel com os dados do 1º semestre de 2026; a página da Serasa acessada é o lançamento do painel de dez/2025, com dados de 2020 a 2025.",
+    "A Saúde Digital News e a VIVA provavelmente se baseiam no mesmo release; a confirmação não é totalmente independente.",
+    "A página do Futuro da Saúde sobre o tema não carregou (erro do site).",
+    "Na VIVA não aparecem o número exato 3.758.163, o intervalo de 13 dias nem o percentual de 42,7%; esses dados dependem apenas da Saúde Digital News."
+  ],
+  "relevant_to_audience": true,
+  "relevance_note": "Mostra crescimento de 21,6% da telessaúde, aumento da demanda em endocrinologia e saúde mental e predominância do vídeo. São dados úteis para clínicas e consultórios decidirem sobre oferta de teleconsulta, especialidades e capacidade de agenda.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "A matéria original foi acessada e traz os números citados, publicados em 03/12/2026, dentro da janela. A VIVA, publicada no mesmo dia, confirma os principais números (3,7 milhões, 21,6%, 7 minutos, 74,2%, 111,5%, 18 a 19 minutos). A fonte primária com os dados de 2026 não foi acessada, e as duas matérias parecem derivar do mesmo release. Por isso o status é parcialmente verificado. Não é tema regulatório."
+}

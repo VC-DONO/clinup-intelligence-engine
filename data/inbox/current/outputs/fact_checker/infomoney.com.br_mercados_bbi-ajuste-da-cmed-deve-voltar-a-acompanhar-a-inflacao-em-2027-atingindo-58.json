@@ -1,0 +1,82 @@
+{
+  "status": "partially_verified",
+  "published_at_confirmed": "2026-12-04T16:00:00-03:00",
+  "date_basis": "A página da InfoMoney mostra '04/12/2026 16h00' (horário de Brasília) e o metadado indica 2026-12-04T19:00:00+00:00. Há apenas a marca relativa 'Atualizado 3 dias atrás', sem data exata de atualização. A data está dentro da janela (2026-11-30 a 2026-12-07).",
+  "updated_at_claimed": null,
+  "substantive_update": null,
+  "event_title": "Bradesco BBI projeta reajuste de 5,8% nos preços de medicamentos (CMED) em 2027",
+  "canonical_event_key": "bradesco-bbi-projecao-reajuste-cmed-2027",
+  "official_document_id": null,
+  "regulatory_stage": null,
+  "is_regulatory": false,
+  "central_claims": [
+    {
+      "text": "O Bradesco BBI projeta que o reajuste anual de preços de medicamentos da CMED em 2027 seja de 5,8%, voltando a acompanhar a inflação (IPCA acumulado até fevereiro de 2027).",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://infomoney.com.br/mercados/bbi-ajuste-da-cmed-deve-voltar-a-acompanhar-a-inflacao-em-2027-atingindo-58"
+      ]
+    },
+    {
+      "text": "O reajuste da CMED em 2026 foi de 2,5%.",
+      "materiality": "medium",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://infomoney.com.br/mercados/bbi-ajuste-da-cmed-deve-voltar-a-acompanhar-a-inflacao-em-2027-atingindo-58"
+      ]
+    },
+    {
+      "text": "Redes de farmácias têm até cerca de 65% das receitas expostas aos reajustes da CMED, e o banco vê efeito levemente positivo para o setor (RD Saúde e Hypera como preferidas).",
+      "materiality": "low",
+      "status": "supported",
+      "evidence_urls": [
+        "https://infomoney.com.br/mercados/bbi-ajuste-da-cmed-deve-voltar-a-acompanhar-a-inflacao-em-2027-atingindo-58"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://infomoney.com.br/mercados/bbi-ajuste-da-cmed-deve-voltar-a-acompanhar-a-inflacao-em-2027-atingindo-58",
+      "source_name": "InfoMoney",
+      "source_type": "secondary",
+      "published_at": "2026-12-04T16:00:00-03:00",
+      "excerpt": "o Bradesco BBI espera um novo ajuste de 5,8% em 2027.",
+      "locator": "Primeiro parágrafo",
+      "supports_or_contradicts": "supports",
+      "independence_group": "infomoney-bbi-cmed-2027"
+    },
+    {
+      "url": "https://infomoney.com.br/mercados/bbi-ajuste-da-cmed-deve-voltar-a-acompanhar-a-inflacao-em-2027-atingindo-58",
+      "source_name": "InfoMoney",
+      "source_type": "secondary",
+      "published_at": "2026-12-04T16:00:00-03:00",
+      "excerpt": "Em 2026, o reajuste foi de 2,5%.",
+      "locator": "Corpo da matéria",
+      "supports_or_contradicts": "supports",
+      "independence_group": "infomoney-bbi-cmed-2027"
+    },
+    {
+      "url": "https://infomoney.com.br/mercados/bbi-ajuste-da-cmed-deve-voltar-a-acompanhar-a-inflacao-em-2027-atingindo-58",
+      "source_name": "InfoMoney",
+      "source_type": "secondary",
+      "published_at": "2026-12-04T16:00:00-03:00",
+      "excerpt": "65% de suas receitas expostas aos reajustes da CMED.",
+      "locator": "Corpo da matéria",
+      "supports_or_contradicts": "supports",
+      "independence_group": "infomoney-bbi-cmed-2027"
+    }
+  ],
+  "unresolved_conflicts": [
+    "O valor de 2,5% para o reajuste de 2026 não foi conferido na fonte primária (Resolução CMED de 30/03/2026). Resultados de busca (não abertos) citam tetos por nível de até 3,81% e um reajuste de até 2,47%; o 2,5% pode ser média arredondada ou um dos níveis, sem confirmação."
+  ],
+  "limitations": [
+    "O relatório original do Bradesco BBI não foi acessado; a projeção é conhecida apenas pela matéria da InfoMoney.",
+    "Não foi possível abrir fonte independente nem a resolução/nota técnica da CMED de 2026: a cota de WebFetch da sessão se esgotou e o acesso direto ao site foi bloqueado pelo proxy.",
+    "Trata-se de projeção de banco para fins de análise de ações, não de decisão oficial da CMED; o reajuste de 2027 só será definido pela CMED por volta de março/abril de 2027."
+  ],
+  "relevant_to_audience": false,
+  "relevance_note": "É uma projeção de mercado voltada a investidores (farmácias e farmacêuticas listadas), sem ato oficial. O impacto em clínicas e consultórios é indireto (custo de medicamentos usados em procedimentos) e só se concretiza com a resolução da CMED em 2027; sem mecanismo direto de obrigação, prazo ou custo imediato para o gestor de clínica.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "A matéria da InfoMoney foi acessada e confirma, com data de 04/12/2026 16h00 (dentro da janela), que o Bradesco BBI projeta reajuste CMED de 5,8% em 2027 e cita 2,5% em 2026. A projeção é atribuída corretamente a um banco, não a órgão oficial. Faltou fonte primária (relatório do BBI e resolução CMED 2026) e fonte independente, por limite de acesso; por isso o status é parcialmente verificado. Considerada pouco relevante para gestores de clínicas por ser projeção para investidores sem efeito direto imediato."
+}

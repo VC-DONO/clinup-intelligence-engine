@@ -1,0 +1,22 @@
+{
+  "result": "fail",
+  "unsupported_claims": [
+    "Data da reunião: 'prevista para 09/12/2026' (em what_happened e na última ressalva). Nenhum trecho das evidências traz essa data; o trecho do Senado diz apenas 'Matéria constante da Pauta da 84ª Reunião', sem data.",
+    "Identificação da comissão: 'na Comissão de Direitos Humanos (CDH)' e '84ª Reunião da CDH' (título, what_happened, ressalvas e claim_sources). Os trechos do Senado citam o relatório e a 84ª Reunião, mas não nomeiam a CDH; nenhum trecho do CFP nomeia a comissão.",
+    "Ressalva 'A nota do CFP menciona reajuste anual do piso pelo INPC': não há trecho nas evidências que mencione o INPC, nem para atribuí-lo ao CFP.",
+    "Ressalva 'O CFP [...] é entidade que defende a proposta': não há trecho que sustente essa caracterização (menor; pode ser mantida como interpretação se rotulada)."
+  ],
+  "mismatched_dates_or_numbers": [
+    "Nenhum número ou data diverge dos trechos. R$ 100, 50 minutos, 180 dias e 04/12/2026 conferem com as evidências. A data 09/12/2026 não diverge, mas não tem trecho (ver afirmações sem evidência)."
+  ],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [
+    "Em what_happened, trocar 'A ficha do Senado registra a matéria na pauta da 84ª Reunião da CDH (prevista para 09/12/2026, segundo a pauta consultada em 05/12/2026; a pauta pode mudar).' por 'A ficha do Senado registra a matéria como constante da pauta da 84ª Reunião; a pauta pode mudar.'",
+    "Na última ressalva, retirar 'prevista para 09/12/2026' e escrever: 'O CFP diz que a proposta aguarda inclusão na pauta da comissão, mas a ficha do Senado registra em 04/12/2026 que a matéria consta da pauta da 84ª Reunião. Provavelmente o andamento foi posterior à nota do CFP; a pauta pode mudar.'",
+    "Retirar a sigla/nome 'CDH' / 'Comissão de Direitos Humanos' das afirmações factuais (título: 'Relatora no Senado dá parecer favorável...'; what_happened: 'registra o recebimento do relatório da senadora Ivete da Silveira, com voto favorável...'; claim_sources: 'A matéria consta da pauta da 84ª Reunião.'), já que nenhum trecho nomeia a comissão. Nas ressalvas, usar 'comissão' em vez de 'CDH'.",
+    "Remover a ressalva sobre o INPC, que atribui ao CFP uma informação sem trecho e usa linguagem de processo interno ('trecho verificado').",
+    "Ajustar a ressalva sobre o CFP para 'O CFP, única fonte dos detalhes da minuta, é parte interessada no tema.' ou removê-la, já que 'defende a proposta' não tem trecho."
+  ],
+  "justification": "A essência do texto confere com os trechos: relatório favorável da senadora Ivete da Silveira na forma de projeto de lei; piso de R$ 100 por atendimento individual de até 50 minutos; proibição de descontar taxas, comissões, mensalidades ou tarifas; alcance sobre repasse por clínica credenciada, salvo psicóloga empregada; 180 dias após a publicação; inclusão na pauta da 84ª Reunião. O texto atribui ao CFP os detalhes da minuta, deixa claro que não há obrigação vigente, rotula as interpretações e não usa linguagem sensacionalista. As ressalvas obrigatórias estão contempladas; a omissão do INPC no corpo é adequada. O resultado é fail porque há uma data específica (09/12/2026, data prevista da reunião) que não está em nenhum trecho, e a comissão (CDH) é nomeada em afirmações factuais sem trecho que a identifique. As correções são simples (retirar a data e a sigla ou atribuí-las com cautela) e não exigem pesquisa nova; feitas essas correções e removida a ressalva do INPC, o texto deve passar."
+}

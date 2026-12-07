@@ -1,0 +1,16 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [
+    "O sujeito 'a Inspeção do Trabalho' não aparece no trecho literal registrado ('é responsável por fiscalizar o pagamento correto da gratificação e o cumprimento dos prazos.'); a atribuição do órgão fiscalizador não está coberta literalmente pelas evidências.",
+    "'como 20 de dezembro de 2026 cai em um domingo' não tem trecho de evidência; é fato de calendário verificável (20/12/2026 é de fato um domingo), sem impacto na decisão do leitor.",
+    "A ressalva 'A orientação não informa valores de multa ou penalidade por atraso' descreve ausência de conteúdo na página do MTE que não pode ser conferida pelos trechos registrados; é aceitável como limitação, mas não como fato."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [
+    "Em what_happened e em claim_sources, trocar 'a Inspeção do Trabalho é responsável por fiscalizar' por formulação atribuída e fiel ao trecho, por exemplo: 'Segundo o MTE, há fiscalização do pagamento correto da gratificação e do cumprimento dos prazos', ou manter o órgão apenas se houver trecho literal que o nomeie.",
+    "Em why_it_matters, deixar claro que 'a orientação é regularizar a situação com a contabilidade o quanto antes' é recomendação editorial, não orientação do MTE (ex.: 'recomenda-se regularizar')."
+  ],
+  "justification": "As datas e prazos centrais (primeira parcela entre fevereiro e novembro com limite em 30 de novembro; segunda parcela até 20 de dezembro; antecipação integral até 30 de novembro) batem literalmente com os trechos do MTE, e o adiantamento entre fevereiro e novembro tem trecho literal da Lei 4.749/1965. A data de publicação (2 de dezembro de 2026) confere com o registro. As três ressalvas obrigatórias estão presentes; a segunda foi reescrita sem notas internas e mantém o sentido (o trecho literal da lei para o prazo de 20 de dezembro não foi registrado). Não há linguagem sensacionalista. Os problemas encontrados são menores: o nome do órgão fiscalizador não está no trecho literal e uma recomendação editorial pode ser lida como orientação oficial; nenhum deles altera a decisão do leitor."
+}

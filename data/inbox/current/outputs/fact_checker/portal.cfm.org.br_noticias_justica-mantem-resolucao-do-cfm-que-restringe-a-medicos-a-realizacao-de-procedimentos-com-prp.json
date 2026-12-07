@@ -1,0 +1,122 @@
+{
+  "status": "partially_verified",
+  "published_at_confirmed": "2026-12-01T13:20:00-03:00",
+  "date_basis": "A própria página do CFM exibe a data de publicação 01/12/2026, 13:20, sem data de atualização. A republicação da Sanar (02/12/2026) atribui a notícia a comunicado do CFM de 1º de dezembro de 2026. Data dentro da janela (30/11 a 07/12/2026).",
+  "updated_at_claimed": null,
+  "substantive_update": null,
+  "event_title": "Justiça Federal nega pedido do Cofen e mantém Resolução CFM nº 2.464/2026, que define uso de PRP como ato médico",
+  "canonical_event_key": "cfm-res-2464-2026-prp-cofen-tutela-negada",
+  "official_document_id": "Resolução CFM nº 2.464/2026",
+  "regulatory_stage": "em vigor (publicada no DOU em 15/07/2026); questionada em ação civil pública do Cofen, com tutela de urgência indeferida em primeira instância",
+  "is_regulatory": true,
+  "central_claims": [
+    {
+      "text": "A 3ª Vara Cível Federal da Seção Judiciária do Distrito Federal indeferiu o pedido de tutela de urgência do Cofen para suspender trechos da Resolução CFM nº 2.464/2026.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://portal.cfm.org.br/noticias/justica-mantem-resolucao-do-cfm-que-restringe-a-medicos-a-realizacao-de-procedimentos-com-prp/",
+        "https://sanarmed.com/noticias/justica-mantem-resolucao-cfm-prp-atos-medicos/"
+      ]
+    },
+    {
+      "text": "A Resolução CFM nº 2.464/2026 permanece vigente em todo o território nacional enquanto a ação tramita.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://portal.cfm.org.br/noticias/justica-mantem-resolucao-do-cfm-que-restringe-a-medicos-a-realizacao-de-procedimentos-com-prp/",
+        "https://sanarmed.com/noticias/justica-mantem-resolucao-cfm-prp-atos-medicos/"
+      ]
+    },
+    {
+      "text": "A resolução regulamenta o uso do plasma rico em plaquetas (PRP) e define indicação, aplicação e acompanhamento como atos médicos.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2464_2026.pdf",
+        "https://portal.cfm.org.br/noticias/justica-mantem-resolucao-do-cfm-que-restringe-a-medicos-a-realizacao-de-procedimentos-com-prp/"
+      ]
+    },
+    {
+      "text": "A decisão foi do TRF1 (conforme o título da notícia).",
+      "materiality": "medium",
+      "status": "contradicted",
+      "evidence_urls": [
+        "https://portal.cfm.org.br/noticias/justica-mantem-resolucao-do-cfm-que-restringe-a-medicos-a-realizacao-de-procedimentos-com-prp/",
+        "https://sanarmed.com/noticias/justica-mantem-resolucao-cfm-prp-atos-medicos/"
+      ]
+    },
+    {
+      "text": "O juízo determinou a intimação do Ministério Público Federal para atuar como fiscal da ordem jurídica.",
+      "materiality": "low",
+      "status": "supported",
+      "evidence_urls": [
+        "https://portal.cfm.org.br/noticias/justica-mantem-resolucao-do-cfm-que-restringe-a-medicos-a-realizacao-de-procedimentos-com-prp/"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://portal.cfm.org.br/noticias/justica-mantem-resolucao-do-cfm-que-restringe-a-medicos-a-realizacao-de-procedimentos-com-prp/",
+      "source_name": "Conselho Federal de Medicina (CFM)",
+      "source_type": "primary",
+      "published_at": "2026-12-01T13:20:00-03:00",
+      "excerpt": "A 3ª Vara Cível Federal da SJDF considerou que não há elementos suficientes para suspender a norma.",
+      "locator": "corpo da notícia",
+      "supports_or_contradicts": "supports",
+      "independence_group": "cfm"
+    },
+    {
+      "url": "https://portal.cfm.org.br/noticias/justica-mantem-resolucao-do-cfm-que-restringe-a-medicos-a-realizacao-de-procedimentos-com-prp/",
+      "source_name": "Conselho Federal de Medicina (CFM)",
+      "source_type": "primary",
+      "published_at": "2026-12-01T13:20:00-03:00",
+      "excerpt": "a Resolução CFM nº 2.464/2026 permanece vigente em todo o território nacional.",
+      "locator": "corpo da notícia",
+      "supports_or_contradicts": "supports",
+      "independence_group": "cfm"
+    },
+    {
+      "url": "https://portal.cfm.org.br/noticias/justica-mantem-resolucao-do-cfm-que-restringe-a-medicos-a-realizacao-de-procedimentos-com-prp/",
+      "source_name": "Conselho Federal de Medicina (CFM)",
+      "source_type": "primary",
+      "published_at": "2026-12-01T13:20:00-03:00",
+      "excerpt": "a intimação do Ministério Público Federal para atuar no processo como fiscal da ordem jurídica.",
+      "locator": "corpo da notícia",
+      "supports_or_contradicts": "supports",
+      "independence_group": "cfm"
+    },
+    {
+      "url": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2464_2026.pdf",
+      "source_name": "CFM - Resolução CFM nº 2.464/2026 (texto oficial)",
+      "source_type": "primary",
+      "published_at": "2026-07-15",
+      "excerpt": "A indicação, a aplicação e o acompanhamento do PRP nas condições previstas nesta resolução são atos médicos.",
+      "locator": "Art. 8º",
+      "supports_or_contradicts": "context",
+      "independence_group": "cfm"
+    },
+    {
+      "url": "https://sanarmed.com/noticias/justica-mantem-resolucao-cfm-prp-atos-medicos/",
+      "source_name": "Sanar",
+      "source_type": "republication",
+      "published_at": "2026-12-02",
+      "excerpt": "A 3ª Vara Federal Cível da Seção Judiciária do Distrito Federal negou o pedido do Conselho Federal de Enfermagem (Cofen)",
+      "locator": "primeiro parágrafo",
+      "supports_or_contradicts": "supports",
+      "independence_group": "cfm"
+    }
+  ],
+  "unresolved_conflicts": [
+    "O título da notícia do CFM atribui a decisão ao TRF1, mas o corpo do texto (e a republicação da Sanar) atribui à 3ª Vara Federal Cível da SJDF, que é primeira instância vinculada ao TRF1. A página não esclarece a divergência; a decisão é de primeira instância, não do tribunal."
+  ],
+  "limitations": [
+    "A decisão judicial em si (número do processo, data e íntegra) não foi localizada nem acessada; a confirmação vem do comunicado do CFM, que é parte interessada no processo.",
+    "Não foi encontrada fonte independente do CFM: a Sanar republica o comunicado do CFM. Não foi localizada manifestação do Cofen sobre esta decisão.",
+    "Trata-se de indeferimento de tutela de urgência; a ação civil pública segue em tramitação e cabe recurso."
+  ],
+  "relevant_to_audience": true,
+  "relevance_note": "Afeta diretamente clínicas que oferecem PRP (ortopedia, medicina esportiva, estética): o procedimento segue restrito a médicos e clínicas com enfermeiros ou outros profissionais aplicando PRP correm risco regulatório enquanto a resolução estiver vigente.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "A página do CFM foi acessada e confirma data (01/12/2026 13:20), o indeferimento da tutela de urgência pedida pelo Cofen pela 3ª Vara Cível Federal da SJDF e a vigência nacional da Resolução CFM nº 2.464/2026, cujo Art. 8º (texto oficial acessado) define indicação, aplicação e acompanhamento do PRP como atos médicos. O título menciona TRF1, contradito pelo corpo do texto. Status parcial porque a decisão judicial não foi acessada e só há a fonte da parte interessada e uma republicação."
+}

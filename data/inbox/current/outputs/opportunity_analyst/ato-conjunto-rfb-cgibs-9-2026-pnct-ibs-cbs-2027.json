@@ -1,0 +1,37 @@
+{
+  "no_material_opportunity": false,
+  "opportunities": [
+    {
+      "opportunity": "Reduzir a exposição a penalidades por obrigações acessórias do IBS e da CBS em 2027. A clínica que, diante de dúvida real sobre as regras, adotar e documentar uma interpretação tecnicamente fundamentada pode ficar protegida. Trata-se de mitigação de risco, não de ganho financeiro direto nem de perdão geral de multas.",
+      "evidence": "Fato: segundo a Receita Federal, quem age de boa-fé 'não será penalizado nas obrigações acessórias por adotar uma interpretação tecnicamente bem fundamentada'. O Ato Conjunto RFB/CGIBS nº 9/2026 diz que nessa situação 'Não caracterizará descumprimento das obrigações acessórias relativas ao IBS e à CBS'. Fato: a proteção depende de condições cumulativas, entre elas a de que, 'na data do fato gerador, não havia regulamentação nem orientação do Fisco sobre o tema'. Interpretação: o benefício se limita às obrigações acessórias e às dúvidas sem orientação oficial.",
+      "beneficiaries": [
+        "Clínicas e consultórios constituídos como pessoa jurídica e sujeitos ao IBS e à CBS",
+        "Gestores administrativos e financeiros de clínicas multiprofissionais",
+        "Contadores e escritórios contábeis que atendem a área de saúde"
+      ],
+      "capture_conditions": "Estar sujeito ao IBS e à CBS. A adesão é automática. A dúvida precisa ser real e não pode haver regulamentação ou orientação do Fisco sobre o tema na data do fato gerador. A interpretação adotada precisa ser tecnicamente fundamentada. A clínica precisa responder no prazo às comunicações do Fisco e corrigir as inconsistências apontadas. Vale para fatos até 31/12/2027. Hipótese a conferir no texto do ato: as condições completas e a situação de quem está no Simples Nacional não constam das afirmações verificadas.",
+      "first_step": "Com a contabilidade, mapear os pontos de dúvida sobre IBS e CBS nas operações da clínica (por exemplo, emissão de documentos fiscais e classificação dos serviços prestados). Para cada um, registrar por escrito a interpretação adotada, o fundamento técnico e a data. Também definir um responsável e um prazo interno para monitorar e responder às comunicações do Fisco.",
+      "metric": "Percentual de comunicações do Fisco respondidas dentro do prazo, com as inconsistências corrigidas. Também acompanhar o número de pontos de dúvida com interpretação documentada antes do fato gerador e o valor de multas por obrigações acessórias de IBS e CBS aplicadas em 2027.",
+      "horizon": "Imediato a 12 meses: as regras estão em vigor desde a publicação e produzem efeitos até 31/12/2027."
+    },
+    {
+      "opportunity": "Usar o período de proteção para organizar processos fiscais internos para o IBS e a CBS. O objetivo é chegar ao fim de 2027 com rotinas de conformidade já testadas, com menor risco de penalidade na fase de aprendizado.",
+      "evidence": "Fato: o PNCT regulamentado pelo Ato Conjunto RFB/CGIBS nº 9/2026 vale para o período de transição de 2027 e produz efeitos até 31 de dezembro de 2027. Segundo as afirmações verificadas, as regras também cobrem manifestações técnicas protocoladas até essa data. Interpretação: o prazo definido cria uma janela para ajustar processos e corrigir falhas apontadas pelo Fisco com menor custo.",
+      "beneficiaries": [
+        "Clínicas e consultórios sujeitos ao IBS e à CBS",
+        "Equipes de faturamento e administrativo de clínicas"
+      ],
+      "capture_conditions": "Cumprir as condições cumulativas do programa. A proteção é temporária e restrita às obrigações acessórias. Não há garantia de que a mesma flexibilidade continue depois de 31/12/2027. O funcionamento das manifestações técnicas (quem protocola, onde e com quais efeitos) não foi detalhado nas fontes verificadas.",
+      "first_step": "Ler a íntegra do Ato Conjunto RFB/CGIBS nº 9/2026 (PDF anexo à notícia da Receita Federal) com o contador. A partir dela, montar um calendário de revisão trimestral das obrigações acessórias de IBS e CBS da clínica ao longo de 2027.",
+      "metric": "Número de inconsistências apontadas pelo Fisco por trimestre, que deve cair ao longo de 2027. Também acompanhar o tempo médio de correção.",
+      "horizon": "Até 31/12/2027."
+    }
+  ],
+  "cannot_conclude": [
+    "Não foi possível concluir se clínicas optantes pelo Simples Nacional e profissionais pessoa física estão sujeitos ao IBS e à CBS em 2027 nos termos do programa. As afirmações verificadas falam apenas em 'sujeitos ao IBS e à CBS'.",
+    "Não foi possível concluir quais obrigações acessórias específicas de serviços de saúde serão afetadas nem quais temas hoje carecem de regulamentação ou orientação do Fisco.",
+    "Não foi possível concluir como funcionam as manifestações técnicas mencionadas (quem pode protocolar, onde e com quais efeitos).",
+    "Não foi conferido se 2027 é o primeiro ano de cobrança efetiva da CBS e do IBS. Por isso não é possível estimar o impacto financeiro para as clínicas.",
+    "A frase de que o programa não é perdão geral de multas é interpretação, compatível com as condições cumulativas, mas não aparece literalmente nas fontes. Não há base para estimar economia em reais com multas evitadas."
+  ]
+}

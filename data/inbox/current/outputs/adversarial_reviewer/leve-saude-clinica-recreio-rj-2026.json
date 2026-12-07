@@ -1,0 +1,17 @@
+{
+  "decision": "keep",
+  "problems": [
+    "Fonte com possível conflito de interesse: as duas matérias parecem reproduzir o mesmo release da própria Leve Saúde, então números (R$ 4 milhões, 18 salas, mais de 20 especialidades) são autodeclarados pela empresa. O texto já registra isso nas ressalvas, o que basta.",
+    "A frase '15 clínicas próprias no estado do Rio de Janeiro' junta dois trechos da Medicina S/A ('passa a contar com 15 clínicas próprias' e 'sua 16ª unidade no estado, em São Gonçalo'). A leitura é coerente com o dossiê, mas o trecho citado sozinho não diz 'no estado'.",
+    "O dossiê informa 2 confirmações independentes, mas as limitações dizem que as matérias derivam do mesmo release. O texto não diz que são confirmações independentes, então não há erro publicado, mas a pontuação de força de evidência não deve tratá-las como independentes."
+  ],
+  "contrary_evidence": [],
+  "fragile_assumptions": [
+    "A ideia de que a rede própria vai reduzir os encaminhamentos a credenciados supõe que a Leve Saúde direcione beneficiários para suas unidades. Isso não foi confirmado e o texto já o apresenta como interpretação.",
+    "Dizer que a operadora terá mais poder de negociação com a rede credenciada é interpretação sem evidência específica sobre a Leve Saúde na região.",
+    "O impacto 'nas especialidades que coincidirem' depende da lista de especialidades da unidade, e as fontes não a informam.",
+    "A abertura em 14/12/2026 é futura em relação a T0 e pode atrasar; o texto usa corretamente 'prevista'."
+  ],
+  "required_corrections": [],
+  "violated_rule": null
+}

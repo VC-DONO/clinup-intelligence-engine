@@ -1,0 +1,45 @@
+{
+  "category": "Regulação",
+  "management_areas": ["Marketing e comunicação", "Conformidade ética e regulatória", "Gestão do corpo clínico"],
+  "audience_profiles": ["Clínica médica", "Clínica multiprofissional", "Profissional autônomo", "Consultório pequeno", "Clínica com equipe"],
+  "specialties": ["Medicina (todas as áreas, em especial médicos com pós-graduação lato sensu sem RQE)"],
+  "regions": ["Brasil"],
+  "decision": "prepare",
+  "justification": "Fato: segundo comunicado do CFM de 2026-12-01, a 7ª Turma do TRF1 negou, por unanimidade, a apelação da Abramepo e manteve dispositivos da Resolução CFM nº 2.336/2023; médicos sem RQE que divulgam pós-graduação devem usar a expressão \"NÃO ESPECIALISTA\" e não podem anunciar atuação relacionada a sistemas orgânicos, órgãos ou doenças específicas. Interpretação: a regra já estava em vigor, então a decisão não cria prazo novo, mas reduz a expectativa de reversão e aumenta a exposição de materiais irregulares. Não há prazo nem sanção nova identificada, e a fonte é única e parte interessada (acórdão, número do processo e situação de recurso não localizados); por isso a decisão é preparar a adequação dos materiais, não ação emergencial. Para quem já sabe que divulga pós-graduação sem a expressão exigida, a correção deve ser priorizada.",
+  "actions": [
+    "Imediato: listar os médicos que aparecem nos canais da clínica (site, redes sociais, Google, plataformas de agendamento, placas e cartões) e conferir no CRM quais têm RQE registrado na área divulgada.",
+    "Imediato: suspender ou corrigir peças pagas ativas que associem médico sem RQE a órgão, sistema orgânico ou doença específica.",
+    "Em 7 dias: revisar bios, páginas de serviço e apresentação do corpo clínico, incluindo a expressão \"NÃO ESPECIALISTA\" junto a títulos de pós-graduação de médicos sem RQE e informando o RQE de quem o tem.",
+    "Em 7 dias: incluir no fluxo de aprovação de peças de marketing um checklist de publicidade médica (RQE, expressão \"NÃO ESPECIALISTA\", vedação de atuação em órgãos/sistemas/doenças para quem não tem RQE).",
+    "Em 30 dias: reescrever o posicionamento de serviços que hoje dependem de foco em doença ou órgão para profissionais sem RQE, avaliando casos limítrofes com assessoria jurídica ou com o CRM regional.",
+    "Contínuo: acompanhar a publicação do acórdão do TRF1 e eventual recurso a tribunais superiores, e registrar a data da revisão feita."
+  ],
+  "indicators": [
+    "Percentual de peças e canais revisados e conformes (peças conformes / peças mapeadas).",
+    "Número de profissionais com RQE corretamente informado nos canais da clínica.",
+    "Número de peças irregulares identificadas e corrigidas.",
+    "Notificações, denúncias ou processos ético-profissionais relacionados à publicidade da clínica ou de seus médicos."
+  ],
+  "data_needed": [
+    "Texto do acórdão do TRF1, número do processo, relator, data do julgamento e informação sobre recurso.",
+    "Lista do corpo clínico com situação de RQE de cada médico.",
+    "Inventário dos materiais de divulgação em uso (orgânicos e pagos).",
+    "Orientação do CRM regional sobre casos limítrofes de anúncio por área de atuação.",
+    "Para estimar custo de adequação (sem dados reais): custo = horas de revisão x custo/hora + peças a refazer x custo por peça; exemplo hipotético apenas ilustrativo: 10 horas x R$ 100 + 5 peças x R$ 200 = R$ 2.000."
+  ],
+  "assumptions": [
+    "Hipótese: o comunicado do CFM descreve corretamente o conteúdo da decisão, já que o acórdão não foi localizado.",
+    "Hipótese: a decisão não foi reformada nem suspensa por recurso posterior.",
+    "Hipótese: a clínica divulga médicos com pós-graduação sem RQE ou com foco em órgãos e doenças; se não divulga, o impacto é baixo.",
+    "A regra trata de médicos; não se aplica diretamente a dentistas, psicólogos ou nutricionistas, regidos por seus próprios conselhos."
+  ],
+  "uncertainty": "medium",
+  "scores": {
+    "management_impact": 3,
+    "urgency": 2,
+    "audience_relevance": 3,
+    "evidence_strength": 2,
+    "practical_utility": 4,
+    "strategic_novelty": 2
+  }
+}

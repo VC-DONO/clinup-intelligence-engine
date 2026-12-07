@@ -1,0 +1,12 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [
+    "Título: a data de 1º/01/2027 aparece sem atribuição, enquanto o trecho do CFP ('passará a produzir efeitos em 1º de janeiro de 2027') não identifica literalmente o sujeito da frase; sugere-se atribuir no título (ex.: 'efeitos a partir de 1º/01/2027, segundo o CFP') ou manter a formulação apenas no corpo, onde já está atribuída.",
+    "what_happened: 'a Resolução CFP nº 16/2019 estabelece as regras para a pessoa jurídica que presta serviços de Psicologia' generaliza o trecho, que diz apenas 'estabelece que a pessoa jurídica que presta serviços de Psicologia'; sugere-se redação mais próxima, como 'trata da pessoa jurídica que presta serviços de Psicologia'."
+  ],
+  "justification": "As afirmações factuais materiais do texto final batem com os trechos literais das evidências: disponibilização do sistema a partir de 30/11/2026 (CFP) e da primeira versão das funcionalidades (Receita), Natureza Jurídica 413-8 – Pessoas Físicas Contribuintes da CBS e do IBS, efeitos em 1º de janeiro de 2027 (CFP, atribuído no corpo, com a prorrogação atribuída à Agência Brasil), não substituição do CPF e não equivalência ao MEI (CFP) e não conferência da condição de empresário ou pessoa jurídica (Receita). Não há datas ou números divergentes nem linguagem sensacionalista. As ressalvas materiais (ausência do número do ato normativo, data e caráter contextual da matéria da Agência Brasil, dispensas não detalhadas e abrangência restrita a psicólogos nas fontes) estão presentes; a ressalva sobre o modo de obtenção dos trechos é nota interna do processo e sua ausência no texto ao leitor é adequada. A afirmação sobre baixa cadastral em março de 2027 não foi usada no texto, o que evita apoiar-se num trecho ('Sua disponibilização está prevista para março de 2027') cujo sujeito não é explícito. Restam apenas ajustes menores de atribuição no título e de precisão na menção à Resolução CFP nº 16/2019, que não mudam a decisão do leitor."
+}

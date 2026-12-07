@@ -1,0 +1,14 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [
+    "A existência de 'demais condições' do ato/programa (em why_it_matters, summary e na terceira ressalva) não aparece em nenhum trecho literal das evidências; os registros só sustentam a condição de inexistência de regulamentação ou orientação do Fisco na data do fato gerador. O texto já sinaliza que a lista completa não foi conferida, por isso o problema é menor.",
+    "A expansão 'Comitê Gestor do IBS' para CGIBS, no título, não consta literalmente dos trechos; é leitura usual da sigla e não altera a decisão do leitor."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [
+    "Opcional: trocar 'desde que cumpridas as demais condições do ato' e 'desde que cumpra as demais condições do programa' por formulação cautelosa, como 'observadas as condições previstas no ato, que devem ser conferidas no texto integral', já que as evidências não detalham outras condições."
+  ],
+  "justification": "Número e data do ato (nº 9, de 1º de dezembro de 2026), regulamentação do PNCT para 2027, não penalização nas obrigações acessórias por interpretação tecnicamente bem fundamentada, condição de ausência de regulamentação ou orientação do Fisco na data do fato gerador, adesão automática e vigência até 31 de dezembro de 2027 estão sustentados por trechos literais da notícia da Receita Federal, do PDF do ato e do reformatributaria.com. A afirmação não verificada de que 2027 é o primeiro ano de cobrança efetiva não aparece no texto final, e a condição de responder às comunicações do Fisco também não é afirmada. A leitura de que não há perdão geral de multas está rotulada como interpretação e ressalvada; a recomendação de registrar o fundamento técnico está marcada como boa prática, não exigência do ato. As ressalvas materiais (origem do número no PDF, interpretação sobre multas, condições não conferidas por completo, alcance só sobre obrigações acessórias, Simples Nacional, DOU não conferido) estão presentes. Restam apenas pontos menores: menção a 'demais condições' sem trecho literal e a expansão da sigla CGIBS no título. Não há datas ou números divergentes nem linguagem sensacionalista."
+}

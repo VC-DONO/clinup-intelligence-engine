@@ -1,0 +1,25 @@
+{
+  "decision": "correct",
+  "problems": [
+    "A condição de 'responder no prazo às comunicações do Fisco e corrigir as inconsistências apontadas' aparece no texto como fato, mas nenhum trecho literal das evidências do dossiê a sustenta. Os trechos citados cobrem só a adesão automática ('A adesão é automática.'), a ausência de regulamentação na data do fato gerador e a vigência. O status 'supported' dessa afirmação não tem trecho correspondente.",
+    "O resumo diz que o ato 'afasta penalidades' com condições 'como responder no prazo às comunicações do Fisco'. Ele omite a condição central, comprovada por trecho, de inexistência de regulamentação ou orientação do Fisco na data do fato gerador, e por isso soa mais amplo que a proteção descrita nas fontes.",
+    "Em why_it_matters, a expressão 'durante a fase de aprendizado da reforma' é interpretação sem fonte e aparece sem rótulo. Ela sugere tolerância geral do Fisco em 2027, coisa que as fontes não afirmam.",
+    "Os caveats repetem notas internas de processo que não interessam ao leitor e expõem o fluxo de trabalho: 'pesquisador', 'conferidor automático', matérias do Mix Vale e do Portal Dori não abertas. Há também duplicação, com a linha 'Parcialmente confirmado: ...' repetindo a nota sobre o perdão geral de multas.",
+    "A frase de que a adesão é automática 'para os sujeitos ao IBS e à CBS', presente no dossiê e na estratégia, vai além do trecho literal 'A adesão é automática.'. O texto final é cuidadoso nesse ponto, mas a aplicabilidade a clínicas, inclusive optantes do Simples Nacional, não foi confirmada."
+  ],
+  "contrary_evidence": [],
+  "fragile_assumptions": [
+    "Que clínicas e consultórios constituídos como pessoa jurídica estarão sujeitos ao IBS e à CBS em 2027 de modo que o programa tenha efeito prático para eles. Isso não foi confirmado no dossiê, em especial para optantes do Simples Nacional.",
+    "Que a proteção depende de responder no prazo às comunicações do Fisco e corrigir inconsistências. A recomendação central de monitorar comunicações fiscais se apoia nessa condição, que não tem trecho literal no dossiê.",
+    "Que documentar por escrito o fundamento técnico das interpretações é o que o programa exige. As fontes falam em 'interpretação tecnicamente bem fundamentada', mas não estabelecem forma de registro. Trata-se de recomendação prudente, não de exigência do ato.",
+    "Que haverá, ao longo de 2027, temas relevantes para serviços de saúde sem regulamentação ou orientação do Fisco. Sem isso, a proteção tem alcance prático limitado."
+  ],
+  "required_corrections": [
+    "Incluir trecho literal da página da Receita Federal (ou do PDF do Ato Conjunto) que sustente a condição de responder no prazo às comunicações do Fisco e corrigir inconsistências. Se não houver, reescrever a frase como condição 'descrita pela Receita' com caveat de que a lista completa de condições não foi conferida, ou retirá-la do texto.",
+    "Reescrever o resumo para citar a condição comprovada por trecho. Sugestão: 'O Ato Conjunto RFB/CGIBS nº 9/2026 regulamenta o PNCT para 2027: quem age de boa-fé e adota interpretação tecnicamente fundamentada em tema sem regulamentação ou orientação do Fisco na data do fato gerador não será penalizado nas obrigações acessórias do IBS e da CBS, desde que cumpra as demais condições do programa.'",
+    "Remover 'durante a fase de aprendizado da reforma' ou marcá-la explicitamente como interpretação.",
+    "Limpar os caveats: retirar as notas internas (conferidor automático, pesquisador, Mix Vale/Portal Dori) e a linha duplicada 'Parcialmente confirmado: ...'. Manter apenas o que importa ao leitor: número e data do ato confirmados no PDF; não é perdão geral de multas (interpretação); lista completa de condições não conferida; alcance restrito às obrigações acessórias, sem conclusão sobre o tributo devido; aplicabilidade a clínicas e ao Simples Nacional não confirmada.",
+    "Na recomendação, deixar claro que documentar o fundamento técnico por escrito é boa prática sugerida, não exigência expressa do ato."
+  ],
+  "violated_rule": null
+}

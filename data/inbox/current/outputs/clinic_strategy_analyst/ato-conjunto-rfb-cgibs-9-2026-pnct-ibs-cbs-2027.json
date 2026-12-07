@@ -1,0 +1,58 @@
+{
+  "category": "Tributos",
+  "management_areas": [
+    "Conformidade tributária",
+    "Gestão financeira e administrativa",
+    "Relacionamento com a contabilidade"
+  ],
+  "audience_profiles": [
+    "Consultório pequeno",
+    "Clínica com equipe",
+    "Clínica em expansão",
+    "Rede/grupo",
+    "Clínica multiprofissional"
+  ],
+  "specialties": [],
+  "regions": [
+    "Brasil"
+  ],
+  "decision": "prepare",
+  "justification": "Fato: o Ato Conjunto RFB/CGIBS nº 9, de 1º de dezembro de 2026, regulamenta o Programa Nacional de Conformidade Tributária (PNCT) para a transição de 2027. Segundo a Receita Federal, quem age de boa-fé diante de dúvida real não será penalizado nas obrigações acessórias do IBS e da CBS se adotar interpretação tecnicamente fundamentada. A adesão é automática, mas a proteção exige responder no prazo às comunicações do Fisco e corrigir inconsistências, e as regras valem até 31/12/2027. Interpretação: não há prazo de adesão nem obrigação nova que exija ação imediata, por isso a decisão não é act_now. Porém a proteção depende de rotinas que precisam existir antes dos fatos geradores de 2027 (documentar interpretações e monitorar comunicações fiscais), o que justifica preparar agora. Interpretação: a proteção alcança obrigações acessórias e temas sem regulamentação ou orientação do Fisco; não deve ser tratada como perdão geral de multas.",
+  "actions": [
+    "Imediato: enviar ao contador a notícia da Receita Federal e o PDF do Ato Conjunto RFB/CGIBS nº 9/2026 e perguntar se a clínica está sujeita ao IBS e à CBS em 2027 e em qual regime (incluindo a situação de optantes pelo Simples Nacional).",
+    "Imediato: definir um responsável por monitorar as caixas postais e comunicações fiscais eletrônicas, com prazo interno de resposta menor que o prazo do Fisco.",
+    "7 dias: com a contabilidade, listar os pontos de dúvida sobre IBS e CBS nas operações da clínica (por exemplo, emissão de documentos fiscais e classificação dos serviços prestados).",
+    "30 dias: para cada ponto de dúvida, registrar por escrito a interpretação adotada, o fundamento técnico, a data e a verificação de que não havia regulamentação ou orientação do Fisco sobre o tema naquela data.",
+    "30 dias: montar um calendário de revisão trimestral das obrigações acessórias de IBS e CBS ao longo de 2027, incluindo a verificação de novas orientações publicadas pelo Fisco.",
+    "Até o fim de 2027: revisar com o contador os procedimentos fiscais para 2028, já que a proteção do programa vale até 31/12/2027, e avaliar se cabe protocolar manifestações técnicas dentro do prazo."
+  ],
+  "indicators": [
+    "Percentual de comunicações do Fisco respondidas dentro do prazo interno e do prazo oficial.",
+    "Número de inconsistências apontadas pelo Fisco por trimestre em 2027 e tempo médio de correção.",
+    "Número de pontos de dúvida com interpretação documentada antes do fato gerador.",
+    "Valor de multas por obrigações acessórias de IBS e CBS aplicadas em 2027 (fórmula de referência: multas evitadas = número de autuações evitadas x valor médio da multa aplicável; os valores não constam das fontes e precisam ser levantados com o contador)."
+  ],
+  "data_needed": [
+    "Se a clínica (por regime tributário, porte e natureza jurídica) está sujeita ao IBS e à CBS em 2027, inclusive no Simples Nacional.",
+    "Lista completa das condições cumulativas do Ato Conjunto RFB/CGIBS nº 9/2026, que não consta inteira do dossiê.",
+    "Se a proteção alcança apenas penalidades de obrigações acessórias ou também o tributo devido.",
+    "Como funcionam as manifestações técnicas (quem protocola, onde e com quais efeitos).",
+    "Quais obrigações acessórias específicas de serviços de saúde serão exigidas em 2027 e quais temas ainda não têm regulamentação ou orientação do Fisco.",
+    "Data de publicação no DOU, não conferida diretamente."
+  ],
+  "assumptions": [
+    "Hipótese: parte relevante das clínicas e consultórios constituídos como pessoa jurídica estará sujeita ao IBS e à CBS em 2027; isso não foi confirmado no dossiê.",
+    "Hipótese: haverá temas sem regulamentação ou orientação do Fisco ao longo de 2027 que afetem serviços de saúde, o que daria utilidade prática ao programa.",
+    "Interpretação: o programa não é perdão geral de multas; a frase não aparece literalmente nas fontes, mas é compatível com as condições cumulativas descritas.",
+    "Hipótese: a clínica trabalha com contabilidade terceirizada e depende dela para receber e repassar comunicações do Fisco."
+  ],
+  "uncertainty": "medium",
+  "scores": {
+    "management_impact": 3,
+    "urgency": 3,
+    "audience_relevance": 3,
+    "evidence_strength": 4,
+    "practical_utility": 4,
+    "strategic_novelty": 3
+  }
+}

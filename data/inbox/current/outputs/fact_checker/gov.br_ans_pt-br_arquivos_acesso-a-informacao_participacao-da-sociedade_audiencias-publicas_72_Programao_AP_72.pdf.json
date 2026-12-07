@@ -1,0 +1,98 @@
+{
+  "status": "partially_verified",
+  "published_at_confirmed": null,
+  "date_basis": "O PDF de programação da AP 72 não traz data de publicação. O ato primário de convocação (Aviso de Audiência Pública ANS nº 72, de 25/11/2026) foi publicado no DOU em 2026-11-27, segundo o Atlas Público, ou seja, antes do início da janela (2026-11-30). A audiência em si ocorre em 2026-12-07, dentro da janela, e a cobertura da Sanarmed é de 2026-11-30. Sem data verificável para o documento candidato, o campo fica null.",
+  "updated_at_claimed": null,
+  "substantive_update": null,
+  "event_title": "ANS realiza a Audiência Pública nº 72 sobre a proposta de nova resolução normativa de contratualização entre operadoras e prestadores de serviços de saúde",
+  "canonical_event_key": "ans-ap-72-2026-contratualizacao-operadoras-prestadores",
+  "official_document_id": "Aviso de Audiência Pública ANS nº 72, de 25 de novembro de 2026",
+  "regulatory_stage": "audiência pública (proposta de resolução normativa, após a Consulta Pública nº 170); ainda não aprovada nem em vigor",
+  "is_regulatory": true,
+  "central_claims": [
+    {
+      "text": "A ANS realiza a Audiência Pública nº 72 em 07/12/2026, das 14h às 18h, em formato online (Teams/YouTube).",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.gov.br/ans/pt-br/arquivos/acesso-a-informacao/participacao-da-sociedade/audiencias-publicas/72/Programao_AP_72.pdf",
+        "https://atlaspublico.com.br/regulacao/consultas/dou-950208",
+        "https://sanarmed.com/noticias/ans-audiencia-publica-72-contratos-operadoras-prestadores/"
+      ]
+    },
+    {
+      "text": "O objeto da audiência é a proposta de nova resolução normativa sobre a contratualização entre operadoras de planos privados de assistência à saúde e prestadores de serviços de atenção à saúde.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.gov.br/ans/pt-br/arquivos/acesso-a-informacao/participacao-da-sociedade/audiencias-publicas/72/Programao_AP_72.pdf",
+        "https://atlaspublico.com.br/regulacao/consultas/dou-950208"
+      ]
+    },
+    {
+      "text": "A convocação foi publicada no DOU de 27/11/2026.",
+      "materiality": "low",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://atlaspublico.com.br/regulacao/consultas/dou-950208"
+      ]
+    },
+    {
+      "text": "A audiência complementa a Consulta Pública nº 170, pela qual a proposta já recebeu contribuições.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://sanarmed.com/noticias/ans-audiencia-publica-72-contratos-operadoras-prestadores/"
+      ]
+    },
+    {
+      "text": "A revisão da norma proíbe a glosa de procedimentos previamente autorizados.",
+      "materiality": "high",
+      "status": "unsupported",
+      "evidence_urls": []
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://www.gov.br/ans/pt-br/arquivos/acesso-a-informacao/participacao-da-sociedade/audiencias-publicas/72/Programao_AP_72.pdf",
+      "source_name": "ANS - Programação da Audiência Pública nº 72",
+      "source_type": "primary",
+      "published_at": null,
+      "excerpt": "contratualização entre operadoras de planos privados de assistência à saúde",
+      "locator": "título da programação",
+      "supports_or_contradicts": "supports",
+      "independence_group": "ans-oficial"
+    },
+    {
+      "url": "https://atlaspublico.com.br/regulacao/consultas/dou-950208",
+      "source_name": "Atlas Público (reprodução do aviso no DOU)",
+      "source_type": "republication",
+      "published_at": "2026-11-27",
+      "excerpt": "A audiência pública será realizada no dia 07 de dezembro de 2026, das 14h às 18h, via plataforma Microsoft Teams.",
+      "locator": "texto do Aviso de Audiência Pública ANS nº 72",
+      "supports_or_contradicts": "supports",
+      "independence_group": "ans-oficial"
+    },
+    {
+      "url": "https://sanarmed.com/noticias/ans-audiencia-publica-72-contratos-operadoras-prestadores/",
+      "source_name": "Sanarmed",
+      "source_type": "secondary",
+      "published_at": "2026-11-30",
+      "excerpt": "complementando a Consulta Pública nº 170, pela qual a proposta já recebeu contribuições da sociedade.",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "sanarmed"
+    }
+  ],
+  "unresolved_conflicts": [],
+  "limitations": [
+    "O download direto do PDF foi bloqueado pelo proxy; o conteúdo foi lido via ferramenta de leitura, que não permitiu transcrição integral.",
+    "A data de publicação no DOU (27/11/2026) foi confirmada apenas pela reprodução do Atlas Público, não pelo site do DOU.",
+    "A afirmação atribuída à Futuro da Saúde (proibição de glosa de procedimentos autorizados) não foi verificada; a página não foi aberta.",
+    "O conteúdo detalhado da minuta (frentes, critérios de reajuste) não foi conferido nos anexos oficiais da AP 72."
+  ],
+  "relevant_to_audience": true,
+  "relevance_note": "Clínicas e consultórios credenciados a planos de saúde são prestadores afetados pelas regras de contratualização (conteúdo dos contratos, reajuste, relação com operadoras). Trata-se de proposta em discussão, não de obrigação vigente.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "Fato: a ANS convocou a Audiência Pública nº 72 para 07/12/2026, sobre proposta de nova RN de contratualização entre operadoras e prestadores, confirmado na programação oficial e no aviso reproduzido pelo Atlas Público; a Sanarmed (30/11/2026) confirma a continuidade da Consulta Pública nº 170. O documento candidato não tem data de publicação e o aviso oficial saiu em 27/11/2026, antes da janela; o evento, porém, ocorre dentro dela. A alegação sobre proibição de glosa não foi verificada. Etapa: proposta em audiência pública, sem efeito normativo."
+}

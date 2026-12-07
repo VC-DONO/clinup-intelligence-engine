@@ -1,0 +1,111 @@
+{
+  "status": "verified",
+  "published_at_confirmed": "2026-12-04",
+  "date_basis": "A página da MD+DI mostra a data de 4 de dezembro de 2026 (autora Claire Wallace). A fonte primária, comunicado da ECRI na PR Newswire, tem dateline FORT WASHINGTON, Pa., 3 de dezembro de 2026, 10:30 ET. Ambas dentro da janela de 2026-11-30 a 2026-12-07.",
+  "updated_at_claimed": null,
+  "substantive_update": null,
+  "event_title": "FDA (CDRH) contrata a ECRI para monitorar o desempenho real de dispositivos médicos com IA",
+  "canonical_event_key": "fda-ecri-contrato-monitoramento-dispositivos-ia",
+  "official_document_id": null,
+  "regulatory_stage": null,
+  "is_regulatory": false,
+  "central_claims": [
+    {
+      "text": "O Center for Devices and Radiological Health (CDRH) da FDA concedeu à ECRI um contrato para monitorar o desempenho, no mundo real, de dispositivos médicos com IA.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.prnewswire.com/news-releases/fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-enabled-medical-devices-302957021.html",
+        "https://www.mddionline.com/artificial-intelligence/ecri-lands-fda-contract-to-track-real-world-ai-device-performance"
+      ]
+    },
+    {
+      "text": "A ECRI formará um grupo de hospitais dos EUA (Clinical AI Advisory Group) que fornecerá 12 meses de dados de desempenho real, publicados em ferramenta web com painéis, de acesso público.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.prnewswire.com/news-releases/fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-enabled-medical-devices-302957021.html",
+        "https://www.mddionline.com/artificial-intelligence/ecri-lands-fda-contract-to-track-real-world-ai-device-performance"
+      ]
+    },
+    {
+      "text": "A ECRI também fará testes práticos de dispositivos selecionados em seus próprios laboratórios.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.mddionline.com/artificial-intelligence/ecri-lands-fda-contract-to-track-real-world-ai-device-performance"
+      ]
+    },
+    {
+      "text": "A FDA já autorizou mais de 1.600 dispositivos médicos com IA nos EUA.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.prnewswire.com/news-releases/fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-enabled-medical-devices-302957021.html",
+        "https://www.mddionline.com/artificial-intelligence/ecri-lands-fda-contract-to-track-real-world-ai-device-performance"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://www.prnewswire.com/news-releases/fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-enabled-medical-devices-302957021.html",
+      "source_name": "ECRI (comunicado via PR Newswire)",
+      "source_type": "primary",
+      "published_at": "2026-12-03T10:30:00-05:00",
+      "excerpt": "ECRI will form a Clinical AI Advisory Group comprised of hospitals from across the U.S.",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "ecri-comunicado"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-enabled-medical-devices-302957021.html",
+      "source_name": "ECRI (comunicado via PR Newswire)",
+      "source_type": "primary",
+      "published_at": "2026-12-03T10:30:00-05:00",
+      "excerpt": "FDA has authorized more than 1,600 AI-enabled medical devices in the U.S., and the number continues to grow each year.",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "ecri-comunicado"
+    },
+    {
+      "url": "https://www.mddionline.com/artificial-intelligence/ecri-lands-fda-contract-to-track-real-world-ai-device-performance",
+      "source_name": "MD+DI (Informa)",
+      "source_type": "secondary",
+      "published_at": "2026-12-04",
+      "excerpt": "FDA has already authorized more than 1,600 such devices, and that number is expanding every year.",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "mddi"
+    },
+    {
+      "url": "https://www.mddionline.com/artificial-intelligence/ecri-lands-fda-contract-to-track-real-world-ai-device-performance",
+      "source_name": "MD+DI (Informa)",
+      "source_type": "secondary",
+      "published_at": "2026-12-04",
+      "excerpt": "it will also run hands-on testing of select products in its own labs.",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "mddi"
+    },
+    {
+      "url": "https://aiweekly.co/alerts/ecri-wins-fda-contract-to-monitor-1600-ai-medical-devices",
+      "source_name": "AI Weekly",
+      "source_type": "republication",
+      "published_at": "2026-12-04",
+      "excerpt": "Hospital recruitment runs through March 2027.",
+      "locator": null,
+      "supports_or_contradicts": "context",
+      "independence_group": "ecri-comunicado"
+    }
+  ],
+  "unresolved_conflicts": [],
+  "limitations": [
+    "Não foi encontrado comunicado próprio da FDA; a confirmação do contrato vem do comunicado da ECRI e de imprensa especializada baseada nele.",
+    "Valor do contrato, cronograma e hospitais participantes não foram divulgados (segundo o AI Weekly).",
+    "A MD+DI não traz links para as fontes; a data da MD+DI veio de cópia armazenada da página."
+  ],
+  "relevant_to_audience": false,
+  "relevance_note": "Fato verdadeiro, mas é um programa de vigilância pós-mercado da FDA nos EUA, com hospitais americanos. Não cria obrigação, custo, prazo ou risco operacional direto para clínicas e consultórios no Brasil; no máximo é contexto sobre regulação de IA em saúde.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "A matéria da MD+DI (4/12/2026) foi aberta e corresponde ao comunicado primário da ECRI na PR Newswire (3/12/2026): contrato do CDRH/FDA, grupo nacional de hospitais, 12 meses de dados de desempenho real, painéis públicos na web, testes em laboratório e mais de 1.600 dispositivos com IA autorizados. Os fatos centrais estão confirmados, dentro da janela. Não há confirmação independente da FDA. A relevância para gestores de clínicas brasileiras é baixa, por falta de mecanismo direto."
+}

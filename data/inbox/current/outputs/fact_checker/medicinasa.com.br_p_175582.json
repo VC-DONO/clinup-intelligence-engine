@@ -1,0 +1,102 @@
+{
+  "status": "rejected_irrelevant",
+  "published_at_confirmed": "2026-12-01",
+  "date_basis": "A página da Medicina S/A mostra publicação em 1 de dezembro de 2026 (metadado 07:57 UTC, modificada às 13:53 UTC do mesmo dia), dentro da janela. Porém o dado central (pesquisa Panorama das Clínicas e Hospitais 2026, com 67% sem mapear a jornada do paciente) já havia sido divulgado no mesmo portal em 28/04/2026, fora da janela.",
+  "updated_at_claimed": "2026-12-01",
+  "substantive_update": null,
+  "event_title": "Conteúdo patrocinado da Doctoralia reapresenta dados do Panorama das Clínicas e Hospitais 2026 sobre perda de receita",
+  "canonical_event_key": "doctoralia-panorama-clinicas-hospitais-2026",
+  "official_document_id": null,
+  "regulatory_stage": null,
+  "is_regulatory": false,
+  "central_claims": [
+    {
+      "text": "A pesquisa Panorama das Clínicas e Hospitais 2026 (Doctoralia com Feegow) ouviu 639 gestores e profissionais de saúde de 26 estados.",
+      "materiality": "medium",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://medicinasa.com.br/?p=175582",
+        "https://medicinasa.com.br/doctoralia-panorana-2026/"
+      ]
+    },
+    {
+      "text": "67% das clínicas e hospitais nunca mapearam a jornada do paciente.",
+      "materiality": "medium",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://medicinasa.com.br/?p=175582",
+        "https://medicinasa.com.br/doctoralia-panorana-2026/"
+      ]
+    },
+    {
+      "text": "34% das clínicas e hospitais operam com taxas de falta acima de 11%.",
+      "materiality": "medium",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://medicinasa.com.br/?p=175582"
+      ]
+    },
+    {
+      "text": "Lembretes automáticos, agendamento online, IA para documentação clínica (Noa Notes) e o software Feegow Clinic seriam soluções para recuperar receita.",
+      "materiality": "low",
+      "status": "unsupported",
+      "evidence_urls": [
+        "https://medicinasa.com.br/?p=175582"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://medicinasa.com.br/?p=175582",
+      "source_name": "Medicina S/A (Parceria de Conteúdo – Doctoralia)",
+      "source_type": "primary",
+      "published_at": "2026-12-01",
+      "excerpt": "A mesma pesquisa mostra que 67% das clínicas e hospitais nunca mapearam a jornada do paciente.",
+      "locator": "corpo do texto",
+      "supports_or_contradicts": "supports",
+      "independence_group": "doctoralia-panorama-2026"
+    },
+    {
+      "url": "https://medicinasa.com.br/?p=175582",
+      "source_name": "Medicina S/A (Parceria de Conteúdo – Doctoralia)",
+      "source_type": "primary",
+      "published_at": "2026-12-01",
+      "excerpt": "que ouviu 639 gestores e profissionais de saúde de 26 estados",
+      "locator": "corpo do texto",
+      "supports_or_contradicts": "supports",
+      "independence_group": "doctoralia-panorama-2026"
+    },
+    {
+      "url": "https://medicinasa.com.br/?p=175582",
+      "source_name": "Medicina S/A (Parceria de Conteúdo – Doctoralia)",
+      "source_type": "primary",
+      "published_at": "2026-12-01",
+      "excerpt": "aponta que 34% das clínicas e hospitais operam com taxas de falta acima de 11%",
+      "locator": "corpo do texto",
+      "supports_or_contradicts": "supports",
+      "independence_group": "doctoralia-panorama-2026"
+    },
+    {
+      "url": "https://medicinasa.com.br/doctoralia-panorana-2026/",
+      "source_name": "Medicina S/A (Parceria de Conteúdo – Doctoralia)",
+      "source_type": "republication",
+      "published_at": "2026-04-28",
+      "excerpt": "67% das clínicas e hospitais no Brasil nunca mapearam a jornada do paciente.",
+      "locator": "corpo do texto",
+      "supports_or_contradicts": "context",
+      "independence_group": "doctoralia-panorama-2026"
+    }
+  ],
+  "unresolved_conflicts": [
+    "A matéria de abril de 2026 descreve a amostra como 'mais de 600 gestores'; a de dezembro fala em 639 gestores e profissionais de 26 estados. Não são contraditórias, mas não foi possível consultar o relatório original para confirmar o número exato."
+  ],
+  "limitations": [
+    "As duas páginas são conteúdo patrocinado ('Parceria de Conteúdo') da própria Doctoralia no mesmo portal; não há fonte independente nem acesso ao relatório completo da pesquisa e sua metodologia.",
+    "A afirmação sobre eficácia das ferramentas para recuperar receita é promocional e não tem evidência independente.",
+    "Não foi possível abrir as páginas por acesso direto (curl bloqueado pelo proxy); os trechos foram obtidos via WebFetch."
+  ],
+  "relevant_to_audience": false,
+  "relevance_note": "O tema (faltas, confirmação de consultas, jornada do paciente) interessa a gestores de clínicas, mas a peça é publicidade de produto da Doctoralia e reapresenta dados de pesquisa divulgados em abril de 2026, sem fato novo na janela.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "A publicação existe e é de 01/12/2026, mas é conteúdo patrocinado da Doctoralia que promove seus produtos. Os números centrais vêm da pesquisa Panorama das Clínicas e Hospitais 2026, da própria empresa, já divulgada pelo mesmo portal em 28/04/2026. Não há fonte independente nem acontecimento novo na janela; por isso a candidata é rejeitada como irrelevante para a pauta semanal."
+}

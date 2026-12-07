@@ -1,0 +1,118 @@
+{
+  "status": "partially_verified",
+  "published_at_confirmed": "2026-12-02T18:36:12-03:00",
+  "date_basis": "Data e hora exibidas na própria página da ISTOÉ Dinheiro (02/12/2026, 18:36) e no metadado de publicação (2026-12-02T18:36:12-03:00), dentro da janela de 2026-11-30 a 2026-12-07. O fato-base (revisão do PIB de 2025 pelo IBGE) foi divulgado na manhã de 02/12/2026, conforme Agência Gov e SBT News.",
+  "updated_at_claimed": null,
+  "substantive_update": null,
+  "event_title": "IBGE revisa PIB de 2025 para 2,5% e projeção do salário mínimo de 2027 sobe para cerca de R$ 1.744",
+  "canonical_event_key": "salario-minimo-2027-revisao-pib-2025-ibge",
+  "official_document_id": null,
+  "regulatory_stage": "projeção; valor oficial ainda depende do INPC de novembro e de decreto presidencial",
+  "is_regulatory": false,
+  "central_claims": [
+    {
+      "text": "O IBGE revisou o crescimento do PIB brasileiro de 2025 de 2,3% para 2,5%, na divulgação das contas do terceiro trimestre de 2026.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://agenciagov.ebc.com.br/noticias/202612/pib-avanca-1-9-no-acumulado-do-ano-ate-setembro",
+        "https://sbtnews.sbt.com.br/noticia/economia/ibge-alta-do-pib-de-2025-e-revisada-de-2-3-para-2-5",
+        "https://istoedinheiro.com.br/salario-minimo-2027-revisao-pib-1744"
+      ]
+    },
+    {
+      "text": "Com a revisão, o salário mínimo de 2027 pode chegar a R$ 1.744 se o INPC acumulado em 12 meses até novembro atingir 4,93% (projeção jornalística, não valor oficial).",
+      "materiality": "high",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://istoedinheiro.com.br/salario-minimo-2027-revisao-pib-1744",
+        "https://www.acheconcursos.com.br/noticias/salario-minimo-2027-pode-subir-para-r-1-744-apos-revisao-do-pib-veja-calculo-95131"
+      ]
+    },
+    {
+      "text": "O valor oficial depende do INPC de novembro, com divulgação prevista para 11 de dezembro de 2026, e será fixado por decreto para vigorar a partir de 1º de janeiro de 2027.",
+      "materiality": "medium",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://istoedinheiro.com.br/salario-minimo-2027-revisao-pib-1744",
+        "https://www.acheconcursos.com.br/noticias/salario-minimo-2027-pode-subir-para-r-1-744-apos-revisao-do-pib-veja-calculo-95131",
+        "https://diariodocomercio.com.br/economia/salario-minimo-tera-ganho-real/"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://istoedinheiro.com.br/salario-minimo-2027-revisao-pib-1744",
+      "source_name": "ISTOÉ Dinheiro",
+      "source_type": "secondary",
+      "published_at": "2026-12-02T18:36:12-03:00",
+      "excerpt": "pode chegar a R$ 1.744 se o INPC acumulado em 12 meses até novembro atingir os 4,93%",
+      "locator": "corpo da matéria",
+      "supports_or_contradicts": "supports",
+      "independence_group": "istoedinheiro"
+    },
+    {
+      "url": "https://istoedinheiro.com.br/salario-minimo-2027-revisao-pib-1744",
+      "source_name": "ISTOÉ Dinheiro",
+      "source_type": "secondary",
+      "published_at": "2026-12-02T18:36:12-03:00",
+      "excerpt": "O INPC de novembro será divulgado em 11 de dezembro",
+      "locator": "corpo da matéria",
+      "supports_or_contradicts": "supports",
+      "independence_group": "istoedinheiro"
+    },
+    {
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/pib-avanca-1-9-no-acumulado-do-ano-ate-setembro",
+      "source_name": "Agência Gov (EBC)",
+      "source_type": "primary",
+      "published_at": "2026-12-02T09:47:30-03:00",
+      "excerpt": "Com isso, o crescimento do PIB de 2025 passou de 2,3% para 2,5%",
+      "locator": "corpo da notícia",
+      "supports_or_contradicts": "supports",
+      "independence_group": "governo-federal-ebc"
+    },
+    {
+      "url": "https://sbtnews.sbt.com.br/noticia/economia/ibge-alta-do-pib-de-2025-e-revisada-de-2-3-para-2-5",
+      "source_name": "SBT News",
+      "source_type": "secondary",
+      "published_at": "2026-12-02",
+      "excerpt": "revisou de 2,3% para 2,5% o crescimento do Produto Interno Bruto (PIB) brasileiro em 2025.",
+      "locator": "primeiro parágrafo",
+      "supports_or_contradicts": "supports",
+      "independence_group": "sbtnews"
+    },
+    {
+      "url": "https://www.acheconcursos.com.br/noticias/salario-minimo-2027-pode-subir-para-r-1-744-apos-revisao-do-pib-veja-calculo-95131",
+      "source_name": "Ache Concursos",
+      "source_type": "secondary",
+      "published_at": "2026-12-04",
+      "excerpt": "o governo federal publica um decreto no Diário Oficial da União (DOU) oficializando o piso de 2027.",
+      "locator": "corpo da matéria",
+      "supports_or_contradicts": "supports",
+      "independence_group": "acheconcursos"
+    },
+    {
+      "url": "https://diariodocomercio.com.br/economia/salario-minimo-tera-ganho-real/",
+      "source_name": "Diário do Comércio (Folhapress)",
+      "source_type": "secondary",
+      "published_at": "2026-03-09",
+      "excerpt": "O valor final do salário mínimo em 2027 dependerá do comportamento do INPC acumulado até novembro de 2026",
+      "locator": "corpo da matéria",
+      "supports_or_contradicts": "context",
+      "independence_group": "folhapress"
+    }
+  ],
+  "unresolved_conflicts": [
+    "Projeções anteriores do governo (PLOA 2027) indicavam salário mínimo de R$ 1.741 com ganho real de 2,3%; a cifra de R$ 1.744 é estimativa jornalística com ganho real de 2,5% e INPC hipotético de 4,93%, não anúncio oficial."
+  ],
+  "limitations": [
+    "Não foi aberta a página oficial do IBGE (Agência de Notícias IBGE) sobre a revisão; a confirmação veio da Agência Gov (EBC, governo federal) e do SBT News.",
+    "A data de 11 de dezembro para o INPC de novembro foi confirmada apenas em fontes secundárias, não no calendário oficial do IBGE.",
+    "O teto de 2,5% de ganho real previsto no arcabouço fiscal (Lei 15.077/2024) é citado por fontes secundárias, mas o texto legal não foi aberto nesta verificação.",
+    "Conta de conferência: R$ 1.621 x 1,0493 x 1,025 ≈ R$ 1.743,4, coerente com R$ 1.744 após arredondamento; o valor final depende do INPC real."
+  ],
+  "relevant_to_audience": true,
+  "relevance_note": "O salário mínimo é base para a folha de recepcionistas, auxiliares e técnicos de clínicas e consultórios, além de pisos e encargos atrelados. A projeção ajuda o gestor a orçar o reajuste de folha de janeiro de 2027, mas o valor ainda não é oficial.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "A matéria da ISTOÉ Dinheiro foi aberta e tem data de 02/12/2026, 18:36, dentro da janela. O fato-base, a revisão do PIB de 2025 de 2,3% para 2,5% pelo IBGE, foi confirmado pela Agência Gov e pelo SBT News. O valor de R$ 1.744 é uma projeção condicional (INPC de 4,93%), aritmeticamente coerente e repetida pelo Ache Concursos, mas não é número oficial: depende do INPC de novembro e de decreto. Por isso o status é parcialmente verificado."
+}
