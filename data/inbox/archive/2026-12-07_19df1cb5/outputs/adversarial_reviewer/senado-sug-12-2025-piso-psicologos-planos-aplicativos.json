@@ -1,0 +1,28 @@
+{
+  "decision": "correct",
+  "problems": [
+    "A ressalva 'Parcialmente confirmado: A proposta ainda aguarda inclusão na pauta e votação na CDH; não há número de PL.' contradiz o what_happened, que afirma, com base na página oficial, que a matéria já foi 'Incluída na pauta da reunião'. O texto passa duas versões incompatíveis ao leitor.",
+    "As ressalvas repetem a mesma informação: o conflito entre o CFP e a página oficial sobre a pauta aparece duas vezes (como 'Parcialmente confirmado' e como conflito explícito), e as limitações do dossiê foram copiadas sem edição.",
+    "A data da reunião da CDH (09/12/2026) aparece no what_happened e em claim_sources como fato da página oficial, mas o trecho literal guardado como evidência é só 'INCLUÍDA NA PAUTA DA REUNIÃO'. A data da reunião vem da descrição do conflito no dossiê, não de um trecho de evidência.",
+    "O what_happened apresenta 'de até 50 minutos' sem qualificação. No próprio relatório, a justificativa fala em 'duração mínima de 50 minutos'. A ressalva existe, mas o texto principal soa mais certo do que a fonte permite.",
+    "O valor do piso (R$ 100) e a duração da sessão têm como fonte em claim_sources apenas o CFP, que é parte interessada e mobilizou a proposta. Não há trecho do relatório primário do Senado confirmando o valor de R$ 100."
+  ],
+  "contrary_evidence": [
+    "O CFP (2026-12-04) diz que a sugestão aguarda inclusão na pauta da CDH, e a página oficial registra 'INCLUÍDA NA PAUTA DA REUNIÃO' na mesma data. O dossiê só reconcilia as duas versões por inferência ('Provavelmente a inclusão ocorreu depois').",
+    "No relatório, a justificativa fala em 'duração mínima de 50 (cinquenta) minutos' e o projeto proposto em 'duração de até cinquenta minutos'."
+  ],
+  "fragile_assumptions": [
+    "Que a reunião da CDH de 09/12/2026 vai de fato votar a matéria. Inclusão na pauta não garante deliberação: pode haver retirada de pauta, pedido de vista ou adiamento.",
+    "Que a redação 'de até 50 minutos' é a que vale. A inconsistência interna do relatório pode ser corrigida em qualquer direção.",
+    "Que clínicas que retêm comissão podem ser tratadas como intermediárias. Está rotulado como hipótese, mas não há base no texto verificado. Deve continuar claramente como hipótese, sem orientar decisões.",
+    "Que o CFP, entidade que defende a proposta, descreve o conteúdo sem viés. O valor e as regras de desconto deveriam ser conferidos no texto primário."
+  ],
+  "required_corrections": [
+    "Remover a ressalva 'Parcialmente confirmado: A proposta ainda aguarda inclusão na pauta e votação na CDH; não há número de PL.' ou reescrevê-la de forma coerente com o what_happened, por exemplo: 'A matéria foi incluída na pauta da CDH, mas ainda não foi votada e não há número de projeto de lei.'",
+    "Eliminar as ressalvas duplicadas e manter uma única menção ao conflito entre o CFP e a página oficial sobre a pauta.",
+    "No what_happened e em claim_sources, qualificar a data da reunião: 'com indicação de pauta para a reunião da CDH de 09/12/2026, segundo a tramitação oficial'. Se não houver trecho literal com essa data, retirar a data e manter só 'incluída na pauta da reunião'. Acrescentar que inclusão na pauta não garante votação.",
+    "No what_happened, qualificar a duração: 'de até 50 minutos, segundo o texto do projeto proposto (a justificativa do relatório menciona duração mínima de 50 minutos)'.",
+    "Atribuir explicitamente ao CFP as informações que só têm o CFP como fonte (valor de R$ 100 e proibição de descontos), ou ancorá-las em trecho do relatório do Senado, se ele estiver disponível."
+  ],
+  "violated_rule": null
+}

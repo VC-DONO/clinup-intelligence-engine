@@ -1,0 +1,88 @@
+{
+  "material_signal_found": true,
+  "hypotheses": [
+    {
+      "hypothesis": "Hipótese (não tendência comprovada): a remuneração e as condições contratuais de prestadores de saúde junto a operadoras e aplicativos estão ganhando atenção simultânea em frentes regulatória (ANS) e legislativa (Senado), em um contexto de custo médico projetado em alta pelas seguradoras. Se a convergência se mantiver, clínicas e profissionais credenciados podem enfrentar mudanças nas regras de contratualização e na precificação de atendimentos via planos nos próximos meses.",
+      "component_event_ids": [
+        "ans-ap-72-2026-contratualizacao-operadoras-prestadores",
+        "senado-sug-12-2025-piso-psicologos-planos-aplicativos",
+        "wtw-tendencias-medicas-globais-2027"
+      ],
+      "contrary_evidence": [
+        "A Audiência Pública nº 72 da ANS é etapa de participação social, não norma vigente; não há texto final nem prazo de vigência informado.",
+        "A Sugestão Legislativa 12/2025 recebeu apenas parecer favorável da relatora na CDH; ainda não foi votada, não há número de projeto de lei e a inclusão na pauta não garante votação.",
+        "O número de 10,8% da WTW é tendência de custo projetada por seguradoras, não índice oficial de inflação nem reajuste regulado pela ANS, e o dado do Brasil não consta da página global da WTW.",
+        "Os três eventos têm origens e cronogramas próprios; não há evidência de que um tenha motivado o outro."
+      ],
+      "alternative_explanations": [
+        "Coincidência de calendário: a ANS segue rito próprio iniciado com a Consulta Pública nº 170, e a pauta da CDH reflete mobilização específica do CFP.",
+        "Pressão setorial pontual da psicologia, sem extensão a outras categorias de prestadores.",
+        "Divulgação anual recorrente da pesquisa da WTW, sem relação com as iniciativas regulatórias."
+      ],
+      "confidence": "low",
+      "indicators_to_monitor": [
+        "Publicação de resultado ou nova norma da ANS decorrente da Consulta Pública nº 170 e da Audiência Pública nº 72.",
+        "Votação da Sugestão Legislativa 12/2025 na CDH e eventual numeração como projeto de lei.",
+        "Posicionamentos de entidades de operadoras e de outros conselhos profissionais sobre remuneração mínima ou regras de contratualização.",
+        "Divulgação de reajustes de planos coletivos e de dados oficiais de custo assistencial em 2027."
+      ],
+      "invalidating_conditions": [
+        "Rejeição ou arquivamento da Sugestão Legislativa 12/2025 na CDH.",
+        "Encerramento do processo da ANS sem alteração relevante nas regras de contratualização.",
+        "Ausência de novas iniciativas regulatórias ou legislativas sobre remuneração de prestadores nos próximos meses."
+      ]
+    },
+    {
+      "hypothesis": "Hipótese: a implementação operacional da CBS e do IBS está avançando em várias frentes ao mesmo tempo (inscrição de pessoas físicas no CNPJ, alterações nos regulamentos da CBS e do IBS, ajustes na emissão de NFS-e), o que pode concentrar demandas de adequação fiscal e contábil para profissionais autônomos e clínicas no fim de 2026 e início de 2027.",
+      "component_event_ids": [
+        "rfb-cnpj-pessoa-fisica-ibs-cbs-inscricao-2027",
+        "decreto-13194-2026-resolucao-cgibs-23-2026-regulamentos-cbs-ibs"
+      ],
+      "contrary_evidence": [
+        "Os dois eventos fazem parte do mesmo processo de regulamentação da reforma tributária, conduzido pelos mesmos órgãos; não são acontecimentos totalmente independentes.",
+        "Segundo a Receita Federal, citada na notícia, a emissão do CNPJ e de documentos fiscais por pessoas físicas só produz efeitos a partir de 1º de janeiro de 2027.",
+        "As datas de vigência de cada alteração do Decreto nº 13.194/2026 e da Resolução CGIBS nº 23/2026 não foram confirmadas nas fontes."
+      ],
+      "alternative_explanations": [
+        "Cronograma previsto da transição tributária, já esperado, e não sinal de mudança de rumo.",
+        "Ajustes técnicos de rotina nos regulamentos, sem impacto material para a maioria dos profissionais de saúde."
+      ],
+      "confidence": "medium",
+      "indicators_to_monitor": [
+        "Novos atos conjuntos da Receita Federal e do CGIBS sobre documentos fiscais e NFS-e.",
+        "Orientações de outros conselhos profissionais (CFM, CFO, CFN) sobre a inscrição de pessoas físicas no CNPJ.",
+        "Confirmação das datas de vigência das alterações nos regulamentos da CBS e do IBS."
+      ],
+      "invalidating_conditions": [
+        "Adiamento formal dos efeitos da inscrição de pessoas físicas no CNPJ ou das obrigações acessórias.",
+        "Esclarecimento oficial de que profissionais de saúde autônomos não são alcançados pelas novas obrigações."
+      ]
+    },
+    {
+      "hypothesis": "Hipótese de baixa confiança: decisões judiciais recentes têm mantido resoluções do CFM que delimitam atuação e publicidade profissional (divulgação de pós-graduação e procedimentos com PRP), o que pode reforçar a aplicação dessas regras a clínicas e profissionais.",
+      "component_event_ids": [
+        "trf1-cfm-res-2336-2023-abramepo-apelacao-pos-graduacao",
+        "cfm-res-2464-2026-prp-cofen-liminar-negada"
+      ],
+      "contrary_evidence": [
+        "A única fonte das duas decisões é o próprio CFM, parte interessada nos processos; acórdão, teor da decisão e números dos processos não foram consultados.",
+        "A decisão sobre PRP é indeferimento de tutela de urgência em primeira instância, ainda sujeita a recurso e a julgamento de mérito.",
+        "Duas decisões em processos distintos não configuram padrão jurisprudencial."
+      ],
+      "alternative_explanations": [
+        "Divulgação seletiva pelo CFM de decisões favoráveis, sem informação sobre decisões contrárias.",
+        "Desfechos processuais independentes, explicados pelas particularidades de cada ação."
+      ],
+      "confidence": "low",
+      "indicators_to_monitor": [
+        "Publicação do acórdão e do número do processo sobre a resolução de pós-graduação.",
+        "Recurso do Cofen e julgamento de mérito sobre a Resolução CFM nº 2.464/2026.",
+        "Decisões judiciais em sentido contrário envolvendo resoluções do CFM."
+      ],
+      "invalidating_conditions": [
+        "Reforma de qualquer das decisões em instância superior.",
+        "Surgimento de decisões judiciais que suspendam resoluções do CFM sobre atuação ou publicidade."
+      ]
+    }
+  ]
+}

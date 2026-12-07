@@ -1,0 +1,134 @@
+{
+  "status": "partially_verified",
+  "published_at_confirmed": "2026-12-02T19:08:00-03:00",
+  "date_basis": "A própria página do InvestNews exibe publicação em 2 dez. 2026, 19h08, e atualização em 3 dez. 2026, 06h31; o texto é creditado à Bloomberg. Bloomberg Línea (2026-12-02, 20h09 no byline) e La República/Reuters (2026-12-02) confirmam que o fechamento ocorreu na quarta-feira, 02/12/2026. Data dentro da janela.",
+  "updated_at_claimed": "2026-12-03",
+  "substantive_update": null,
+  "event_title": "Patria conclui aquisição das operações da Banmédica (UnitedHealth) no Chile e na Colômbia",
+  "canonical_event_key": "patria-conclui-compra-banmedica-unitedhealth-chile-colombia",
+  "official_document_id": null,
+  "regulatory_stage": null,
+  "is_regulatory": false,
+  "central_claims": [
+    {
+      "text": "A gestora Patria concluiu em 02/12/2026 a compra dos negócios de saúde da UnitedHealth (Banmédica) no Chile e na Colômbia.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://investnews.com.br/negocios/gestora-patria-compra-unitedhealth/",
+        "https://www.larepublica.co/globoeconomia/grupo-brasileno-patria-completa-adquisicion-de-activos-de-banmedica-en-chile-y-colombia-4539480",
+        "https://www.emol.com/noticias/Economia/2026/12/03/1218943/patria-toma-control-banmedica.html"
+      ]
+    },
+    {
+      "text": "A operação foi avaliada em cerca de US$ 1 bilhão.",
+      "materiality": "high",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://investnews.com.br/negocios/gestora-patria-compra-unitedhealth/",
+        "https://www.bloomberglinea.com.br/negocios/patria-adquire-ativos-da-unitedhealth-no-chile-e-na-colombia-em-negocio-de-us-1-bilhao/"
+      ]
+    },
+    {
+      "text": "É o maior investimento em private equity da história da Patria.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://investnews.com.br/negocios/gestora-patria-compra-unitedhealth/",
+        "https://www.emol.com/noticias/Economia/2026/12/03/1218943/patria-toma-control-banmedica.html"
+      ]
+    },
+    {
+      "text": "Os investimentos da Patria no Brasil, no Chile e na Colômbia vão continuar separados.",
+      "materiality": "low",
+      "status": "supported",
+      "evidence_urls": [
+        "https://investnews.com.br/negocios/gestora-patria-compra-unitedhealth/"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://investnews.com.br/negocios/gestora-patria-compra-unitedhealth/",
+      "source_name": "InvestNews (texto da Bloomberg)",
+      "source_type": "republication",
+      "published_at": "2026-12-02T19:08:00-03:00",
+      "excerpt": "concluiu a compra dos negócios de saúde da UnitedHealth no Chile e na Colômbia",
+      "locator": "primeiro parágrafo",
+      "supports_or_contradicts": "supports",
+      "independence_group": "bloomberg"
+    },
+    {
+      "url": "https://investnews.com.br/negocios/gestora-patria-compra-unitedhealth/",
+      "source_name": "InvestNews (texto da Bloomberg)",
+      "source_type": "republication",
+      "published_at": "2026-12-02T19:08:00-03:00",
+      "excerpt": "em uma operação avaliada em cerca de US$ 1 bilhão",
+      "locator": "primeiro parágrafo",
+      "supports_or_contradicts": "supports",
+      "independence_group": "bloomberg"
+    },
+    {
+      "url": "https://investnews.com.br/negocios/gestora-patria-compra-unitedhealth/",
+      "source_name": "InvestNews (texto da Bloomberg)",
+      "source_type": "republication",
+      "published_at": "2026-12-02T19:08:00-03:00",
+      "excerpt": "Os investimentos no Brasil, no Chile e na Colômbia vão continuar separados, afirmou.",
+      "locator": "corpo do texto, declaração de Diego Chona",
+      "supports_or_contradicts": "supports",
+      "independence_group": "bloomberg"
+    },
+    {
+      "url": "https://www.bloomberglinea.com.br/negocios/patria-adquire-ativos-da-unitedhealth-no-chile-e-na-colombia-em-negocio-de-us-1-bilhao/",
+      "source_name": "Bloomberg Línea Brasil",
+      "source_type": "secondary",
+      "published_at": "2026-12-02",
+      "excerpt": "financiada principalmente com capital próprio, informou o sócio da Patria, Diego Chona, à Bloomberg News em entrevista",
+      "locator": "lide",
+      "supports_or_contradicts": "supports",
+      "independence_group": "bloomberg"
+    },
+    {
+      "url": "https://www.larepublica.co/globoeconomia/grupo-brasileno-patria-completa-adquisicion-de-activos-de-banmedica-en-chile-y-colombia-4539480",
+      "source_name": "La República (Reuters)",
+      "source_type": "secondary",
+      "published_at": "2026-12-02",
+      "excerpt": "anunció el miércoles el cierre exitoso de la adquisición de las operaciones de Banmédica en Chile y Colombia",
+      "locator": "primeiro parágrafo",
+      "supports_or_contradicts": "supports",
+      "independence_group": "reuters"
+    },
+    {
+      "url": "https://www.larepublica.co/globoeconomia/grupo-brasileno-patria-completa-adquisicion-de-activos-de-banmedica-en-chile-y-colombia-4539480",
+      "source_name": "La República (Reuters)",
+      "source_type": "secondary",
+      "published_at": "2026-12-02",
+      "excerpt": "El valor del negocio no fue divulgado.",
+      "locator": "corpo do texto",
+      "supports_or_contradicts": "context",
+      "independence_group": "reuters"
+    },
+    {
+      "url": "https://www.emol.com/noticias/Economia/2026/12/03/1218943/patria-toma-control-banmedica.html",
+      "source_name": "Emol",
+      "source_type": "secondary",
+      "published_at": "2026-12-03T09:23:00-03:00",
+      "excerpt": "La operación representa la mayor inversión de capital privado y la mayor en el sector salud en la historia global de Patria",
+      "locator": "corpo do texto",
+      "supports_or_contradicts": "supports",
+      "independence_group": "emol"
+    }
+  ],
+  "unresolved_conflicts": [
+    "O valor de cerca de US$ 1 bilhão aparece apenas em textos do grupo Bloomberg, sem atribuição de fonte; a Reuters (via La República) afirma que o valor do negócio não foi divulgado."
+  ],
+  "limitations": [
+    "Não foi localizado nem aberto o comunicado oficial da Patria ou da UnitedHealth sobre o fechamento.",
+    "Os trechos foram obtidos por ferramenta de leitura que limita citações longas; foram usados trechos curtos.",
+    "O fuso da data da Emol foi assumido como horário do Chile (-03:00) pelo horário exibido na página."
+  ],
+  "relevant_to_audience": false,
+  "relevance_note": "Fato verificado, mas trata de operações de planos de saúde, hospitais e clínicas no Chile e na Colômbia. Não há mecanismo direto (custo, receita, obrigação, prazo ou risco) para clínicas e consultórios no Brasil.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "A página do InvestNews (republicação de texto da Bloomberg) foi acessada e está datada de 02/12/2026, dentro da janela. A conclusão da compra das operações da Banmédica no Chile e na Colômbia pela Patria foi confirmada de forma independente pela Reuters (La República) e pela Emol, que também confirma ser o maior investimento de private equity da gestora. O valor de US$ 1 bilhão só aparece no grupo Bloomberg e a Reuters diz que não foi divulgado, por isso o status é parcialmente verificado. A notícia não tem impacto direto sobre gestores de clínicas no Brasil."
+}

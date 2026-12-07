@@ -1,0 +1,28 @@
+{
+  "decision": "correct",
+  "problems": [
+    "Defasagem temporal: a audiência ocorre em 7/12/2026 à tarde (T0). Um texto publicado depois desse horário que diz 'A ANS realiza... em 7 de dezembro' e recomenda 'assistir à transmissão' pode estar desatualizado; o dossiê não confirma se haverá gravação disponível.",
+    "As caveats reproduzem linguagem interna do processo de apuração ('Não abri o aviso no DOU...', 'A audiência ocorre em T0'), inadequada para texto publicado ao leitor.",
+    "As caveats repetem quase literalmente as ressalvas já presentes em what_happened e entre si (duas linhas 'Parcialmente confirmado' duplicam a ressalva sobre a FBH), o que dilui a clareza.",
+    "A frase 'contratos vigentes com operadoras podem precisar de revisão' é interpretação sem evidência no dossiê sobre aplicação a contratos já em vigor ou regras de transição; precisa ser marcada explicitamente como hipótese.",
+    "Os horários (14h às 18h) se apoiam em FBH e SanarMed; a SanarMed declara produzir conteúdo com apoio de IA e não é totalmente independente do comunicado oficial, de modo que a confirmação independente efetiva é mais fraca do que '3 confirmações' sugere.",
+    "A menção explícita a 'clínicas' e 'profissionais' como abrangidos pela proposta (usada no título) vem apenas da FBH, entidade representativa de hospitais (parte interessada); não foi conferida no texto oficial da minuta."
+  ],
+  "contrary_evidence": [],
+  "fragile_assumptions": [
+    "Que a ligação entre a AP 72 e a Consulta Pública nº 170 está correta (apenas fonte secundária FBH).",
+    "Que a minuta trata de informações obrigatórias, formas de pagamento e critérios de reajuste (apenas FBH).",
+    "Que a futura norma alcançará consultórios pequenos e profissionais pessoa física da mesma forma que hospitais.",
+    "Que a ANS disponibilizará gravação da audiência para quem não assistiu ao vivo.",
+    "Que a Consulta Pública nº 170 ainda possa estar aberta a contribuições (status não verificado no dossiê)."
+  ],
+  "required_corrections": [
+    "Ajustar o tempo verbal ao momento da publicação: se publicado após 7/12/2026 às 18h, usar 'A ANS realizou, em 7 de dezembro de 2026...' e substituir a ação de assistir à transmissão por 'verificar no canal oficial da ANS se a gravação foi disponibilizada'.",
+    "Reescrever as caveats em linguagem voltada ao leitor, sem primeira pessoa nem jargão interno: por exemplo, 'O aviso no DOU e a página da Consulta Pública nº 170 não foram consultados; a ligação com a CP 170 e os temas da minuta vêm da FBH' e trocar 'ocorre em T0' por 'ocorre em 7/12/2026, à tarde'.",
+    "Remover as duas caveats 'Parcialmente confirmado: ...' por duplicarem a primeira caveat e a ressalva já presente em what_happened.",
+    "Em why_it_matters, marcar como hipótese a revisão de contratos: 'Se a norma for aprovada, é possível (hipótese, sem regras de transição conhecidas) que contratos com operadoras precisem de revisão'.",
+    "Atribuir a abrangência a clínicas e profissionais à fonte: 'segundo a FBH, a proposta alcança hospitais, clínicas, laboratórios e profissionais', ou suavizar o título para 'contratos entre operadoras e prestadores de serviços de saúde' sem afirmar a inclusão de clínicas como fato oficial.",
+    "Registrar nas caveats que a FBH representa hospitais e é parte interessada no tema."
+  ],
+  "violated_rule": null
+}

@@ -1,0 +1,49 @@
+{
+  "no_material_risk": false,
+  "risks": [
+    {
+      "risk": "Publicidade de médicos sem RQE que divulgam pós-graduação pode seguir em desacordo com a Resolução CFM nº 2.336/2023, agora com menos margem para alegar que a regra está em disputa judicial.",
+      "supporting_fact": "Segundo o CFM (fonte primária, mas parte no processo), a 7ª Turma do TRF1 negou provimento à apelação da Abramepo e a decisão mantém a obrigatoriedade da expressão \"NÃO ESPECIALISTA\" para quem divulga pós-graduação sem RQE. Status no dossiê: parcialmente confirmado.",
+      "mechanism": "Interpretação: com os dispositivos mantidos em segunda instância, perfis, sites e materiais que exibem título de pós-graduação sem a expressão exigida continuam fora da norma, e a expectativa de que a regra caísse na Justiça perde força como justificativa para adiar a adequação. Hipótese: isso pode aumentar a exposição a questionamentos ético-profissionais.",
+      "conditions": "Vale para médicos que não têm RQE e divulgam títulos de pós-graduação em canais publicitários. Depende de a regra seguir válida, pois ainda cabe recurso a tribunais superiores, e da forma como cada CRM fiscaliza.",
+      "exposed_profiles": [
+        "médicos sem RQE que divulgam pós-graduação",
+        "consultórios médicos individuais",
+        "clínicas médicas que divulgam o corpo clínico"
+      ],
+      "severity": "medium",
+      "mitigation": "Revisar perfis em redes sociais, site, Google Perfil da Empresa, cartões e materiais impressos de médicos sem RQE que citam pós-graduação e conferir o uso da expressão exigida, com apoio jurídico ou do CRM local. Acompanhar a publicação do acórdão e eventuais recursos."
+    },
+    {
+      "risk": "Clínicas que anunciam atuação de médicos sem RQE em sistemas orgânicos, órgãos ou doenças específicas podem ter de reformular posicionamento, páginas de serviço e campanhas.",
+      "supporting_fact": "Segundo o CFM, a decisão mantém a vedação à publicidade, por esses profissionais, de atuação relacionada a sistemas orgânicos, órgãos ou doenças específicas. Status no dossiê: parcialmente confirmado.",
+      "mechanism": "Interpretação: materiais de marketing que associam o médico sem RQE a uma área específica (por exemplo, apresentar o profissional como voltado a um órgão ou doença) continuam vedados; refazer esses materiais gera custo e pode reduzir a diferenciação usada para atrair pacientes.",
+      "conditions": "Só atinge clínicas e consultórios cuja comunicação usa médicos sem RQE associados a áreas específicas. Não se aplica a quem tem RQE na área anunciada nem, com base neste dossiê, a outras profissões de saúde (dentistas, psicólogos, nutricionistas), que têm conselhos e normas próprias.",
+      "exposed_profiles": [
+        "clínicas médicas com marketing por área de atuação",
+        "clínicas de estética e emagrecimento com médicos pós-graduados sem RQE",
+        "agências e equipes de marketing que atendem clínicas médicas"
+      ],
+      "severity": "medium",
+      "mitigation": "Mapear peças, anúncios e páginas que associam médicos sem RQE a órgãos, sistemas ou doenças e ajustar a redação; definir um checklist de publicidade médica para a equipe ou agência de marketing."
+    },
+    {
+      "risk": "Decisões tomadas com base em informação ainda incompleta podem precisar ser revistas.",
+      "supporting_fact": "O dossiê registra que não foram encontrados acórdão, número de processo nem comunicado do TRF1; a única fonte é o CFM, parte no processo; não há data do julgamento, relator nem informação sobre trânsito em julgado.",
+      "mechanism": "Interpretação: o alcance exato do que foi mantido só fica claro com o acórdão. Se houver recurso com efeito diferente nos tribunais superiores, ou se o texto da decisão for mais restrito do que o comunicado do CFM, ajustes feitos agora podem ter de ser refeitos.",
+      "conditions": "Depende de interposição de recurso e de eventual divergência entre o acórdão e a descrição feita pelo CFM.",
+      "exposed_profiles": [
+        "gestores de clínicas médicas",
+        "médicos sem RQE que divulgam pós-graduação"
+      ],
+      "severity": "low",
+      "mitigation": "Tratar a adequação à Resolução CFM nº 2.336/2023 como já necessária (a norma está em vigor), mas acompanhar a publicação do acórdão e eventuais recursos antes de mudanças estruturais de posicionamento."
+    }
+  ],
+  "cannot_conclude": [
+    "Não é possível confirmar de forma independente o teor da decisão: a única fonte é o CFM, parte no processo, e não foram localizados acórdão, número do processo ou comunicado do TRF1.",
+    "Não é possível afirmar se a decisão é definitiva: não há informação sobre trânsito em julgado e ainda pode haver recurso a tribunais superiores.",
+    "Não é possível estimar a intensidade da fiscalização pelos CRMs nem eventuais sanções decorrentes desta decisão específica; o dossiê não traz esse dado.",
+    "O dossiê não permite concluir efeitos para outras profissões de saúde (odontologia, psicologia, nutrição), cujas regras de publicidade são definidas por conselhos próprios."
+  ]
+}

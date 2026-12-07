@@ -1,0 +1,93 @@
+{
+  "status": "partially_verified",
+  "published_at_confirmed": "2026-12-01T09:48:00-03:00",
+  "date_basis": "A página do CFM exibe a data 01/12/2026 às 09:48 (horário de Brasília presumido, por ser portal federal brasileiro) e nenhuma data de atualização. A matéria do SanarMed, que republica a notícia, também tem data de 01/12/2026. A data está dentro da janela (30/11/2026 a 07/12/2026).",
+  "updated_at_claimed": null,
+  "substantive_update": null,
+  "event_title": "TRF1 nega apelação da Abramepo e mantém regras da Resolução CFM nº 2.336/2023 sobre a divulgação de pós-graduação por médicos",
+  "canonical_event_key": "trf1-cfm-res-2336-2023-abramepo-apelacao-pos-graduacao",
+  "official_document_id": "Resolução CFM nº 2.336/2023",
+  "regulatory_stage": "em vigor (dispositivos mantidos pela 7ª Turma do TRF1 em segunda instância, segundo o CFM; ainda cabe recurso)",
+  "is_regulatory": true,
+  "central_claims": [
+    {
+      "text": "A 7ª Turma do TRF1 negou, por unanimidade, a apelação da Abramepo contra o CFM sobre dispositivos da Resolução CFM nº 2.336/2023.",
+      "materiality": "high",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://portal.cfm.org.br/noticias/justica-reafirma-legalidade-de-resolucao-do-cfm-sobre-divulgacao-de-pos-graduacao/",
+        "https://sanarmed.com/noticias/trf1-confirma-regra-cfm-divulgacao-pos-graduacao/"
+      ]
+    },
+    {
+      "text": "Médicos sem RQE que divulgam títulos de pós-graduação continuam obrigados a usar a expressão \"NÃO ESPECIALISTA\".",
+      "materiality": "high",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://portal.cfm.org.br/noticias/justica-reafirma-legalidade-de-resolucao-do-cfm-sobre-divulgacao-de-pos-graduacao/",
+        "https://sanarmed.com/noticias/trf1-confirma-regra-cfm-divulgacao-pos-graduacao/"
+      ]
+    },
+    {
+      "text": "Continua proibido que esses profissionais anunciem atuação em sistemas orgânicos, órgãos ou doenças específicas.",
+      "materiality": "medium",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://portal.cfm.org.br/noticias/justica-reafirma-legalidade-de-resolucao-do-cfm-sobre-divulgacao-de-pos-graduacao/"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://portal.cfm.org.br/noticias/justica-reafirma-legalidade-de-resolucao-do-cfm-sobre-divulgacao-de-pos-graduacao/",
+      "source_name": "Conselho Federal de Medicina (CFM)",
+      "source_type": "primary",
+      "published_at": "2026-12-01T09:48:00-03:00",
+      "excerpt": "Por unanimidade, a 7ª Turma negou provimento à apelação apresentada pela Associação Brasileira de Médicos",
+      "locator": "corpo da notícia",
+      "supports_or_contradicts": "supports",
+      "independence_group": "cfm"
+    },
+    {
+      "url": "https://portal.cfm.org.br/noticias/justica-reafirma-legalidade-de-resolucao-do-cfm-sobre-divulgacao-de-pos-graduacao/",
+      "source_name": "Conselho Federal de Medicina (CFM)",
+      "source_type": "primary",
+      "published_at": "2026-12-01T09:48:00-03:00",
+      "excerpt": "A decisão mantém a obrigatoriedade da expressão",
+      "locator": "corpo da notícia (trecho sobre \"NÃO ESPECIALISTA\")",
+      "supports_or_contradicts": "supports",
+      "independence_group": "cfm"
+    },
+    {
+      "url": "https://portal.cfm.org.br/noticias/justica-reafirma-legalidade-de-resolucao-do-cfm-sobre-divulgacao-de-pos-graduacao/",
+      "source_name": "Conselho Federal de Medicina (CFM)",
+      "source_type": "primary",
+      "published_at": "2026-12-01T09:48:00-03:00",
+      "excerpt": "a vedação à publicidade, por esses profissionais, de atuação relacionada a sistemas orgânicos",
+      "locator": "corpo da notícia",
+      "supports_or_contradicts": "supports",
+      "independence_group": "cfm"
+    },
+    {
+      "url": "https://sanarmed.com/noticias/trf1-confirma-regra-cfm-divulgacao-pos-graduacao/",
+      "source_name": "SanarMed",
+      "source_type": "republication",
+      "published_at": "2026-12-01",
+      "excerpt": "a 7ª Turma negou provimento à apelação da Associação Brasileira de Médicos com Expertise de Pós-Graduação",
+      "locator": "corpo da matéria",
+      "supports_or_contradicts": "supports",
+      "independence_group": "cfm"
+    }
+  ],
+  "unresolved_conflicts": [],
+  "limitations": [
+    "Não foi encontrado acórdão, número de processo nem comunicado do TRF1 sobre este julgamento. A única fonte é o CFM, que é parte no processo.",
+    "A matéria do SanarMed cita o CFM como fonte e foi produzida com apoio de IA. Por isso é republicação, não confirmação independente.",
+    "O acesso direto ao portal do CFM foi bloqueado no ambiente de verificação. O conteúdo foi lido por ferramenta de leitura que limita citações literais, então os trechos são curtos.",
+    "A notícia não informa data do julgamento, relator nem se já houve trânsito em julgado. Ainda pode haver recurso a tribunais superiores."
+  ],
+  "relevant_to_audience": true,
+  "relevance_note": "Afeta diretamente a publicidade de médicos e clínicas. Profissionais sem RQE que divulgam pós-graduação devem incluir \"NÃO ESPECIALISTA\" e não podem anunciar atuação em órgãos, sistemas ou doenças específicas, sob risco de processo ético-profissional.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "A notícia original do CFM foi acessada e confirma a data (01/12/2026, 09:48) e os fatos resumidos pelo pesquisador: a 7ª Turma do TRF1 negou, por unanimidade, a apelação da Abramepo, mantendo a exigência de \"NÃO ESPECIALISTA\" e a proibição de anunciar atuação em sistemas orgânicos. Não foi possível obter o documento judicial nem fonte independente. O CFM é parte interessada e o SanarMed apenas republica a nota. Por isso o status é parcialmente verificado. A norma (Res. CFM 2.336/2023) está em vigor e a decisão é de segunda instância."
+}

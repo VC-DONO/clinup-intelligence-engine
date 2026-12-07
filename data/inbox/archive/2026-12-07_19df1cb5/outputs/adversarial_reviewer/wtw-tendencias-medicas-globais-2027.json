@@ -1,0 +1,28 @@
+{
+  "decision": "correct",
+  "problems": [
+    "Inconsistência terminológica: o headline e o summary falam corretamente em 'tendência de custo médico', mas o what_happened abre com 'a inflação médica no Brasil deve chegar a 10,8%' e logo depois afirma que o indicador não é índice oficial de inflação. O leitor pode reter só a palavra 'inflação'.",
+    "O rótulo 'VCMH bruto' não tem suporte em nenhum trecho de evidência do dossiê; é interpretação do verificador. VCMH é também o nome de um índice específico publicado no Brasil por outra instituição, o que pode levar o leitor a confundir a pesquisa da WTW com esse índice.",
+    "Os números do Brasil (10,0% em 2026 e 10,8% em 2027) não aparecem na página da WTW no domínio oficial: vêm de um release republicado (Revista Cobertura e Prensa Mercosur, mesmo release) e de um PDF hospedado por terceiro (ConsultorSalud). A ressalva existe em caveats, mas o what_happened apresenta o número sem qualificação de fonte.",
+    "Possível conflito de interesse da fonte não mencionado: a WTW é consultoria e corretora de benefícios, e os respondentes são seguradoras de saúde, que têm interesse em projetar custos altos para sustentar reajustes. Isso não invalida o dado, mas é relevante para quem vai usá-lo em negociação.",
+    "O primeiro caveat está em primeira pessoa do verificador ('Não abri a versão em português no site da WTW'), linguagem de bastidor imprópria para texto publicado.",
+    "O caveat sobre '10,04% registrados em 2025' trata de um número que não aparece no texto, o que adiciona ruído sem informar decisão."
+  ],
+  "contrary_evidence": [
+    "Nenhuma evidência no dossiê contradiz os números centrais (10,8% Brasil 2027, 10,2% global 2027, 393 seguradoras em 92 países). O único conflito registrado é o dado de 2025 (10,04% no release e 10.4 na Figura 6 do relatório), que não é usado no texto."
+  ],
+  "fragile_assumptions": [
+    "Hipótese de que operadoras vão endurecer repasses, autorização prévia e glosas por causa da projeção: está rotulada como hipótese, mas não há nenhuma evidência no dossiê que ligue a pesquisa a mudança de postura das operadoras brasileiras com prestadores.",
+    "Hipótese de que o reajuste de planos coletivos oferecidos à equipe seguirá pressionado: plausível, mas a pesquisa mede expectativa de custo das seguradoras, não reajuste contratado; o efeito depende de cada contrato e sinistralidade.",
+    "Contagem de 2 confirmações independentes: as duas matérias são o mesmo release, e o PDF com o número do Brasil está fora do domínio da WTW; a força da evidência para o número específico do Brasil é menor do que a do número global."
+  ],
+  "required_corrections": [
+    "No what_happened, trocar 'a inflação médica no Brasil deve chegar a 10,8% em 2027' por 'a tendência de custo médico projetada pelas seguradoras no Brasil é de 10,8% em 2027', mantendo a terminologia do headline.",
+    "Remover 'VCMH bruto' do what_happened e dos caveats, ou substituir por 'tendência de custo médico projetada pelas seguradoras', sem sigla que remeta a outro índice.",
+    "Acrescentar ao what_happened que o número do Brasil consta do relatório da WTW em versão em espanhol e do release de divulgação, e não da página global da WTW.",
+    "Reescrever o primeiro caveat em terceira pessoa, sem linguagem de bastidor (ex.: 'Os números do Brasil foram conferidos no PDF em espanhol do relatório da WTW, hospedado em site de terceiro; a versão em português no domínio da WTW não foi consultada.').",
+    "Acrescentar caveat neutro: a pesquisa reflete a expectativa das próprias seguradoras, parte interessada em reajustes, e é divulgada por consultoria de benefícios.",
+    "Remover ou encurtar o caveat sobre '10,04% em 2025', já que o dado não aparece no texto."
+  ],
+  "violated_rule": null
+}

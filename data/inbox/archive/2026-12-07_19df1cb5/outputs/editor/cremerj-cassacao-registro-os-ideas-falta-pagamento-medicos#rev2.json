@@ -1,0 +1,32 @@
+{
+  "headline": "Cremerj cassa registro da OS Ideas por falta de pagamento a médicos",
+  "what_happened": "O Cremerj cancelou o registro da organização social OS Ideas por falta de pagamento a médicos, segundo a Agência Brasil. A OS recebeu duas punições, entre elas a suspensão do registro da pessoa jurídica pelo prazo de um ano; como informou a Agência Brasil, prevalece a mais grave, a cassação. Segundo o Diário do Rio, em republicação da Agência Brasil, o Ideas, apesar de notificado, não apresentou defesa prévia nem comprovou a quitação dos débitos. A Secretaria de Saúde do Rio (SES-RJ) informou que os repasses financeiros à OS foram integralmente feitos.",
+  "why_it_matters": "O caso afeta principalmente médicos e empresas médicas (PJ) que prestam ou prestaram serviço a organizações sociais, que podem ficar com recebíveis em atraso quando a contratante deixa de pagar. Interpretação: não se sabe como ficam os débitos após a cassação, o que pode tornar a cobrança mais incerta para os credores. Clínicas e consultórios privados sem contrato com OS não são afetados diretamente, e não há obrigação nova nem prazo para eles; para quem tem receita vinculada a contratos com OS, a recomendação é revisar a concentração de receita, o prazo médio de recebimento e as cláusulas de pagamento, e documentar os serviços prestados. Ainda não é possível concluir se a norma aplicada pelo Cremerj alcança outras pessoas jurídicas registradas, como clínicas que atrasem pagamentos a médicos contratados.",
+  "summary": "O Cremerj cassou o registro da OS Ideas por falta de pagamento a médicos, decisão relevante principalmente para médicos e empresas médicas com contratos com organizações sociais.",
+  "caveats": [
+    "Não foi localizada fonte primária (nota ou decisão publicada pelo Cremerj) nem o número do processo ou da decisão; a matéria cita o artigo 10, parágrafo 1º, da norma aplicável, sem link.",
+    "A única outra cobertura encontrada (Diário do Rio, e acessa.com por título) é republicação da Agência Brasil, portanto não é confirmação independente.",
+    "Não foi encontrada manifestação da OS Ideas sobre a decisão.",
+    "Horário de publicação: a página mostra 08:28, e o pesquisador relatou 11:28 no metadado (provável diferença de fuso). Registrada só a data.",
+    "A SES-RJ afirma que os repasses foram integrais; a OS não se manifestou. Não é possível atribuir a causa da falta de pagamento.",
+    "Não se sabe o valor dos débitos, o número de médicos afetados nem o que acontecerá com os débitos após a cassação."
+  ],
+  "claim_sources": [
+    {
+      "claim": "O Cremerj cancelou o registro da OS Ideas por falta de pagamento a médicos.",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cremerj-cancela-registro-de-organizacao-social-por-falta-de-pagamento"
+    },
+    {
+      "claim": "A OS recebeu duas punições, entre elas a suspensão do registro da pessoa jurídica pelo prazo de um ano, e prevalece a mais grave, a cassação.",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cremerj-cancela-registro-de-organizacao-social-por-falta-de-pagamento"
+    },
+    {
+      "claim": "O Ideas, apesar de notificado, não apresentou defesa prévia nem comprovou a quitação dos débitos.",
+      "url": "https://diariodorio.com/saude/2026/12/03/falta-de-pagamento-a-medicos-leva-cremerj-a-cancelar-registro-de-os.html"
+    },
+    {
+      "claim": "A SES-RJ informou que os repasses financeiros à OS foram integralmente feitos.",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cremerj-cancela-registro-de-organizacao-social-por-falta-de-pagamento"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "no_material_opportunity": false,
+  "opportunities": [
+    {
+      "opportunity": "Usar a projeção da WTW como referência de contexto no planejamento de 2027: orçamento da clínica, revisão da tabela de preços do atendimento particular e preparação para negociar valores com operadoras. Interpretação: se as seguradoras projetam alta de custo médico de 10,8% no Brasil, a pressão sobre custos de insumos, tecnologia e medicamentos tende a seguir elevada, e o dado ajuda a mostrar que reajustes de preço não são isolados. Hipótese, não resultado garantido: o número não obriga nenhuma operadora a reajustar honorários de prestadores.",
+      "evidence": "Fato verificado: segundo a pesquisa Tendências Médicas Globais 2027 da WTW, a inflação médica no Brasil deve chegar a 10,8% em 2027, ante 10% projetados para 2026 (conferido no relatório da WTW em PDF e em matéria da Revista Cobertura). Globalmente, os custos médicos devem subir 10,2% em 2027. A pesquisa ouviu 393 seguradoras de saúde em 92 países e aponta novas tecnologias médicas e avanços farmacêuticos entre os principais vetores da alta.",
+      "beneficiaries": [
+        "clínicas e consultórios credenciados a operadoras que vão renegociar contratos em 2027",
+        "clínicas com atendimento particular que revisam tabela de preços",
+        "gestores financeiros de clínicas multiprofissionais"
+      ],
+      "capture_conditions": "O indicador mede a tendência de custo médico das seguradoras (VCMH bruto); não é índice oficial de inflação nem reajuste regulado pela ANS. Na negociação com operadoras, ele serve como argumento de contexto, e não como base contratual: a força do argumento depende do índice de reajuste previsto em cada contrato e do poder de barganha da clínica. Para o atendimento particular, o repasse depende da sensibilidade a preço dos pacientes da região. A clínica precisa ter os próprios custos levantados para que o argumento se sustente.",
+      "first_step": "Levantar a variação real dos principais custos da clínica em 2026 (insumos, materiais, equipamentos, aluguel, folha) e comparar com os valores pagos por cada operadora. Em seguida, conferir as cláusulas de reajuste dos contratos e as datas de aniversário de cada um para 2027.",
+      "metric": "Variação dos valores recebidos por procedimento ou consulta em 2027, por operadora e no particular, comparada com a variação dos custos próprios da clínica no mesmo período.",
+      "horizon": "Médio prazo (ciclo de negociações e orçamento de 2027)."
+    },
+    {
+      "opportunity": "Para clínicas que oferecem plano de saúde aos funcionários, antecipar o impacto no orçamento de benefícios de 2027 e revisar o desenho do benefício (coparticipação, rede, porte do plano) antes da renovação. Interpretação: a projeção sugere que o reajuste dos planos coletivos empresariais deve seguir pressionado, e quem se prepara antes tem mais margem para negociar com corretora e operadora.",
+      "evidence": "Fato verificado: a WTW projeta inflação médica de 10,8% no Brasil em 2027, acima dos 10% projetados para 2026, com base em pesquisa com 393 seguradoras de saúde em 92 países.",
+      "beneficiaries": [
+        "clínicas e consultórios que oferecem plano de saúde coletivo empresarial à equipe",
+        "gestores de RH e financeiro de clínicas multiprofissionais"
+      ],
+      "capture_conditions": "O reajuste efetivo de cada contrato coletivo depende da sinistralidade do grupo, do porte (pool de contratos pequenos) e da negociação com a operadora; a projeção da WTW não corresponde diretamente ao reajuste que será aplicado. O ganho está em planejar e comparar propostas, não em garantia de economia.",
+      "first_step": "Identificar a data de aniversário do contrato de plano da equipe e pedir à corretora, com antecedência, o histórico de sinistralidade e cotações alternativas.",
+      "metric": "Reajuste efetivamente aplicado ao plano da equipe em 2027 comparado com o orçamento previsto; custo per capita do benefício.",
+      "horizon": "Curto a médio prazo, conforme a data de renovação do contrato em 2027."
+    }
+  ],
+  "cannot_conclude": [
+    "Não é possível concluir se a alta de custo médico projetada vai se traduzir em reajuste de honorários pagos pelas operadoras a clínicas e consultórios; a pesquisa mede custo das seguradoras, não remuneração de prestadores.",
+    "Não é possível concluir o percentual de reajuste dos planos individuais (definido pela ANS) nem dos coletivos a partir deste dado; a pesquisa não é índice oficial.",
+    "Não há base no dossiê para afirmar que a alta de custo dos planos aumentará a procura por atendimento particular ou por modelos de baixo custo nas clínicas; seria hipótese sem evidência.",
+    "Os números do Brasil foram conferidos em versão em espanhol do relatório da WTW hospedada fora do domínio da WTW; a versão em português no site da WTW não foi aberta.",
+    "Há divergência no dado de 2025 citado no release (10,04%) em relação à tabela do relatório (10,4%); o dado não foi usado nesta análise."
+  ]
+}

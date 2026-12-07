@@ -1,0 +1,31 @@
+{
+  "decision": "correct",
+  "problems": [
+    "Atribuição incorreta: em what_happened, a frase \"O CFP esclarece que o chamado 'CNPJ técnico' não representa a abertura de uma empresa nem transforma a pessoa física em pessoa jurídica\" atribui ao CFP as duas partes, mas o dossiê só traz trecho do CFP para \"não representa a abertura de uma empresa\"; o trecho \"Não transforma a pessoa física em pessoa jurídica (PJ)\" vem da fonte secundária (Portal CPA/Portal Contábeis), como o próprio claim_sources reconhece.",
+    "Afirmação sem trecho literal: \"A inscrição não é automática para todo psicólogo autônomo: depende das condições de incidência de IBS/CBS\" está marcada como supported no dossiê, mas nenhuma evidência traz trecho que sustente a não automaticidade ou a dependência das condições de incidência; o único trecho do CFP nesse ponto é a recomendação de buscar orientação contábil. A afirmação também não aparece em claim_sources.",
+    "\"Salvo dispensas\" é atribuído à Receita Federal (\"De acordo com a Receita Federal ... salvo dispensas\"), mas o trecho da Receita no dossiê diz apenas \"passarão a produzir efeitos somente a partir de 1º de janeiro de 2027\"; as dispensas não têm trecho de evidência.",
+    "O summary afirma como fato direto que \"A Receita Federal passou a oferecer a inscrição\", sem atribuição, embora o próprio dossiê registre que nenhuma página da Receita confirmou a disponibilização e que a fonte secundária fala apenas em previsão de liberação. O headline tem o mesmo problema ao dizer \"Receita Federal abre inscrição\" sem indicar que a informação vem do CFP.",
+    "A notícia da Receita usada para o marco de 1º/01/2027 é de 22/07/2026, mais de quatro meses antes; o texto não avisa que a data pode ter sido alterada depois, e a estratégia assume explicitamente que não há nova prorrogação (hipótese não verificada).",
+    "Possível descompasso de escopo: o título da notícia da Receita (pelo slug da URL) fala em pessoas físicas \"contribuintes da CBS\", enquanto o texto fala em IBS e CBS de forma genérica para a obrigatoriedade; o dossiê não traz trecho que confirme a inclusão do IBS no marco de 1º/01/2027.",
+    "Conflito de interesse leve: a fonte secundária é um portal do setor contábil, que tem interesse em ampliar a demanda por serviços contábeis; ela é usada apenas como confirmação complementar, o que limita o efeito, mas não deve sustentar sozinha nenhuma afirmação central."
+  ],
+  "contrary_evidence": [
+    "A própria fonte secundária (Portal CPA/Portal Contábeis) diz que a Receita \"prevê liberar\" o aplicativo na segunda-feira (30), ou seja, uma previsão, e não confirmação de que o sistema foi de fato liberado."
+  ],
+  "fragile_assumptions": [
+    "Que não houve nova prorrogação do prazo de 1º/01/2027 depois da notícia da Receita de 22/07/2026; nenhuma verificação posterior foi feita.",
+    "Que o marco de 1º/01/2027 vale igualmente para IBS e para CBS; a evidência da Receita parece tratar de contribuintes da CBS.",
+    "Que existem dispensas relevantes para psicólogos autônomos; o dossiê não traz trecho sobre as hipóteses de dispensa.",
+    "Que o sistema esteve de fato disponível em 30/11/2026; a confirmação vem do CFP, sem página da Receita, e a fonte secundária fala em previsão.",
+    "Que a clínica, como tomadora, terá de pedir alguma informação ou documento aos profissionais pessoa física a partir de janeiro; o texto já ressalva que isso não foi confirmado, mas a recomendação de alinhar com o contador \"que informação pedir\" parte dessa premissa."
+  ],
+  "required_corrections": [
+    "Em what_happened, separar as atribuições: \"Segundo o CFP, o chamado 'CNPJ técnico' não representa a abertura de uma empresa; fonte secundária acrescenta que a inscrição não transforma a pessoa física em pessoa jurídica.\"",
+    "Reescrever a frase sobre não automaticidade como orientação atribuída e sem detalhe sem trecho, por exemplo: \"O CFP recomenda que os profissionais busquem orientação contábil para avaliar sua situação\"; retirar \"depende das condições de incidência de IBS/CBS\" como fato, ou movê-lo para as ressalvas como interpretação ainda não verificada.",
+    "Retirar \"salvo dispensas\" da frase atribuída à Receita Federal, ou movê-lo para as ressalvas como ponto não verificado nas fontes.",
+    "No summary e no headline, atribuir a abertura do sistema ao CFP (ex.: \"Segundo o CFP, a Receita Federal passou a oferecer...\" e \"CFP: Receita Federal abre inscrição de pessoas físicas no CNPJ para IBS/CBS...\").",
+    "Acrescentar ressalva: \"A data de 1º/01/2027 vem de notícia da Receita Federal de 22/07/2026; não foi verificado se houve alteração posterior.\"",
+    "Acrescentar ressalva de que a notícia da Receita se refere a pessoas físicas contribuintes da CBS e que a aplicação do mesmo marco ao IBS não foi conferida em fonte primária, ou ajustar a frase da obrigatoriedade para refletir apenas o que o trecho sustenta."
+  ],
+  "violated_rule": null
+}

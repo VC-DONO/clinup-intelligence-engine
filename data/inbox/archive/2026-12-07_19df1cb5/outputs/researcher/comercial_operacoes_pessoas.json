@@ -1,0 +1,70 @@
+{
+  "candidates": [
+    {
+      "title": "Portaria MTE nº 2.141, de 3 de dezembro de 2026 — regras de duração do trabalho e repouso semanal para regimes especiais de jornada (transição para a escala 5x2)",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/legislacao/portarias-1/portarias-vigentes-3/PortariaMTE2.141de2026formatada.pdf",
+      "publisher": "Ministério do Trabalho e Emprego",
+      "publisher_type": "official",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-12-03",
+      "updated_at_claimed": null,
+      "summary": "Fato: a Portaria MTE nº 2.141/2026, publicada no DOU de 03/12/2026 (edição extra 227-C, Seção 1), 'dispõe sobre a aplicação das regras de duração do trabalho e de repouso semanal aos regimes especiais de jornada'. Permite compensação de jornada por convenção ou acordo coletivo em regimes especiais (ex.: telefonistas, teleatendimento), disciplina diferimento de repousos para quem fica mais de sete dias fora da base e altera o Anexo II da NR-17 (teleatendimento), com jornada diária de até 7h12 e 36 horas semanais entre 16/12/2026 e 15/12/2027, reduzindo gradualmente até 6 horas diárias e 30 semanais a partir de 16/12/2028. Também altera a Portaria MTE nº 2.041/2026 (regulamentação geral da EC 141/2026). Contexto: a Emenda Constitucional nº 141/2026 (fim da escala 6x1) foi promulgada em 16/10/2026 e, segundo a Agência Brasil, a nova jornada (5x2 e 42 horas semanais) entra em vigor em 15/12/2026; o MTE publicou ainda perguntas e respostas sobre a redução da jornada (página oficial datada de 25/11/2026, noticiada pela LegisWeb em 30/11/2026), que inclui a pergunta 'Como ficam os plantões 12x36?'. A portaria não menciona 12x36 nem plantões.",
+      "topic_categories": [
+        "pessoas",
+        "trabalhista",
+        "jornada de trabalho",
+        "operações"
+      ],
+      "relevance_rationale": "Clínicas e consultórios com empregados CLT (recepção, enfermagem, administrativo, central de agendamento/teleatendimento) precisam ajustar escalas, jornadas e acordos coletivos até 15/12/2026. A portaria define quando a compensação via negociação coletiva é admitida e muda limites para equipes de teleatendimento (NR-17), o que afeta dimensionamento de equipe, custo de pessoal e cobertura de horários de atendimento ao paciente.",
+      "republication_of_url": null
+    },
+    {
+      "title": "Como a Doctoralia tem ajudado clínicas e hospitais a recuperar receita",
+      "url": "https://medicinasa.com.br/receita-clinicas-hospitais/",
+      "publisher": "Medicina S/A",
+      "publisher_type": "trade_press",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-12-01",
+      "updated_at_claimed": null,
+      "summary": "Fato: conteúdo patrocinado publicado pela Medicina S/A, com base no Panorama 2026 da Doctoralia. Segundo o texto, '34% das clínicas e hospitais convivem com taxas de no-show acima de 11%' e '67% das clínicas e hospitais nunca mapearam a jornada do paciente'. Interpretação do próprio texto: automação de lembretes, agendamento online e documentação clínica pode recuperar receita e liberar tempo da equipe; propõe ordem de implantação e cinco métricas de acompanhamento. Atenção: peça comercial de fornecedor, os dados vêm de pesquisa da própria empresa.",
+      "topic_categories": [
+        "no-show",
+        "agendamento",
+        "experiência do paciente",
+        "receita"
+      ],
+      "relevance_rationale": "Traz referência numérica de no-show e de maturidade na gestão da jornada do paciente para benchmarking em clínicas. Deve ser tratado como dado de fornecedor (conteúdo patrocinado), útil como referência comparativa, não como evidência independente.",
+      "republication_of_url": null
+    },
+    {
+      "title": "Piso da enfermagem: Ministério da Saúde revoga corte de 30% nos repasses federais e mantém financiamento",
+      "url": "https://brasil61.com/n/piso-da-enfermagem-ministerio-da-saude-revoga-corte-de-30-nos-repasses-federais-e-mantem-financiamento-bras2617543",
+      "publisher": "Brasil 61",
+      "publisher_type": "news_outlet",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-12-01",
+      "updated_at_claimed": null,
+      "summary": "Fato: a reportagem informa que a Portaria GM/MS nº 12.611/2026, assinada pelo ministro da Saúde Alexandre Padilha e publicada em edição extra do DOU na 'última sexta-feira (27)', revoga a portaria que previa a redução gradual dos repasses federais destinados ao Piso Salarial Nacional da Enfermagem. Pela norma revogada, 'os empregadores passariam a assumir integralmente os custos relativos ao piso' dos profissionais cadastrados a partir de novembro de 2026. O ato primário foi publicado antes da janela (27/11); a notícia é de 01/12/2026.",
+      "topic_categories": [
+        "piso salarial",
+        "enfermagem",
+        "pessoas",
+        "custo de pessoal"
+      ],
+      "relevance_rationale": "Relevante sobretudo para clínicas e entidades privadas/filantrópicas que atendem ao SUS e recebem assistência financeira federal para o piso da enfermagem: a revogação mantém o financiamento federal e afasta, por ora, a absorção integral do custo pelo empregador. Para clínicas puramente privadas, o efeito direto é limitado (o piso continua devido).",
+      "republication_of_url": null
+    }
+  ],
+  "coverage_gaps": [
+    "Pejotização/CLT: não encontrei decisão do STF (Tema 1.389) ou do TST publicada entre 30/11 e 07/12/2026; o Tema 1.389 seguia pendente nas fontes consultadas.",
+    "Marketing e publicidade em saúde: não encontrei nova norma ou decisão do CFM/CFO/CFP sobre publicidade publicada na janela.",
+    "Aquisição e retenção de pacientes e no-show: único item na janela é conteúdo patrocinado de fornecedor (Doctoralia); o levantamento do BoaConsulta sobre tempo de resposta e agendamentos é de 19/11/2026, fora da janela.",
+    "Fontes internacionais (EUA, UE, Reino Unido): pesquisas de staffing e acesso de pacientes encontradas (AMGA/Medical Economics, MGMA) foram publicadas antes da janela.",
+    "Liderança, produtividade e processos (Exame, MIT Sloan Review Brasil, Saúde Business): não localizei matéria aplicável a clínicas publicada na janela.",
+    "NR-1 (riscos psicossociais): sem fato novo na janela.",
+    "EC 141/2026 (fim da 6x1): emenda e Portaria MTE nº 2.041/2026 foram publicadas antes da janela; o FAQ oficial do MTE não exibia as respostas completas (ex.: plantões 12x36) na página consultada."
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "category": "Tributos",
+  "management_areas": [
+    "Faturamento e emissão de NFS-e",
+    "Planejamento tributário (CBS/IBS)",
+    "Relação com cooperativas de profissionais de saúde",
+    "Fornecedores de sistema de gestão e emissão fiscal"
+  ],
+  "audience_profiles": [
+    "Profissional autônomo",
+    "Consultório pequeno",
+    "Clínica com equipe",
+    "Clínica multiprofissional",
+    "Clínica médica",
+    "Clínica odontológica"
+  ],
+  "specialties": [],
+  "regions": [
+    "Brasil"
+  ],
+  "decision": "prepare",
+  "justification": "Fato: o Decreto nº 13.194, de 2 de dezembro de 2026, altera o regulamento da CBS (Decreto nº 12.955/2026) e, no mesmo dia, a Resolução CGIBS nº 23/2026 alterou o regulamento do IBS. As mudanças confirmadas incluem a previsão de que ato conjunto RFB/CGIBS poderá definir hipóteses de substituição de documento fiscal após o fornecimento (art. 61-A), ajustes no envio da Declaração de Prestação de Serviços (DPS) para emissão da NFS-e e o encerramento, em 15 de dezembro de 2026, do prazo para cooperativas optarem pelo regime específico. Interpretação: para a maioria das clínicas e consultórios, o efeito é operacional (faturamento e emissão de notas) e ainda depende de datas de vigência não confirmadas e de ato conjunto futuro, o que justifica preparação, e não ação imediata. A exceção é o profissional que atua por meio de cooperativa: para ele há prazo concreto (15/12/2026) e a ação de confirmar a decisão da cooperativa deve ser feita já. As fontes não tratam de serviços de saúde nem da redução de 60% de alíquota do setor; não há base para apontar impacto no regime diferenciado da saúde.",
+  "actions": [
+    "Imediato (até 15/12/2026), apenas para quem atua por cooperativa: perguntar formalmente à cooperativa se ela avaliou e registrou a opção pelo regime específico de CBS/IBS e qual decisão tomou; pedir ao contador a leitura do efeito para o cooperado.",
+    "Em 7 dias: perguntar ao contador e ao fornecedor do sistema de gestão/emissão se os ajustes do Decreto nº 13.194/2026 no envio da DPS para a NFS-e exigem atualização do sistema e a partir de quando valem.",
+    "Em 7 dias: reforçar a conferência de dados do tomador e do serviço antes da emissão da NFS-e, enquanto não houver regra definida para substituição de nota com erro.",
+    "Em 30 dias: levantar quantas NFS-e foram canceladas ou reemitidas por erro nos últimos meses e por quais motivos, para medir o ganho potencial caso o ato conjunto RFB/CGIBS sobre substituição de documento fiscal venha a ser editado.",
+    "Contínuo: pedir ao contador que acompanhe a publicação do ato conjunto RFB/CGIBS sobre substituição de documentos fiscais e a confirmação das datas de vigência das alterações."
+  ],
+  "indicators": [
+    "Confirmação por escrito, até 15/12/2026, da decisão da cooperativa sobre a opção pelo regime específico (para cooperados).",
+    "Número mensal de NFS-e rejeitadas na emissão após as alterações.",
+    "Número mensal de NFS-e canceladas ou reemitidas por erro e tempo médio da equipe para regularizar cada uma.",
+    "Data de publicação do ato conjunto RFB/CGIBS sobre substituição de documento fiscal."
+  ],
+  "data_needed": [
+    "Datas de vigência de cada alteração do Decreto nº 13.194/2026 (cláusula de produção de efeitos não foi lida).",
+    "Texto integral da Resolução CGIBS nº 23/2026.",
+    "Conteúdo detalhado dos ajustes no envio da DPS para emissão da NFS-e e se exigem mudança técnica no emissor.",
+    "Critérios e efeitos do regime específico das cooperativas, para avaliar se é vantajoso a cooperativas de saúde.",
+    "Histórico interno da clínica de notas canceladas ou reemitidas por erro."
+  ],
+  "assumptions": [
+    "Hipótese: os ajustes na DPS podem exigir atualização do software emissor; isso não foi confirmado pelas fontes.",
+    "Hipótese: o ato conjunto RFB/CGIBS, se editado, poderá incluir hipóteses aplicáveis à NFS-e de serviços de saúde; não há data nem conteúdo conhecidos.",
+    "Interpretação: o prazo de 15/12/2026 é relevante apenas para profissionais e clínicas que atuam por meio de cooperativas.",
+    "Não se presume impacto sobre a redução de 60% de alíquota da saúde, pois nenhuma fonte trata do tema."
+  ],
+  "uncertainty": "medium",
+  "scores": {
+    "management_impact": 2,
+    "urgency": 3,
+    "audience_relevance": 2,
+    "evidence_strength": 4,
+    "practical_utility": 3,
+    "strategic_novelty": 2
+  }
+}

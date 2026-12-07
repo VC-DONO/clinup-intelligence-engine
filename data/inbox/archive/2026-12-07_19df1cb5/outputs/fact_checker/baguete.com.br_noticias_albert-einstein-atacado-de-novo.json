@@ -1,0 +1,100 @@
+{
+  "status": "under_investigation",
+  "published_at_confirmed": "2026-12-03T10:21:00-03:00",
+  "date_basis": "A própria página do Baguete Diário exibe publicação em 3 de dezembro de 2026, 10:21 (horário de Brasília), assinada por Maurício Renner. Data dentro da janela (2026-11-30 a 2026-12-07). A repercussão da SpaceMoney é anterior (02/12/2026 20h44), o que indica que a alegação original (TecMundo) também está na janela.",
+  "updated_at_claimed": null,
+  "substantive_update": null,
+  "event_title": "Grupo WhiteArmor alega ter 164 GB de dados do Hospital Israelita Albert Einstein; hospital apura e não confirma",
+  "canonical_event_key": "einstein-whitearmor-alegacao-vazamento-dados-2026-12",
+  "official_document_id": null,
+  "regulatory_stage": null,
+  "is_regulatory": false,
+  "central_claims": [
+    {
+      "text": "O grupo cibercriminoso WhiteArmor afirma, na dark web, ter 164 GB de dados do Hospital Albert Einstein, obtidos sem criptografia.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.baguete.com.br/noticias/albert-einstein-atacado-de-novo",
+        "https://www.spacemoney.com.br/tecnologia/einstein-possivel-vazamento-dados"
+      ]
+    },
+    {
+      "text": "Os dados incluiriam cerca de 225 mil prontuários com CPF, além de dados de funcionários e financeiros.",
+      "materiality": "high",
+      "status": "unsupported",
+      "evidence_urls": [
+        "https://www.baguete.com.br/noticias/albert-einstein-atacado-de-novo"
+      ]
+    },
+    {
+      "text": "O hospital informou que apura o caso e não confirma a veracidade dos dados.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.baguete.com.br/noticias/albert-einstein-atacado-de-novo",
+        "https://www.spacemoney.com.br/tecnologia/einstein-possivel-vazamento-dados"
+      ]
+    },
+    {
+      "text": "O hospital já havia confirmado um incidente cibernético em outubro de 2026, investigado pela Polícia Federal.",
+      "materiality": "medium",
+      "status": "unsupported",
+      "evidence_urls": []
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://www.baguete.com.br/noticias/albert-einstein-atacado-de-novo",
+      "source_name": "Baguete Diário",
+      "source_type": "republication",
+      "published_at": "2026-12-03T10:21:00-03:00",
+      "excerpt": "Hackers afirmam ter 164 GB de dados do hospital.",
+      "locator": "subtítulo/linha fina",
+      "supports_or_contradicts": "supports",
+      "independence_group": "tecmundo-apuracao-whitearmor"
+    },
+    {
+      "url": "https://www.baguete.com.br/noticias/albert-einstein-atacado-de-novo",
+      "source_name": "Baguete Diário",
+      "source_type": "republication",
+      "published_at": "2026-12-03T10:21:00-03:00",
+      "excerpt": "o Hospital Albert Einstein afirma que apura o caso e, até o momento, não confirma a veracidade dos dados.",
+      "locator": "corpo do texto, posição do hospital",
+      "supports_or_contradicts": "supports",
+      "independence_group": "tecmundo-apuracao-whitearmor"
+    },
+    {
+      "url": "https://www.spacemoney.com.br/tecnologia/einstein-possivel-vazamento-dados",
+      "source_name": "SpaceMoney",
+      "source_type": "republication",
+      "published_at": "2026-12-02T20:44:00-03:00",
+      "excerpt": "o grupo WhiteArmor afirmar, em página na dark web, ter acessado material sem criptografia",
+      "locator": "corpo do texto",
+      "supports_or_contradicts": "supports",
+      "independence_group": "tecmundo-apuracao-whitearmor"
+    },
+    {
+      "url": "https://www.spacemoney.com.br/tecnologia/einstein-possivel-vazamento-dados",
+      "source_name": "SpaceMoney",
+      "source_type": "republication",
+      "published_at": "2026-12-02T20:44:00-03:00",
+      "excerpt": "Até o momento, o hospital não confirmou nenhum dos dados e mantém a apuração.",
+      "locator": "corpo do texto",
+      "supports_or_contradicts": "supports",
+      "independence_group": "tecmundo-apuracao-whitearmor"
+    }
+  ],
+  "unresolved_conflicts": [],
+  "limitations": [
+    "A matéria original do TecMundo (https://www.estadao.com.br/tecmundo/ciberseguranca/hospital-albert-einstein-investiga-vazamento-de-dados-sensiveis-que-expos-pacientes/, linkada pela SpaceMoney) não pôde ser aberta: a cota de WebFetch da sessão se esgotou.",
+    "Não foi possível acessar comunicado oficial do Hospital Israelita Albert Einstein nem a publicação do grupo na dark web; a resposta do hospital é conhecida apenas via repercussão.",
+    "Baguete e SpaceMoney derivam da mesma apuração (TecMundo); não há confirmação independente.",
+    "Os números de 225 mil prontuários com CPF e a amostra analisada (cerca de 4 MB, 2.086 registros) constam do Baguete, mas não foram obtidos como trecho literal verificável nesta checagem.",
+    "O incidente de outubro de 2026 investigado pela PF aparece em resultados de busca (ex.: SBT News, DGABC), mas essas páginas não foram abertas nesta verificação."
+  ],
+  "relevant_to_audience": true,
+  "relevance_note": "Alegação de vazamento de prontuários em grande hospital brasileiro ilustra risco operacional e de LGPD (dados sensíveis de saúde, extorsão, dados sem criptografia) que também se aplica a clínicas e consultórios. Deve ser tratada como alegação não confirmada.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "Fato: a página do Baguete (03/12/2026 10:21) e a SpaceMoney (02/12/2026) relatam que o grupo WhiteArmor alega ter 164 GB de dados do Einstein, sem criptografia, e que o hospital apura e não confirma. Ambas dependem da apuração do TecMundo, que não pôde ser aberta. Não há confirmação do vazamento; o acontecimento segue em apuração, por isso status under_investigation. Data dentro da janela."
+}

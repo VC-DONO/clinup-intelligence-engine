@@ -1,0 +1,48 @@
+{
+  "headline": "ANS marca audiência pública sobre proposta de regras para contratos entre operadoras e prestadores de serviços de saúde",
+  "what_happened": "A Audiência Pública nº 72 da ANS foi marcada para 7 de dezembro de 2026, das 14h às 18h, online pelo Teams e com transmissão no YouTube. O tema é a proposta de nova resolução normativa sobre a contratualização entre operadoras de planos de saúde e prestadores de serviços; segundo a Federação Brasileira de Hospitais (FBH), a proposta alcança hospitais, clínicas, laboratórios e profissionais. Também segundo a FBH, a audiência complementa a Consulta Pública nº 170, e a proposta trata de informações obrigatórias nos contratos, formas de pagamento e critérios de reajuste em condições específicas; esses pontos não foram conferidos em fonte oficial. Trata-se de minuta em participação social, não de norma vigente.",
+  "why_it_matters": "A etapa de participação social é o momento em que o texto ainda pode ser influenciado, mas a inscrição para fala na audiência terminou às 17h de 6/12, segundo a FBH; a participação de clínicas e consultórios credenciados passa a depender de acompanhar a transmissão (ou, depois do evento, verificar no canal oficial da ANS se a gravação foi disponibilizada) e das entidades de classe. Se a norma for aprovada, é possível (hipótese, sem regras de transição conhecidas) que contratos com operadoras precisem de revisão, com efeitos em pagamento e reajuste; o conteúdo final, a abrangência para pequenas clínicas e profissionais pessoa física e os prazos de adaptação ainda não são conhecidos. A recomendação é preparar: mapear os contratos com operadoras (pagamento, prazos, reajuste, glosas e vencimento), verificar na página oficial da ANS se a Consulta Pública nº 170 ainda aceita contribuições e não alterar contratos com base na minuta ou em resumos secundários.",
+  "summary": "A ANS discute em audiência pública, marcada para 7/12/2026, uma proposta ainda não vigente de nova resolução sobre contratos entre operadoras e prestadores, e gestores de clínicas credenciadas podem se preparar mapeando seus contratos e acompanhando os canais oficiais.",
+  "caveats": [
+    "O aviso no DOU e a página da Consulta Pública nº 170 na ANS não foram consultados; a ligação com a CP 170 e os temas da minuta (informações contratuais, pagamento, reajuste) vêm da FBH.",
+    "A FBH representa hospitais e é parte interessada no tema da contratualização com operadoras.",
+    "A programação oficial da ANS em PDF não traz data de emissão; a data de 27/11/2026 do aviso da ANS vem de fonte secundária (Sanar).",
+    "A SanarMed declara que produz conteúdo com apoio de IA e cita a ANS como fonte; por isso não é totalmente independente do comunicado oficial.",
+    "A audiência ocorre em 7/12/2026, à tarde; o prazo de inscrição para fala (até 17h de 6/12, segundo a FBH) já passou.",
+    "A proposta é minuta em participação social, não norma vigente; texto final, vigência, prazos de adaptação e abrangência para profissionais pessoa física e pequenas clínicas não são conhecidos."
+  ],
+  "claim_sources": [
+    {
+      "claim": "A Audiência Pública nº 72 da ANS foi marcada para 7 de dezembro de 2026.",
+      "url": "https://www.gov.br/ans/pt-br/arquivos/acesso-a-informacao/participacao-da-sociedade/audiencias-publicas/72/Programao_AP_72.pdf"
+    },
+    {
+      "claim": "A audiência ocorre das 14h às 18h.",
+      "url": "https://fbh.com.br/ans-promove-audiencia-publica-para-discutir-regras-dos-contratos-entre-operadoras-e-prestadores-de-servicos-de-saude/"
+    },
+    {
+      "claim": "A audiência ocorre das 14h às 18h.",
+      "url": "https://sanarmed.com/noticias/ans-audiencia-publica-72-contratos-operadoras-prestadores/"
+    },
+    {
+      "claim": "O evento é online, pelo Teams, com transmissão no YouTube.",
+      "url": "https://www.gov.br/ans/pt-br/arquivos/acesso-a-informacao/participacao-da-sociedade/audiencias-publicas/72/Programao_AP_72.pdf"
+    },
+    {
+      "claim": "Segundo a FBH, a proposta de nova resolução normativa sobre contratualização entre operadoras e prestadores alcança hospitais, clínicas, laboratórios e profissionais.",
+      "url": "https://fbh.com.br/ans-promove-audiencia-publica-para-discutir-regras-dos-contratos-entre-operadoras-e-prestadores-de-servicos-de-saude/"
+    },
+    {
+      "claim": "Segundo a FBH, a audiência complementa a Consulta Pública nº 170.",
+      "url": "https://fbh.com.br/ans-promove-audiencia-publica-para-discutir-regras-dos-contratos-entre-operadoras-e-prestadores-de-servicos-de-saude/"
+    },
+    {
+      "claim": "Segundo a FBH, a proposta trata de informações obrigatórias nos contratos, formas de pagamento e critérios de reajuste em condições específicas.",
+      "url": "https://fbh.com.br/ans-promove-audiencia-publica-para-discutir-regras-dos-contratos-entre-operadoras-e-prestadores-de-servicos-de-saude/"
+    },
+    {
+      "claim": "Segundo a FBH, a inscrição para fala na audiência ia até 17h de 6/12.",
+      "url": "https://fbh.com.br/ans-promove-audiencia-publica-para-discutir-regras-dos-contratos-entre-operadoras-e-prestadores-de-servicos-de-saude/"
+    }
+  ]
+}

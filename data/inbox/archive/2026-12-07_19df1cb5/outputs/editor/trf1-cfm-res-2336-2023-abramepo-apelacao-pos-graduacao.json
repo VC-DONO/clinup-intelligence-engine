@@ -1,0 +1,33 @@
+{
+  "headline": "Segundo o CFM, TRF1 nega apelação da Abramepo e mantém regras da Resolução nº 2.336/2023 sobre divulgação de pós-graduação",
+  "what_happened": "Segundo o Conselho Federal de Medicina (CFM), a 7ª Turma do Tribunal Regional Federal da 1ª Região (TRF1) negou provimento, por unanimidade, à apelação da Associação Brasileira de Médicos com Expertise de Pós-Graduação (Abramepo) contra dispositivos da Resolução CFM nº 2.336/2023. De acordo com o CFM, a decisão mantém a obrigatoriedade da expressão \"NÃO ESPECIALISTA\" para médicos sem RQE que divulgam títulos de pós-graduação. O CFM informa também que segue vedada a publicidade, por esses profissionais, de atuação relacionada a sistemas orgânicos, órgãos ou doenças específicas. A informação vem do próprio CFM, que é parte no processo; não foram localizados acórdão, número do processo nem comunicado do TRF1.",
+  "why_it_matters": "Interpretação: a Resolução CFM nº 2.336/2023 já estava em vigor, então a decisão não cria prazo novo, mas reduz a margem para adiar a adequação da comunicação à espera de mudança na Justiça. Clínicas e consultórios com médicos sem RQE que citam pós-graduação em site, redes sociais, Google Perfil da Empresa, plataformas de agendamento ou materiais impressos podem revisar esses pontos agora, a custo baixo, conferindo o uso de \"NÃO ESPECIALISTA\" e a ausência de anúncio de atuação em órgão, sistema ou doença específica. Recomendação: fazer a revisão de conformidade, mas evitar mudanças estruturais de posicionamento até a publicação do acórdão, já que ainda cabe recurso a tribunais superiores. Com base nas evidências, a decisão trata da publicidade médica; dentistas, psicólogos e nutricionistas seguem normas de seus próprios conselhos.",
+  "summary": "Segundo o CFM, parte no processo, o TRF1 manteve as regras da Resolução nº 2.336/2023 sobre divulgação de pós-graduação por médicos sem RQE, mas o acórdão ainda não foi localizado e cabe recurso.",
+  "caveats": [
+    "Não foi encontrado acórdão, número de processo nem comunicado do TRF1 sobre este julgamento. A única fonte é o CFM, que é parte no processo.",
+    "A matéria do SanarMed cita o CFM como fonte e foi produzida com apoio de IA. Por isso é republicação, não confirmação independente.",
+    "O acesso direto ao portal do CFM foi bloqueado no ambiente de verificação. O conteúdo foi lido por ferramenta de leitura que limita citações literais, então os trechos são curtos.",
+    "A notícia não informa data do julgamento, relator nem se já houve trânsito em julgado. Ainda pode haver recurso a tribunais superiores.",
+    "Parcialmente confirmado: A 7ª Turma do TRF1 negou, por unanimidade, a apelação da Abramepo contra o CFM sobre dispositivos da Resolução CFM nº 2.336/2023.",
+    "Parcialmente confirmado: Médicos sem RQE que divulgam títulos de pós-graduação continuam obrigados a usar a expressão \"NÃO ESPECIALISTA\".",
+    "Parcialmente confirmado: Continua proibido que esses profissionais anunciem atuação em sistemas orgânicos, órgãos ou doenças específicas."
+  ],
+  "claim_sources": [
+    {
+      "claim": "Segundo o CFM, a 7ª Turma do TRF1 negou provimento, por unanimidade, à apelação da Abramepo contra dispositivos da Resolução CFM nº 2.336/2023.",
+      "url": "https://portal.cfm.org.br/noticias/justica-reafirma-legalidade-de-resolucao-do-cfm-sobre-divulgacao-de-pos-graduacao/"
+    },
+    {
+      "claim": "A 7ª Turma negou provimento à apelação da Associação Brasileira de Médicos com Expertise de Pós-Graduação (republicação baseada no CFM).",
+      "url": "https://sanarmed.com/noticias/trf1-confirma-regra-cfm-divulgacao-pos-graduacao/"
+    },
+    {
+      "claim": "A decisão mantém a obrigatoriedade da expressão \"NÃO ESPECIALISTA\" para médicos sem RQE que divulgam títulos de pós-graduação.",
+      "url": "https://portal.cfm.org.br/noticias/justica-reafirma-legalidade-de-resolucao-do-cfm-sobre-divulgacao-de-pos-graduacao/"
+    },
+    {
+      "claim": "Segue vedada a publicidade, por esses profissionais, de atuação relacionada a sistemas orgânicos, órgãos ou doenças específicas.",
+      "url": "https://portal.cfm.org.br/noticias/justica-reafirma-legalidade-de-resolucao-do-cfm-sobre-divulgacao-de-pos-graduacao/"
+    }
+  ]
+}

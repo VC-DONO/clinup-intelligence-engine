@@ -1,0 +1,39 @@
+{
+  "headline": "Receita Federal abre inscrição de pessoas físicas no CNPJ para IBS/CBS; CFP orienta psicólogos autônomos a avaliar a situação com o contador",
+  "what_happened": "Segundo o Conselho Federal de Psicologia (CFP), a partir de 30 de novembro de 2026 a Receita Federal disponibiliza o novo sistema de inscrição de pessoas físicas no CNPJ para fins de IBS e CBS; fonte secundária fala em previsão de liberação nessa data. De acordo com a Receita Federal, a obrigatoriedade de inscrição no CNPJ e de emissão de documentos fiscais pelas pessoas físicas abrangidas passa a produzir efeitos somente a partir de 1º de janeiro de 2027, salvo dispensas. O CFP esclarece que o chamado \"CNPJ técnico\" não representa a abertura de uma empresa nem transforma a pessoa física em pessoa jurídica. A inscrição não é automática para todo psicólogo autônomo: depende das condições de incidência de IBS/CBS, e o CFP recomenda que os profissionais busquem orientação contábil.",
+  "why_it_matters": "Para o profissional que atende como pessoa física, há um prazo concreto e curto, no fim do ano: vale levar ao contador ainda em dezembro a descrição da forma de atuação e pedir uma avaliação escrita sobre enquadramento ou dispensa, antes de se inscrever. Se houver obrigação, a inscrição e a rotina de emissão de documentos fiscais podem trazer custo e trabalho adicionais, que convém incluir no planejamento de 2027. Clínicas que trabalham com profissionais autônomos pessoa física podem mapear esses parceiros e alinhar com o próprio contador que informação pedir a partir de janeiro, sem afirmar que todos estão obrigados; as obrigações da clínica como tomadora do serviço não foram confirmadas pelas fontes. A inscrição em si não exige abrir empresa, e eventual mudança para pessoa jurídica deve ser avaliada à parte.",
+  "summary": "A Receita Federal passou a oferecer a inscrição de pessoas físicas no CNPJ para fins de IBS/CBS, com obrigatoriedade para os abrangidos a partir de 1º de janeiro de 2027, e o CFP orienta psicólogos autônomos a avaliar o enquadramento com o contador.",
+  "caveats": [
+    "Não foi aberta uma página da própria Receita Federal que confirme a disponibilização do sistema exatamente em 30/11/2026; essa data foi confirmada pelo CFP e por fonte secundária (Portal CPA/Portal Contábeis), que fala em previsão de liberação.",
+    "A página do CFP não cita número de norma; o Decreto nº 13.075/2026 aparece na notícia da Receita como base da prorrogação para 1º/01/2027. A fonte secundária cita também a LC nº 214/2025, a LC nº 238/2026 e os Atos Conjuntos RFB/CGIBS nº 6/2026 e nº 8/2026, que não foram conferidos nas fontes primárias.",
+    "O guia de perguntas e respostas da Receita (PDF) citado pelo CFP não foi verificado.",
+    "Quem fica obrigado depende das hipóteses de incidência e de dispensa de IBS/CBS; o alcance para cada profissional autônomo não foi detalhado nas fontes abertas. As fontes tratam explicitamente apenas de psicólogos.",
+    "As fontes verificadas não tratam das penalidades para quem não se inscrever ou não emitir documentos fiscais, nem das obrigações da clínica como tomadora de serviços de profissionais pessoa física."
+  ],
+  "claim_sources": [
+    {
+      "claim": "A partir de 30 de novembro de 2026, a Receita Federal disponibiliza o novo sistema de inscrição de pessoas físicas no CNPJ.",
+      "url": "https://site.cfp.org.br/cfp-orienta-psicologas-e-psicologos-sobre-a-nova-inscricao-para-pessoas-fisicas/"
+    },
+    {
+      "claim": "Fonte secundária fala em previsão de liberação do novo aplicativo de inscrição de pessoas físicas na segunda-feira, 30.",
+      "url": "https://netcpa.com.br/colunas/cnpj-tecnico-receita-federal-liberou-novo-cadastro-para-pessoas-fisicas/28732"
+    },
+    {
+      "claim": "A obrigatoriedade de inscrição no CNPJ e de emissão de documentos fiscais pelas pessoas físicas abrangidas passa a produzir efeitos somente a partir de 1º de janeiro de 2027.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/emissao-do-cnpj-e-de-documentos-fiscais-por-pessoas-fisicas-contribuintes-da-cbs-comecara-em-1o-de-janeiro-de-2027/"
+    },
+    {
+      "claim": "O CNPJ técnico não representa a abertura de uma empresa.",
+      "url": "https://site.cfp.org.br/cfp-orienta-psicologas-e-psicologos-sobre-a-nova-inscricao-para-pessoas-fisicas/"
+    },
+    {
+      "claim": "A inscrição não transforma a pessoa física em pessoa jurídica.",
+      "url": "https://netcpa.com.br/colunas/cnpj-tecnico-receita-federal-liberou-novo-cadastro-para-pessoas-fisicas/28732"
+    },
+    {
+      "claim": "O CFP recomenda que os profissionais busquem orientação contábil para avaliar sua situação.",
+      "url": "https://site.cfp.org.br/cfp-orienta-psicologas-e-psicologos-sobre-a-nova-inscricao-para-pessoas-fisicas/"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "headline": "Justiça Federal nega liminar do Cofen e Resolução CFM nº 2.464/2026 sobre PRP segue vigente",
+  "what_happened": "A Justiça Federal negou o pedido do Conselho Federal de Enfermagem (Cofen) para suspender dispositivos da Resolução CFM nº 2.464/2026, segundo nota do CFM publicada em 1º de dezembro de 2026. A decisão é da 3ª Vara Federal Cível da Seção Judiciária do Distrito Federal (primeira instância), embora o título da notícia do CFM a atribua ao TRF1. Com o indeferimento do pedido de tutela de urgência, a resolução permanece vigente. O texto oficial da norma define a indicação, a aplicação e o acompanhamento do PRP, nas condições nela previstas, como atos médicos.",
+  "why_it_matters": "Para clínicas em que profissionais não médicos indicam, aplicam ou acompanham procedimentos com PRP, o argumento de que a regra estaria suspensa deixa de estar disponível, o que pode expor médicos responsáveis técnicos e sócios a questionamentos no CRM (interpretação). A recomendação é fazer um inventário de quem conduz cada procedimento com PRP, comparar com o texto integral da resolução e consultar assessoria jurídica antes de manter fluxos com não médicos. Como a decisão é liminar, de primeira instância e sujeita a recurso, convém evitar investimentos irreversíveis baseados nela. Ao comunicar o tema à equipe ou a pacientes, a referência correta é decisão liminar de primeira instância, e não do TRF1.",
+  "summary": "Decisão liminar de primeira instância negou o pedido do Cofen e manteve vigente a Resolução CFM nº 2.464/2026, que define indicação, aplicação e acompanhamento do PRP, nas condições previstas, como atos médicos.",
+  "caveats": [
+    "Não foi localizado nem aberto o documento da decisão judicial (número do processo não informado no material acessado).",
+    "Não foi encontrada fonte independente do CFM; a Sanar e a Legismap apenas republicam a nota do CFM.",
+    "Não foi encontrada manifestação do Cofen sobre a decisão; trata-se de decisão liminar (tutela de urgência), sujeita a recurso, e o mérito da ação civil pública segue pendente.",
+    "Trechos literais obtidos por ferramenta de leitura com limite de caracteres; alguns excertos são fragmentos iniciais de frases.",
+    "Parcialmente confirmado: A decisão foi da 3ª Vara Federal Cível da Seção Judiciária do Distrito Federal (primeira instância), e não do TRF1 como diz o título.",
+    "O título da notícia do CFM atribui a decisão ao TRF1, mas o corpo do texto informa que a decisão é da 3ª Vara Federal Cível da SJDF (primeira instância). A instância correta, pelo corpo do texto, é a primeira instância.",
+    "Não foi verificado quais procedimentos, especialidades e finalidades estão nas 'condições previstas' na resolução, nem se e como ela afeta dentistas, biomédicos, farmacêuticos ou outras categorias com conselhos próprios."
+  ],
+  "claim_sources": [
+    {
+      "claim": "A Justiça Federal negou o pedido do Cofen para suspender dispositivos da Resolução CFM nº 2.464/2026.",
+      "url": "https://portal.cfm.org.br/noticias/justica-mantem-resolucao-do-cfm-que-restringe-a-medicos-a-realizacao-de-procedimentos-com-prp/"
+    },
+    {
+      "claim": "A decisão é da 3ª Vara Federal Cível da Seção Judiciária do Distrito Federal (primeira instância).",
+      "url": "https://portal.cfm.org.br/noticias/justica-mantem-resolucao-do-cfm-que-restringe-a-medicos-a-realizacao-de-procedimentos-com-prp/"
+    },
+    {
+      "claim": "Com o indeferimento do pedido de tutela de urgência do Cofen, a Resolução CFM nº 2.464/2026 permanece vigente.",
+      "url": "https://portal.cfm.org.br/noticias/justica-mantem-resolucao-do-cfm-que-restringe-a-medicos-a-realizacao-de-procedimentos-com-prp/"
+    },
+    {
+      "claim": "A resolução define a indicação, a aplicação e o acompanhamento do PRP, nas condições nela previstas, como atos médicos.",
+      "url": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2464_2026.pdf"
+    }
+  ]
+}

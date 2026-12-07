@@ -1,0 +1,61 @@
+{
+  "no_material_risk": false,
+  "risks": [
+    {
+      "risk": "Descumprimento da nova obrigação por profissional autônomo que esteja enquadrado e não se inscreva no CNPJ nem emita documentos fiscais a partir de 1º/01/2027.",
+      "supporting_fact": "A obrigatoriedade de inscrição no CNPJ e de emissão de documentos fiscais pelas pessoas físicas abrangidas começa em 1º de janeiro de 2027, salvo dispensas (Receita Federal; CFP).",
+      "mechanism": "O profissional que atende como pessoa física pode deixar de cumprir a obrigação por não saber que está abrangido, o que gera pendência fiscal perante a Receita. As fontes abertas não detalham as consequências do descumprimento.",
+      "conditions": "Só vale para o profissional que atua como pessoa física e se enquadra nas hipóteses de incidência de IBS/CBS sem ter direito a dispensa. As fontes dizem que a inscrição não é automática para todo psicólogo autônomo.",
+      "exposed_profiles": [
+        "Psicólogos autônomos que atendem como pessoa física",
+        "Outros profissionais de saúde que atendem como pessoa física, caso se enquadrem na incidência de IBS/CBS (não confirmado pelas fontes)"
+      ],
+      "severity": "medium",
+      "mitigation": "Avaliar com o contador, antes de 1º/01/2027, se a atividade se enquadra na incidência de IBS/CBS ou em alguma dispensa, como recomenda o CFP. Se houver obrigação, fazer a inscrição e preparar a emissão de documentos fiscais."
+    },
+    {
+      "risk": "Prazo curto para se adaptar, coincidindo com o fim do ano.",
+      "supporting_fact": "O sistema de inscrição foi disponibilizado em 30/11/2026 (CFP; fonte secundária fala em previsão de liberação nessa data) e a obrigatoriedade passa a produzir efeitos a partir de 1º/01/2027.",
+      "mechanism": "Há cerca de um mês entre a abertura do sistema e o início da obrigação. Nesse tempo é preciso entender o enquadramento, fazer a inscrição e ajustar a rotina de emissão de documentos fiscais, em um período de alta demanda para os escritórios de contabilidade.",
+      "conditions": "Vale para profissionais abrangidos que ainda não começaram a se preparar. Prorrogações ou orientações complementares podem mudar o cenário, mas não foram verificadas.",
+      "exposed_profiles": [
+        "Psicólogos autônomos pessoa física sem assessoria contábil regular",
+        "Consultórios individuais de profissionais que faturam como pessoa física"
+      ],
+      "severity": "medium",
+      "mitigation": "Antecipar a conversa com o contador ainda em dezembro e acompanhar os canais oficiais da Receita Federal e do conselho profissional para ver se surgem ajustes de prazo ou orientações."
+    },
+    {
+      "risk": "Custo e trabalho extra para emitir documentos fiscais em quem hoje atua sem essa rotina.",
+      "supporting_fact": "A obrigação inclui a emissão de documentos fiscais pelas pessoas físicas abrangidas a partir de 1º/01/2027.",
+      "mechanism": "Passar a emitir documentos fiscais pode exigir novos processos, ferramentas ou honorários contábeis, o que aumenta o custo operacional do consultório. As fontes não detalham o formato nem a forma de emissão.",
+      "conditions": "Só vale para quem estiver obrigado e ainda não emitir documentos fiscais compatíveis. O tamanho do impacto depende do volume de atendimentos e da estrutura atual.",
+      "exposed_profiles": [
+        "Psicólogos autônomos pessoa física",
+        "Profissionais de saúde autônomos de pequeno porte que se enquadrem na incidência de IBS/CBS"
+      ],
+      "severity": "low",
+      "mitigation": "Levantar com o contador o custo e a forma de emissão antes de 2027 e incluir isso no planejamento financeiro do consultório."
+    },
+    {
+      "risk": "Decisão equivocada por entender que o \"CNPJ técnico\" significa abrir empresa.",
+      "supporting_fact": "A inscrição como \"CNPJ técnico\" não representa abertura de empresa nem transforma a pessoa física em pessoa jurídica (CFP; Portal CPA/Portal Contábeis).",
+      "mechanism": "Por causa do nome, o profissional pode achar que precisa abrir uma pessoa jurídica ou mudar de regime tributário sem necessidade. O efeito contrário também pode acontecer: ignorar a inscrição por não querer \"virar empresa\".",
+      "conditions": "Acontece quando a decisão é tomada sem orientação técnica e com base em informação incompleta.",
+      "exposed_profiles": [
+        "Psicólogos autônomos pessoa física",
+        "Profissionais de saúde autônomos sem assessoria contábil"
+      ],
+      "severity": "low",
+      "mitigation": "Deixar claro na comunicação que a inscrição não muda a natureza de pessoa física e que qualquer mudança de regime ou abertura de PJ deve ser avaliada à parte, com o contador."
+    }
+  ],
+  "cannot_conclude": [
+    "Quais critérios exatos de incidência e de dispensa de IBS/CBS definem quem, entre os profissionais de saúde autônomos, está obrigado. As fontes abertas não detalham isso.",
+    "Quais penalidades ou consequências se aplicam a quem não se inscrever ou não emitir documentos fiscais. Nenhuma fonte verificada trata disso.",
+    "Se a inscrição voluntária de quem não está obrigado cria obrigações acessórias adicionais.",
+    "A data de disponibilização do sistema (30/11/2026) não foi confirmada em página da própria Receita Federal. A fonte secundária fala em previsão de liberação.",
+    "As normas citadas pela fonte secundária (LC nº 214/2025, LC nº 238/2026, Atos Conjuntos RFB/CGIBS nº 6/2026 e nº 8/2026) não foram conferidas nas fontes primárias.",
+    "Qual o efeito sobre a carga tributária efetiva dos profissionais abrangidos. Não há dados nas fontes."
+  ]
+}

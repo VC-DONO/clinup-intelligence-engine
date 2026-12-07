@@ -1,0 +1,63 @@
+{
+  "category": "Regulação",
+  "management_areas": [
+    "Conformidade regulatória e ético-profissional",
+    "Protocolos assistenciais e escalas de equipe",
+    "Documentação clínica (prontuário e termo de consentimento)",
+    "Comunicação interna e com pacientes",
+    "Planejamento de investimentos em serviços com PRP"
+  ],
+  "audience_profiles": [
+    "Clínica multiprofissional",
+    "Clínica médica",
+    "Clínica com equipe",
+    "Clínica em expansão",
+    "Rede/grupo"
+  ],
+  "specialties": [
+    "Serviços que oferecem procedimentos com PRP (plasma rico em plaquetas), nas condições previstas na Resolução CFM nº 2.464/2026; as especialidades abrangidas não foram verificadas"
+  ],
+  "regions": [
+    "Brasil"
+  ],
+  "decision": "prepare",
+  "justification": "Fato: a Justiça Federal (3ª Vara Federal Cível da SJDF, primeira instância) indeferiu a tutela de urgência pedida pelo Cofen, e a Resolução CFM nº 2.464/2026, que define a indicação, a aplicação e o acompanhamento do PRP nas condições nela previstas como atos médicos, permanece vigente em todo o país (fonte primária: CFM, 2026-12-01; texto oficial da resolução). Interpretação: não há prazo novo nem mudança de regra — a norma já vigorava desde julho de 2026 —, mas o argumento de que ela estaria suspensa deixa de estar disponível, o que torna concreto o risco ético-profissional para clínicas em que não médicos indicam, aplicam ou acompanham PRP. Por isso a decisão é preparar: revisar a conformidade dos fluxos com PRP agora, sem investimentos irreversíveis, porque a decisão é liminar, de primeira instância, sujeita a recurso, e o mérito segue pendente. Atenção: o título da notícia do CFM atribui a decisão ao TRF1, mas o corpo do texto indica primeira instância.",
+  "actions": [
+    "Imediato: verificar se a clínica oferece procedimentos com PRP e, se sim, listar quem hoje indica, aplica e acompanha cada um (médico, enfermeiro ou outro profissional).",
+    "Imediato: ao comunicar o tema à equipe ou a pacientes, referir-se a 'decisão liminar de primeira instância da 3ª Vara Federal Cível da SJDF, sujeita a recurso', e não a decisão do TRF1.",
+    "7 dias: ler o texto integral da Resolução CFM nº 2.464/2026 e comparar as 'condições previstas' com o inventário interno de procedimentos.",
+    "7 dias: consultar assessoria jurídica e, se necessário, o CRM regional (e o conselho profissional dos demais membros da equipe) sobre os fluxos em que não médicos participam do PRP.",
+    "30 dias: ajustar escalas, protocolos, termo de consentimento e registro em prontuário para que indicação, aplicação e acompanhamento do PRP abrangidos pela norma fiquem a cargo de médico.",
+    "30 dias: suspender ou adiar investimentos irreversíveis em serviços com PRP (equipamentos, contratações, campanhas) que dependam de leitura definitiva do cenário judicial.",
+    "Contínuo: acompanhar a ação civil pública do Cofen, eventual recurso e a decisão de mérito, revisando os protocolos a cada desdobramento."
+  ],
+  "indicators": [
+    "Percentual de procedimentos com PRP com indicação, aplicação e acompanhamento registrados por médico em prontuário (fórmula: procedimentos com PRP conduzidos e registrados por médico ÷ total de procedimentos com PRP no período × 100).",
+    "Número de procedimentos com PRP ainda executados ou indicados por não médicos após a revisão de protocolo (meta: zero nas condições abrangidas pela resolução).",
+    "Existência de parecer jurídico ou orientação do CRM arquivada sobre os fluxos de PRP da clínica (sim/não).",
+    "Registro de novos desdobramentos judiciais (recurso, decisão de mérito) e data da última revisão do protocolo."
+  ],
+  "data_needed": [
+    "Texto integral da Resolução CFM nº 2.464/2026, para saber quais procedimentos, indicações e finalidades estão nas 'condições previstas'.",
+    "Número do processo e teor da decisão judicial, que não foram acessados.",
+    "Informação sobre eventual recurso ou manifestação do Cofen.",
+    "Inventário interno: volume de procedimentos com PRP, profissionais envolvidos e participação do PRP na receita da clínica.",
+    "Orientação dos conselhos de outras categorias (enfermagem, odontologia, biomedicina, farmácia) sobre sua atuação com PRP."
+  ],
+  "assumptions": [
+    "Hipótese: a clínica tem médico vinculado (responsável técnico ou sócio) sujeito à jurisdição do CRM; uma resolução do CFM vincula diretamente médicos.",
+    "Hipótese: os procedimentos com PRP oferecidos pela clínica se enquadram nas 'condições previstas' na resolução; isso não foi verificado.",
+    "Hipótese: a decisão liminar permanece até eventual recurso ou julgamento de mérito; prazo e probabilidade de reversão não foram verificados.",
+    "Não se presume efeito sobre cirurgiões-dentistas, biomédicos, farmacêuticos ou outras categorias com conselhos próprios.",
+    "Não há dado financeiro verificado; qualquer estimativa de impacto deve usar a fórmula: receita mensal com PRP afetada = número de procedimentos com PRP hoje conduzidos por não médicos × ticket médio do procedimento (exemplo hipotético, sem base em dados reais)."
+  ],
+  "uncertainty": "medium",
+  "scores": {
+    "management_impact": 3,
+    "urgency": 2,
+    "audience_relevance": 2,
+    "evidence_strength": 3,
+    "practical_utility": 4,
+    "strategic_novelty": 2
+  }
+}

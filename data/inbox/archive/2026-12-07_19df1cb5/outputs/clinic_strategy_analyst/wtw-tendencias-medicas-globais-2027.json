@@ -1,0 +1,69 @@
+{
+  "category": "Finanças",
+  "management_areas": [
+    "Planejamento financeiro e orçamento 2027",
+    "Relacionamento com operadoras e convênios",
+    "Precificação do atendimento particular",
+    "Benefícios e custo de pessoal",
+    "Comunicação com pacientes"
+  ],
+  "audience_profiles": [
+    "Consultório pequeno",
+    "Clínica com equipe",
+    "Clínica em expansão",
+    "Rede/grupo",
+    "Clínica médica",
+    "Clínica odontológica",
+    "Clínica multiprofissional"
+  ],
+  "specialties": [
+    "Todas as especialidades, com maior exposição para quem atende por convênio"
+  ],
+  "regions": [
+    "Brasil"
+  ],
+  "decision": "prepare",
+  "justification": "Fato: a pesquisa Tendências Médicas Globais 2027 da WTW, com 393 seguradoras de saúde em 92 países, projeta tendência de custo médico de 10,8% no Brasil em 2027, ante 10% projetados para 2026, e de 10,2% no mundo; novas tecnologias médicas e avanços farmacêuticos estão entre os principais vetores. Ressalva: os números do Brasil foram conferidos em PDF do relatório hospedado fora do domínio da WTW, e o indicador mede a expectativa de custo das seguradoras (VCMH bruto), não é índice oficial de inflação nem reajuste da ANS. Interpretação: o dado não cria obrigação nem prazo para a clínica, por isso não cabe act_now. Hipótese: a expectativa de alta de custo tende a endurecer a postura das operadoras com prestadores (repasse, autorização, glosa) e a pressionar o reajuste de planos coletivos que a clínica oferece à equipe, mas a pesquisa não mostra quais medidas as operadoras vão tomar. Recomendação: preparar o orçamento e as renegociações de 2027 com base nos custos próprios da clínica, usando a projeção apenas como contexto.",
+  "actions": [
+    "Imediato: ao citar o dado internamente ou para pacientes, apresentá-lo como projeção de tendência de custo médico de seguradoras em pesquisa da WTW, nunca como inflação oficial ou reajuste dos planos.",
+    "7 dias: calcular a dependência de cada operadora (receita da operadora dividida pela receita total da clínica) e listar as datas de aniversário e as cláusulas de reajuste de cada contrato para 2027.",
+    "7 dias: se a clínica oferece plano de saúde à equipe, identificar a data de renovação e pedir à corretora o histórico de sinistralidade e a memória de cálculo do último reajuste.",
+    "30 dias: levantar a variação real dos principais custos da clínica em 2026 (insumos, materiais, equipamentos, aluguel, folha) e compará-la com a variação dos valores pagos por operadora e com a tabela particular.",
+    "30 dias: montar o orçamento de 2027 com cenários para o benefício de saúde da equipe. Fórmula: custo anual previsto = custo mensal atual por vida × número de vidas × 12 × (1 + reajuste estimado). Exemplo hipotético: R$ 500 × 10 vidas × 12 × (1 + 0,12) = R$ 67.200; o percentual deve vir da cotação real, não da pesquisa.",
+    "30 dias: passar a acompanhar mensalmente o índice de glosa e o prazo médio de recebimento por operadora e reforçar a documentação clínica e de autorização prévia para reduzir glosas evitáveis.",
+    "Antes das renegociações: preparar a argumentação com os custos próprios documentados; usar a projeção da WTW só como contexto de mercado, não como base contratual."
+  ],
+  "indicators": [
+    "Participação de cada operadora na receita total (%)",
+    "Índice de glosa por operadora (valor glosado / valor faturado)",
+    "Prazo médio de recebimento por operadora (dias)",
+    "Variação do valor recebido por consulta ou procedimento em 2027, por operadora e no particular, versus variação dos custos próprios",
+    "Reajuste efetivo aplicado ao plano de saúde da equipe versus valor orçado",
+    "Custo per capita do benefício de saúde da equipe",
+    "Volume de pedidos de autorização prévia negados ou pendentes por operadora"
+  ],
+  "data_needed": [
+    "Receita por operadora e por atendimento particular em 2026",
+    "Variação dos custos próprios da clínica em 2026 por categoria",
+    "Cláusulas de reajuste e datas de aniversário dos contratos com operadoras",
+    "Contrato, data de renovação e sinistralidade do plano de saúde da equipe",
+    "Percentual de reajuste da ANS para planos individuais de 2027, quando divulgado (não consta do dossiê)",
+    "Versão em português do relatório da WTW no domínio oficial, para confirmar os números do Brasil"
+  ],
+  "assumptions": [
+    "A projeção da WTW reflete a expectativa das seguradoras e não indica quanto será repassado a prestadores ou contratantes.",
+    "Hipótese: operadoras que projetam alta de custo tendem a reforçar medidas de contenção (negociação de repasse, autorização prévia, auditoria de contas); não verificado no dossiê.",
+    "Hipótese: a tendência de custo médico é um dos fatores do reajuste de planos coletivos empresariais, cujo percentual efetivo depende de cada contrato.",
+    "Clínicas exclusivamente particulares estão pouco expostas ao mecanismo de pressão das operadoras.",
+    "A divergência sobre o dado de 2025 (10,04% no release e 10,4 na tabela do relatório) não afeta a decisão, pois o dado não foi usado."
+  ],
+  "uncertainty": "medium",
+  "scores": {
+    "management_impact": 3,
+    "urgency": 2,
+    "audience_relevance": 3,
+    "evidence_strength": 3,
+    "practical_utility": 3,
+    "strategic_novelty": 2
+  }
+}

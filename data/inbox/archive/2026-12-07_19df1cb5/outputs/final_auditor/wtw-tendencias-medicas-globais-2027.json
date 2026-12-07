@@ -1,0 +1,15 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [
+    "\"Novas tecnologias médicas e avanços farmacêuticos estão entre os principais vetores da alta\": nenhum trecho literal dos registros de evidência traz essa afirmação. Ela aparece apenas no título/URL das matérias de Revista Cobertura e Prensa Mercosur (mesmo release), e o claim_sources aponta a Revista Cobertura, cujo trecho registrado trata só do número do Brasil. Afirmação de materialidade média e qualitativa, que não muda a decisão do leitor.",
+    "\"o número do Brasil consta do relatório da WTW em versão em espanhol\": o trecho registrado do PDF hospedado pela ConsultorSalud traz apenas a tendência mundial (10.2% para 2027), não os valores do Brasil. A conferência dos 10,0%/10,8% no PDF está documentada só nas ressalvas do verificador; o número do Brasil em si está sustentado pelo trecho da Revista Cobertura."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [
+    "Registrar um trecho literal que sustente a afirmação sobre novas tecnologias médicas e avanços farmacêuticos como vetores da alta (do release ou da página/relatório da WTW) ou atribuí-la explicitamente ao release de divulgação.",
+    "Opcional: registrar como evidência o trecho do PDF da WTW com os valores do Brasil (Figura 6), para que a frase sobre a versão em espanhol do relatório fique sustentada por trecho literal e não só pela ressalva."
+  ],
+  "justification": "Os números do texto final batem com os trechos de evidência: 10,8% no Brasil em 2027 e 10% em 2026 (Revista Cobertura), 10,2% global em 2027 (página da WTW e PDF), 393 seguradoras em 92 países (Prensa Mercosur). O texto não cita datas de publicação, e o valor divergente de 2025 foi corretamente deixado de fora. Todas as ressalvas obrigatórias aparecem nos caveats, incluindo a dependência de PDF de terceiro, a ausência do número do Brasil na página global, a não independência das duas matérias e o fato de não ser índice oficial nem reajuste da ANS, e o texto também usa a formulação correta 'tendência de custo médico'. O why_it_matters separa interpretação, hipótese e recomendação, e o tom não é sensacionalista. Os problemas encontrados são menores: a afirmação qualitativa sobre os vetores da alta não tem trecho literal, e a referência ao PDF para o número do Brasil não tem trecho próprio. Por isso o resultado é pass_with_warnings, e não fail."
+}

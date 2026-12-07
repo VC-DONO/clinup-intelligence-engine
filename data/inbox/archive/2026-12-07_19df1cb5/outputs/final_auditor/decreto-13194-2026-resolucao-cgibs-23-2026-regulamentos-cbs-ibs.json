@@ -1,0 +1,15 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [
+    "A expressão \"regime específico\" (no headline, em what_happened, em why_it_matters e no claim_source do CGIBS) não aparece nos registros de evidência: o trecho do CGIBS diz apenas \"o prazo para opção pelas cooperativas se encerra em 15 de dezembro de 2026\", sem dizer qual é o objeto da opção.",
+    "Em why_it_matters, \"substituir notas emitidas com erro\": o trecho do Planalto fala em \"hipóteses de substituição do documento fiscal, após o fornecimento\", sem mencionar erro na emissão."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [
+    "Trocar \"optar pelo regime específico\" por formulação fiel ao trecho, como \"prazo para a opção pelas cooperativas se encerra em 15/12/2026\", ou acrescentar ressalva de que o objeto da opção não está detalhado no trecho de evidência.",
+    "Em why_it_matters, trocar \"substituir notas emitidas com erro\" por \"substituir o documento fiscal após o fornecimento, em hipóteses a serem previstas em ato conjunto RFB/CGIBS\"."
+  ],
+  "justification": "As datas (2/12/2026 para o Decreto nº 13.194 e 15/12/2026 para o prazo das cooperativas) e os números de normas (Decreto nº 12.955/2026, Resolução CGIBS nº 23/2026) conferem com os registros de evidência. As três ressalvas obrigatórias estão no texto final, e o texto acrescenta uma quarta ressalva coerente com elas. Não há linguagem sensacionalista, e as recomendações aparecem separadas dos fatos. Há dois detalhes sem respaldo literal na evidência (o \"regime específico\" das cooperativas e a menção a \"erro\" na substituição de documentos). Eles são de menor gravidade e não mudam a decisão do leitor, que é confirmar o prazo com a cooperativa e consultar contador e fornecedor do emissor. Por isso o resultado é pass_with_warnings, com correções de redação recomendadas."
+}

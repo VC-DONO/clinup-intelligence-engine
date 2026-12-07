@@ -1,0 +1,56 @@
+{
+  "candidates": [
+    {
+      "title": "Albert Einstein atacado de novo?",
+      "url": "https://www.baguete.com.br/noticias/albert-einstein-atacado-de-novo",
+      "publisher": "Baguete Diário",
+      "publisher_type": "trade_press",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-12-03T10:21:00-03:00",
+      "updated_at_claimed": null,
+      "summary": "O grupo cibercriminoso WhiteArmor publicou na dark web que teria 164 GB de dados do Hospital Israelita Albert Einstein (São Paulo), incluindo cerca de 225 mil prontuários com CPF, além de dados de funcionários e financeiros. Segundo a matéria, o grupo afirma que os dados não estavam protegidos por criptografia e que o objetivo é extorsão; o hospital apura o caso e não confirmou a autenticidade. A reportagem lembra que o hospital já havia confirmado um incidente cibernético em outubro, investigado pela Polícia Federal. A alegação foi revelada pelo TecMundo, que analisou amostras de arquivos; a SpaceMoney (02/12/2026, https://www.spacemoney.com.br/tecnologia/einstein-possivel-vazamento-dados) e outros sites repercutiram. Fato: há alegação pública do grupo e apuração em curso; não há confirmação do vazamento.",
+      "topic_categories": ["cibersegurança", "vazamento de dados", "LGPD", "prontuário"],
+      "relevance_rationale": "Mostra que dados de prontuário sem criptografia são alvo de extorsão mesmo em instituições de grande porte. Para clínicas e consultórios, reforça a necessidade de criptografia de dados em repouso, controle de acesso, plano de resposta a incidentes e comunicação à ANPD e aos titulares (LGPD, Resolução CD/ANPD nº 15/2024), além de alerta a pacientes contra golpes com dados vazados.",
+      "republication_of_url": null
+    },
+    {
+      "title": "Patient phone numbers exposed in major Danish healthcare data breach",
+      "url": "https://cphpost.dk/2026-12-05/news/round-up/patient-phone-numbers-exposed-in-major-danish-healthcare-data-breach/",
+      "publisher": "The Copenhagen Post (com Ritzau)",
+      "publisher_type": "news_outlet",
+      "language": "en",
+      "region": "European Union",
+      "published_at_claimed": "2026-12-05",
+      "updated_at_claimed": null,
+      "summary": "Um ciberataque à OnlineCity.io, fornecedora de envio automatizado de SMS usada por empresas e órgãos públicos, expôs os telefones de mais de 129 mil pacientes das regiões Capital e Zelândia, na Dinamarca; a Região Central também foi afetada e a Dinamarca do Sul relatou cerca de 200 pessoas atingidas. Em alguns casos, nomes e trechos de lembretes de consulta foram acessados, e para oito pacientes havia informação de saúde nas mensagens. O acesso indevido ocorreu de 22 de outubro a 22 de novembro de 2026; as regiões notificaram a autoridade de proteção de dados (Datatilsynet) e orientaram pacientes a desconfiar de mensagens e ligações inesperadas.",
+      "topic_categories": ["cibersegurança", "vazamento de dados", "fornecedores terceirizados", "lembretes de consulta"],
+      "relevance_rationale": "Clínicas brasileiras usam amplamente fornecedores de SMS/WhatsApp para confirmação e lembrete de consultas. O caso mostra o risco de terceiros (operadores, na LGPD): o conteúdo dos lembretes pode expor dados de saúde. Mecanismo direto: revisar contratos com operadores, minimizar dados nas mensagens (sem diagnóstico/procedimento) e exigir notificação de incidentes pelo fornecedor.",
+      "republication_of_url": null
+    },
+    {
+      "title": "The FDA's approach to regulating generative AI in radiology remains an 'open question'",
+      "url": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/",
+      "publisher": "STAT News",
+      "publisher_type": "news_outlet",
+      "language": "en",
+      "region": "United States",
+      "published_at_claimed": "2026-12-01",
+      "updated_at_claimed": null,
+      "summary": "No congresso anual da RSNA, em Chicago, representantes da FDA discutiram a regulação de dispositivos médicos com IA. Segundo a reportagem, a radiologia concentra 76% dos 1.614 produtos de IA autorizados pela FDA, a maioria de risco moderado pela via 510(k), mas a chegada da IA generativa está mudando esse paradigma e a abordagem regulatória ainda é incerta. Texto completo restrito a assinantes (STAT+); apenas a abertura foi lida.",
+      "topic_categories": ["regulação de IA", "dispositivos médicos", "diagnóstico por imagem"],
+      "relevance_rationale": "Clínicas de imagem e consultórios que contratam softwares de IA (laudo, triagem, geração de relatórios) dependem do enquadramento regulatório do fornecedor. A indefinição da FDA sobre IA generativa sinaliza que produtos importados podem não ter registro específico para funções generativas; no Brasil, convém exigir do fornecedor a situação na Anvisa e observar a Resolução CFM nº 2.454/2026. Impacto indireto; prioridade menor.",
+      "republication_of_url": null
+    }
+  ],
+  "coverage_gaps": [
+    "Não foram encontradas publicações dentro da janela da ANPD, CFM, Futuro da Saúde ou Saúde Business sobre IA em clínicas; as páginas de listagem consultadas (Healthcare IT News, Fierce Healthcare, Medicina S/A) estavam em cópias desatualizadas e não permitiram conferir itens recentes.",
+    "Regulação de IA no Brasil: não foi localizada notícia datada na janela sobre andamento do PL 2338/2023 (marco legal da IA) na Câmara.",
+    "CFN: matéria de 30/11/2026 (Revista Fanzini) repercute a Resolução CFN nº 856/2026, de 25/04/2026, sobre IA no código de ética do nutricionista; descartada por não trazer fato novo verificável (entrada em vigor indicada para 23/01/2027 sem fonte primária conferida).",
+    "Telessaúde/telemedicina: nenhuma norma ou anúncio oficial novo encontrado na janela.",
+    "Softwares de gestão de clínicas e IA de agendamento/atendimento (WhatsApp, secretária virtual): apenas conteúdo promocional ou sem data; matéria patrocinada da TI Inside (03/12/2026, HiDoctor) descartada por ser conteúdo de marca sem fato novo.",
+    "Reportagens da STAT de 02 e 03/12/2026 sobre uso de IA generativa em hospitais e 'codemaxxing' (inflação de codificação por IA) estão atrás de paywall; não foi possível verificar dados.",
+    "Reportagem da CNBC de 06/12/2026 sobre ciberataques a farmacêuticas e clínicas de fertilização in vitro não pôde ser aberta.",
+    "América Latina e Reino Unido: nenhum item específico encontrado na janela."
+  ]
+}

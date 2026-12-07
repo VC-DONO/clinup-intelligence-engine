@@ -1,0 +1,109 @@
+{
+  "run_id": "19df1cb5-953b-4f28-bd13-b515aed82e3b",
+  "request": {
+    "command": "REFRESH",
+    "filters": {
+      "topics": [],
+      "specialties": [],
+      "regions": [],
+      "languages": []
+    },
+    "report_mode": "standard",
+    "max_main_news": 10,
+    "compare_history": true
+  },
+  "state": "completed_with_warnings",
+  "transitions": [
+    {
+      "from": "created",
+      "to": "planning",
+      "at": "2026-12-07T12:14:11.304Z"
+    },
+    {
+      "from": "planning",
+      "to": "searching",
+      "at": "2026-12-07T12:14:11.324Z"
+    },
+    {
+      "from": "searching",
+      "to": "normalizing",
+      "at": "2026-12-07T12:14:11.396Z"
+    },
+    {
+      "from": "normalizing",
+      "to": "deduplicating",
+      "at": "2026-12-07T12:14:11.402Z"
+    },
+    {
+      "from": "deduplicating",
+      "to": "date_filtering",
+      "at": "2026-12-07T12:14:11.413Z"
+    },
+    {
+      "from": "date_filtering",
+      "to": "fact_checking",
+      "at": "2026-12-07T12:14:11.427Z"
+    },
+    {
+      "from": "fact_checking",
+      "to": "analyzing",
+      "at": "2026-12-07T12:14:26.024Z"
+    },
+    {
+      "from": "analyzing",
+      "to": "challenging",
+      "at": "2026-12-07T12:14:26.093Z"
+    },
+    {
+      "from": "challenging",
+      "to": "editorial_review",
+      "at": "2026-12-07T12:14:26.142Z"
+    },
+    {
+      "from": "editorial_review",
+      "to": "assembling_report",
+      "at": "2026-12-07T12:14:26.186Z"
+    },
+    {
+      "from": "assembling_report",
+      "to": "completed_with_warnings",
+      "at": "2026-12-07T12:14:26.296Z"
+    }
+  ],
+  "gates_missing": [],
+  "warnings": [
+    "Agente risk_analyst falhou em \"decreto-13194-2026-resolucao-cgibs-23-2026-regulamentos-cbs-ibs\": Entrada de outputs/risk_analyst/decreto-13194-2026-resolucao-cgibs-23-2026-regulamentos-cbs-ibs.json mudou após a checagem de fontes; resposta descartada",
+    "Agente opportunity_analyst falhou em \"decreto-13194-2026-resolucao-cgibs-23-2026-regulamentos-cbs-ibs\": Entrada de outputs/opportunity_analyst/decreto-13194-2026-resolucao-cgibs-23-2026-regulamentos-cbs-ibs.json mudou após a checagem de fontes; resposta descartada",
+    "Agente competitive_intelligence_analyst falhou em \"semana\": Entrada de outputs/competitive_intelligence_analyst/semana.json mudou após a checagem de fontes; resposta descartada",
+    "Agente weak_signal_analyst falhou em \"semana\": Entrada de outputs/weak_signal_analyst/semana.json mudou após a checagem de fontes; resposta descartada",
+    "Agente summary falhou em \"resumo\": Entrada de outputs/summary/resumo.json mudou após a checagem de fontes; resposta descartada"
+  ],
+  "metrics": {
+    "duration_ms_by_stage": {
+      "created": 2,
+      "planning": 20,
+      "searching": 72,
+      "normalizing": 6,
+      "deduplicating": 11,
+      "date_filtering": 14,
+      "fact_checking": 14597,
+      "analyzing": 69,
+      "challenging": 49,
+      "editorial_review": 44
+    },
+    "queries": 0,
+    "candidates": 23,
+    "verified": 23,
+    "pct_candidates_with_verifiable_date": 91,
+    "vetoes": 24,
+    "incomplete": 1,
+    "published": 5,
+    "agent_calls": 76,
+    "agent_failures": 5,
+    "cost_usd": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+  }
+}

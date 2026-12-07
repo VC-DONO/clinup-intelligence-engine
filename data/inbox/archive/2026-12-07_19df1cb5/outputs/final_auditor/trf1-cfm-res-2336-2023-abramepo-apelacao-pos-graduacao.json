@@ -1,0 +1,24 @@
+{
+  "result": "fail",
+  "unsupported_claims": [
+    "Número da norma: \"Resolução CFM nº 2.336/2023\" aparece no título, no texto e nas fontes por afirmação, mas nenhum trecho de evidência cita o número ou o ano da resolução. A URL do CFM menciona apenas \"resolucao-do-cfm-sobre-divulgacao-de-pos-graduacao\".",
+    "Conteúdo da expressão obrigatória: o trecho verificado termina em \"A decisão mantém a obrigatoriedade da expressão\" e não contém \"NÃO ESPECIALISTA\". O texto final e uma das fontes por afirmação citam essa expressão entre aspas como se fosse confirmada.",
+    "Público atingido: \"médicos sem RQE que divulgam títulos de pós-graduação\" não aparece em nenhum trecho. As evidências falam só em \"esses profissionais\", sem antecedente verificável.",
+    "Tribunal: nenhum trecho literal cita \"TRF1\" ou \"Tribunal Regional Federal da 1ª Região\". Os trechos dizem apenas \"7ª Turma\". O TRF1 só aparece no slug da URL do SanarMed, que é republicação baseada no CFM.",
+    "Sigla \"Abramepo\": não aparece em nenhum trecho. As evidências citam \"Associação Brasileira de Médicos\" (CFM) e \"Associação Brasileira de Médicos com Expertise de Pós-Graduação\" (SanarMed).",
+    "Afirmação menor em why_it_matters: \"dentistas, psicólogos e nutricionistas seguem normas de seus próprios conselhos\" é apresentada como \"com base nas evidências\", mas nenhum registro de evidência trata disso."
+  ],
+  "mismatched_dates_or_numbers": [
+    "O número \"2.336/2023\" não pode ser conferido com os registros de evidência, porque nenhum trecho contém número ou ano da resolução."
+  ],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [
+    "Obter trecho literal do comunicado do CFM (ou de fonte independente) que contenha o número da resolução e a expressão \"NÃO ESPECIALISTA\". Sem isso, retirar o número da norma do título e do texto e não citar entre aspas a expressão obrigatória.",
+    "Obter trecho literal que identifique o tribunal como TRF1 e o público como médicos sem RQE. Se não houver, dizer \"7ª Turma de tribunal federal, segundo o CFM\" e descrever o público como \"esses profissionais\", conforme o comunicado.",
+    "Trocar \"Abramepo\" pelo nome que consta nos trechos (\"Associação Brasileira de Médicos com Expertise de Pós-Graduação\") ou obter evidência da sigla.",
+    "Em why_it_matters, marcar como contexto geral, não \"com base nas evidências\", a frase sobre dentistas, psicólogos e nutricionistas seguirem normas de seus próprios conselhos, ou retirá-la.",
+    "Ajustar a fonte por afirmação que cita \"NÃO ESPECIALISTA\" para refletir só o que o trecho comprova."
+  ],
+  "justification": "As ressalvas obrigatórias estão todas presentes, a atribuição ao CFM é constante e não há linguagem sensacionalista. Interpretação, hipótese e recomendação estão rotuladas. Mas os registros de evidência sustentam literalmente só três pontos: que a 7ª Turma negou, por unanimidade, a apelação de uma associação de médicos; que a decisão mantém a obrigatoriedade de \"uma expressão\"; e que se mantém a vedação à publicidade de atuação relacionada a sistemas orgânicos. Elementos materiais do texto não têm trecho de evidência: o número da Resolução CFM nº 2.336/2023 (que está no título), o conteúdo \"NÃO ESPECIALISTA\" da expressão, o recorte \"médicos sem RQE\" e a identificação do TRF1. Esses elementos definem a regra que o leitor aplicaria na revisão recomendada. O verificador também só os classificou como parcialmente confirmados. Pela regra do auditor, uma afirmação factual material sem evidência leva a fail."
+}

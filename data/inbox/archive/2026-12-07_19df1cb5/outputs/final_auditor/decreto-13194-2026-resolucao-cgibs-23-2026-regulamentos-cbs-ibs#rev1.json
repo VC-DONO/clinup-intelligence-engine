@@ -1,0 +1,15 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [
+    "A qualificação 'pelo regime específico' (headline, what_happened, why_it_matters e claim_sources) não consta do registro de evidência: o trecho do CGIBS diz apenas 'o prazo para opção pelas cooperativas se encerra em 15 de dezembro de 2026', sem dizer pelo que é a opção.",
+    "A caracterização 'notas emitidas com erro' (why_it_matters) não consta do trecho do Planalto, que fala apenas em 'hipóteses de substituição do documento fiscal, após o fornecimento'."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [
+    "Trocar 'prazo de opção das cooperativas pelo regime específico' por formulação fiel ao trecho, por exemplo 'prazo para a opção das cooperativas termina em 15 de dezembro de 2026, segundo o CGIBS', no headline, em what_happened, em why_it_matters e na claim_source correspondente; ou incluir evidência literal que identifique o objeto da opção.",
+    "Em why_it_matters, trocar 'substituir notas emitidas com erro' por 'substituição do documento fiscal após o fornecimento', como no texto do decreto."
+  ],
+  "justification": "Números e datas conferem com os registros (Decreto nº 13.194 de 2 de dezembro de 2026, Decreto nº 12.955/2026, Resolução CGIBS nº 23/2026, prazo de 15 de dezembro de 2026). As três ressalvas obrigatórias aparecem em caveats, e a vigência não confirmada é dita também em what_happened. As recomendações de why_it_matters vêm marcadas como orientação, e o texto evita afirmar impacto sobre a saúde. Não há linguagem sensacionalista. Dois detalhes vão além dos trechos: o objeto da opção das cooperativas ('regime específico') e o motivo da substituição de documentos ('com erro'). São detalhes, não os fatos centrais (prazo e existência da regra), que continuam sustentados. Por isso o resultado é pass_with_warnings, com correções recomendadas."
+}

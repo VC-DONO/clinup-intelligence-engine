@@ -1,0 +1,62 @@
+{
+  "category": "Regulação",
+  "management_areas": [
+    "Marketing e publicidade médica",
+    "Conformidade ético-profissional",
+    "Gestão do corpo clínico",
+    "Jurídico"
+  ],
+  "audience_profiles": [
+    "Clínica médica",
+    "Clínica com equipe",
+    "Clínica multiprofissional",
+    "Profissional autônomo",
+    "Consultório pequeno",
+    "Rede/grupo"
+  ],
+  "specialties": [
+    "Medicina (médicos sem RQE que divulgam pós-graduação)",
+    "Medicina estética e emagrecimento"
+  ],
+  "regions": [
+    "Brasil"
+  ],
+  "decision": "prepare",
+  "justification": "Fato: segundo o CFM (fonte primária, mas parte no processo), a 7ª Turma do TRF1 negou por unanimidade a apelação da Abramepo e manteve a obrigatoriedade da expressão \"NÃO ESPECIALISTA\" para médicos sem RQE que divulgam pós-graduação e a vedação de anunciar atuação em sistemas orgânicos, órgãos ou doenças específicas. Interpretação: a Resolução CFM nº 2.336/2023 já estava em vigor, então a decisão não cria prazo novo, mas reduz a margem para adiar a adequação à espera de mudança judicial. Não há acórdão, número de processo, data do julgamento nem informação sobre trânsito em julgado, e ainda cabe recurso; por isso a recomendação é preparar e executar a revisão de conformidade da comunicação (custo baixo, norma vigente), evitando mudanças estruturais de posicionamento até a publicação do acórdão. Não se aplica, com base no dossiê, a dentistas, psicólogos e nutricionistas, que têm conselhos e normas próprias.",
+  "actions": [
+    "Imediato: identificar quais médicos do corpo clínico não têm RQE e divulgam títulos de pós-graduação em algum canal.",
+    "7 dias: levantar todos os pontos de divulgação desses médicos (site, redes sociais, Google Perfil da Empresa, plataformas de agendamento, cartões, placas e materiais impressos) e conferir o uso da expressão \"NÃO ESPECIALISTA\" e a ausência de anúncio de atuação em órgão, sistema orgânico ou doença específica.",
+    "7 dias: conferir se o número de RQE e a especialidade registrada dos especialistas estão corretos e visíveis, sem linguagem promocional vedada.",
+    "30 dias: ajustar as peças, páginas de serviço e campanhas não conformes, com apoio jurídico ou consulta ao CRM local, e registrar o resultado em uma lista de verificação.",
+    "30 dias: criar um checklist de publicidade médica baseado na Resolução CFM nº 2.336/2023 para a equipe interna ou agência de marketing aprovar antes de publicar.",
+    "Contínuo: acompanhar a publicação do acórdão do TRF1 e eventuais recursos a tribunais superiores antes de redefinir o posicionamento comercial por área de atuação."
+  ],
+  "indicators": [
+    "Percentual de perfis e peças de divulgação revisados e em conformidade com a Resolução CFM nº 2.336/2023 (peças conformes ÷ peças mapeadas).",
+    "Proporção de perfis de especialistas com RQE informado corretamente.",
+    "Número de peças ou anúncios ajustados após a revisão.",
+    "Publicação do acórdão do TRF1 e existência de recurso a tribunal superior (sim/não)."
+  ],
+  "data_needed": [
+    "Acórdão do TRF1, número do processo, relator e data do julgamento.",
+    "Informação sobre interposição de recurso ou trânsito em julgado.",
+    "Lista do corpo clínico com situação de RQE de cada médico.",
+    "Inventário dos canais e materiais de divulgação da clínica.",
+    "Orientações ou critérios de fiscalização do CRM local sobre publicidade de pós-graduação."
+  ],
+  "assumptions": [
+    "O comunicado do CFM descreve corretamente o teor da decisão; isso não foi confirmado por fonte independente nem pelo TRF1.",
+    "A Resolução CFM nº 2.336/2023 segue em vigor enquanto não houver decisão em sentido contrário de tribunal superior.",
+    "O custo da revisão de materiais é baixo em relação ao risco de questionamento ético-profissional; não há dado financeiro no dossiê para quantificar.",
+    "A decisão atinge apenas a publicidade de médicos; outras profissões de saúde seguem normas de seus próprios conselhos."
+  ],
+  "uncertainty": "medium",
+  "scores": {
+    "management_impact": 3,
+    "urgency": 2,
+    "audience_relevance": 3,
+    "evidence_strength": 2,
+    "practical_utility": 4,
+    "strategic_novelty": 2
+  }
+}

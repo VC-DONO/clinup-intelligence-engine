@@ -1,0 +1,140 @@
+{
+  "status": "verified",
+  "published_at_confirmed": "2026-12-03",
+  "date_basis": "A página da Healthcare Dive exibe a data 'Dec. 3, 2026' (assinada por Anuja Vaidya). A MedCity News, independente, publicou em 'December 03, 2026 5:50 pm' e informa que o anúncio foi feito na quinta-feira (3/12/2026). Data dentro da janela.",
+  "updated_at_claimed": null,
+  "substantive_update": null,
+  "event_title": "Flo Health adquire a Elektra Health (cuidado virtual em menopausa) e anuncia o Flo Clinic para o início de 2027",
+  "canonical_event_key": "flo-health-aquisicao-elektra-health-flo-clinic",
+  "official_document_id": null,
+  "regulatory_stage": null,
+  "is_regulatory": false,
+  "central_claims": [
+    {
+      "text": "A Flo Health adquiriu a Elektra Health, plataforma virtual de cuidado em menopausa.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://healthcaredive.com/news/period-pregnancy-tracker-flo-health-pushes-into-telehealth-with-elektra-ac/876295/",
+        "https://medcitynews.com/2026/12/flo-health-acquires-elektra-health-partners-with-hello-alpha/",
+        "https://www.mobihealthnews.com/news/flo-health-acquires-elektra-health-expand-telemedicine"
+      ]
+    },
+    {
+      "text": "A aquisição foi concluída em outubro e os termos financeiros não foram divulgados.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://healthcaredive.com/news/period-pregnancy-tracker-flo-health-pushes-into-telehealth-with-elektra-ac/876295/",
+        "https://medcitynews.com/2026/12/flo-health-acquires-elektra-health-partners-with-hello-alpha/"
+      ]
+    },
+    {
+      "text": "A Flo planeja lançar o Flo Clinic no início de 2027 para usuários nos EUA.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://healthcaredive.com/news/period-pregnancy-tracker-flo-health-pushes-into-telehealth-with-elektra-ac/876295/",
+        "https://medcitynews.com/2026/12/flo-health-acquires-elektra-health-partners-with-hello-alpha/",
+        "https://www.mobihealthnews.com/news/flo-health-acquires-elektra-health-expand-telemedicine"
+      ]
+    },
+    {
+      "text": "A Flo firmou parceria com a Hello Alpha, provedora de atenção primária virtual para mulheres.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://healthcaredive.com/news/period-pregnancy-tracker-flo-health-pushes-into-telehealth-with-elektra-ac/876295/",
+        "https://www.mobihealthnews.com/news/flo-health-acquires-elektra-health-expand-telemedicine"
+      ]
+    },
+    {
+      "text": "As relações credenciadas da Elektra com operadoras/seguradoras foram citadas como motivo da compra.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://healthcaredive.com/news/period-pregnancy-tracker-flo-health-pushes-into-telehealth-with-elektra-ac/876295/",
+        "https://medcitynews.com/2026/12/flo-health-acquires-elektra-health-partners-with-hello-alpha/"
+      ]
+    },
+    {
+      "text": "As práticas médicas afiliadas da Elektra atuam em NY, MA, NJ e PA.",
+      "materiality": "low",
+      "status": "unsupported",
+      "evidence_urls": []
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://healthcaredive.com/news/period-pregnancy-tracker-flo-health-pushes-into-telehealth-with-elektra-ac/876295/",
+      "source_name": "Healthcare Dive",
+      "source_type": "secondary",
+      "published_at": "2026-12-03",
+      "excerpt": "Flo plans to launch Flo Clinic in early 2027.",
+      "locator": "Dive Brief",
+      "supports_or_contradicts": "supports",
+      "independence_group": "healthcaredive"
+    },
+    {
+      "url": "https://healthcaredive.com/news/period-pregnancy-tracker-flo-health-pushes-into-telehealth-with-elektra-ac/876295/",
+      "source_name": "Healthcare Dive",
+      "source_type": "secondary",
+      "published_at": "2026-12-03",
+      "excerpt": "The acquisition closed in October.",
+      "locator": "Dive Brief",
+      "supports_or_contradicts": "supports",
+      "independence_group": "healthcaredive"
+    },
+    {
+      "url": "https://healthcaredive.com/news/period-pregnancy-tracker-flo-health-pushes-into-telehealth-with-elektra-ac/876295/",
+      "source_name": "Healthcare Dive",
+      "source_type": "secondary",
+      "published_at": "2026-12-03",
+      "excerpt": "Flo is also partnering with Hello Alpha, a messaging-based primary care provider for women.",
+      "locator": "Dive Brief",
+      "supports_or_contradicts": "supports",
+      "independence_group": "healthcaredive"
+    },
+    {
+      "url": "https://medcitynews.com/2026/12/flo-health-acquires-elektra-health-partners-with-hello-alpha/",
+      "source_name": "MedCity News",
+      "source_type": "secondary",
+      "published_at": "2026-12-03T17:50:00",
+      "excerpt": "The terms of the deal were not disclosed.",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "medcitynews"
+    },
+    {
+      "url": "https://medcitynews.com/2026/12/flo-health-acquires-elektra-health-partners-with-hello-alpha/",
+      "source_name": "MedCity News",
+      "source_type": "secondary",
+      "published_at": "2026-12-03T17:50:00",
+      "excerpt": "It has over 60 commercial, Medicaid and Medicare contracts.",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "medcitynews"
+    },
+    {
+      "url": "https://www.mobihealthnews.com/news/flo-health-acquires-elektra-health-expand-telemedicine",
+      "source_name": "MobiHealthNews",
+      "source_type": "secondary",
+      "published_at": null,
+      "excerpt": "Flo Clinic will launch in early 2027 for all U.S.-based users over age 18 in eligible states.",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "mobihealthnews"
+    }
+  ],
+  "unresolved_conflicts": [],
+  "limitations": [
+    "Não foi aberto o comunicado oficial da Flo Health; a confirmação vem de três veículos especializados independentes que noticiaram o anúncio.",
+    "A afirmação do pesquisador de que as práticas afiliadas da Elektra atuam em NY, MA, NJ e PA não aparece nas páginas abertas e não foi verificada.",
+    "A MobiHealthNews não exibiu data de publicação explícita no conteúdo extraído.",
+    "O horário da MedCity News foi registrado sem fuso, pois a página não o informa."
+  ],
+  "relevant_to_audience": false,
+  "relevance_note": "Fusão e aquisição de femtech nos EUA, com lançamento de serviço de telemedicina restrito a usuárias americanas. Não cria custo, receita, obrigação, prazo ou risco operacional direto para clínicas e consultórios no Brasil; quando muito, serve de sinal de tendência em saúde feminina e telessaúde.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "A página original foi aberta e tem data de 03/12/2026, dentro da janela. A aquisição da Elektra Health pela Flo, o fechamento em outubro, os termos não divulgados, a parceria com a Hello Alpha, o lançamento do Flo Clinic no início de 2027 e o peso dos contratos com operadoras foram confirmados por Healthcare Dive, MedCity News e MobiHealthNews. O detalhe dos estados (NY, MA, NJ, PA) não foi confirmado. O fato é verdadeiro, mas tem baixa utilidade concreta para o público brasileiro."
+}

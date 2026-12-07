@@ -1,0 +1,25 @@
+{
+  "decision": "correct",
+  "problems": [
+    "A afirmação de que a OS não apresentou defesa prévia nem comprovou quitação está atribuída em claim_sources ao Diário do Rio, que o próprio dossiê classifica como republicação da Agência Brasil. A fonte citada deveria ser a original (Agência Brasil) ou as duas, para não sugerir uma segunda fonte independente.",
+    "A ressalva 'Há conflito de versões não resolvido' descreve mal a situação: existe só a versão da SES-RJ (repasses integrais) e a OS não se manifestou. Não há versão contrária documentada. O que existe é uma lacuna sobre a causa do atraso.",
+    "O título e o resumo falam em 'unidades de São Gonçalo (RJ)', mas o dossiê só localiza expressamente em São Gonçalo a UPA Colubandê. A localização do Hospital Estadual Alberto Torres não aparece nas evidências citadas.",
+    "Em why_it_matters, a frase 'a cassação pode dificultar ainda mais a cobrança' é interpretação sem evidência no dossiê (não há informação sobre o destino dos débitos nem sobre as vias de cobrança). Ela está marcada como interpretação, mas aparece no meio de afirmações factuais e pode ser lida como fato.",
+    "O caso é de alcance regional (RJ) e atinge diretamente um subconjunto pequeno do público da CLIN-UP (médicos e PJs que prestam serviço a OS). O resumo ('acende alerta sobre o risco de crédito para médicos e empresas médicas') generaliza um único caso, sem dado de valor ou de número de afetados."
+  ],
+  "contrary_evidence": [],
+  "fragile_assumptions": [
+    "Supõe-se que a cassação dificulta a cobrança pelos médicos credores, mas o dossiê não traz informação sobre o destino dos débitos nem sobre as vias de cobrança após a cassação.",
+    "Supõe-se que parte relevante do público da CLIN-UP presta serviço a unidades geridas por OS no RJ. Não há dado no dossiê que sustente o tamanho dessa exposição.",
+    "A hipótese de que a norma citada (artigo 10, parágrafo 1º) possa alcançar clínicas privadas que atrasem pagamentos a médicos não tem texto normativo localizado. Ela deve continuar explicitamente como hipótese não confirmada.",
+    "Toda a base factual depende de uma única fonte secundária (Agência Brasil), sem decisão primária do Cremerj nem número de processo. Com isso, evidence_strength 3 é o máximo defensável, e a decisão 'monitor' é adequada."
+  ],
+  "required_corrections": [
+    "Em claim_sources, trocar a URL da afirmação 'A OS, notificada, não apresentou defesa prévia nem comprovou a quitação dos débitos' pela da Agência Brasil (fonte original) ou deixar claro que o Diário do Rio é republicação dela.",
+    "Reescrever a ressalva sobre 'conflito de versões não resolvido' como lacuna: 'A SES-RJ afirma que os repasses foram integrais; a OS não se manifestou. Não é possível atribuir a causa da falta de pagamento.'",
+    "No título e no resumo, substituir 'em unidades de São Gonçalo (RJ)' por formulação sustentada pelas evidências (por exemplo, 'no Rio de Janeiro' ou 'em unidades estaduais do RJ, entre elas a UPA Colubandê, em São Gonçalo'), a menos que a fonte confirme que o Hospital Estadual Alberto Torres fica em São Gonçalo.",
+    "Em why_it_matters, separar a interpretação em frase própria e condicional, por exemplo: 'Interpretação: não se sabe como ficam os débitos após a cassação, o que pode tornar a cobrança mais incerta para os credores.'",
+    "No resumo, moderar a generalização: indicar que se trata de um caso isolado no RJ, relevante principalmente para médicos e empresas médicas com contratos com organizações sociais."
+  ],
+  "violated_rule": null
+}

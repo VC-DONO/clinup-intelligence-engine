@@ -1,0 +1,89 @@
+{
+  "status": "rejected_irrelevant",
+  "published_at_confirmed": "2026-12-01",
+  "date_basis": "A própria página da STAT exibe 'Dec. 1, 2026' e os metadados indicam publicação em 2026-12-01 19:44 UTC (modificação em 2026-12-01 20:49 UTC, mesmo dia, sem indício de atualização substantiva). Dentro da janela de 2026-11-30 a 2026-12-07.",
+  "updated_at_claimed": null,
+  "substantive_update": null,
+  "event_title": "FDA diz na RSNA 2026 que regulação de IA generativa em radiologia ainda é questão em aberto",
+  "canonical_event_key": "fda-ia-generativa-radiologia-rsna-2026",
+  "official_document_id": null,
+  "regulatory_stage": "discussão / pedido de comentários (discussion paper da FDA sobre dispositivos com IA generativa); sem norma ou guia publicado",
+  "is_regulatory": true,
+  "central_claims": [
+    {
+      "text": "No congresso anual da RSNA, em Chicago, representantes da FDA discutiram a regulação de dispositivos médicos com IA e indicaram que a abordagem para IA generativa em radiologia ainda está em aberto.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/"
+      ]
+    },
+    {
+      "text": "Em novembro de 2026, 76% dos 1.614 dispositivos com IA/ML autorizados na lista da FDA atendiam à radiologia.",
+      "materiality": "medium",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/"
+      ]
+    },
+    {
+      "text": "A maioria dos produtos de IA autorizados foi de risco moderado, pela via 510(k), paradigma que a IA generativa estaria mudando.",
+      "materiality": "medium",
+      "status": "partially_supported",
+      "evidence_urls": [
+        "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/"
+      ]
+    },
+    {
+      "text": "A FDA conduz processo de consulta sobre dispositivos com IA generativa, com comentários de ACR e RSNA enviados em outubro de 2026.",
+      "materiality": "low",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.beckershospitalreview.com/radiology/radiology-societies-weigh-in-on-fdas-generative-ai-device-plans/"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/",
+      "source_name": "STAT News",
+      "source_type": "secondary",
+      "published_at": "2026-12-01",
+      "excerpt": "The FDA's approach to regulating generative AI in radiology remains an 'open question'",
+      "locator": "título",
+      "supports_or_contradicts": "supports",
+      "independence_group": "statnews"
+    },
+    {
+      "url": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/",
+      "source_name": "STAT News",
+      "source_type": "secondary",
+      "published_at": "2026-12-01",
+      "excerpt": "As of November, 76% of products on the FDA's list of 1,614 authorized AI and machine learning-enabled devices",
+      "locator": "segundo parágrafo (antes do paywall)",
+      "supports_or_contradicts": "supports",
+      "independence_group": "statnews"
+    },
+    {
+      "url": "https://www.beckershospitalreview.com/radiology/radiology-societies-weigh-in-on-fdas-generative-ai-device-plans/",
+      "source_name": "Becker's Hospital Review",
+      "source_type": "secondary",
+      "published_at": "2026-10-23",
+      "excerpt": "generative AI-enabled medical devices need strong postmarket monitoring alongside any regulatory flexibility",
+      "locator": null,
+      "supports_or_contradicts": "context",
+      "independence_group": "beckers"
+    }
+  ],
+  "unresolved_conflicts": [],
+  "limitations": [
+    "Matéria da STAT é exclusiva para assinantes (STAT+); apenas os parágrafos iniciais foram acessados, então declarações completas dos representantes da FDA não foram verificadas.",
+    "Os números 76% e 1.614 não foram confirmados de forma independente: a página da lista de dispositivos com IA da FDA aberta não exibe total nem contagem por especialidade.",
+    "Não foi localizado documento oficial da FDA sobre o painel da RSNA; o discussion paper da FDA sobre IA generativa não foi aberto diretamente.",
+    "Os trechos literais foram obtidos via ferramenta de leitura que resume páginas; pode haver pequena divergência textual."
+  ],
+  "relevant_to_audience": false,
+  "relevance_note": "Trata-se de debate regulatório da FDA (EUA), sem norma aprovada, sobre dispositivos de IA em radiologia. Não cria obrigação, custo, prazo ou risco operacional direto para clínicas e consultórios no Brasil, cuja regulação de software como dispositivo médico é da Anvisa.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "A publicação existe, é da STAT (Katie Palmer) e foi publicada em 2026-12-01, dentro da janela. A abertura acessível confirma o painel da FDA na RSNA, o dado de 76% de 1.614 dispositivos e a mudança de paradigma com IA generativa; o restante está atrás de paywall. Contexto independente (Becker's) confirma que a FDA está em fase de consulta sobre IA generativa. Fatos parcialmente verificados, mas sem mecanismo direto para gestores de clínicas brasileiras, por isso rejeitada por irrelevância."
+}

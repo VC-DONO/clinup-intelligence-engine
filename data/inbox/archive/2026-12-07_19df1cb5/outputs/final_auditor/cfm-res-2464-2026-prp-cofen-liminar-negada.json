@@ -1,0 +1,16 @@
+{
+  "result": "pass_with_warnings",
+  "unsupported_claims": [
+    "A afirmação de que 'o título da nota do CFM a atribui ao TRF1' (em what_happened, why_it_matters e caveats) não tem trecho literal nos registros de evidência: nenhum excerto registrado contém o título nem menciona o TRF1. Está classificada como parcialmente confirmada e não altera o fato principal, mas carece de evidência registrada.",
+    "A qualificação 'primeira instância' é inferência a partir do trecho 'da 3ª Vara Federal Cível da Seção Judiciária do Distrito Federal (SJDF)'; é inferência razoável (vara federal), mas não consta literalmente nos trechos.",
+    "Nos caveats, a menção a 'ação civil pública' e à 'Legismap' não aparece em nenhum registro de evidência; vem apenas das ressalvas dos agentes anteriores."
+  ],
+  "mismatched_dates_or_numbers": [],
+  "omitted_caveats": [],
+  "sensational_language": [],
+  "required_corrections": [
+    "Recomendado (não bloqueante): suavizar a referência ao TRF1 para algo como 'o título da nota do CFM menciona outra instância (TRF1), não confirmada nos trechos registrados', ou anexar o trecho literal do título como evidência.",
+    "Recomendado (não bloqueante): remover 'ação civil pública' e 'Legismap' dos caveats, ou registrar evidência para eles."
+  ],
+  "justification": "As afirmações materiais do texto final (pedido do Cofen negado, decisão da 3ª Vara Federal Cível da SJDF, indeferimento da tutela de urgência com a resolução permanecendo vigente, definição do PRP como ato médico nas condições previstas) estão sustentadas por trechos literais da nota do CFM de 2026-12-01 e do texto oficial da resolução. A data de publicação citada (1º de dezembro de 2026) confere com o registro; o número da resolução (2.464/2026) confere. O texto evita a extrapolação 'em todo o território nacional', que não consta do trecho. Todas as ressalvas obrigatórias estão presentes, inclusive o caráter liminar, a dependência de fonte única e interessada (CFM) e a ausência do documento judicial. As seções interpretativas e as recomendações estão rotuladas como tais, e não há linguagem sensacionalista. Os problemas encontrados (referência ao título com TRF1 sem trecho registrado, 'primeira instância' como inferência, menções a ação civil pública e Legismap sem registro) são menores e não mudam a decisão do leitor, por isso o resultado é pass_with_warnings."
+}

@@ -1,0 +1,124 @@
+{
+  "status": "partially_verified",
+  "published_at_confirmed": "2026-11-30",
+  "date_basis": "A página da Kota Radio reproduz o comunicado da PR Newswire com dateline \"DEERFIELD, Ill., Nov. 30, 2026\", sem hora. A página da Fundz sobre a aquisição também mostra 30/11/2026. Data dentro da janela (30/11/2026 a 07/12/2026).",
+  "updated_at_claimed": null,
+  "substantive_update": null,
+  "event_title": "Vantive conclui a venda de suas clínicas de terapia renal (Renal Care Services) na América Latina, incluindo o Brasil, para a Nefrouros (MoMentum Holding)",
+  "canonical_event_key": "vantive-venda-clinicas-renais-latam-nefrouros",
+  "official_document_id": null,
+  "regulatory_stage": null,
+  "is_regulatory": false,
+  "central_claims": [
+    {
+      "text": "A Vantive concluiu a venda do seu negócio de clínicas Renal Care Services (RCS) na América Latina.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://lifestyle.kotaradio.com/story/608311/vantive-completes-sale-of-latin-america-clinic-business-further-sharpening-its-focus-across-chronic-disease-management-and-critical-care-intervention/",
+        "https://app.fundz.net/acquisitions/nefrouros-acquires-renal-care-services-rcs-4465"
+      ]
+    },
+    {
+      "text": "O comprador é a Nefrouros, marca da MoMentum Holding.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://lifestyle.kotaradio.com/story/608311/vantive-completes-sale-of-latin-america-clinic-business-further-sharpening-its-focus-across-chronic-disease-management-and-critical-care-intervention/",
+        "https://app.fundz.net/acquisitions/nefrouros-acquires-renal-care-services-rcs-4465"
+      ]
+    },
+    {
+      "text": "As clínicas vendidas ficam no Brasil, Colômbia, Equador e Guatemala.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://lifestyle.kotaradio.com/story/608311/vantive-completes-sale-of-latin-america-clinic-business-further-sharpening-its-focus-across-chronic-disease-management-and-critical-care-intervention/",
+        "https://app.fundz.net/acquisitions/nefrouros-acquires-renal-care-services-rcs-4465"
+      ]
+    },
+    {
+      "text": "Os produtos de diálise domiciliar e de cuidados críticos da Vantive não fazem parte da transação.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://lifestyle.kotaradio.com/story/608311/vantive-completes-sale-of-latin-america-clinic-business-further-sharpening-its-focus-across-chronic-disease-management-and-critical-care-intervention/"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://lifestyle.kotaradio.com/story/608311/vantive-completes-sale-of-latin-america-clinic-business-further-sharpening-its-focus-across-chronic-disease-management-and-critical-care-intervention/",
+      "source_name": "Kota Radio (republicação de comunicado PR Newswire da Vantive)",
+      "source_type": "republication",
+      "published_at": "2026-11-30",
+      "excerpt": "announced that it has completed the sale of its Renal Care Services (RCS) clinic business in Latin America",
+      "locator": "primeiro parágrafo",
+      "supports_or_contradicts": "supports",
+      "independence_group": "vantive-comunicado-2026-11-30"
+    },
+    {
+      "url": "https://lifestyle.kotaradio.com/story/608311/vantive-completes-sale-of-latin-america-clinic-business-further-sharpening-its-focus-across-chronic-disease-management-and-critical-care-intervention/",
+      "source_name": "Kota Radio (republicação de comunicado PR Newswire da Vantive)",
+      "source_type": "republication",
+      "published_at": "2026-11-30",
+      "excerpt": "to Nefrouros, a brand of MoMentum Holding, a regulated healthcare provider",
+      "locator": "primeiro parágrafo",
+      "supports_or_contradicts": "supports",
+      "independence_group": "vantive-comunicado-2026-11-30"
+    },
+    {
+      "url": "https://lifestyle.kotaradio.com/story/608311/vantive-completes-sale-of-latin-america-clinic-business-further-sharpening-its-focus-across-chronic-disease-management-and-critical-care-intervention/",
+      "source_name": "Kota Radio (republicação de comunicado PR Newswire da Vantive)",
+      "source_type": "republication",
+      "published_at": "2026-11-30",
+      "excerpt": "through its clinics in Brazil, Colombia, Ecuador and Guatemala.",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "vantive-comunicado-2026-11-30"
+    },
+    {
+      "url": "https://lifestyle.kotaradio.com/story/608311/vantive-completes-sale-of-latin-america-clinic-business-further-sharpening-its-focus-across-chronic-disease-management-and-critical-care-intervention/",
+      "source_name": "Kota Radio (republicação de comunicado PR Newswire da Vantive)",
+      "source_type": "republication",
+      "published_at": "2026-11-30",
+      "excerpt": "Vantive’s home dialysis and critical care products are not included in the transaction and remain with Vantive.",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "vantive-comunicado-2026-11-30"
+    },
+    {
+      "url": "https://app.fundz.net/acquisitions/nefrouros-acquires-renal-care-services-rcs-4465",
+      "source_name": "Fundz",
+      "source_type": "secondary",
+      "published_at": "2026-11-30",
+      "excerpt": "Nefrouros will own and operate the RCS clinics in Brazil, Colombia, Ecuador and Guatemala.",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "vantive-comunicado-2026-11-30"
+    },
+    {
+      "url": "https://www.bluradio.com/salud/atencion-renal-en-latinoamerica-operacion-busca-ampliar-cobertura-a-mas-de-67-000-pacientes-rs15",
+      "source_name": "Blu Radio",
+      "source_type": "secondary",
+      "published_at": "2026-10-15",
+      "excerpt": "atenderán a más de 67.000 pacientes y tendrán presencia en Colombia, Brasil, Ecuador, Guatemala y República Dominicana.",
+      "locator": null,
+      "supports_or_contradicts": "context",
+      "independence_group": "bluradio"
+    }
+  ],
+  "unresolved_conflicts": [
+    "A Blu Radio (15/10/2026, antes do fechamento) cita também a República Dominicana na presença combinada após a operação; o comunicado de conclusão lista apenas Brasil, Colômbia, Equador e Guatemala para as clínicas vendidas. Provavelmente a República Dominicana se refere à operação já existente do comprador, mas isso não foi confirmado."
+  ],
+  "limitations": [
+    "O comunicado original na PR Newswire ou no site da Vantive não foi aberto diretamente; o texto foi lido por republicação (Kota Radio).",
+    "A Fundz parece derivar do mesmo comunicado e não é confirmação independente da conclusão; a única fonte independente encontrada (Blu Radio) é anterior ao fechamento e trata do anúncio/autorização.",
+    "Número de clínicas no Brasil, quantidade de pacientes brasileiros e valor da transação não foram divulgados nas páginas abertas.",
+    "Não foi encontrada cobertura da imprensa brasileira sobre a conclusão."
+  ],
+  "relevant_to_audience": true,
+  "relevance_note": "Relevância restrita ao segmento de nefrologia/diálise: troca de controle de uma rede de clínicas de terapia renal que opera no Brasil altera o cenário competitivo para clínicas de diálise e nefrologistas, e a Vantive segue como fornecedora de produtos à rede. Para clínicas de outras especialidades, o impacto é baixo.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "A página candidata reproduz comunicado da Vantive datado de 30/11/2026, dentro da janela, que afirma a conclusão da venda das clínicas RCS na América Latina (Brasil, Colômbia, Equador e Guatemala) para a Nefrouros, da MoMentum Holding, sem incluir diálise domiciliar e cuidados críticos. A Fundz repete os mesmos fatos na mesma data, mas parece derivar do comunicado. A Blu Radio (15/10/2026) confirma de forma independente que a operação existia e estava em andamento. A conclusão em si só tem como fonte o próprio comunicado da empresa, que não foi aberto no canal original. Por isso o status é partially_verified."
+}

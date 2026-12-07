@@ -1,0 +1,28 @@
+{
+  "decision": "correct",
+  "problems": [
+    "Fonte única com conflito de interesse: todas as afirmações vêm do CFM, que é parte no processo. O SanarMed é republicação do CFM. O texto informa isso, mas o 'why_it_matters' faz recomendação como se o teor da decisão estivesse confirmado.",
+    "'Já que ainda cabe recurso a tribunais superiores' está escrito como fato. O dossiê diz apenas que 'ainda pode haver recurso' e que não se sabe se houve trânsito em julgado. Nenhuma evidência confirma que o prazo de recurso está aberto.",
+    "'A Resolução CFM nº 2.336/2023 já estava em vigor' não tem evidência nem trecho no dossiê. Está marcada como interpretação, mas a vigência de uma norma é um fato e precisa de fonte. A estratégia trata isso como premissa (assumptions), não como fato verificado.",
+    "A vedação a 'órgãos ou doenças específicas' não aparece em nenhum trecho literal. O trecho do CFM cita apenas 'sistemas orgânicos'. A afirmação está marcada como partially_supported, mas o texto a apresenta sem essa ressalva.",
+    "O trecho sobre a expressão obrigatória ('A decisão mantém a obrigatoriedade da expressão') não contém 'NÃO ESPECIALISTA' nem 'sem RQE'. A ligação entre a expressão e os médicos sem RQE que divulgam pós-graduação não está literalmente evidenciada.",
+    "'A custo baixo' não tem fonte. A estratégia reconhece que não há dado financeiro no dossiê. No texto, isso aparece como fato, e não como hipótese.",
+    "As caveats repetem afirmações 'Parcialmente confirmado' copiadas das limitações. Elas são redundantes, mas não estão erradas."
+  ],
+  "contrary_evidence": [],
+  "fragile_assumptions": [
+    "O comunicado do CFM, que é parte interessada, descreve com precisão o alcance da decisão do TRF1. Não há acórdão, número de processo nem comunicado do tribunal.",
+    "A Resolução CFM nº 2.336/2023 está em vigor sem suspensão judicial ou alteração. O dossiê não traz evidência sobre isso.",
+    "Ainda cabe recurso a tribunal superior. O dossiê não informa data do julgamento, publicação do acórdão nem trânsito em julgado.",
+    "O custo da revisão de materiais é baixo. Não há dado que sustente isso.",
+    "A decisão abrange órgãos e doenças específicas, além de sistemas orgânicos. Só 'sistemas orgânicos' tem trecho literal."
+  ],
+  "required_corrections": [
+    "Em 'why_it_matters', trocar 'já que ainda cabe recurso a tribunais superiores' por 'já que o CFM não informa se houve trânsito em julgado e ainda pode haver recurso'.",
+    "Atribuir a vigência ou marcá-la como premissa: por exemplo, 'Interpretação, partindo da premissa de que a Resolução CFM nº 2.336/2023 segue em vigor: a decisão não cria prazo novo...'.",
+    "Marcar 'a custo baixo' como hipótese ('o custo da revisão tende a ser baixo, mas não há dado no dossiê') ou retirar a expressão.",
+    "Em 'what_happened', deixar claro que só a vedação a 'sistemas orgânicos' aparece literalmente no trecho do CFM. A menção a 'órgãos ou doenças específicas' deve ser atribuída ao CFM com a ressalva de que foi confirmada só em parte, ou deve ser retirada.",
+    "Na recomendação, condicionar a revisão de conformidade ao fato de a fonte ser apenas o CFM. Por exemplo: 'Recomendação, com base no comunicado do CFM e na norma vigente: ...'."
+  ],
+  "violated_rule": null
+}

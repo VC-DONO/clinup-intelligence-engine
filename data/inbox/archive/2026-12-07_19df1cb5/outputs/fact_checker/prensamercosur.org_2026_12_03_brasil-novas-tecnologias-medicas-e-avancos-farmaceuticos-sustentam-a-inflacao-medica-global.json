@@ -1,0 +1,103 @@
+{
+  "status": "verified",
+  "published_at_confirmed": "2026-12-03",
+  "date_basis": "A página do Prensa Mercosur exibe a data de 3 de dezembro de 2026, e a fonte de origem (Revista Cobertura, release da Virta Comunicação) exibe 03/12/2026. A publicação está dentro da janela. Observação: a pesquisa da WTW em si é anterior. A página da WTW traz a data de 19/11/2026 e o levantamento de campo foi feito entre junho e agosto de 2026. A matéria divulga a leitura brasileira desses dados.",
+  "updated_at_claimed": null,
+  "substantive_update": null,
+  "event_title": "WTW projeta inflação médica de 10,8% no Brasil em 2027 (pesquisa Tendências Médicas Globais 2027)",
+  "canonical_event_key": "wtw-tendencias-medicas-globais-2027",
+  "official_document_id": null,
+  "regulatory_stage": null,
+  "is_regulatory": false,
+  "central_claims": [
+    {
+      "text": "Segundo a pesquisa Tendências Médicas Globais 2027 da WTW, a inflação médica no Brasil deve chegar a 10,8% em 2027, ante 10% projetados para 2026.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.revistacobertura.com.br/noticias/estudos-de-mercado/novas-tecnologias-medicas-e-avancos-farmaceuticos-sustentam-a-inflacao-medica-global/",
+        "https://consultorsalud.com/wp-content/uploads/2026/11/wtw-encuesta-global-de-tendencias-medicas-2027.pdf"
+      ]
+    },
+    {
+      "text": "Globalmente, os custos médicos devem subir 10,2% em 2027.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.wtwco.com/en-us/insights/2026/10/2027-global-medical-trends-survey"
+      ]
+    },
+    {
+      "text": "A pesquisa ouviu 393 seguradoras de saúde em 92 países.",
+      "materiality": "low",
+      "status": "supported",
+      "evidence_urls": [
+        "https://prensamercosur.org/2026/12/03/brasil-novas-tecnologias-medicas-e-avancos-farmaceuticos-sustentam-a-inflacao-medica-global/",
+        "https://www.wtwco.com/en-us/insights/2026/10/2027-global-medical-trends-survey"
+      ]
+    },
+    {
+      "text": "Novas tecnologias médicas e avanços farmacêuticos estão entre os principais vetores da alta de custos.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://www.wtwco.com/en-us/insights/2026/10/2027-global-medical-trends-survey"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://prensamercosur.org/2026/12/03/brasil-novas-tecnologias-medicas-e-avancos-farmaceuticos-sustentam-a-inflacao-medica-global/",
+      "source_name": "Prensa Mercosur",
+      "source_type": "republication",
+      "published_at": "2026-12-03",
+      "excerpt": "A pesquisa Tendências Médicas Globais 2027 ouviu 393 seguradoras de saúde em 92 países.",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "release-virta-comunicacao-wtw"
+    },
+    {
+      "url": "https://www.revistacobertura.com.br/noticias/estudos-de-mercado/novas-tecnologias-medicas-e-avancos-farmaceuticos-sustentam-a-inflacao-medica-global/",
+      "source_name": "Revista Cobertura",
+      "source_type": "secondary",
+      "published_at": "2026-12-03",
+      "excerpt": "No Brasil, a inflação médica deve alcançar 10,8% em 2027, acima dos 10% projetados para 2026",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "release-virta-comunicacao-wtw"
+    },
+    {
+      "url": "https://www.wtwco.com/en-us/insights/2026/10/2027-global-medical-trends-survey",
+      "source_name": "WTW - 2027 Global Medical Trends Survey",
+      "source_type": "primary",
+      "published_at": "2026-11-19",
+      "excerpt": "Medical costs are projected to rise 10.2% globally in 2027 and remain elevated in the years ahead.",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "wtw"
+    },
+    {
+      "url": "https://consultorsalud.com/wp-content/uploads/2026/11/wtw-encuesta-global-de-tendencias-medicas-2027.pdf",
+      "source_name": "WTW - Encuesta Global de Tendencias Médicas 2027 (PDF hospedado por ConsultorSalud)",
+      "source_type": "primary",
+      "published_at": null,
+      "excerpt": "La tendencia mundial proyectada es del 10.2% para 2027",
+      "locator": "Figura 6, linha Brasil: 10.4 (2025), 10.0 (2026), 10.8 (2027)",
+      "supports_or_contradicts": "supports",
+      "independence_group": "wtw"
+    }
+  ],
+  "unresolved_conflicts": [
+    "A matéria cita '10,04% registrados em 2025' para o Brasil, mas a tabela do relatório da WTW (Figura 6) mostra 10.4 para 2025. Provável erro de digitação no release. O dado não é central."
+  ],
+  "limitations": [
+    "Os números do Brasil (10,0% em 2026 e 10,8% em 2027) foram conferidos no PDF em espanhol do relatório da WTW, que está hospedado no site da ConsultorSalud e não no domínio da WTW. Não abri a versão em português no site da WTW.",
+    "A página global da WTW não traz um número específico para o Brasil.",
+    "Prensa Mercosur e Revista Cobertura reproduzem o mesmo release (Virta Comunicação). Não contam como confirmações independentes entre si.",
+    "A pesquisa mede a tendência de custo médico das seguradoras (VCMH bruto). Não é índice oficial de inflação nem reajuste regulado pela ANS."
+  ],
+  "relevant_to_audience": true,
+  "relevance_note": "Há mecanismo direto de custo para clínicas e consultórios. A inflação médica projetada pressiona o reajuste dos planos de saúde empresariais que a clínica contrata para a equipe. Também indica que as operadoras devem negociar honorários e glosas com mais rigor. A relevância é moderada: trata-se de projeção de mercado, não de norma.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "Abri a matéria do Prensa Mercosur (03/12/2026), a fonte de origem na Revista Cobertura (03/12/2026), a página global da WTW (19/11/2026) e o PDF em espanhol do relatório da WTW. A página da WTW confirma a tendência global de 10,2% em 2027, as 393 seguradoras em 92 mercados e as novas tecnologias médicas e os avanços farmacêuticos entre os principais vetores de custo. O PDF confirma, para o Brasil, 10,0% em 2026 e 10,8% em 2027. A única divergência é o dado de 2025 (10,04% no release e 10,4 no relatório), que não é central. Fatos centrais confirmados em fonte primária."
+}

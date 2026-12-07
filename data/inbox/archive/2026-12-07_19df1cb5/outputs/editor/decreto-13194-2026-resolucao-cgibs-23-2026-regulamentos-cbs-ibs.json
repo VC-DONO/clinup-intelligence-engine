@@ -1,0 +1,42 @@
+{
+  "headline": "Decreto nº 13.194/2026 e Resolução CGIBS nº 23/2026 alteram os regulamentos da CBS e do IBS; prazo de opção das cooperativas termina em 15/12",
+  "what_happened": "O Decreto nº 13.194, de 2 de dezembro de 2026, altera o Decreto nº 12.955/2026, que regulamenta a Contribuição Social sobre Bens e Serviços (CBS). No mesmo dia, o Comitê Gestor do IBS (CGIBS) editou a Resolução CGIBS nº 23/2026, que altera o regulamento do IBS. Entre as mudanças, o novo art. 61-A prevê que ato conjunto da Receita Federal e do CGIBS poderá definir hipóteses de substituição de documento fiscal após o fornecimento, e há ajustes relativos ao envio da Declaração de Prestação de Serviços (DPS) para a emissão da NFS-e. Segundo o CGIBS, o prazo para as cooperativas optarem pelo regime específico se encerra em 15 de dezembro de 2026.",
+  "why_it_matters": "Para quem atua por meio de cooperativa, há um prazo concreto: vale confirmar com a cooperativa, até 15/12/2026, se a opção pelo regime específico foi avaliada e qual decisão foi tomada, e pedir ao contador a leitura do efeito para o cooperado. Para as demais clínicas e consultórios, o efeito tende a ser operacional, no faturamento e na emissão de NFS-e; a recomendação é perguntar ao contador e ao fornecedor do sistema emissor se os ajustes na DPS exigem atualização e a partir de quando. A possibilidade de substituir notas emitidas com erro ainda depende de um ato conjunto RFB/CGIBS sem data conhecida, por isso o momento é de preparação, não de mudança imediata. As fontes não tratam de serviços de saúde nem da redução de 60% de alíquota do setor.",
+  "summary": "Decreto nº 13.194/2026 e Resolução CGIBS nº 23/2026 ajustam os regulamentos da CBS e do IBS, com mudanças na emissão de NFS-e e prazo até 15/12/2026 para a opção das cooperativas.",
+  "caveats": [
+    "A página do Planalto foi lida com o texto truncado após o art. 518; a cláusula de produção de efeitos (art. 3º do decreto) não foi lida, portanto as datas de vigência de cada alteração não foram confirmadas.",
+    "Nenhuma das fontes abertas menciona expressamente serviços de saúde ou a redução de 60% de alíquota para esse setor; não há base para afirmar impacto específico sobre o regime diferenciado da saúde.",
+    "O texto da Resolução CGIBS nº 23/2026 não foi aberto diretamente; sua existência é confirmada pelo comunicado do CGIBS e pela análise da Cescon Barrieu.",
+    "O conteúdo detalhado dos ajustes na DPS e os critérios do regime específico das cooperativas não foram detalhados nas fontes; não é possível afirmar se a opção é vantajosa nem se os ajustes exigem mudança técnica no emissor."
+  ],
+  "claim_sources": [
+    {
+      "claim": "O Decreto nº 13.194, de 2 de dezembro de 2026, altera o Decreto nº 12.955/2026, que regulamenta a CBS.",
+      "url": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm"
+    },
+    {
+      "claim": "As alterações foram publicadas no Decreto nº 13.194, de 2 de dezembro de 2026.",
+      "url": "https://cgibs.gov.br/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica"
+    },
+    {
+      "claim": "A Resolução CGIBS nº 23/2026 altera o regulamento do IBS.",
+      "url": "https://cesconbarrieu.com.br/alteracoes-dos-regulamentos-da-cbs-e-do-ibs-pontos-relevantes/"
+    },
+    {
+      "claim": "O art. 61-A prevê que ato conjunto da RFB e do CGIBS poderá prever hipóteses de substituição do documento fiscal após o fornecimento.",
+      "url": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm"
+    },
+    {
+      "claim": "Há ajustes relativos ao envio da Declaração de Prestação de Serviços (DPS) para a emissão da NFS-e.",
+      "url": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm"
+    },
+    {
+      "claim": "Há ajustes relativos ao envio da Declaração de Prestação de Serviços (DPS) para a emissão da NFS-e.",
+      "url": "https://cesconbarrieu.com.br/alteracoes-dos-regulamentos-da-cbs-e-do-ibs-pontos-relevantes/"
+    },
+    {
+      "claim": "O prazo para opção pelas cooperativas pelo regime específico se encerra em 15 de dezembro de 2026.",
+      "url": "https://cgibs.gov.br/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica"
+    }
+  ]
+}

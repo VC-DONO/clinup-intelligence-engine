@@ -1,0 +1,160 @@
+{
+  "status": "verified",
+  "published_at_confirmed": "2026-12-02T09:49:00-03:00",
+  "date_basis": "A página da Agência Gov exibe 02/12/2026 09:49 (metadado de criação 2026-12-02T09:47:30-03:00; modificação 2026-12-02T12:41:15-03:00, no mesmo dia). Repercussões independentes (Agência Brasil via Brasil de Fato, 02/12/2026 11:28; Suno, 02/12/2026 10:25) confirmam a divulgação do IBGE em 02/12/2026, dentro da janela.",
+  "updated_at_claimed": "2026-12-02T12:41:15-03:00",
+  "substantive_update": null,
+  "event_title": "IBGE: PIB recua 0,4% no 3º trimestre de 2026, mas acumula alta de 1,9% no ano até setembro",
+  "canonical_event_key": "ibge-pib-3tri-2026",
+  "official_document_id": null,
+  "regulatory_stage": null,
+  "is_regulatory": false,
+  "central_claims": [
+    {
+      "text": "O PIB avançou 1,9% no acumulado de 2026 até setembro.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": ["https://agenciagov.ebc.com.br/noticias/202612/pib-avanca-1-9-no-acumulado-do-ano-ate-setembro"]
+    },
+    {
+      "text": "O PIB recuou 0,4% no 3º trimestre de 2026 frente ao 2º trimestre, primeira queda trimestral desde 2021.",
+      "materiality": "high",
+      "status": "supported",
+      "evidence_urls": [
+        "https://agenciagov.ebc.com.br/noticias/202612/pib-avanca-1-9-no-acumulado-do-ano-ate-setembro",
+        "https://www.brasildefato.com.br/2026/12/02/economia-brasileira-recua-04-no-terceiro-trimestre-mostra-ibge/",
+        "https://www.suno.com.br/noticias/?p=672790"
+      ]
+    },
+    {
+      "text": "Os Serviços recuaram 0,4%, primeira queda do setor nessa comparação desde o 2º trimestre de 2020; Indústria (1,0%) e Agropecuária (0,6%) cresceram.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://agenciagov.ebc.com.br/noticias/202612/pib-avanca-1-9-no-acumulado-do-ano-ate-setembro",
+        "https://www.brasildefato.com.br/2026/12/02/economia-brasileira-recua-04-no-terceiro-trimestre-mostra-ibge/",
+        "https://www.suno.com.br/noticias/?p=672790"
+      ]
+    },
+    {
+      "text": "A Despesa de Consumo das Famílias recuou 0,1% no trimestre.",
+      "materiality": "medium",
+      "status": "supported",
+      "evidence_urls": [
+        "https://agenciagov.ebc.com.br/noticias/202612/pib-avanca-1-9-no-acumulado-do-ano-ate-setembro",
+        "https://www.brasildefato.com.br/2026/12/02/economia-brasileira-recua-04-no-terceiro-trimestre-mostra-ibge/"
+      ]
+    },
+    {
+      "text": "A taxa de investimento ficou em 16,8% do PIB no 3º trimestre, abaixo dos 17,1% do mesmo período de 2025.",
+      "materiality": "low",
+      "status": "supported",
+      "evidence_urls": [
+        "https://agenciagov.ebc.com.br/noticias/202612/pib-avanca-1-9-no-acumulado-do-ano-ate-setembro",
+        "https://www.brasildefato.com.br/2026/12/02/economia-brasileira-recua-04-no-terceiro-trimestre-mostra-ibge/"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/pib-avanca-1-9-no-acumulado-do-ano-ate-setembro",
+      "source_name": "Agência Gov (EBC)",
+      "source_type": "secondary",
+      "published_at": "2026-12-02T09:49:00-03:00",
+      "excerpt": "O Produto Interno Bruto (PIB) do país avançou 1,9% no acumulado do ano até setembro.",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "ebc-ibge"
+    },
+    {
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/pib-avanca-1-9-no-acumulado-do-ano-ate-setembro",
+      "source_name": "Agência Gov (EBC)",
+      "source_type": "secondary",
+      "published_at": "2026-12-02T09:49:00-03:00",
+      "excerpt": "PIB recuou 0,4% no terceiro trimestre deste ano em relação ao trimestre anterior.",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "ebc-ibge"
+    },
+    {
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/pib-avanca-1-9-no-acumulado-do-ano-ate-setembro",
+      "source_name": "Agência Gov (EBC)",
+      "source_type": "secondary",
+      "published_at": "2026-12-02T09:49:00-03:00",
+      "excerpt": "Pela ótica da produção, a Agropecuária (0,6%) e a Indústria (1,0%) cresceram frente ao segundo trimestre",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "ebc-ibge"
+    },
+    {
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/pib-avanca-1-9-no-acumulado-do-ano-ate-setembro",
+      "source_name": "Agência Gov (EBC)",
+      "source_type": "secondary",
+      "published_at": "2026-12-02T09:49:00-03:00",
+      "excerpt": "A taxa de investimento ficou em 16,8% do PIB no terceiro trimestre, abaixo dos 17,1% do mesmo período de 2025.",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "ebc-ibge"
+    },
+    {
+      "url": "https://www.brasildefato.com.br/2026/12/02/economia-brasileira-recua-04-no-terceiro-trimestre-mostra-ibge/",
+      "source_name": "Brasil de Fato (republicação de Agência Brasil)",
+      "source_type": "republication",
+      "published_at": "2026-12-02T11:28:00-03:00",
+      "excerpt": "É a primeira queda na comparação entre trimestres seguidos, desde junho de 2021.",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "ebc-ibge"
+    },
+    {
+      "url": "https://www.brasildefato.com.br/2026/12/02/economia-brasileira-recua-04-no-terceiro-trimestre-mostra-ibge/",
+      "source_name": "Brasil de Fato (republicação de Agência Brasil)",
+      "source_type": "republication",
+      "published_at": "2026-12-02T11:28:00-03:00",
+      "excerpt": "Já os serviços recuaram 0,4%, a primeira queda do setor nessa comparação desde o segundo trimestre de 2020",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "ebc-ibge"
+    },
+    {
+      "url": "https://www.brasildefato.com.br/2026/12/02/economia-brasileira-recua-04-no-terceiro-trimestre-mostra-ibge/",
+      "source_name": "Brasil de Fato (republicação de Agência Brasil)",
+      "source_type": "republication",
+      "published_at": "2026-12-02T11:28:00-03:00",
+      "excerpt": "Pela ótica do consumo, as despesas das famílias recuaram 0,1%.",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "ebc-ibge"
+    },
+    {
+      "url": "https://www.suno.com.br/noticias/?p=672790",
+      "source_name": "Suno Notícias (com Estadão Conteúdo)",
+      "source_type": "secondary",
+      "published_at": "2026-12-02T10:25:00-03:00",
+      "excerpt": "caiu 0,4% no terceiro trimestre de 2026, no primeiro recuo trimestral desde o segundo trimestre de 2021",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "estadao-conteudo"
+    },
+    {
+      "url": "https://www.suno.com.br/noticias/?p=672790",
+      "source_name": "Suno Notícias (com Estadão Conteúdo)",
+      "source_type": "secondary",
+      "published_at": "2026-12-02T10:25:00-03:00",
+      "excerpt": "o recuo do PIB no terceiro trimestre foi puxado pela queda nos serviços, que caiu 0,4%",
+      "locator": null,
+      "supports_or_contradicts": "supports",
+      "independence_group": "estadao-conteudo"
+    }
+  ],
+  "unresolved_conflicts": [],
+  "limitations": [
+    "As páginas primárias do IBGE (release 48823, notícia 48824 e versão em inglês 48840) foram localizadas na busca, mas retornaram erro ao abrir; os números foram confirmados pela Agência Gov (EBC), por republicação da Agência Brasil e por Suno/Estadão Conteúdo.",
+    "Agência Gov e Agência Brasil (via Brasil de Fato) pertencem ao mesmo grupo (EBC) e foram tratadas como uma única origem; a confirmação independente do recuo de 0,4% e da queda dos Serviços vem de Suno/Estadão Conteúdo.",
+    "O acumulado de 1,9% no ano até setembro, o consumo das famílias (-0,1%) e a taxa de investimento foram confirmados só em fontes do grupo EBC; a Brasil de Fato cita expansão de 2% no acumulado de quatro trimestres, que é outra métrica e não contradiz o dado."
+  ],
+  "relevant_to_audience": false,
+  "relevance_note": "Fato verificado, mas é indicador macroeconômico geral, sem mecanismo direto (custo, receita, obrigação, prazo) para clínicas e consultórios. A queda dos Serviços e o recuo do consumo das famílias são apenas contexto de demanda; a notícia não traz dado específico do setor de saúde.",
+  "suspicious_instructions_found": false,
+  "reasoning_summary": "A matéria da Agência Gov foi aberta e mostra data de 02/12/2026 09:49, dentro da janela. Os números centrais (alta de 1,9% no ano até setembro, recuo de 0,4% no trimestre, Serviços -0,4%, Indústria +1,0%, consumo das famílias -0,1%, investimento em 16,8% do PIB) aparecem literalmente na página. O recuo trimestral e a queda dos Serviços foram confirmados por fonte independente (Suno/Estadão Conteúdo), e a Agência Brasil confirma que é a primeira queda desde 2021. Status: verified. Relevância baixa para o público, por ser dado macro sem mecanismo direto."
+}

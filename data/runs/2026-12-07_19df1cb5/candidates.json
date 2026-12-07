@@ -1,0 +1,1195 @@
+[
+  {
+    "candidate": {
+      "candidate_id": "e1db150b-5d44-43b6-98b9-6a9a7aa2ed8f",
+      "run_id": "19df1cb5-953b-4f28-bd13-b515aed82e3b",
+      "title_original": "Decreto nº 13.194, de 2 de dezembro de 2026 — Altera o Decreto nº 12.955, de 29 de abril de 2026, que regulamenta a Contribuição Social sobre Bens e Serviços – CBS",
+      "title_translated": null,
+      "url_discovered": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm",
+      "canonical_url": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm",
+      "publisher": "Presidência da República (Planalto)",
+      "publisher_type": "official",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-12-02",
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-12-07T12:14:11.397Z",
+      "access_status": "found",
+      "content_excerpt": "Fato: o Decreto nº 13.194/2026 altera o regulamento da CBS (Decreto nº 12.955/2026), com base na LC nº 214/2025. Em paralelo, o Comitê Gestor do IBS editou a Resolução CGIBS nº 23/2026, que altera o regulamento do IBS. Segundo comunicado conjunto MF/CGIBS de 02/12/2026 (https://cgibs.gov.br/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica), as mudanças tratam de substituição de documentos fiscais emitidos com erro, novas regras de emissão de documentos fiscais e obrigações acessórias, eventos da DeRE, setor financeiro, imobiliário, cooperativas (opção pelo regime específico até 15/12/2026), entre outros. Análise do escritório Cescon Barrieu (03/12/2026, https://cesconbarrieu.com.br/alteracoes-dos-regulamentos-da-cbs-e-do-ibs-pontos-relevantes/) menciona ajustes ligados à Declaração de Prestação de Serviços (DPS) para emissão da NFS-e. Nenhuma das fontes lidas menciona expressamente serviços de saúde ou a redução de 60% de alíquota.",
+      "search_queries": [],
+      "topic_categories": [
+        "reforma_tributaria",
+        "IBS_CBS",
+        "obrigacoes_acessorias",
+        "documentos_fiscais",
+        "financas_estrategia"
+      ],
+      "relevance_rationale": "Clínicas e consultórios prestadores de serviço passam a ter obrigações de CBS/IBS a partir de 2027; mudanças nas regras de emissão e correção de documentos fiscais (incluindo DPS/NFS-e) afetam diretamente a rotina fiscal e a parametrização de sistemas de faturamento antes da virada do ano. Interpretação: o impacto específico sobre saúde não está explícito e deve ser conferido com o contador; clínicas organizadas como cooperativas têm prazo até 15/12/2026 para opção pelo regime específico.",
+      "provenance_parent_ids": [],
+      "limitations": [
+        "Evidências citadas sem abertura confirmada (descartadas): https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm, https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm, https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm",
+        "1 tentativa(s) de abrir páginas falharam na verificação"
+      ]
+    },
+    "event_key": "decreto-13194-2026-resolucao-cgibs-23-2026-regulamentos-cbs-ibs",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": "NEW",
+    "vetoes": [],
+    "incomplete": "Análise crítica ou de oportunidades indisponível",
+    "score": null
+  },
+  {
+    "candidate": {
+      "candidate_id": "cfd02557-27fd-4dd0-9a82-8730bd13a627",
+      "run_id": "19df1cb5-953b-4f28-bd13-b515aed82e3b",
+      "title_original": "Indústria sobe no terceiro trimestre e PIB avança 1,9% no acumulado até setembro",
+      "title_translated": null,
+      "url_discovered": "https://agenciagov.ebc.com.br/noticias/202612/pib-avanca-1-9-no-acumulado-do-ano-ate-setembro",
+      "canonical_url": "https://agenciagov.ebc.com.br/noticias/202612/pib-avanca-1-9-no-acumulado-do-ano-ate-setembro",
+      "publisher": "Agência Gov (EBC), com dados do IBGE",
+      "publisher_type": "official",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-12-02T09:49:00-03:00",
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-12-07T12:14:11.399Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "Fato: segundo o IBGE, o PIB avançou 1,9% no acumulado de 2026 até setembro, mas recuou 0,4% no 3º trimestre frente ao 2º (série com ajuste sazonal). Os Serviços recuaram 0,4%, primeira queda do setor nessa comparação desde o 2º trimestre de 2020, e a Despesa de Consumo das Famílias recuou 0,1%. A taxa de investimento ficou em 16,8% do PIB, abaixo dos 17,1% de um ano antes. Diversos veículos repercutiram o dado como a primeira queda trimestral do PIB desde 2021.",
+      "search_queries": [],
+      "topic_categories": [
+        "macroeconomia",
+        "consumo_das_familias",
+        "servicos",
+        "financas_estrategia"
+      ],
+      "relevance_rationale": "Queda do setor de serviços e do consumo das famílias sinaliza demanda mais fraca por serviços de saúde pagos diretamente (particular), o que pode afetar agenda, ticket médio e inadimplência de clínicas; também pesa em decisões de investimento e expansão com juros elevados. Interpretação, não fato: o dado é agregado e não mede saúde privada isoladamente.",
+      "provenance_parent_ids": [],
+      "limitations": []
+    },
+    "event_key": "ibge-pib-3tri-2026",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": null,
+    "vetoes": [
+      {
+        "code": "V009_LOW_AUDIENCE_RELEVANCE",
+        "reason": "Fato verificado, mas é indicador macroeconômico geral, sem mecanismo direto (custo, receita, obrigação, prazo) para clínicas e consultórios. A queda dos Serviços e o recuo do consumo das famílias são apenas contexto de demanda; a notícia não traz dado específico do setor de saúde.",
+        "evidence_ids": [],
+        "actor": "fact_checker",
+        "at": "2026-12-07T12:14:12.535Z"
+      }
+    ],
+    "incomplete": null,
+    "score": null
+  },
+  {
+    "candidate": {
+      "candidate_id": "05c0a483-af1c-498a-9e0c-3a355351a07b",
+      "run_id": "19df1cb5-953b-4f28-bd13-b515aed82e3b",
+      "title_original": "ANS abre audiência pública 72 sobre contratos entre operadoras e prestadores",
+      "title_translated": null,
+      "url_discovered": "https://sanarmed.com/noticias/ans-audiencia-publica-72-contratos-operadoras-prestadores/",
+      "canonical_url": "https://sanarmed.com/noticias/ans-audiencia-publica-72-contratos-operadoras-prestadores",
+      "publisher": "Sanar",
+      "publisher_type": "trade_press",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-30",
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-12-07T12:14:11.399Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "Fato: a ANS abriu a Audiência Pública nº 72 sobre proposta de nova resolução normativa de contratualização entre operadoras de planos de saúde e prestadores (hospitais, clínicas, laboratórios e profissionais). A proposta tem três frentes: informações obrigatórias nos contratos, formas de pagamento pelos serviços e critérios de reajuste em condições específicas (não detalhados no texto). A audiência ocorre em 07/12/2026, das 14h às 18h, virtual, com inscrição para fala até 17h de 06/12. O anúncio da ANS é de 27/11/2026 (repercutido também por Atlas Público: https://atlaspublico.com.br/noticias/ans-marca-audiencia-publica-para-7-de-dezembro-sobre-105639). Documentos oficiais da AP 72 estão no portal da ANS (programação, Relatório de Avaliação de Resultado Regulatório e Anexo I – comparativo entre normas).",
+      "search_queries": [],
+      "topic_categories": [
+        "planos_de_saude",
+        "contratualizacao",
+        "remuneracao_prestadores",
+        "regulacao_ANS",
+        "financas_estrategia"
+      ],
+      "relevance_rationale": "Clínicas credenciadas a planos de saúde têm a receita definida pelos contratos com operadoras; uma nova RN sobre conteúdo contratual, formas de pagamento e critérios de reajuste pode alterar poder de negociação, previsibilidade de reajustes e regras que afetam glosas. Recomendação: acompanhar o resultado da audiência e revisar contratos vigentes quando a norma for publicada.",
+      "provenance_parent_ids": [],
+      "limitations": []
+    },
+    "event_key": "ans-audiencia-publica-72-2026-contratualizacao-operadoras-prestadores",
+    "temporal": {
+      "category": "date_unverified",
+      "eligible": false,
+      "veto": "V002_DATE_UNVERIFIED",
+      "reason": "Só há o dia da publicação e ele cruza o início da janela; a hora decide a elegibilidade"
+    },
+    "history_status": null,
+    "vetoes": [
+      {
+        "code": "V002_DATE_UNVERIFIED",
+        "reason": "Só há o dia da publicação e ele cruza o início da janela; a hora decide a elegibilidade. Base: A página da Sanar exibe data de publicação 30/11/2026 (só o dia, sem hora). O Aviso de Audiência Pública nº 72 foi publicado pela ANS no DOU em 27/11/2026 (antes da janela), conforme a própria Sanar e o Atlas Público; a matéria da Sanar, porém, é de 30/11/2026, e a audiência ocorre em 07/12/2026, dentro da janela.",
+        "evidence_ids": [],
+        "actor": "temporal_filter",
+        "at": "2026-12-07T12:14:13.691Z"
+      }
+    ],
+    "incomplete": null,
+    "score": null
+  },
+  {
+    "candidate": {
+      "candidate_id": "60a5381e-b012-4dcd-bd26-16db24f7f5eb",
+      "run_id": "19df1cb5-953b-4f28-bd13-b515aed82e3b",
+      "title_original": "Portaria MTE nº 2.141, de 3 de dezembro de 2026 — regras de duração do trabalho e repouso semanal para regimes especiais de jornada (transição para a escala 5x2)",
+      "title_translated": null,
+      "url_discovered": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/legislacao/portarias-1/portarias-vigentes-3/PortariaMTE2.141de2026formatada.pdf",
+      "canonical_url": "https://gov.br/trabalho-e-emprego/pt-br/assuntos/legislacao/portarias-1/portarias-vigentes-3/PortariaMTE2.141de2026formatada.pdf",
+      "publisher": "Ministério do Trabalho e Emprego",
+      "publisher_type": "official",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-12-03",
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-12-07T12:14:11.399Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "Fato: a Portaria MTE nº 2.141/2026, publicada no DOU de 03/12/2026 (edição extra 227-C, Seção 1), 'dispõe sobre a aplicação das regras de duração do trabalho e de repouso semanal aos regimes especiais de jornada'. Permite compensação de jornada por convenção ou acordo coletivo em regimes especiais (ex.: telefonistas, teleatendimento), disciplina diferimento de repousos para quem fica mais de sete dias fora da base e altera o Anexo II da NR-17 (teleatendimento), com jornada diária de até 7h12 e 36 horas semanais entre 16/12/2026 e 15/12/2027, reduzindo gradualmente até 6 horas diárias e 30 semanais a partir de 16/12/2028. Também altera a Portaria MTE nº 2.041/2026 (regulamentação geral da EC 141/2026). Contexto: a Emenda Constitucional nº 141/2026 (fim da escala 6x1) foi promulgada em 16/10/2026 e, segundo a Agência Brasil, a nova jornada (5x2 e 42 horas semanais) entra em vigor em 15/12/2026; o MTE publicou ainda perguntas e respostas sobre a redução da jornada (página oficial datada de 25/11/2026, noticiada pela LegisWeb em 30/11/2026), que inclui a pergunta 'Como ficam os plantões 12x36?'. A portaria não menciona 12x36 nem plantões.",
+      "search_queries": [],
+      "topic_categories": [
+        "pessoas",
+        "trabalhista",
+        "jornada de trabalho",
+        "operações",
+        "comercial_operacoes_pessoas"
+      ],
+      "relevance_rationale": "Clínicas e consultórios com empregados CLT (recepção, enfermagem, administrativo, central de agendamento/teleatendimento) precisam ajustar escalas, jornadas e acordos coletivos até 15/12/2026. A portaria define quando a compensação via negociação coletiva é admitida e muda limites para equipes de teleatendimento (NR-17), o que afeta dimensionamento de equipe, custo de pessoal e cobertura de horários de atendimento ao paciente.",
+      "provenance_parent_ids": [],
+      "limitations": []
+    },
+    "event_key": "ec-141-2026-fim-escala-6x1-regulamentacao-mte",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": null,
+    "vetoes": [
+      {
+        "code": "V009_LOW_AUDIENCE_RELEVANCE",
+        "reason": "A portaria trata só de regimes especiais (telefonistas, teleatendimento/telemarketing, mineiros, artistas, radialistas, jornalistas, aeronautas, transporte, petroleiros etc.) e não menciona saúde, plantões ou 12x36. O efeito direto em clínicas e consultórios é marginal, salvo para estruturas com central de teleatendimento ou telefonistas sob regime especial. A reforma da jornada 5x2 é relevante e fica coberta pela mesma chave canônica.",
+        "evidence_ids": [],
+        "actor": "fact_checker",
+        "at": "2026-12-07T12:14:12.426Z"
+      }
+    ],
+    "incomplete": null,
+    "score": null
+  },
+  {
+    "candidate": {
+      "candidate_id": "a34dd375-f542-48be-b0f1-6d565f1ce296",
+      "run_id": "19df1cb5-953b-4f28-bd13-b515aed82e3b",
+      "title_original": "Como a Doctoralia tem ajudado clínicas e hospitais a recuperar receita",
+      "title_translated": null,
+      "url_discovered": "https://medicinasa.com.br/receita-clinicas-hospitais/",
+      "canonical_url": "https://medicinasa.com.br/receita-clinicas-hospitais",
+      "publisher": "Medicina S/A",
+      "publisher_type": "trade_press",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-12-01",
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-12-07T12:14:11.400Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "Fato: conteúdo patrocinado publicado pela Medicina S/A, com base no Panorama 2026 da Doctoralia. Segundo o texto, '34% das clínicas e hospitais convivem com taxas de no-show acima de 11%' e '67% das clínicas e hospitais nunca mapearam a jornada do paciente'. Interpretação do próprio texto: automação de lembretes, agendamento online e documentação clínica pode recuperar receita e liberar tempo da equipe; propõe ordem de implantação e cinco métricas de acompanhamento. Atenção: peça comercial de fornecedor, os dados vêm de pesquisa da própria empresa.",
+      "search_queries": [],
+      "topic_categories": [
+        "no-show",
+        "agendamento",
+        "experiência do paciente",
+        "receita",
+        "comercial_operacoes_pessoas"
+      ],
+      "relevance_rationale": "Traz referência numérica de no-show e de maturidade na gestão da jornada do paciente para benchmarking em clínicas. Deve ser tratado como dado de fornecedor (conteúdo patrocinado), útil como referência comparativa, não como evidência independente.",
+      "provenance_parent_ids": [],
+      "limitations": []
+    },
+    "event_key": "doctoralia-panorama-clinicas-hospitais-2026",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": null,
+    "vetoes": [
+      {
+        "code": "V009_LOW_AUDIENCE_RELEVANCE",
+        "reason": "O tema (faltas, confirmação de consultas, receita) importa para clínicas. Mas a peça é publieditorial ('PARCERIA DE CONTEÚDO') da Doctoralia e reapresenta dados de pesquisa própria já divulgados em abril de 2026. Não traz fato novo da semana nem obrigação, prazo ou mudança de custo; funciona como material de venda dos produtos da empresa.",
+        "evidence_ids": [],
+        "actor": "fact_checker",
+        "at": "2026-12-07T12:14:14.926Z"
+      }
+    ],
+    "incomplete": null,
+    "score": null
+  },
+  {
+    "candidate": {
+      "candidate_id": "c9e1c16e-6eac-4167-b79b-dacbd2a3ebf8",
+      "run_id": "19df1cb5-953b-4f28-bd13-b515aed82e3b",
+      "title_original": "Piso da enfermagem: Ministério da Saúde revoga corte de 30% nos repasses federais e mantém financiamento",
+      "title_translated": null,
+      "url_discovered": "https://brasil61.com/n/piso-da-enfermagem-ministerio-da-saude-revoga-corte-de-30-nos-repasses-federais-e-mantem-financiamento-bras2617543",
+      "canonical_url": "https://brasil61.com/n/piso-da-enfermagem-ministerio-da-saude-revoga-corte-de-30-nos-repasses-federais-e-mantem-financiamento-bras2617543",
+      "publisher": "Brasil 61",
+      "publisher_type": "news_outlet",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-12-01",
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-12-07T12:14:11.400Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "Fato: a reportagem informa que a Portaria GM/MS nº 12.611/2026, assinada pelo ministro da Saúde Alexandre Padilha e publicada em edição extra do DOU na 'última sexta-feira (27)', revoga a portaria que previa a redução gradual dos repasses federais destinados ao Piso Salarial Nacional da Enfermagem. Pela norma revogada, 'os empregadores passariam a assumir integralmente os custos relativos ao piso' dos profissionais cadastrados a partir de novembro de 2026. O ato primário foi publicado antes da janela (27/11); a notícia é de 01/12/2026.",
+      "search_queries": [],
+      "topic_categories": [
+        "piso salarial",
+        "enfermagem",
+        "pessoas",
+        "custo de pessoal",
+        "comercial_operacoes_pessoas"
+      ],
+      "relevance_rationale": "Relevante sobretudo para clínicas e entidades privadas/filantrópicas que atendem ao SUS e recebem assistência financeira federal para o piso da enfermagem: a revogação mantém o financiamento federal e afasta, por ora, a absorção integral do custo pelo empregador. Para clínicas puramente privadas, o efeito direto é limitado (o piso continua devido).",
+      "provenance_parent_ids": [],
+      "limitations": []
+    },
+    "event_key": "ms-portaria-12611-2026-revoga-reducao-repasses-piso-enfermagem",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": null,
+    "vetoes": [
+      {
+        "code": "V009_LOW_AUDIENCE_RELEVANCE",
+        "reason": "A assistência financeira complementar da União ao piso da enfermagem é destinada a entes públicos e a prestadores filantrópicos ou privados que atendem majoritariamente o SUS. Para a clínica ou consultório privado típico, que já paga o piso com recursos próprios, a revogação não muda custo nem obrigação. O impacto direto fica restrito a prestadores contratualizados com o SUS que recebem o complemento.",
+        "evidence_ids": [],
+        "actor": "fact_checker",
+        "at": "2026-12-07T12:14:13.353Z"
+      },
+      {
+        "code": "V010_REGULATORY_STATUS_UNCLEAR",
+        "reason": "Notícia regulatória sem documento oficial aberto",
+        "evidence_ids": [],
+        "actor": "fact_checker",
+        "at": "2026-12-07T12:14:13.354Z"
+      }
+    ],
+    "incomplete": null,
+    "score": null
+  },
+  {
+    "candidate": {
+      "candidate_id": "fd01c17a-37ef-4461-b17c-4d992925556d",
+      "run_id": "19df1cb5-953b-4f28-bd13-b515aed82e3b",
+      "title_original": "Justiça reafirma legalidade de resolução do CFM sobre divulgação de pós-graduação",
+      "title_translated": null,
+      "url_discovered": "https://portal.cfm.org.br/noticias/justica-reafirma-legalidade-de-resolucao-do-cfm-sobre-divulgacao-de-pos-graduacao/",
+      "canonical_url": "https://portal.cfm.org.br/noticias/justica-reafirma-legalidade-de-resolucao-do-cfm-sobre-divulgacao-de-pos-graduacao",
+      "publisher": "Conselho Federal de Medicina (CFM)",
+      "publisher_type": "official",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-12-01T09:48:00-03:00",
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-12-07T12:14:11.400Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "Segundo o CFM, a 7ª Turma do TRF1 negou, por unanimidade, a apelação da Abramepo contra a Resolução CFM nº 2.336/2023, que trata da publicidade médica. Com isso, segue valendo a exigência da expressão \"NÃO ESPECIALISTA\" para médicos sem RQE que divulgam pós-graduação, e continua proibido anunciar atuação em sistemas orgânicos, órgãos ou doenças específicas. A notícia não informa o número do processo.",
+      "search_queries": [],
+      "topic_categories": [
+        "publicidade médica",
+        "ética profissional",
+        "decisão judicial",
+        "regulacao"
+      ],
+      "relevance_rationale": "Clínicas e consultórios que divulgam médicos com pós-graduação (site, redes sociais, materiais) seguem obrigados a usar a expressão \"NÃO ESPECIALISTA\" quando não houver RQE. A decisão reduz a expectativa de flexibilização judicial e sustenta a revisão do material de marketing.",
+      "provenance_parent_ids": [],
+      "limitations": []
+    },
+    "event_key": "trf1-cfm-res-2336-2023-abramepo-apelacao-pos-graduacao",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": "NEW",
+    "vetoes": [],
+    "incomplete": null,
+    "score": {
+      "score": 55,
+      "band": "moderada",
+      "not_evaluable": []
+    }
+  },
+  {
+    "candidate": {
+      "candidate_id": "8cbfe52d-1556-4961-b86b-ff8e8f0c7729",
+      "run_id": "19df1cb5-953b-4f28-bd13-b515aed82e3b",
+      "title_original": "TRF1 mantém resolução do CFM que restringe a médicos a realização de procedimentos com PRP",
+      "title_translated": null,
+      "url_discovered": "https://portal.cfm.org.br/noticias/justica-mantem-resolucao-do-cfm-que-restringe-a-medicos-a-realizacao-de-procedimentos-com-prp/",
+      "canonical_url": "https://portal.cfm.org.br/noticias/justica-mantem-resolucao-do-cfm-que-restringe-a-medicos-a-realizacao-de-procedimentos-com-prp",
+      "publisher": "Conselho Federal de Medicina (CFM)",
+      "publisher_type": "official",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-12-01T13:20:00-03:00",
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-12-07T12:14:11.400Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "A Justiça Federal negou o pedido do Cofen para suspender dispositivos da Resolução CFM nº 2.464/2026, que regulamenta o plasma rico em plaquetas (PRP) e trata sua indicação, aplicação e acompanhamento como atos médicos. O título atribui a decisão ao TRF1, mas o corpo do texto fala em decisão da 3ª Vara Federal Cível da Seção Judiciária do DF (primeira instância). Segundo o CFM, a resolução permanece vigente em todo o território nacional.",
+      "search_queries": [],
+      "topic_categories": [
+        "ato médico",
+        "procedimentos",
+        "decisão judicial",
+        "estética",
+        "regulacao"
+      ],
+      "relevance_rationale": "Clínicas que oferecem PRP (ortopedia, medicina esportiva, estética) precisam garantir que o procedimento seja indicado e executado por médico, dentro das indicações da Resolução 2.464/2026. Isso afeta a escala de profissionais, os protocolos e o risco ético-jurídico de equipes multiprofissionais.",
+      "provenance_parent_ids": [],
+      "limitations": []
+    },
+    "event_key": "cfm-res-2464-2026-prp-cofen-liminar-negada",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": "NEW",
+    "vetoes": [],
+    "incomplete": null,
+    "score": {
+      "score": 54,
+      "band": "moderada",
+      "not_evaluable": []
+    }
+  },
+  {
+    "candidate": {
+      "candidate_id": "09a00c30-65b1-4784-b0a9-e745c184dba6",
+      "run_id": "19df1cb5-953b-4f28-bd13-b515aed82e3b",
+      "title_original": "ANS promove audiência pública para discutir regras dos contratos entre operadoras e prestadores de serviços de saúde",
+      "title_translated": null,
+      "url_discovered": "https://fbh.com.br/ans-promove-audiencia-publica-para-discutir-regras-dos-contratos-entre-operadoras-e-prestadores-de-servicos-de-saude/",
+      "canonical_url": "https://fbh.com.br/ans-promove-audiencia-publica-para-discutir-regras-dos-contratos-entre-operadoras-e-prestadores-de-servicos-de-saude",
+      "publisher": "Federação Brasileira de Hospitais (FBH)",
+      "publisher_type": "association",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-12-01",
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-12-07T12:14:11.400Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "A ANS realiza a Audiência Pública nº 72 em 7 de dezembro, das 14h às 18h, pelo Microsoft Teams, com transmissão pelo YouTube da ANS. O tema é a proposta de nova resolução normativa sobre os contratos entre operadoras e prestadores (hospitais, clínicas, laboratórios e profissionais): informações obrigatórias nos contratos, formas de pagamento e critérios de reajuste em condições específicas. A audiência complementa a Consulta Pública nº 170. O aviso da audiência saiu no DOU de 27/11/2026, antes da janela; a página oficial da ANS está em gov.br/ans (Participação da Sociedade > Audiências Públicas).",
+      "search_queries": [],
+      "topic_categories": [
+        "saúde suplementar",
+        "contratualização",
+        "consulta pública",
+        "ANS",
+        "regulacao"
+      ],
+      "relevance_rationale": "Clínicas credenciadas a planos de saúde podem ter mudanças nas cláusulas obrigatórias, nos modelos de remuneração e nos critérios de reajuste dos contratos com operadoras. Vale acompanhar a minuta e as contribuições, porque isso afeta diretamente a receita e a negociação.",
+      "provenance_parent_ids": [],
+      "limitations": []
+    },
+    "event_key": "ans-ap-72-2026-contratualizacao-operadoras-prestadores",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": "NEW",
+    "vetoes": [],
+    "incomplete": null,
+    "score": {
+      "score": 55,
+      "band": "moderada",
+      "not_evaluable": []
+    }
+  },
+  {
+    "candidate": {
+      "candidate_id": "819d3543-404e-46dd-8fae-38e2b5356624",
+      "run_id": "19df1cb5-953b-4f28-bd13-b515aed82e3b",
+      "title_original": "CFP orienta psicólogas e psicólogos sobre a nova inscrição para pessoas físicas (CNPJ técnico)",
+      "title_translated": null,
+      "url_discovered": "https://site.cfp.org.br/cfp-orienta-psicologas-e-psicologos-sobre-a-nova-inscricao-para-pessoas-fisicas/",
+      "canonical_url": "https://site.cfp.org.br/cfp-orienta-psicologas-e-psicologos-sobre-a-nova-inscricao-para-pessoas-fisicas",
+      "publisher": "Conselho Federal de Psicologia (CFP)",
+      "publisher_type": "official",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-11-30T19:13:00-03:00",
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-12-07T12:14:11.400Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "O CFP explica o \"CNPJ técnico\", cadastro de pessoas físicas no CNPJ para identificar a atividade econômica para fins de IBS e CBS (Reforma Tributária). O conselho diz que a inscrição não representa abertura de empresa. Segundo a página, a Receita disponibiliza o sistema a partir de 30/11/2026, e a obrigatoriedade de inscrição e de emissão de documentos fiscais para as pessoas físicas abrangidas começa em 1º/01/2027, salvo dispensas legais. A inscrição não é automática para todo autônomo: depende das condições de incidência de IBS/CBS. O CFP recomenda orientação contábil. A página se apoia em perguntas e respostas da Receita Federal e não cita o número de uma norma.",
+      "search_queries": [],
+      "topic_categories": [
+        "obrigações fiscais",
+        "reforma tributária",
+        "profissional autônomo",
+        "regulacao"
+      ],
+      "relevance_rationale": "Profissionais de saúde que atendem como pessoa física (psicólogos e, possivelmente, outras profissões) podem ter que se inscrever e emitir documentos fiscais a partir de 2027. Isso afeta a rotina de faturamento de consultórios e a relação de clínicas com profissionais autônomos. A aplicação a outras profissões não está detalhada na fonte.",
+      "provenance_parent_ids": [],
+      "limitations": []
+    },
+    "event_key": "rfb-cnpj-pessoa-fisica-ibs-cbs-inscricao-2027",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": "NEW",
+    "vetoes": [],
+    "incomplete": null,
+    "score": {
+      "score": 69,
+      "band": "moderada",
+      "not_evaluable": []
+    }
+  },
+  {
+    "candidate": {
+      "candidate_id": "d2a52f06-357a-4ce2-9679-2ab419b563c0",
+      "run_id": "19df1cb5-953b-4f28-bd13-b515aed82e3b",
+      "title_original": "Mobilização abre caminho no Senado Federal para projeto de lei que regulamenta atendimentos psicológicos em planos de saúde e aplicativos",
+      "title_translated": null,
+      "url_discovered": "https://site.cfp.org.br/mobilizacao-abre-caminho-no-senado-federal-para-projeto-de-lei-que-regulamenta-atendimentos-psicologicos-em-planos-de-saude-e-aplicativos/",
+      "canonical_url": "https://site.cfp.org.br/mobilizacao-abre-caminho-no-senado-federal-para-projeto-de-lei-que-regulamenta-atendimentos-psicologicos-em-planos-de-saude-e-aplicativos",
+      "publisher": "Conselho Federal de Psicologia (CFP)",
+      "publisher_type": "official",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-12-04T16:20:00-03:00",
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-12-07T12:14:11.400Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "A relatora da Sugestão Legislativa nº 12/2025 na Comissão de Direitos Humanos e Legislação Participativa (CDH) do Senado, senadora Ivete da Silveira, emitiu parecer favorável à conversão da sugestão em projeto de lei. A proposta prevê piso de R$ 100 por atendimento psicológico individual de até 50 minutos, pago por planos de saúde e plataformas digitais, com reajuste anual pelo INPC e proibição de descontar taxas de intermediação desse piso. A proposta ainda aguarda pauta e votação na CDH; não há número de PL.",
+      "search_queries": [],
+      "topic_categories": [
+        "remuneração",
+        "saúde suplementar",
+        "plataformas digitais",
+        "processo legislativo",
+        "regulacao"
+      ],
+      "relevance_rationale": "Se avançar, a proposta mexe na remuneração de psicólogos por operadoras e aplicativos, afetando a precificação e os contratos de clínicas de psicologia e multiprofissionais credenciadas. Hoje é só uma sugestão legislativa em fase inicial, sem efeito imediato.",
+      "provenance_parent_ids": [],
+      "limitations": []
+    },
+    "event_key": "senado-sug-12-2025-piso-psicologos-planos-aplicativos",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": "NEW",
+    "vetoes": [],
+    "incomplete": null,
+    "score": {
+      "score": 55,
+      "band": "moderada",
+      "not_evaluable": []
+    }
+  },
+  {
+    "candidate": {
+      "candidate_id": "1616db9c-c9fd-4852-ba4b-a1b3b9b6e0c5",
+      "run_id": "19df1cb5-953b-4f28-bd13-b515aed82e3b",
+      "title_original": "Cremerj cancela registro de organização social por falta de pagamento",
+      "title_translated": null,
+      "url_discovered": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cremerj-cancela-registro-de-organizacao-social-por-falta-de-pagamento",
+      "canonical_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cremerj-cancela-registro-de-organizacao-social-por-falta-de-pagamento",
+      "publisher": "Agência Brasil (EBC)",
+      "publisher_type": "news_outlet",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-12-03",
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-12-07T12:14:11.401Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "O Cremerj cancelou o registro da Organização Social Instituto de Desenvolvimento, Ensino e Assistência à Saúde (Ideas) por não pagar médicos que atuaram no Hospital Estadual Alberto Torres e na UPA Colubandê, em São Gonçalo (RJ). A OS recebeu duas punições, e prevalece a mais grave, a cassação, que a impede de prestar serviços médicos no estado. A página mostra \"Publicado em 03/12/2026 - 08:28\", mas o metadado indica 11:28; por isso foi registrada só a data.",
+      "search_queries": [],
+      "topic_categories": [
+        "fiscalização ética",
+        "pessoa jurídica médica",
+        "CRM",
+        "regulacao"
+      ],
+      "relevance_rationale": "Mostra que um CRM pode cassar o registro de pessoa jurídica por inadimplência com médicos contratados, o que a impede de operar. Clínicas registradas no CRM que contratam médicos como PJ ou plantonistas correm o mesmo risco regulatório.",
+      "provenance_parent_ids": [],
+      "limitations": [
+        "Evidências citadas sem abertura confirmada (descartadas): https://diariodorio.com/saude/2026/12/03/falta-de-pagamento-a-medicos-leva-cremerj-a-cancelar-registro-de-os.html",
+        "1 tentativa(s) de abrir páginas falharam na verificação"
+      ]
+    },
+    "event_key": "cremerj-cassacao-registro-os-ideas-falta-pagamento-medicos",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": null,
+    "vetoes": [
+      {
+        "code": "V005_UNSUPPORTED_CENTRAL_CLAIM",
+        "reason": "Afirmação central sem sustentação rastreável: \"A OS, notificada, não apresentou defesa prévia nem comprovou a quitação dos débitos.\"",
+        "evidence_ids": [],
+        "actor": "fact_checker",
+        "at": "2026-12-07T12:14:16.065Z"
+      }
+    ],
+    "incomplete": null,
+    "score": null
+  },
+  {
+    "candidate": {
+      "candidate_id": "7c3049c8-bd91-469d-b29a-20700ffc7848",
+      "run_id": "19df1cb5-953b-4f28-bd13-b515aed82e3b",
+      "title_original": "Albert Einstein atacado de novo?",
+      "title_translated": null,
+      "url_discovered": "https://www.baguete.com.br/noticias/albert-einstein-atacado-de-novo",
+      "canonical_url": "https://baguete.com.br/noticias/albert-einstein-atacado-de-novo",
+      "publisher": "Baguete Diário",
+      "publisher_type": "trade_press",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-12-03T10:21:00-03:00",
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-12-07T12:14:11.401Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "O grupo cibercriminoso WhiteArmor publicou na dark web que teria 164 GB de dados do Hospital Israelita Albert Einstein (São Paulo), incluindo cerca de 225 mil prontuários com CPF, além de dados de funcionários e financeiros. Segundo a matéria, o grupo afirma que os dados não estavam protegidos por criptografia e que o objetivo é extorsão; o hospital apura o caso e não confirmou a autenticidade. A reportagem lembra que o hospital já havia confirmado um incidente cibernético em outubro, investigado pela Polícia Federal. A alegação foi revelada pelo TecMundo, que analisou amostras de arquivos; a SpaceMoney (02/12/2026, https://www.spacemoney.com.br/tecnologia/einstein-possivel-vazamento-dados) e outros sites repercutiram. Fato: há alegação pública do grupo e apuração em curso; não há confirmação do vazamento.",
+      "search_queries": [],
+      "topic_categories": [
+        "cibersegurança",
+        "vazamento de dados",
+        "LGPD",
+        "prontuário",
+        "tecnologia_ia"
+      ],
+      "relevance_rationale": "Mostra que dados de prontuário sem criptografia são alvo de extorsão mesmo em instituições de grande porte. Para clínicas e consultórios, reforça a necessidade de criptografia de dados em repouso, controle de acesso, plano de resposta a incidentes e comunicação à ANPD e aos titulares (LGPD, Resolução CD/ANPD nº 15/2024), além de alerta a pacientes contra golpes com dados vazados.",
+      "provenance_parent_ids": [],
+      "limitations": []
+    },
+    "event_key": "einstein-whitearmor-alegacao-vazamento-dados-2026-12",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": null,
+    "vetoes": [
+      {
+        "code": "V005_UNSUPPORTED_CENTRAL_CLAIM",
+        "reason": "Fato: a página do Baguete (03/12/2026 10:21) e a SpaceMoney (02/12/2026) relatam que o grupo WhiteArmor alega ter 164 GB de dados do Einstein, sem criptografia, e que o hospital apura e não confirma. Ambas dependem da apuração do TecMundo, que não pôde ser aberta. Não há confirmação do vazamento; o acontecimento segue em apuração, por isso status under_investigation. Data dentro da janela.",
+        "evidence_ids": [],
+        "actor": "fact_checker",
+        "at": "2026-12-07T12:14:17.984Z"
+      },
+      {
+        "code": "V005_UNSUPPORTED_CENTRAL_CLAIM",
+        "reason": "Afirmação central sem sustentação rastreável: \"Os dados incluiriam cerca de 225 mil prontuários com CPF, além de dados de funcionários e financeiros.\"",
+        "evidence_ids": [],
+        "actor": "fact_checker",
+        "at": "2026-12-07T12:14:17.984Z"
+      }
+    ],
+    "incomplete": null,
+    "score": null
+  },
+  {
+    "candidate": {
+      "candidate_id": "e87da519-dd46-4720-a428-488732224a4c",
+      "run_id": "19df1cb5-953b-4f28-bd13-b515aed82e3b",
+      "title_original": "Patient phone numbers exposed in major Danish healthcare data breach",
+      "title_translated": null,
+      "url_discovered": "https://cphpost.dk/2026-12-05/news/round-up/patient-phone-numbers-exposed-in-major-danish-healthcare-data-breach/",
+      "canonical_url": "https://cphpost.dk/2026-12-05/news/round-up/patient-phone-numbers-exposed-in-major-danish-healthcare-data-breach",
+      "publisher": "The Copenhagen Post (com Ritzau)",
+      "publisher_type": "news_outlet",
+      "language": "en",
+      "region": "European Union",
+      "published_at_claimed": "2026-12-05",
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-12-07T12:14:11.401Z",
+      "access_status": "found",
+      "content_excerpt": "Um ciberataque à OnlineCity.io, fornecedora de envio automatizado de SMS usada por empresas e órgãos públicos, expôs os telefones de mais de 129 mil pacientes das regiões Capital e Zelândia, na Dinamarca; a Região Central também foi afetada e a Dinamarca do Sul relatou cerca de 200 pessoas atingidas. Em alguns casos, nomes e trechos de lembretes de consulta foram acessados, e para oito pacientes havia informação de saúde nas mensagens. O acesso indevido ocorreu de 22 de outubro a 22 de novembro de 2026; as regiões notificaram a autoridade de proteção de dados (Datatilsynet) e orientaram pacientes a desconfiar de mensagens e ligações inesperadas.",
+      "search_queries": [],
+      "topic_categories": [
+        "cibersegurança",
+        "vazamento de dados",
+        "fornecedores terceirizados",
+        "lembretes de consulta",
+        "tecnologia_ia"
+      ],
+      "relevance_rationale": "Clínicas brasileiras usam amplamente fornecedores de SMS/WhatsApp para confirmação e lembrete de consultas. O caso mostra o risco de terceiros (operadores, na LGPD): o conteúdo dos lembretes pode expor dados de saúde. Mecanismo direto: revisar contratos com operadores, minimizar dados nas mensagens (sem diagnóstico/procedimento) e exigir notificação de incidentes pelo fornecedor.",
+      "provenance_parent_ids": [],
+      "limitations": [
+        "Evidências citadas sem abertura confirmada (descartadas): https://cphpost.dk/2026-12-05/news/round-up/patient-phone-numbers-exposed-in-major-danish-healthcare-data-breach/, https://cphpost.dk/2026-12-05/news/round-up/patient-phone-numbers-exposed-in-major-danish-healthcare-data-breach/",
+        "2 tentativa(s) de abrir páginas falharam na verificação"
+      ]
+    },
+    "event_key": "onlinecity-io-vazamento-sms-pacientes-dinamarca-2026",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": null,
+    "vetoes": [
+      {
+        "code": "V009_LOW_AUDIENCE_RELEVANCE",
+        "reason": "Fato verdadeiro e ligado à saúde (lembretes de consulta enviados por fornecedor de SMS), mas ocorrido no sistema público dinamarquês, sem mecanismo direto de custo, obrigação, prazo ou risco para clínicas e consultórios no Brasil. Serve no máximo como exemplo ilustrativo de risco de fornecedores de mensagens (SMS/WhatsApp) e de LGPD, o que é interpretação, não fato novo para o público.",
+        "evidence_ids": [],
+        "actor": "fact_checker",
+        "at": "2026-12-07T12:14:19.996Z"
+      }
+    ],
+    "incomplete": null,
+    "score": null
+  },
+  {
+    "candidate": {
+      "candidate_id": "85ae8474-15db-42c4-83a0-e4d208d0718b",
+      "run_id": "19df1cb5-953b-4f28-bd13-b515aed82e3b",
+      "title_original": "The FDA's approach to regulating generative AI in radiology remains an 'open question'",
+      "title_translated": null,
+      "url_discovered": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/",
+      "canonical_url": "https://statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna",
+      "publisher": "STAT News",
+      "publisher_type": "news_outlet",
+      "language": "en",
+      "region": "United States",
+      "published_at_claimed": "2026-12-01",
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-12-07T12:14:11.401Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "No congresso anual da RSNA, em Chicago, representantes da FDA discutiram a regulação de dispositivos médicos com IA. Segundo a reportagem, a radiologia concentra 76% dos 1.614 produtos de IA autorizados pela FDA, a maioria de risco moderado pela via 510(k), mas a chegada da IA generativa está mudando esse paradigma e a abordagem regulatória ainda é incerta. Texto completo restrito a assinantes (STAT+); apenas a abertura foi lida.",
+      "search_queries": [],
+      "topic_categories": [
+        "regulação de IA",
+        "dispositivos médicos",
+        "diagnóstico por imagem",
+        "tecnologia_ia"
+      ],
+      "relevance_rationale": "Clínicas de imagem e consultórios que contratam softwares de IA (laudo, triagem, geração de relatórios) dependem do enquadramento regulatório do fornecedor. A indefinição da FDA sobre IA generativa sinaliza que produtos importados podem não ter registro específico para funções generativas; no Brasil, convém exigir do fornecedor a situação na Anvisa e observar a Resolução CFM nº 2.454/2026. Impacto indireto; prioridade menor.",
+      "provenance_parent_ids": [],
+      "limitations": [
+        "Evidências citadas sem abertura confirmada (descartadas): https://www.beckershospitalreview.com/radiology/radiology-societies-weigh-in-on-fdas-generative-ai-device-plans/",
+        "1 tentativa(s) de abrir páginas falharam na verificação"
+      ]
+    },
+    "event_key": "fda-ia-generativa-radiologia-rsna-2026",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": null,
+    "vetoes": [
+      {
+        "code": "V009_LOW_AUDIENCE_RELEVANCE",
+        "reason": "Trata-se de debate regulatório da FDA (EUA), sem norma aprovada, sobre dispositivos de IA em radiologia. Não cria obrigação, custo, prazo ou risco operacional direto para clínicas e consultórios no Brasil, cuja regulação de software como dispositivo médico é da Anvisa.",
+        "evidence_ids": [],
+        "actor": "fact_checker",
+        "at": "2026-12-07T12:14:18.766Z"
+      },
+      {
+        "code": "V010_REGULATORY_STATUS_UNCLEAR",
+        "reason": "Notícia regulatória sem documento oficial aberto",
+        "evidence_ids": [],
+        "actor": "fact_checker",
+        "at": "2026-12-07T12:14:18.766Z"
+      }
+    ],
+    "incomplete": null,
+    "score": null
+  },
+  {
+    "candidate": {
+      "candidate_id": "3859a5eb-5166-474a-86ec-01108e83b11f",
+      "run_id": "19df1cb5-953b-4f28-bd13-b515aed82e3b",
+      "title_original": "VillageMD sells substantially all clinics in final Walgreens breakup",
+      "title_translated": null,
+      "url_discovered": "https://www.healthcaredive.com/news/villagemd-sells-substantially-all-clinics-in-final-walgreens-breakup/875995/",
+      "canonical_url": "https://healthcaredive.com/news/villagemd-sells-substantially-all-clinics-in-final-walgreens-breakup/875995",
+      "publisher": "Healthcare Dive",
+      "publisher_type": "trade_press",
+      "language": "en",
+      "region": "United States",
+      "published_at_claimed": "2026-12-01",
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-12-07T12:14:11.401Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "A VillageMD, ex-divisão da Walgreens, fechou acordos para vender praticamente todas as suas operações a compradores estratégicos: o NewYork-Presbyterian fica com os grupos médicos WestMed e Summit Health em Nova York; a Northwell Health-GoHealth assume as unidades CityMD em Nova York; e a Horizon Mutual Holdings fica com as operações Summit Health e CityMD em Nova Jersey. Segundo o News12 Long Island (03/12/2026), o acordo com a Northwell dobra sua rede de pronto-atendimento em Long Island (34 unidades CityMD em Nassau e Suffolk) e depende de aprovações regulatórias.",
+      "search_queries": [],
+      "topic_categories": [
+        "fusoes_aquisicoes",
+        "atencao_primaria",
+        "varejo_saude",
+        "internacional",
+        "internacional_competitivo"
+      ],
+      "relevance_rationale": "Fato: o modelo de varejo/farmácia operando rede própria de clínicas de atenção primária está sendo desmontado e os ativos voltam para sistemas hospitalares. Interpretação: sinal de que redes de clínicas de atenção primária e pronto-atendimento tendem a ser absorvidas por grupos hospitalares integrados, tese que também move consolidadores no Brasil; útil para donos de clínicas avaliarem parcerias, venda ou posicionamento como porta de entrada de redes maiores.",
+      "provenance_parent_ids": [],
+      "limitations": [
+        "Evidências citadas sem abertura confirmada (descartadas): https://www.fiercehealthcare.com/retail/villagemd-enters-agreement-sell-substantially-all-operations-strategic-partners-including, https://www.fiercehealthcare.com/retail/villagemd-enters-agreement-sell-substantially-all-operations-strategic-partners-including",
+        "2 tentativa(s) de abrir páginas falharam na verificação"
+      ]
+    },
+    "event_key": "villagemd-venda-clinicas-walgreens-2026",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": null,
+    "vetoes": [
+      {
+        "code": "V009_LOW_AUDIENCE_RELEVANCE",
+        "reason": "Fato verdadeiro, mas trata de consolidação de redes de atenção primária e pronto-atendimento nos EUA, sem mecanismo direto (custo, receita, obrigação, prazo ou risco operacional) para clínicas e consultórios no Brasil; serve no máximo como contexto de mercado.",
+        "evidence_ids": [],
+        "actor": "fact_checker",
+        "at": "2026-12-07T12:14:24.264Z"
+      },
+      {
+        "code": "V005_UNSUPPORTED_CENTRAL_CLAIM",
+        "reason": "Afirmação central sem sustentação rastreável: \"Cada venda está sujeita às aprovações regulatórias usuais; algumas já foram concluídas e as demais devem fechar em 2026 ou 2027.\"",
+        "evidence_ids": [],
+        "actor": "fact_checker",
+        "at": "2026-12-07T12:14:24.264Z"
+      }
+    ],
+    "incomplete": null,
+    "score": null
+  },
+  {
+    "candidate": {
+      "candidate_id": "f0a2105b-e199-4b0a-9e9d-6e32d5de25b1",
+      "run_id": "19df1cb5-953b-4f28-bd13-b515aed82e3b",
+      "title_original": "Period and pregnancy tracker Flo Health pushes into telehealth with Elektra acquisition",
+      "title_translated": null,
+      "url_discovered": "https://healthcaredive.com/news/period-pregnancy-tracker-flo-health-pushes-into-telehealth-with-elektra-ac/876295/",
+      "canonical_url": "https://healthcaredive.com/news/period-pregnancy-tracker-flo-health-pushes-into-telehealth-with-elektra-ac/876295",
+      "publisher": "Healthcare Dive",
+      "publisher_type": "trade_press",
+      "language": "en",
+      "region": "United States",
+      "published_at_claimed": "2026-12-03",
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-12-07T12:14:11.401Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "O app de saúde feminina Flo Health anunciou a compra da Elektra Health, provedora de cuidado virtual para menopausa com práticas médicas afiliadas em NY, MA, NJ e PA, e parceria com a Hello Alpha (atenção primária virtual). A aquisição foi concluída em outubro; termos financeiros não divulgados. A empresa planeja lançar o 'Flo Clinic' no início de 2027, com teleconsultas com clínicos especializados em menopausa; a rede credenciada da Elektra junto a seguradoras foi citada como motivo da compra.",
+      "search_queries": [],
+      "topic_categories": [
+        "fusoes_aquisicoes",
+        "telessaude",
+        "saude_da_mulher",
+        "novos_modelos_de_negocio",
+        "internacional_competitivo"
+      ],
+      "relevance_rationale": "Fato: plataformas de consumo com grande base de usuários estão comprando operação clínica para converter audiência em consulta. Hipótese: no Brasil, apps e healthtechs de saúde feminina podem competir com consultórios de ginecologia/endocrinologia por pacientes de menopausa via teleconsulta, ou buscar clínicas parceiras; relevante para posicionamento e captação de pacientes.",
+      "provenance_parent_ids": [],
+      "limitations": [
+        "Evidências citadas sem abertura confirmada (descartadas): https://www.mobihealthnews.com/news/flo-health-acquires-elektra-health-expand-telemedicine",
+        "2 tentativa(s) de abrir páginas falharam na verificação"
+      ]
+    },
+    "event_key": "flo-health-aquisicao-elektra-health-flo-clinic",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": null,
+    "vetoes": [
+      {
+        "code": "V009_LOW_AUDIENCE_RELEVANCE",
+        "reason": "Fusão e aquisição de femtech nos EUA, com lançamento de serviço de telemedicina restrito a usuárias americanas. Não cria custo, receita, obrigação, prazo ou risco operacional direto para clínicas e consultórios no Brasil; quando muito, serve de sinal de tendência em saúde feminina e telessaúde.",
+        "evidence_ids": [],
+        "actor": "fact_checker",
+        "at": "2026-12-07T12:14:26.023Z"
+      }
+    ],
+    "incomplete": null,
+    "score": null
+  },
+  {
+    "candidate": {
+      "candidate_id": "beee6e08-f79a-4ac5-adfc-a37631e227d3",
+      "run_id": "19df1cb5-953b-4f28-bd13-b515aed82e3b",
+      "title_original": "Mending spins out new company to expand Direct Primary Care through Employers and Health Plans",
+      "title_translated": null,
+      "url_discovered": "https://prnewswire.com/news-releases/mending-spins-out-new-company-to-expand-direct-primary-care-through-employers-and-health-plans-302954683.html",
+      "canonical_url": "https://prnewswire.com/news-releases/mending-spins-out-new-company-to-expand-direct-primary-care-through-employers-and-health-plans-302954683.html",
+      "publisher": "PR Newswire (comunicado da Mending)",
+      "publisher_type": "company",
+      "language": "en",
+      "region": "United States",
+      "published_at_claimed": "2026-12-02",
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-12-07T12:14:11.401Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "A Mending criou a Mending Technologies, Inc., empresa de tecnologia e IA voltada a permitir que empregadores, consultores de benefícios, TPAs e planos de saúde ofereçam atenção primária direta (direct primary care, DPC, modelo de mensalidade paga ao médico) em escala. A plataforma cuida de elegibilidade, vinculação do paciente à prática DPC, cobrança, sinistros e relatórios de engajamento, sem emitir apólices de seguro.",
+      "search_queries": [],
+      "topic_categories": [
+        "novos_modelos_de_negocio",
+        "assinatura",
+        "atencao_primaria",
+        "beneficios_corporativos",
+        "internacional_competitivo"
+      ],
+      "relevance_rationale": "Fato: surge camada de infraestrutura para vender consultório por assinatura via empresas e planos. Interpretação: análogo ao que clínicas brasileiras fazem com planos de assinatura, cartões de desconto e contratos B2B com empregadores; mostra que o gargalo do modelo é distribuição e gestão de elegibilidade/cobrança, ponto a considerar por clínicas que querem vender mensalidade a empresas. Fonte é comunicado da própria empresa.",
+      "provenance_parent_ids": [],
+      "limitations": [
+        "Evidências citadas sem abertura confirmada (descartadas): https://www.beckerspayer.com/?p=25669",
+        "1 tentativa(s) de abrir páginas falharam na verificação"
+      ]
+    },
+    "event_key": "mending-technologies-spin-out-dpc-2026",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": null,
+    "vetoes": [
+      {
+        "code": "V009_LOW_AUDIENCE_RELEVANCE",
+        "reason": "Movimento corporativo de uma startup americana no mercado de direct primary care dos EUA (empregadores, TPAs e planos americanos). Não há mecanismo direto de custo, receita, obrigação ou prazo para clínicas e consultórios no Brasil; serve no máximo como sinal de tendência do modelo de mensalidade em atenção primária.",
+        "evidence_ids": [],
+        "actor": "fact_checker",
+        "at": "2026-12-07T12:14:19.349Z"
+      }
+    ],
+    "incomplete": null,
+    "score": null
+  },
+  {
+    "candidate": {
+      "candidate_id": "6beedccf-a804-4849-ba12-af67ce25f528",
+      "run_id": "19df1cb5-953b-4f28-bd13-b515aed82e3b",
+      "title_original": "Gestora Patria conclui compra de ativos da UnitedHealth por US$ 1 bilhão",
+      "title_translated": null,
+      "url_discovered": "https://investnews.com.br/negocios/gestora-patria-compra-unitedhealth/",
+      "canonical_url": "https://investnews.com.br/negocios/gestora-patria-compra-unitedhealth",
+      "publisher": "InvestNews",
+      "publisher_type": "news_outlet",
+      "language": "pt-BR",
+      "region": "Latin America",
+      "published_at_claimed": "2026-12-02T19:08:00-03:00",
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-12-07T12:14:11.401Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "A gestora brasileira Patria concluiu a compra dos negócios de saúde da UnitedHealth no Chile e na Colômbia, em operação avaliada em cerca de US$ 1 bilhão. Segundo a reportagem, os investimentos no Brasil, no Chile e na Colômbia vão continuar separados. A Bloomberg também noticiou a operação em 02/12/2026.",
+      "search_queries": [],
+      "topic_categories": [
+        "fusoes_aquisicoes",
+        "private_equity",
+        "america_latina",
+        "operadoras",
+        "internacional_competitivo"
+      ],
+      "relevance_rationale": "Fato: gestora brasileira assume ativos de saúde integrados (operadora e prestadores) deixados pela UnitedHealth na América do Sul. Interpretação: confirma o apetite de private equity regional por saúde verticalizada e a saída de grupos americanos da região; sinal de contexto para clínicas que dependem de operadoras e para quem avalia venda a fundos. O impacto direto no Brasil não é descrito na fonte.",
+      "provenance_parent_ids": [],
+      "limitations": []
+    },
+    "event_key": "patria-conclui-compra-banmedica-unitedhealth-chile-colombia",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": null,
+    "vetoes": [
+      {
+        "code": "V009_LOW_AUDIENCE_RELEVANCE",
+        "reason": "Fato verificado, mas trata de operações de planos de saúde, hospitais e clínicas no Chile e na Colômbia. Não há mecanismo direto (custo, receita, obrigação, prazo ou risco) para clínicas e consultórios no Brasil.",
+        "evidence_ids": [],
+        "actor": "fact_checker",
+        "at": "2026-12-07T12:14:20.044Z"
+      }
+    ],
+    "incomplete": null,
+    "score": null
+  },
+  {
+    "candidate": {
+      "candidate_id": "386b6630-0a57-4a43-8eac-6a8f2db32bd7",
+      "run_id": "19df1cb5-953b-4f28-bd13-b515aed82e3b",
+      "title_original": "Vantive Completes Sale of Latin America Clinic Business, Further Sharpening Its Focus Across Chronic Disease Management and Critical Care Intervention",
+      "title_translated": null,
+      "url_discovered": "https://lifestyle.kotaradio.com/story/608311/vantive-completes-sale-of-latin-america-clinic-business-further-sharpening-its-focus-across-chronic-disease-management-and-critical-care-intervention/",
+      "canonical_url": "https://lifestyle.kotaradio.com/story/608311/vantive-completes-sale-of-latin-america-clinic-business-further-sharpening-its-focus-across-chronic-disease-management-and-critical-care-intervention",
+      "publisher": "Kota Radio (republicação de comunicado PR Newswire da Vantive)",
+      "publisher_type": "company",
+      "language": "en",
+      "region": "Latin America",
+      "published_at_claimed": "2026-11-30",
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-12-07T12:14:11.401Z",
+      "access_status": "found",
+      "content_excerpt": "A Vantive (ex-Baxter Kidney Care) concluiu a venda de seu negócio de clínicas de terapia renal (Renal Care Services) na América Latina para a Nefrouros, marca da MoMentum Holding. As clínicas operam no Brasil, Colômbia, Equador e Guatemala. A Vantive seguirá fornecendo produtos à Nefrouros; diálise domiciliar e produtos de cuidados críticos não fizeram parte do negócio. Número de clínicas e valor não informados na página.",
+      "search_queries": [],
+      "topic_categories": [
+        "fusoes_aquisicoes",
+        "nefrologia",
+        "america_latina",
+        "brasil",
+        "internacional_competitivo"
+      ],
+      "relevance_rationale": "Fato: troca de controle de rede de clínicas de diálise com unidades no Brasil, com fabricante saindo da prestação de serviço e ficando como fornecedor. Interpretação: movimento de separação entre indústria e operação clínica e de consolidação regional por operador especializado; relevante para clínicas de nefrologia e para quem acompanha consolidação de redes especializadas. A data é a do comunicado (sem hora); o verificador deve conferir se está dentro da janela.",
+      "provenance_parent_ids": [],
+      "limitations": [
+        "Evidências citadas sem abertura confirmada (descartadas): https://lifestyle.kotaradio.com/story/608311/vantive-completes-sale-of-latin-america-clinic-business-further-sharpening-its-focus-across-chronic-disease-management-and-critical-care-intervention/, https://lifestyle.kotaradio.com/story/608311/vantive-completes-sale-of-latin-america-clinic-business-further-sharpening-its-focus-across-chronic-disease-management-and-critical-care-intervention/, https://lifestyle.kotaradio.com/story/608311/vantive-completes-sale-of-latin-america-clinic-business-further-sharpening-its-focus-across-chronic-disease-management-and-critical-care-intervention/, https://lifestyle.kotaradio.com/story/608311/vantive-completes-sale-of-latin-america-clinic-business-further-sharpening-its-focus-across-chronic-disease-management-and-critical-care-intervention/, https://app.fundz.net/acquisitions/nefrouros-acquires-renal-care-services-rcs-4465",
+        "3 tentativa(s) de abrir páginas falharam na verificação"
+      ]
+    },
+    "event_key": "vantive-venda-clinicas-renais-latam-nefrouros",
+    "temporal": {
+      "category": "date_unverified",
+      "eligible": false,
+      "veto": "V002_DATE_UNVERIFIED",
+      "reason": "Só há o dia da publicação e ele cruza o início da janela; a hora decide a elegibilidade"
+    },
+    "history_status": null,
+    "vetoes": [
+      {
+        "code": "V004_SOURCE_INACCESSIBLE",
+        "reason": "Nenhuma página de evidência foi efetivamente aberta e confirmada",
+        "evidence_ids": [],
+        "actor": "fact_checker",
+        "at": "2026-12-07T12:14:21.855Z"
+      },
+      {
+        "code": "V002_DATE_UNVERIFIED",
+        "reason": "Só há o dia da publicação e ele cruza o início da janela; a hora decide a elegibilidade. Base: A página da Kota Radio reproduz o comunicado da PR Newswire com dateline \"DEERFIELD, Ill., Nov. 30, 2026\", sem hora. A página da Fundz sobre a aquisição também mostra 30/11/2026. Data dentro da janela (30/11/2026 a 07/12/2026).",
+        "evidence_ids": [],
+        "actor": "temporal_filter",
+        "at": "2026-12-07T12:14:21.856Z"
+      },
+      {
+        "code": "V005_UNSUPPORTED_CENTRAL_CLAIM",
+        "reason": "Afirmação central sem sustentação rastreável: \"A Vantive concluiu a venda do seu negócio de clínicas Renal Care Services (RCS) na América Latina.\"",
+        "evidence_ids": [],
+        "actor": "fact_checker",
+        "at": "2026-12-07T12:14:21.856Z"
+      }
+    ],
+    "incomplete": null,
+    "score": null
+  },
+  {
+    "candidate": {
+      "candidate_id": "71f75b09-fd45-413b-92bc-c68224972c10",
+      "run_id": "19df1cb5-953b-4f28-bd13-b515aed82e3b",
+      "title_original": "Brasil — Novas tecnologias médicas e avanços farmacêuticos sustentam a inflação médica global",
+      "title_translated": null,
+      "url_discovered": "https://prensamercosur.org/2026/12/03/brasil-novas-tecnologias-medicas-e-avancos-farmaceuticos-sustentam-a-inflacao-medica-global/",
+      "canonical_url": "https://prensamercosur.org/2026/12/03/brasil-novas-tecnologias-medicas-e-avancos-farmaceuticos-sustentam-a-inflacao-medica-global",
+      "publisher": "Prensa Mercosur",
+      "publisher_type": "news_outlet",
+      "language": "pt-BR",
+      "region": "Brazil",
+      "published_at_claimed": "2026-12-03",
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-12-07T12:14:11.401Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "Segundo a pesquisa Tendências Médicas Globais 2027 da consultoria WTW, com 393 seguradoras de saúde em 92 países, a inflação médica no Brasil deve alcançar 10,8% em 2027, ante 10% projetados para 2026; globalmente, os custos de saúde devem subir 10,2% em 2027. Novas tecnologias médicas e avanços farmacêuticos são apontados como vetores.",
+      "search_queries": [],
+      "topic_categories": [
+        "custos_saude",
+        "operadoras",
+        "reajuste",
+        "tendencias_globais",
+        "internacional_competitivo"
+      ],
+      "relevance_rationale": "Fato: projeção de VCMH/inflação médica de dois dígitos no Brasil em 2027. Interpretação: indica pressão contínua das operadoras e empregadores para conter custos (glosas, renegociação de tabela, direcionamento de rede), o que afeta clínicas credenciadas e reforça demanda por modelos particulares de menor ticket. Recomenda-se buscar o relatório primário da WTW para confirmar números.",
+      "provenance_parent_ids": [],
+      "limitations": [
+        "Evidências citadas sem abertura confirmada (descartadas): https://www.wtwco.com/en-us/insights/2026/10/2027-global-medical-trends-survey, https://consultorsalud.com/wp-content/uploads/2026/11/wtw-encuesta-global-de-tendencias-medicas-2027.pdf",
+        "2 tentativa(s) de abrir páginas falharam na verificação"
+      ]
+    },
+    "event_key": "wtw-tendencias-medicas-globais-2027",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": null,
+    "vetoes": [
+      {
+        "code": "V005_UNSUPPORTED_CENTRAL_CLAIM",
+        "reason": "Afirmação central sem sustentação rastreável: \"Globalmente, os custos médicos devem subir 10,2% em 2027.\"",
+        "evidence_ids": [],
+        "actor": "fact_checker",
+        "at": "2026-12-07T12:14:22.977Z"
+      }
+    ],
+    "incomplete": null,
+    "score": null
+  },
+  {
+    "candidate": {
+      "candidate_id": "d9ea53f3-11f1-462c-b42c-58662e7fddb9",
+      "run_id": "19df1cb5-953b-4f28-bd13-b515aed82e3b",
+      "title_original": "NICE recommends semaglutide for serious form of fatty liver disease",
+      "title_translated": null,
+      "url_discovered": "https://pharmaceutical-journal.com/article/news/nice-recommends-semaglutide-for-serious-form-of-fatty-liver-disease",
+      "canonical_url": "https://pharmaceutical-journal.com/article/news/nice-recommends-semaglutide-for-serious-form-of-fatty-liver-disease",
+      "publisher": "The Pharmaceutical Journal",
+      "publisher_type": "trade_press",
+      "language": "en",
+      "region": "United Kingdom",
+      "published_at_claimed": "2026-12-03",
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-12-07T12:14:11.401Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "O NICE (Inglaterra) recomendou a semaglutida (Wegovy) para adultos com MASH (esteato-hepatite associada a disfunção metabólica) com fibrose moderada a avançada, sem cirrose; a elegibilidade é definida pela gravidade da doença hepática, não pelo IMC. Cerca de 64 mil pessoas podem receber a injeção semanal no primeiro ano. O governo britânico (gov.uk) e outros veículos também noticiaram a decisão.",
+      "search_queries": [],
+      "topic_categories": [
+        "evidencia_clinica",
+        "glp1",
+        "hepatologia",
+        "avaliacao_tecnologia",
+        "internacional_competitivo"
+      ],
+      "relevance_rationale": "Fato: agência de ATS de referência amplia indicação de agonista GLP-1 para doença hepática independentemente de peso. Hipótese: tende a influenciar diretrizes e demanda no Brasil por rastreamento de fibrose hepática (elastografia, exames) e acompanhamento em endocrinologia, gastro/hepatologia e nutrição; clínicas podem estruturar linhas de cuidado metabólico. Não há decisão brasileira equivalente nesta fonte.",
+      "provenance_parent_ids": [],
+      "limitations": []
+    },
+    "event_key": "nice-semaglutida-wegovy-mash-recomendacao-final-draft",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": null,
+    "vetoes": [
+      {
+        "code": "V009_LOW_AUDIENCE_RELEVANCE",
+        "reason": "Fato verdadeiro, mas trata de decisão de incorporação no NHS da Inglaterra; não cria custo, receita, obrigação ou prazo para clínicas e consultórios no Brasil. Pode servir apenas como contexto clínico (uso da semaglutida em MASH, sem registro equivalente da Anvisa verificado aqui).",
+        "evidence_ids": [],
+        "actor": "fact_checker",
+        "at": "2026-12-07T12:14:24.520Z"
+      },
+      {
+        "code": "V010_REGULATORY_STATUS_UNCLEAR",
+        "reason": "Notícia regulatória sem documento oficial aberto",
+        "evidence_ids": [],
+        "actor": "fact_checker",
+        "at": "2026-12-07T12:14:24.520Z"
+      }
+    ],
+    "incomplete": null,
+    "score": null
+  },
+  {
+    "candidate": {
+      "candidate_id": "e3a6a31a-0ef6-422a-ac4b-6dd48b4d1b10",
+      "run_id": "19df1cb5-953b-4f28-bd13-b515aed82e3b",
+      "title_original": "La creciente demanda por salud mental anima a las clínicas a invertir",
+      "title_translated": null,
+      "url_discovered": "https://www.latercera.com/pulso/noticia/la-creciente-demanda-por-salud-mental-anima-a-las-clinicas-a-invertir/",
+      "canonical_url": "https://latercera.com/pulso/noticia/la-creciente-demanda-por-salud-mental-anima-a-las-clinicas-a-invertir",
+      "publisher": "La Tercera (Pulso)",
+      "publisher_type": "news_outlet",
+      "language": "es",
+      "region": "Latin America",
+      "published_at_claimed": "2026-12-05",
+      "updated_at_claimed": null,
+      "event_date_claimed": null,
+      "first_seen_at": "2026-12-07T12:14:11.402Z",
+      "access_status": "content_extracted",
+      "content_excerpt": "No Chile, Clínica Las Condes, RedSalud Vitacura e Hospital del Trabajador Achs Salud abriram neste ano unidades de internação psiquiátrica, e Meds e Clínica Alemana planejam abrir as suas. Os investimentos incluem 10 leitos em Las Condes, 12 quartos na RedSalud Vitacura, 12 leitos de UTI psiquiátrica na Achs, e a Meds constrói dois centros com 20 leitos no total.",
+      "search_queries": [],
+      "topic_categories": [
+        "saude_mental",
+        "investimento",
+        "america_latina",
+        "tendencias",
+        "internacional_competitivo"
+      ],
+      "relevance_rationale": "Fato: redes privadas chilenas investem em capacidade de saúde mental puxadas por demanda crescente. Interpretação: sinal regional de que saúde mental virou linha de expansão das redes privadas, o que pode aumentar competição e oportunidades de parceria/referenciamento para clínicas de psiquiatria e psicologia no Brasil. Fonte em espanhol (idioma fora da lista do grupo, mas região prevista).",
+      "provenance_parent_ids": [],
+      "limitations": []
+    },
+    "event_key": "chile-clinicas-privadas-leitos-psiquiatricos-2026",
+    "temporal": {
+      "category": "new_publication",
+      "eligible": true,
+      "veto": null,
+      "reason": "Publicada dentro da janela"
+    },
+    "history_status": null,
+    "vetoes": [
+      {
+        "code": "V009_LOW_AUDIENCE_RELEVANCE",
+        "reason": "Fatos verdadeiros, mas referentes ao mercado hospitalar privado do Chile (leitos de internação psiquiátrica). Não há mecanismo direto de custo, receita, obrigação, prazo ou risco para clínicas e consultórios no Brasil; serve no máximo como contexto de tendência de demanda por saúde mental.",
+        "evidence_ids": [],
+        "actor": "fact_checker",
+        "at": "2026-12-07T12:14:25.351Z"
+      }
+    ],
+    "incomplete": null,
+    "score": null
+  }
+]
